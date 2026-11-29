@@ -456,6 +456,27 @@ describe("jail portal source adapter", () => {
     ).toMatchObject({ statuteCode: "16-5-23.1(f)(2)", description: "SYNTHETIC BATTERY (FELONY)" });
     expect(
       parseJailPortalHoldReason(
+        "Charge: Arrest warrant 0000MP0000001 issued by Synthetic, GA (16-5-23 - SYNTHETIC BATTERY); Arrest Date 01/01/2000; Bond - Cash, $500.00; Set By Synthetic;"
+      )
+    ).toMatchObject({
+      label: "Arrest warrant",
+      statuteCode: "16-5-23",
+      description: "SYNTHETIC BATTERY"
+    });
+    expect(
+      parseJailPortalHoldReason(
+        "Charge: Failure to Appear warrant 0000SC0000001 issued by Synthetic, GA (40-6-391 - SYNTHETIC DUI); Bond - No Bond;"
+      )
+    ).toMatchObject({ label: "Failure to Appear warrant", statuteCode: "40-6-391" });
+    expect(
+      parseJailPortalHoldReason("Additional Hold: Unspecified warrant; Arrest Date 01/01/2000;")
+    ).toMatchObject({
+      label: "Unspecified warrant",
+      statuteCode: null,
+      description: "Unspecified warrant"
+    });
+    expect(
+      parseJailPortalHoldReason(
         "Warrant Charge: Unspecified warrant 00-00-00-0000. (16-8-12 - SYNTHETIC THEFT); Arrest Date 01/01/2000; Bond - Cash, $500.00;"
       )
     ).toMatchObject({

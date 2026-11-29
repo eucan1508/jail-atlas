@@ -360,8 +360,11 @@ export function parseJailPortalHoldReason(entry: string): JailPortalHoldReason {
   }
   // Texas portals file another county's warrant as "Out of County Charge: <warrant text>", and
   // some file their own as "Warrant Charge: <warrant text>".
+  // Georgia portals file a warrant under "Charge:" or "Additional Hold:" ("Charge: Arrest warrant
+  // 2026MP0000001 issued by Houston, GA (16-5-23 - BATTERY)", "Additional Hold: Unspecified warrant").
   const warrant = head
     .replace(/^(?:Out of County|Warrant) Charge: /, "Warrant: ")
+    .replace(/^(?:Charge|Additional Hold): (?=(?:[A-Za-z]+(?: -)? )*?warrant\b)/, "Warrant: ")
     .match(WARRANT_TEXT);
   if (warrant) {
     // Some portals print the type with the word twice ("Arrest Warrant warrant").
