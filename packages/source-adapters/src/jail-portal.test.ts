@@ -551,7 +551,7 @@ describe("jail portal source adapter", () => {
         }
       ]
     });
-    expect(shapes).toEqual(["x Charge: 99-99-99(a) - x x | Bond -"]);
+    expect(shapes).toEqual(["x Charge: 99-99-99(a) - x x | Bond - Cash, $9999.99"]);
     expect(JSON.stringify(shapes)).not.toMatch(/TESTER|SYNTHETIC|2500/);
   });
 
