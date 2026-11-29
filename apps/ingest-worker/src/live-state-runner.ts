@@ -267,6 +267,11 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
       sourceHost: "upshur-so-tx.zuercherportal.com"
     },
     {
+      countySlug: "washington",
+      adapterKey: "washington-county-tx-current-roster",
+      sourceHost: "washington-911-tx.zuercherportal.com"
+    },
+    {
       countySlug: "jefferson",
       adapterKey: "jefferson-county-tx-current-roster",
       sourceHost: "jeffersoncountytx.gov"

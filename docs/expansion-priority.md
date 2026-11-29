@@ -126,12 +126,12 @@ Checked at the source on 2026-11-16 with the same rules. None of the large count
 search only, CAPTCHA, blocked, or an unauthorized-use ban), and no Florida sheriff site uses the
 shared roster template. Take these in order for "yer ekle".
 
-| #   | County  | People | Source                                                                                                                                                              | Status           |
-| --- | ------- | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- |
-| 1   | Monroe  | ~341   | One JSON list on data.keysso.net; the jail guidance and address load from an outside CMS and could not be verified                                                  | Skipped          |
-| 2   | Walton  | 331    | NewWorld inquiry (nwscorrections.waltonso.org); charges from each detail page                                                                                       | Added 2026-11-16 |
-| 3   | Flagler | 208    | NewWorld inquiry (nwwebcad.fcpsn.org); charges from each detail page                                                                                                | Added 2026-11-16 |
-| 4   | DeSoto  | 167    | Sheriff's inmate table (jail.desotosheriff.org); all rows need the grid's page-size cookie (transport change), charges on each detail page; jail address not stated | To do            |
+| #   | County  | People | Source                                                                                                                            | Status           |
+| --- | ------- | ------ | --------------------------------------------------------------------------------------------------------------------------------- | ---------------- |
+| 1   | Monroe  | ~341   | One JSON list on data.keysso.net; the jail guidance and address load from an outside CMS and could not be verified                | Skipped          |
+| 2   | Walton  | 331    | NewWorld inquiry (nwscorrections.waltonso.org); charges from each detail page                                                     | Added 2026-11-16 |
+| 3   | Flagler | 208    | NewWorld inquiry (nwwebcad.fcpsn.org); charges from each detail page                                                              | Added 2026-11-16 |
+| 4   | DeSoto  | 167    | Sheriff's inmate table (jail.desotosheriff.org); since 2026-11-28 the site answers automated requests with a Cloudflare challenge | Blocked          |
 
 Not usable: Alachua (its "view all inmates" request was refused by this session's permission check)
 and Martin (a full list needs a blank-name report).
@@ -153,6 +153,25 @@ for its page-size preference.
 Skipped on 2026-11-17: Blount AL, Arkansas County AR, and Terry TX (clean rosters, no jail guidance
 on the official site); Putnam MO (held in Grundy County, narrative charge text, stale); Creek OK
 (roster removed). Blocked: Nassau FL and Geary KS (incomplete TLS chain), Buchanan MO (HTTP only).
+
+## Current-states list (approved by the owner 2026-11-28)
+
+Checked on 2026-11-28 and 2026-11-29 across the nine live states. Almost every sheriff site on the
+shared roster template is already covered or was rejected earlier; these four were the only new
+candidates, and three failed the live check.
+
+| #   | County     | State | People | Source                                                                                                         | Status           |
+| --- | ---------- | ----- | ------ | -------------------------------------------------------------------------------------------------------------- | ---------------- |
+| 1   | Taney      | MO    | 196    | Template, inmate-roster path (www.taneymosheriff.gov); charges cut off at 80 characters mid-word ("1ST DEGRE") | Skipped          |
+| 2   | Johnson    | MO    | 156    | Template, roster.php (www.jocomosheriff.org); a charge cut off at 200 characters, plus "." and "INACTIVE" rows | Skipped          |
+| 3   | Washington | TX    | 92     | Zuercher jail portal (washington-911-tx.zuercherportal.com) linked from www.washingtoncosheriff.org            | Added 2026-11-29 |
+| 4   | Goodhue    | MN    | 39     | County PDF roster; staff notes ("New / Prints Done", "Book and Hold for Court") run into the charge column     | Skipped          |
+
+Also checked and not usable: Livingston MO (jail closed; people are held in Caldwell County), Becker
+MN (40% of people list no offense), Morrison MN (charges cut off at 45 characters), Winneshiek IA
+(15% list no charge), Scott IA and Levy FL (bot challenge), Randall TX (app feed), and many sites
+that answer 403 or show an empty or offline roster. Florida sheriff sites checked offer name or date
+search only.
 
 ## New states, in order (owner approval required before starting each)
 
