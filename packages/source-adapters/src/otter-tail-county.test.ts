@@ -153,6 +153,20 @@ describe("Otter Tail County source adapter", () => {
     }
   });
 
+  it("leaves out an empty placeholder charge printed while a charge is entered", async () => {
+    const placeholder = lastPage.flatMap((item) =>
+      item.text === "F - Active 999.44"
+        ? [{ ...item, text: "F - Active 0000", y: item.y + 31 }, item]
+        : [item]
+    );
+    const result = await runSourceAdapter(adapter([firstPage, placeholder]), context());
+    expect(result.ok).toBe(true);
+    if (!result.ok) return;
+    expect(
+      result.snapshot.bookings[2]?.charges.map((charge) => [charge.statuteCode, charge.description])
+    ).toEqual([["999.44", "Synthetic Offense Delta"]]);
+  });
+
   it("fails closed when a page of the list is missing", async () => {
     const result = await runSourceAdapter(adapter([firstPage]), context());
     expect(result.ok).toBe(false);
