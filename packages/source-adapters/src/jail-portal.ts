@@ -360,11 +360,12 @@ export function parseJailPortalHoldReason(entry: string): JailPortalHoldReason {
   }
   // Texas portals file another county's warrant as "Out of County Charge: <warrant text>", and
   // some file their own as "Warrant Charge: <warrant text>".
-  // Georgia portals file a warrant under "Charge:" or "Additional Hold:" ("Charge: Arrest warrant
-  // 2026MP0000001 issued by Houston, GA (16-5-23 - BATTERY)", "Additional Hold: Unspecified warrant").
+  // Georgia portals file a warrant under a heading such as "Charge:", "Additional Hold:", or "Hold
+  // For Other Agency:" ("Charge: Arrest warrant 2026MP0000001 issued by Houston, GA (16-5-23 -
+  // BATTERY)", "Additional Hold: Unspecified warrant").
   const warrant = head
     .replace(/^(?:Out of County|Warrant) Charge: /, "Warrant: ")
-    .replace(/^(?:Charge|Additional Hold): (?=(?:[A-Za-z]+(?: -)? )*?warrant\b)/, "Warrant: ")
+    .replace(/^[A-Z][A-Za-z ]{0,40}: (?=(?:[A-Za-z]+(?: -)? )*?warrant\b)/, "Warrant: ")
     .match(WARRANT_TEXT);
   if (warrant) {
     // Some portals print the type with the word twice ("Arrest Warrant warrant").
@@ -521,10 +522,45 @@ async function requestRoster(
 }
 
 /**
- * The form of each hold reason the reader does not know, for the run log: the label and code
- * before the first " - " with every digit shown as 9, and the first words of each trailing part.
- * Names, offense descriptions, and amounts are never included.
+ * The form of each hold reason the reader does not know, for the run log: its first part with every
+ * digit shown as 9 and every word outside a short list of form words shown as "x", and the first
+ * words of each trailing part. Names, offense descriptions, and amounts are never included.
  */
+const SHAPE_WORDS = new Set([
+  "Charge",
+  "Hold",
+  "Additional",
+  "For",
+  "for",
+  "Other",
+  "Agency",
+  "Superior",
+  "State",
+  "Magistrate",
+  "Court",
+  "Sentenced",
+  "Arrest",
+  "Bench",
+  "Failure",
+  "to",
+  "Appear",
+  "Unspecified",
+  "warrant",
+  "Warrant",
+  "issued",
+  "by",
+  "Probation",
+  "Violation",
+  "Detainer",
+  "Out",
+  "of",
+  "County",
+  "GA",
+  "Bond",
+  "FELONY",
+  "MISDEMEANOR"
+]);
+
 export function unreadableHoldReasonShapes(answer: unknown): string[] {
   const list = PortalListSchema.safeParse(answer);
   if (!list.success) return [];
@@ -541,7 +577,19 @@ export function unreadableHoldReasonShapes(answer: unknown): string[] {
           .split(";")
           .map((part) => part.trim())
           .filter(Boolean);
-        const head = (parts[0] ?? "").split(" - ")[0]!.slice(0, 60);
+        // Words outside a short list of form words are shown as "x", so offense text never shows.
+        const head = (parts[0] ?? "")
+          .split(/(\s+)/)
+          .map((word) =>
+            // Codes and warrant numbers keep their letters; their digits become 9 below.
+            /^[\s(),.:;-]*$/.test(word) ||
+            /\d/.test(word) ||
+            SHAPE_WORDS.has(word.replace(/[(),.:;]/g, ""))
+              ? word
+              : word.replace(/[A-Za-z]+/g, "x")
+          )
+          .join("")
+          .slice(0, 160);
         const tail = parts.slice(1).map((part) => part.split(/[ ,]/).slice(0, 2).join(" "));
         shapes.add([head, ...tail].join(" | ").replace(/\d/g, "9"));
         if (shapes.size >= 15) return [...shapes];

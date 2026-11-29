@@ -469,6 +469,11 @@ describe("jail portal source adapter", () => {
       )
     ).toMatchObject({ label: "Failure to Appear warrant", statuteCode: "40-6-391" });
     expect(
+      parseJailPortalHoldReason(
+        "Hold For Other Agency: Failure to Appear warrant 00CR00001 issued by Synthetic, GA (40-6-391 - SYNTHETIC DUI); Bond - No Bond;"
+      )
+    ).toMatchObject({ label: "Failure to Appear warrant", statuteCode: "40-6-391" });
+    expect(
       parseJailPortalHoldReason("Additional Hold: Unspecified warrant; Arrest Date 01/01/2000;")
     ).toMatchObject({
       label: "Unspecified warrant",
@@ -546,7 +551,7 @@ describe("jail portal source adapter", () => {
         }
       ]
     });
-    expect(shapes).toEqual(["Booking Charge: 99-99-99(a) | Bond -"]);
+    expect(shapes).toEqual(["x Charge: 99-99-99(a) - x x | Bond -"]);
     expect(JSON.stringify(shapes)).not.toMatch(/TESTER|SYNTHETIC|2500/);
   });
 
