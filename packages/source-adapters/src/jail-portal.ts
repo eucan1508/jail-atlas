@@ -163,7 +163,8 @@ const SET_CSRF_MESSAGE = "CSRF token set";
 // Georgia code sections can end in a decimal ("16-5-23.1(f)(2)"), and some entries put a space
 // before a subsection ("16-8-12 (B)") or repeat its opening parenthesis ("16-5-23((e)(1)").
 const STATUTE = String.raw`(?:[A-Z]{1,4} )?(?:\d{1,3}[A-Za-z]?\.\d+[A-Za-z]?|\d{1,3}(?:-\d{1,4}[A-Z]?)+(?:\.\d{1,3})?)(?: ?\(\(?[0-9A-Za-z,-]+\))*`;
-const CHARGE_TEXT = new RegExp(String.raw`^Charge: (${STATUTE}) - (.+)$`);
+// Some Georgia entries name the level after the section ("16-5-23.1(f)(2) FELONY - BATTERY").
+const CHARGE_TEXT = new RegExp(String.raw`^Charge: (${STATUTE})(?: (FELONY|MISDEMEANOR))? - (.+)$`);
 // Texas portals: "Reportable Charge: PC 22.01(a)(1) - ASSAULT CAUSES BODILY INJURY-13990031",
 // with the code named before the section and the state offense code after the offense. Holds
 // with no section carry a short code ("FD - Federal Detainer") or only the offense code
@@ -180,9 +181,10 @@ const DETAINER_TEXT = new RegExp(String.raw`^Detainer-Out of County Hold: (${STA
 // warrant number, the issuing court, and the charge in parentheses are each sometimes left out,
 // and the charge can carry a short code ("Blue - Blue Warrant") instead of a statute, or no code
 // at all ("Unspecified warrant ETX2711000036 (ICE DETAINER)"). Some types name the level first
-// ("Felony - Criminal warrant W202600373 (PC 42.072(b) - STALKING)").
+// ("Felony - Criminal warrant W202600373 (PC 42.072(b) - STALKING)"), and some warrant numbers
+// end with a period ("Unspecified warrant 26-01-02-0123. (16-8-12 - THEFT)").
 const WARRANT_TEXT = new RegExp(
-  String.raw`^Warrant: ((?:[A-Za-z]+(?: -)? )*?warrant)(?: +[A-Za-z0-9,-]+)*?(?: +issued by [^()]+)?(?: \((?:(?:(${STATUTE})|[A-Za-z]{1,10}|\d{8}) - )?(.+)\))?$`
+  String.raw`^Warrant: ((?:[A-Za-z]+(?: -)? )*?warrant)(?: +[A-Za-z0-9.,-]+)*?(?: +issued by [^()]+)?(?: \((?:(?:(${STATUTE})|[A-Za-z]{1,10}|\d{8}) - )?(.+)\))?$`
 );
 const SENTENCE_TEXT =
   /^(Sentenced|Mittimus|Intermittent Mittimus|Electronic Monitoring Program): (Serving .+)$/;
@@ -325,7 +327,8 @@ export function parseJailPortalHoldReason(entry: string): JailPortalHoldReason {
 
   const charge = head.match(CHARGE_TEXT);
   if (charge) {
-    return { label: "Charge", statuteCode: charge[1]!, description: charge[2]!, bond };
+    const level = charge[2] ? ` (${charge[2]})` : "";
+    return { label: "Charge", statuteCode: charge[1]!, description: `${charge[3]!}${level}`, bond };
   }
   const texasHold = head.match(TEXAS_HOLD_TEXT);
   if (texasHold) {

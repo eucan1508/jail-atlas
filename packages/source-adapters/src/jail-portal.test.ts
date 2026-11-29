@@ -451,6 +451,20 @@ describe("jail portal source adapter", () => {
     }
     expect(
       parseJailPortalHoldReason(
+        "Charge: 16-5-23.1(f)(2) FELONY - SYNTHETIC BATTERY; Bond - No Bond;"
+      )
+    ).toMatchObject({ statuteCode: "16-5-23.1(f)(2)", description: "SYNTHETIC BATTERY (FELONY)" });
+    expect(
+      parseJailPortalHoldReason(
+        "Warrant Charge: Unspecified warrant 00-00-00-0000. (16-8-12 - SYNTHETIC THEFT); Arrest Date 01/01/2000; Bond - Cash, $500.00;"
+      )
+    ).toMatchObject({
+      label: "Unspecified warrant",
+      statuteCode: "16-8-12",
+      description: "SYNTHETIC THEFT"
+    });
+    expect(
+      parseJailPortalHoldReason(
         "Charge: 40-8-76.1 - SYNTHETIC SAFETY BELTS; REQUIRED USAGE; Bond - Cash, $15.00;"
       ).description
     ).toBe("SYNTHETIC SAFETY BELTS; REQUIRED USAGE");
