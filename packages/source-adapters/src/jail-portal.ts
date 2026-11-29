@@ -523,8 +523,8 @@ async function requestRoster(
 
 /**
  * The form of each hold reason the reader does not know, for the run log: its first part with every
- * digit shown as 9 and every word outside a short list of form words shown as "x", and the first
- * words of each trailing part. Names, offense descriptions, and amounts are never included.
+ * digit shown as 9 and every word outside a short list of form words shown as "x", and each
+ * trailing part the same way. Names and offense descriptions are never included.
  */
 const SHAPE_WORDS = new Set([
   "Charge",
@@ -557,6 +557,14 @@ const SHAPE_WORDS = new Set([
   "County",
   "GA",
   "Bond",
+  "Date",
+  "Set",
+  "By",
+  "Cash",
+  "Surety",
+  "Property",
+  "No",
+  "Allowed",
   "FELONY",
   "MISDEMEANOR"
 ]);
@@ -578,19 +586,21 @@ export function unreadableHoldReasonShapes(answer: unknown): string[] {
           .map((part) => part.trim())
           .filter(Boolean);
         // Words outside a short list of form words are shown as "x", so offense text never shows.
-        const head = (parts[0] ?? "")
-          .split(/(\s+)/)
-          .map((word) =>
-            // Codes and warrant numbers keep their letters; their digits become 9 below.
-            /^[\s(),.:;-]*$/.test(word) ||
-            /\d/.test(word) ||
-            SHAPE_WORDS.has(word.replace(/[(),.:;]/g, ""))
-              ? word
-              : word.replace(/[A-Za-z]+/g, "x")
-          )
-          .join("")
-          .slice(0, 160);
-        const tail = parts.slice(1).map((part) => part.split(/[ ,]/).slice(0, 2).join(" "));
+        const mask = (text: string): string =>
+          text
+            .split(/(\s+)/)
+            .map((word) =>
+              // Codes, dates, and amounts keep their letters; their digits become 9 below.
+              /^[\s(),.:;-]*$/.test(word) ||
+              /\d/.test(word) ||
+              SHAPE_WORDS.has(word.replace(/[(),.:;]/g, ""))
+                ? word
+                : word.replace(/[A-Za-z]+/g, "x")
+            )
+            .join("")
+            .slice(0, 160);
+        const head = mask(parts[0] ?? "");
+        const tail = parts.slice(1).map(mask);
         shapes.add([head, ...tail].join(" | ").replace(/\d/g, "9"));
         if (shapes.size >= 15) return [...shapes];
       }
