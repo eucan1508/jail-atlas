@@ -482,6 +482,14 @@ describe("jail portal source adapter", () => {
       statuteCode: "16-13-30(a)",
       bond: { type: null, noBond: false, conflicting: false, amountMinor: 50_000 }
     });
+    for (const entry of [
+      "Hold for Superior Court: Unspecified warrant 0000MP0000001/0000MP0000002 issued by Synthetic, GA; Arrest Date 01/01/2000; Bond - No Bond; Set By Synthetic;",
+      "Hold for Synthetic County SO: Arrest warrant WAR#00001 issued by Synthetic, GA; Arrest Date 01/01/2000; Set By Synthetic;",
+      "U.S.M. Hold: Arrest warrant issued by Synthetic, GA; Arrest Date 01/01/2000; Bond - No Bond;",
+      "Hold for Synthetic: Arrest warrant Case# W000000001 issued by Synthetic County, AL; Arrest Date 01/01/2000;"
+    ]) {
+      expect(parseJailPortalHoldReason(entry), entry).toMatchObject({ statuteCode: null });
+    }
     expect(
       parseJailPortalHoldReason("Additional Hold: Unspecified warrant; Arrest Date 01/01/2000;")
     ).toMatchObject({
