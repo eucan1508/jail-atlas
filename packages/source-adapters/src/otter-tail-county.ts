@@ -145,10 +145,16 @@ function splitCharges(lines: readonly string[]): z.infer<typeof OtterTailChargeS
     if (!current) throw new Error("CHARGE_STRUCTURE_CHANGED");
     current.lines.push(line);
   }
-  return charges.map((charge) => {
-    if (charge.lines.length === 0) throw new Error("CHARGE_DESCRIPTION_MISSING");
-    return { description: charge.lines.join(" "), statuteCode: charge.statuteCode };
-  });
+  return (
+    charges
+      // The jail prints an empty placeholder ("F - Active 0000" with nothing under it) while a
+      // charge is still being entered; it names no offense, so it is left out.
+      .filter((charge) => !(/^0+$/.test(charge.statuteCode) && charge.lines.length === 0))
+      .map((charge) => {
+        if (charge.lines.length === 0) throw new Error("CHARGE_DESCRIPTION_MISSING");
+        return { description: charge.lines.join(" "), statuteCode: charge.statuteCode };
+      })
+  );
 }
 
 function columnHeader(page: OtterTailPdfPage, label: string): OtterTailPdfTextItem | undefined {

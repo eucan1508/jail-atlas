@@ -4,8 +4,9 @@ When the owner asks to "add places" ("yer ekle"), take the next counties from th
 instead of picking counties at random. Skip an entry only when it fails the standing source rules
 (official source, no cut-off charge or name text beyond what an existing live adapter already
 accepts, few blank charges, official guide information available, no data-specific redistribution
-ban). Record the outcome in the Status column and move on. When the list reaches a new state, ask
-the owner for approval before adding it.
+ban). Record the outcome in the Status column and move on. When the list runs out, move on to the
+next state below without asking first (owner decision, 2026-11-29), build its ranked list here, and
+add from it.
 
 Built 2026-11-12 from:
 
@@ -173,10 +174,10 @@ MN (40% of people list no offense), Morrison MN (charges cut off at 45 character
 that answer 403 or show an empty or offline roster. Florida sheriff sites checked offer name or date
 search only.
 
-## New states, in order (owner approval required before starting each)
+## New states, in order
 
 1. **Florida** (demand 76): approved and started 2026-11-16; see the Florida list above.
-2. **Georgia** (39).
+2. **Georgia** (39): next, started 2026-11-29 after the nine live states ran out.
 3. **South Carolina** (29; highest per-capita "inmate search" interest in the country).
 4. **Ohio** (38).
 
