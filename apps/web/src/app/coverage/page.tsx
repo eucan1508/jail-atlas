@@ -278,6 +278,45 @@ export default async function CoveragePage() {
           <Link href="/source-policy/">Read the complete source policy</Link>.
         </p>
       </section>
+
+      <section className="content-section prose" aria-labelledby="page-contents-heading">
+        <h2 id="page-contents-heading">What every county page includes</h2>
+        <p>
+          Each county page shows the people the county&apos;s official roster lists as in custody,
+          with the charges, warrants, or holds it prints, and the time of the last complete read.
+          Rosters are refreshed twice a day. Under the list is a guide to that jail taken from the
+          sheriff&apos;s or county&apos;s own pages: the address and phone number, how visits are
+          booked, how to send money, how mail and calls work, and what the official site says
+          about bond. Each part names the official page it comes from.
+        </p>
+        <p>
+          Charge text keeps the statute number the jail prints, and every county page links to a
+          charge terms guide for its state, such as the{" "}
+          <Link href="/charge-terms/texas/">Texas guide</Link>, that explains code numbers and
+          offense levels in plain language.
+        </p>
+      </section>
+
+      <section className="content-section prose" aria-labelledby="missing-heading">
+        <h2 id="missing-heading">Why a county may be missing</h2>
+        <p>
+          Many counties do not publish a roster that can be shown fairly. Some offer only a name
+          search, so a full list cannot be read without guessing names. Some put the list behind a
+          CAPTCHA or block automated visits, some cut charge text short or leave most charges
+          blank, and a few forbid reuse of the data. Jail Atlas leaves those counties out instead
+          of working around the restriction or showing an incomplete list.
+        </p>
+        <p>
+          A county can also drop out for a while. If its roster has not been read successfully for
+          more than 30 hours, because the county site is down for maintenance or its format
+          changed, the page stops listing people until a fresh copy is available. The jail&apos;s
+          contacts and guide stay up in the meantime.
+        </p>
+        <p>
+          If your county publishes a full roster that is not listed here, the{" "}
+          <Link href="/contact/">contact page</Link> explains how to suggest it.
+        </p>
+      </section>
     </main>
   );
 }

@@ -3,6 +3,7 @@ import { FaqList, type FaqItem } from "./faq-list";
 import { JsonLd } from "./json-ld";
 import type { CountyCoverageBrief } from "@/lib/coverage-catalog";
 import { findCountyGuide, type CountyGuideProfile } from "@/lib/county-guides";
+import { findCountyCourts, type CountyCourtProfile } from "@/lib/county-courts";
 import { guidanceQuestion, reviewedDateIso } from "@/lib/county-summary";
 import type { PublishedCountyCoverage } from "@/lib/published-coverage";
 import { absoluteUrl } from "@/lib/site";
@@ -43,6 +44,20 @@ function countyFaqItems({
         listed && capturedLabel
           ? `JailAtlas reads the ${entry.officialSourceLabel} twice a day. The copy on this page was captured ${capturedLabel} and lists ${listed}.`
           : `JailAtlas reads the ${entry.officialSourceLabel} twice a day and shows it here only while the latest copy is fresh. The list returns after the next successful refresh.`
+    }
+  ];
+}
+
+function courtFaqItems(
+  entry: CountyCoverageBrief,
+  courtProfile: CountyCourtProfile | undefined
+): readonly FaqItem[] {
+  const court = courtProfile?.courts[0];
+  if (!court) return [];
+  return [
+    {
+      question: `Which court handles criminal cases in ${entry.county}?`,
+      answer: `The ${court.name}. Its ${court.office.toLowerCase()} is at ${court.address} and answers at ${court.phone}; call there for court dates, case files, and the charges filed.`
     }
   ];
 }
@@ -148,8 +163,10 @@ export function CountyGuide({
     timeZone: "America/Chicago",
     timeZoneName: "short"
   });
+  const courtProfile = findCountyCourts(entry.state, entry.slug);
   const faqItems = [
     ...profile.faq,
+    ...courtFaqItems(entry, courtProfile),
     ...countyFaqItems({
       entry,
       profile,
@@ -286,6 +303,55 @@ export function CountyGuide({
           sending money, mail, or property.
         </p>
       </section>
+
+      {courtProfile && courtProfile.courts.length > 0 ? (
+        <section
+          className="content-section county-guide__panel county-guide__courts"
+          aria-labelledby="county-courts-heading"
+        >
+          <div className="section-heading-row">
+            <div>
+              <p className="eyebrow">Court contacts</p>
+              <h2 id="county-courts-heading">Which court handles cases from {facility}?</h2>
+              <p className="section-lede">
+                The jail can say whether someone is held and on what bond. Court dates, case files,
+                and the charges actually filed come from the court clerk. Checked{" "}
+                {courtProfile.reviewedAt}.
+              </p>
+            </div>
+          </div>
+          {courtProfile.courts.map((court) => (
+            <table className="county-facts" key={`${court.name}|${court.address}`}>
+              <caption>{court.name}</caption>
+              <tbody>
+                <tr>
+                  <th scope="row">Office</th>
+                  <td>{court.office}</td>
+                </tr>
+                <tr>
+                  <th scope="row">Address</th>
+                  <td>{court.address}</td>
+                </tr>
+                <tr>
+                  <th scope="row">Phone</th>
+                  <td>{court.phone}</td>
+                </tr>
+                {court.hours ? (
+                  <tr>
+                    <th scope="row">Hours</th>
+                    <td>{court.hours}</td>
+                  </tr>
+                ) : null}
+                <tr>
+                  <th scope="row">Official source</th>
+                  <td>{court.sourceLabel}</td>
+                </tr>
+              </tbody>
+            </table>
+          ))}
+          {courtProfile.note ? <p>{courtProfile.note}</p> : null}
+        </section>
+      ) : null}
 
       {related.length > 0 ? (
         <section
