@@ -488,7 +488,48 @@ async function requestRoster(
       body: JSON.stringify(listQuery(config, context.requestedAt))
     })
   );
-  return parseJailPortalList(answer);
+  try {
+    return parseJailPortalList(answer);
+  } catch (error) {
+    if (error instanceof Error && error.message === "HOLD_REASON_UNREADABLE") {
+      context.logger.warn("jail_portal.hold_reason_unreadable", {
+        adapterKey: config.adapterKey,
+        shapes: unreadableHoldReasonShapes(answer)
+      });
+    }
+    throw error;
+  }
+}
+
+/**
+ * The form of each hold reason the reader does not know, for the run log: the label and code
+ * before the first " - " with every digit shown as 9, and the first words of each trailing part.
+ * Names, offense descriptions, and amounts are never included.
+ */
+export function unreadableHoldReasonShapes(answer: unknown): string[] {
+  const list = PortalListSchema.safeParse(answer);
+  if (!list.success) return [];
+  const shapes = new Set<string>();
+  for (const raw of list.data.records) {
+    const record = PortalRecordSchema.safeParse(raw);
+    if (!record.success) continue;
+    for (const entry of (record.data.hold_reasons ?? "").split(/<br\s*\/?>/i)) {
+      if (!entry.trim()) continue;
+      try {
+        parseJailPortalHoldReason(entry);
+      } catch {
+        const parts = normalizeText(entry)
+          .split(";")
+          .map((part) => part.trim())
+          .filter(Boolean);
+        const head = (parts[0] ?? "").split(" - ")[0]!.slice(0, 60);
+        const tail = parts.slice(1).map((part) => part.split(/[ ,]/).slice(0, 2).join(" "));
+        shapes.add([head, ...tail].join(" | ").replace(/\d/g, "9"));
+        if (shapes.size >= 15) return [...shapes];
+      }
+    }
+  }
+  return [...shapes];
 }
 
 function bondEntry(
