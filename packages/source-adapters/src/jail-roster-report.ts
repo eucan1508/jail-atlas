@@ -111,8 +111,9 @@ const HEADERS = [
   "Bail Amount"
 ];
 // "609.222.1 - Assault-2nd Degree-Dangerous Weapon", or a county's four-digit local code
-// ("5012 - Parole/Probation violation"); a wrapped line has no code in front.
-const CHARGE_LINE = /^(\d{1,4}[A-Z]?(?:\.[0-9A-Za-z()]+)+|\d{4}) - (\S.*)$/;
+// ("5012 - Parole/Probation violation", "X1140 - CRIM AGNST ADMIN OF JUSTICE - FE - PAROLE
+// VIOLATION"); a wrapped line has no code in front.
+const CHARGE_LINE = /^(\d{1,4}[A-Z]?(?:\.[0-9A-Za-z()]+)+|[A-Z]?\d{4}) - (\S.*)$/;
 // "Bail/Bond - $20000.00 - Court Order", "ROR - $0.00 - Court Order", "Cash Only - $400.00",
 // "Surety Bond w/conditions - $15000.00". The type is a single word or one of the known
 // multi-word types, so a wrapped note ("Court Order") never runs into the next type; any other
