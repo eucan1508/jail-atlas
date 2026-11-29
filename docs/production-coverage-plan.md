@@ -191,6 +191,17 @@ with its In Custody filter, and charges come from each person's current booking.
 | Walton  | [Walton County Sheriff inmate search](https://nwscorrections.waltonso.org/NewWorld.InMateInquiry/WaltonCounty?InCustody=True) | Adapter tested; production approval pending |
 | Flagler | [Flagler County Sheriff inmate search](https://nwwebcad.fcpsn.org/NewWorld.InmateInquiry/FL0180000?InCustody=True)            | Adapter tested; production approval pending |
 
+## Georgia
+
+Georgia was added on 2026-11-29, after the nine earlier states had no counties left that pass the
+source rules. Cherokee County publishes its whole jail list on one page; Douglas County links a jail
+portal.
+
+| County   | Official source                                                                                             | Status                                      |
+| -------- | ----------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| Cherokee | [Cherokee Sheriff jail inmate list](https://sheriff.cherokeecountyga.gov/jaillist/inmate-search-report.php) | Adapter tested; production approval pending |
+| Douglas  | [Douglas County Jail portal](https://douglas-so-ga.zuercherportal.com/#/inmates)                            | Adapter tested; production approval pending |
+
 ## What “API content” means here
 
 The public page will have a stable editorial article, H1, title, meta description, canonical URL,

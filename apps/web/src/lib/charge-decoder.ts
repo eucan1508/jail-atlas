@@ -615,6 +615,21 @@ export const offenseLevels: Partial<Record<CoverageState, OffenseLevelGuide>> = 
         meaning: "Life in prison without parole, or death if a death sentence is imposed."
       }
     ]
+  },
+  georgia: {
+    source: "Georgia Code sections 16-1-3, 17-10-3, and 17-10-4",
+    levels: [
+      { name: "Misdemeanor", meaning: "Up to 12 months in jail and a $1,000 fine." },
+      {
+        name: "Misdemeanor of a high and aggravated nature",
+        meaning: "Up to 12 months in jail and a $5,000 fine."
+      },
+      {
+        name: "Felony",
+        meaning:
+          "A crime that can bring more than 12 months in prison, life, or death. The range depends on the offense."
+      }
+    ]
   }
 };
 

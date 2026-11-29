@@ -939,6 +939,20 @@
       "when": 1801198400000,
       "tag": "0133_texas_washington_source",
       "breakpoints": true
+    },
+    {
+      "idx": 134,
+      "version": "7",
+      "when": 1801284800000,
+      "tag": "0134_georgia_cherokee_source",
+      "breakpoints": true
+    },
+    {
+      "idx": 135,
+      "version": "7",
+      "when": 1801371200000,
+      "tag": "0135_georgia_douglas_source",
+      "breakpoints": true
     }
   ]
 }

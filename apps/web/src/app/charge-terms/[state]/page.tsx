@@ -21,6 +21,7 @@ type ChargeTermsParams = { state: string };
 const stateNames: Readonly<Record<CoverageState, string>> = {
   alabama: "Alabama",
   florida: "Florida",
+  georgia: "Georgia",
   arkansas: "Arkansas",
   iowa: "Iowa",
   kansas: "Kansas",
@@ -57,6 +58,10 @@ const citationGuides: Partial<Record<CoverageState, readonly string[]>> = {
   florida: [
     "Florida rosters cite the Florida Statutes by chapter and section. In 812.014, 812 is the chapter and 014 the section; letters and numbers in parentheses, such as 812.014(2)(c), point to a subsection.",
     "Chapter 812 covers theft, chapter 893 covers drugs, chapter 784 covers assault and battery, and chapter 316 covers traffic offenses."
+  ],
+  georgia: [
+    "Georgia rosters cite the Official Code of Georgia Annotated (O.C.G.A.) by title, chapter, and section. In 16-13-30, 16 is the title (crimes and offenses), 13 the chapter (controlled substances), and 30 the section.",
+    "Title 16 holds most crimes, and title 40 covers motor vehicles and traffic, such as 40-6-391 for driving under the influence."
   ],
   texas: [
     "Texas rosters cite a code and section, such as PC 49.04 (Penal Code section 49.04) or HSC 481.115 (Health and Safety Code section 481.115).",

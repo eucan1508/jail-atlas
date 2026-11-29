@@ -6,7 +6,7 @@ import {
 import { runCountySequence, type CountyIngestResult } from "./county-sequence.ts";
 import type { WorkerConfig } from "./config.ts";
 
-export type LiveState = "IA" | "MN" | "TX" | "AR" | "OK" | "MO" | "KS" | "AL" | "FL";
+export type LiveState = "IA" | "MN" | "TX" | "AR" | "OK" | "MO" | "KS" | "AL" | "FL" | "GA";
 
 export type LiveStateSource = Readonly<{
   countySlug: string;
@@ -697,6 +697,18 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
       countySlug: "flagler",
       adapterKey: "flagler-county-fl-current-roster",
       sourceHost: "nwwebcad.fcpsn.org"
+    }
+  ],
+  GA: [
+    {
+      countySlug: "cherokee",
+      adapterKey: "cherokee-county-ga-current-roster",
+      sourceHost: "sheriff.cherokeecountyga.gov"
+    },
+    {
+      countySlug: "douglas",
+      adapterKey: "douglas-county-ga-current-roster",
+      sourceHost: "douglas-so-ga.zuercherportal.com"
     }
   ]
 };
