@@ -9,7 +9,8 @@ export type CoverageState =
   | "missouri"
   | "kansas"
   | "alabama"
-  | "florida";
+  | "florida"
+  | "georgia";
 
 export type CountyCoverageBrief = Readonly<{
   state: CoverageState;
@@ -2340,6 +2341,40 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
       "The Flagler County Sheriff's Office runs the Sheriff Perry Hall Inmate Detention Facility at 1002 Justice Lane in Bunnell, with 15 housing units and room for 400 people, and publishes an inmate search of everyone in custody. This page reads that list with the charges on each person's current booking and leaves out photos, birth dates, addresses, and bonds.",
     officialSourceUrl: "https://nwwebcad.fcpsn.org/NewWorld.InmateInquiry/FL0180000?InCustody=True",
     officialSourceLabel: "Flagler County Sheriff's Office inmate search",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "georgia",
+    stateName: "Georgia",
+    county: "Cherokee County",
+    slug: "cherokee-county",
+    publishedAt: "2026-11-29",
+    seatCity: "Canton",
+    h1: "Cherokee County Jail Roster & Inmate Search",
+    title: "Cherokee County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Cherokee County, Georgia current-inmate information for the Adult Detention Center in Canton from the Sheriff's official jail list, with source-listed charges and capture time.",
+    article:
+      "The Cherokee Sheriff's Office runs the Adult Detention Center at 498 Chattin Drive in Canton and publishes a jail list of everyone held there. This page reads that list with every charge and leaves out inmate IDs, booking dates, arresting agencies, case numbers, and bonds.",
+    officialSourceUrl: "https://sheriff.cherokeecountyga.gov/jaillist/inmate-search-report.php",
+    officialSourceLabel: "Cherokee Sheriff's Office jail inmate list",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "georgia",
+    stateName: "Georgia",
+    county: "Douglas County",
+    slug: "douglas-county",
+    publishedAt: "2026-11-29",
+    seatCity: "Douglasville",
+    h1: "Douglas County Jail Roster & Inmate Search",
+    title: "Douglas County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Douglas County, Georgia current-inmate information for the jail in Douglasville from the official jail portal, with charges, warrants, holds, bond amounts, and capture time.",
+    article:
+      "The Douglas County Sheriff's Office links a jail portal as its inmate search for the Douglas County Jail in Douglasville. This page shows each person still in custody with every charge, warrant, or hold and its bond as the portal lists them, and leaves out ages, photos, and arrest dates.",
+    officialSourceUrl: "https://douglas-so-ga.zuercherportal.com/#/inmates",
+    officialSourceLabel: "Douglas County Jail portal",
     sourceStatus: "audit_pending"
   },
   {

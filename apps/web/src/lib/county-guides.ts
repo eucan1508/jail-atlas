@@ -3499,6 +3499,124 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
+  "georgia/cherokee-county": {
+    facilityName: "Cherokee County Adult Detention Center",
+    address: "498 Chattin Drive, Canton, GA 30115",
+    phone: "678-493-4200",
+    operatedBy: "Cherokee Sheriff's Office",
+    reviewedAt: "November 29, 2026",
+    overview:
+      "The Cherokee Sheriff's Office runs the Adult Detention Center at 498 Chattin Drive in Canton, the same address as its headquarters and visitation center. The main number is 678-493-4200.",
+    contactSourceLabel: "Official Sheriff's contact page",
+    contactSourceUrl: "https://sheriff.cherokeecountyga.gov/contact_us.php",
+    sections: [
+      {
+        title: "Visitation",
+        body: "All visits are by video and are scheduled at iWebVisit.com. On-site video visits at the Visitation Center are free, must be booked a day ahead, last up to 30 minutes, and allow two visitors at a terminal; each inmate gets one on-site visit on their assigned day, and there are no visits on Wednesdays. Remote visits cost $6 each, last 15 minutes, and can be booked from one hour to three weeks ahead; an inmate can have three a day. Visitors under 18 need an adult with them. Phones, purses, food, and drinks are not allowed in the visitation area, and visitors can be searched.",
+        sourceLabel: "Official visitation page",
+        sourceUrl: "https://sheriff.cherokeecountyga.gov/jail/visitation.php"
+      },
+      {
+        title: "Money and commissary",
+        body: "Inmates cannot hold cash. Family and friends can add money to an inmate's account with a money order, online, or at the ATM in the Adult Detention Center lobby, which takes cash, credit, and debit cards. Cash and personal checks are not accepted by mail. For account questions, call the Inmate Records Manager at 678-493-4209.",
+        sourceLabel: "Official inmate information page",
+        sourceUrl: "https://sheriff.cherokeecountyga.gov/jail/inmate.php"
+      },
+      {
+        title: "Phone and mail",
+        body: "Personal letters are scanned and delivered electronically. Send them to JAILATM.com - Cherokee Sheriff's Office, inmate name and inmate number, 925B Peachtree St. NE, Box 2062, Atlanta, GA 30309, with a return address; mail without one is not accepted. Legal mail, money orders, and government checks go to the Adult Detention Center instead. Inmates can make collect calls from 6 a.m. to 10 p.m.; for phone accounts, call 877-998-5678.",
+        sourceLabel: "Official inmate information page",
+        sourceUrl: "https://sheriff.cherokeecountyga.gov/jail/inmate.php"
+      },
+      {
+        title: "Bail and court records",
+        body: "Cash bonds are paid in cash or by cashier's check at the Adult Detention Center, plus a separate $20 state bond fee in exact cash; bonds can also be paid online through Bail.cash. Approved bonding companies charge a non-refundable fee of 15% or at least $50 per charge, and property bonds need the deed, a paid tax receipt, and a current mortgage statement. The Bond Administrator answers at 678-493-4164. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official bond page",
+        sourceUrl: "https://sheriff.cherokeecountyga.gov/jail/bond.php"
+      }
+    ],
+    faq: [
+      {
+        question: "How do I visit someone at the Cherokee County Adult Detention Center?",
+        answer:
+          "Schedule a video visit at iWebVisit.com. On-site visits are free and must be booked a day ahead; remote visits cost $6 for 15 minutes."
+      },
+      {
+        question: "Where do I send a letter to a Cherokee County inmate?",
+        answer:
+          "JAILATM.com - Cherokee Sheriff's Office, inmate name and inmate number, 925B Peachtree St. NE, Box 2062, Atlanta, GA 30309. Letters are scanned and delivered electronically."
+      },
+      {
+        question: "How do I put money on a Cherokee County inmate's account?",
+        answer:
+          "Online, by money order, or at the lobby ATM in the Adult Detention Center. Cash and personal checks sent by mail are not accepted."
+      },
+      {
+        question: "How do I post bond in Cherokee County?",
+        answer:
+          "Pay a cash bond at the Adult Detention Center or online through Bail.cash, or use an approved bonding company. The Bond Administrator answers at 678-493-4164."
+      }
+    ]
+  },
+  "georgia/douglas-county": {
+    facilityName: "Douglas County Jail",
+    address: "8472 Earl D. Lee Blvd., Douglasville, GA 30134",
+    phone: "770-942-2121",
+    operatedBy: "Douglas County Sheriff's Office",
+    reviewedAt: "November 29, 2026",
+    overview:
+      "The Douglas County Sheriff's Office runs the Douglas County Jail on Earl D. Lee Boulevard in Douglasville. The Sheriff's Office main number is 770-942-2121, and visitation answers at 770-920-4917.",
+    contactSourceLabel: "Official jail information page",
+    contactSourceUrl: "https://sheriff.douglas.ga.us/jail-division/jail-information/",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Every visit, at home by video or in person at the jail, must be registered online at least 24 hours ahead; visits without registration are no longer allowed, and the last visits start by 7:40 p.m. The dress code rules out low-cut shirts, short shorts, spandex or form-fitting clothes, and clothing with obscene images or words, and pants must be worn at the waist. For help, call 678-486-1273 or 770-920-4917.",
+        sourceLabel: "Official jail information page",
+        sourceUrl: "https://sheriff.douglas.ga.us/jail-division/jail-information/"
+      },
+      {
+        title: "Money and commissary",
+        body: "Deposits for trust and commissary can be made at gettingout.com or by phone at 866-516-0115, available around the clock. By mail the jail accepts only money orders, sent to the inmate's name, Douglas County Jail, 8472 Earl D. Lee Blvd., Douglasville, GA 30134. Commissary deposits can take up to 72 hours to post. For commissary questions, call 770-920-4972 on weekdays from 8 a.m. to 5 p.m.",
+        sourceLabel: "Official jail information page",
+        sourceUrl: "https://sheriff.douglas.ga.us/jail-division/jail-information/"
+      },
+      {
+        title: "Phone and mail",
+        body: "Personal letters are scanned and delivered to the inmate's tablet. Send them to Douglas County, GA, inmate name and booking number, P.O. Box 247, Phoenix, MD 21131, with your full name and street address in the top left corner. Legal mail and books go to the jail itself. Only inmates can place calls, through GettingOut; you can leave a voicemail of up to three minutes at 866-516-0115. Mail questions go to 770-920-4974.",
+        sourceLabel: "Official jail information page",
+        sourceUrl: "https://sheriff.douglas.ga.us/jail-division/jail-information/"
+      },
+      {
+        title: "Bail and court records",
+        body: "The jail portal lists each charge or warrant with its bond. Bond hearings are held at the Douglas County Courthouse, 8700 Hospital Dr., Courtroom 2, at 9 a.m. on Monday, Wednesday, and Friday and 8:30 a.m. on Tuesday and Thursday. A property bond needs the deed, a current tax statement, and the latest mortgage statement; printouts from the internet are not accepted. Probation violations have no bond. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official jail information page",
+        sourceUrl: "https://sheriff.douglas.ga.us/jail-division/jail-information/"
+      }
+    ],
+    faq: [
+      {
+        question: "How do I visit someone at the Douglas County Jail?",
+        answer:
+          "Register online at least 24 hours before the visit, either for a video visit from home or an in-person visit at the jail. For help, call 770-920-4917."
+      },
+      {
+        question: "Where do I send a letter to a Douglas County inmate?",
+        answer:
+          "Douglas County, GA, inmate name and booking number, P.O. Box 247, Phoenix, MD 21131. Legal mail and books go to the jail at 8472 Earl D. Lee Blvd., Douglasville, GA 30134."
+      },
+      {
+        question: "How do I put money on a Douglas County inmate's account?",
+        answer:
+          "Online at gettingout.com or by phone at 866-516-0115. By mail, the jail takes money orders only."
+      },
+      {
+        question: "When are bond hearings in Douglas County?",
+        answer:
+          "At the Douglas County Courthouse, Courtroom 2: 9 a.m. on Monday, Wednesday, and Friday, and 8:30 a.m. on Tuesday and Thursday."
+      }
+    ]
+  },
   "florida/flagler-county": {
     facilityName: "Sheriff Perry Hall Inmate Detention Facility",
     address: "1002 Justice Lane, Bunnell, FL 32110",

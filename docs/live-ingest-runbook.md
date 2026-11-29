@@ -40,7 +40,7 @@ with the adapter records disabled and publication approval off.
    ```text
    GitHub → Actions → Approve live source → Run workflow
    adapter_key=<approved adapter key>
-   state=<IA, MN, TX, AR, OK, MO, KS, AL, or FL>
+   state=<IA, MN, TX, AR, OK, MO, KS, AL, FL, or GA>
    county_slug=<county slug>
    confirm=APPROVE
    ```
@@ -203,6 +203,17 @@ with the adapter records disabled and publication approval off.
    pnpm --filter @jail-atlas/ingest-worker dev -- run --state=FL --dry-run
    ```
 
+   Georgia runs Cherokee County through `cherokee-county-ga.ts`, which reads the Sheriff's Jail
+   Inmate List page: the page carries everyone in the Adult Detention Center and every charge as two
+   JSON arrays joined on the booking ID, and the adapter accepts only the page's unfiltered view.
+   Douglas County reads its jail portal through `jail-portal.ts`, like Upshur and Washington in
+   Texas:
+
+   ```text
+   SOURCE_HOST_ALLOWLIST=sheriff.cherokeecountyga.gov,douglas-so-ga.zuercherportal.com
+   pnpm --filter @jail-atlas/ingest-worker dev -- run --state=GA --dry-run
+   ```
+
 4. Review the dry-run output and the source evidence. Only then run the `Approve live source`
    workflow for that specific adapter. The workflow performs the approval transaction with the
    customer-owned `DATABASE_URL`; no one needs to open Neon or paste SQL:
@@ -210,7 +221,7 @@ with the adapter records disabled and publication approval off.
    ```text
    GitHub → Actions → Approve live source → Run workflow
    adapter_key=<approved adapter key>
-   state=<IA, MN, TX, AR, OK, MO, KS, AL, or FL>
+   state=<IA, MN, TX, AR, OK, MO, KS, AL, FL, or GA>
    county_slug=<county slug>
    confirm=APPROVE
    ```

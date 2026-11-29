@@ -174,10 +174,32 @@ MN (40% of people list no offense), Morrison MN (charges cut off at 45 character
 that answer 403 or show an empty or offline roster. Florida sheriff sites checked offer name or date
 search only.
 
+## Georgia list (built 2026-11-29)
+
+Checked at the source on 2026-11-29 with the same rules. Thomas County is the only Georgia sheriff
+site on the shared roster template that lists people, and it cuts charge text off at 100 characters.
+
+| #   | County        | People | Source                                                                                                     | Status           |
+| --- | ------------- | ------ | ---------------------------------------------------------------------------------------------------------- | ---------------- |
+| 1   | Cherokee      | 584    | Sheriff's Jail Inmate List (sheriff.cherokeecountyga.gov): one page with everyone and every charge as JSON | Added 2026-11-29 |
+| 2   | Athens-Clarke | 534    | County jail list (enigma.accgov.com); shows each person's first charge only                                | To do            |
+| 3   | Douglas       | —      | Zuercher jail portal (douglas-so-ga.zuercherportal.com) linked from the Sheriff's jail page                | Added 2026-11-29 |
+| 4   | Houston       | —      | Zuercher jail portal (houston-so-ga.zuercherportal.com); in-custody date limited to 30 days back           | To do            |
+| 5   | Catoosa       | —      | Zuercher jail portal (catoosa-so-ga.zuercherportal.com) linked from catoosacountysheriff.com               | To do            |
+| 6   | Emanuel       | 130    | interopweb jail population list (needs a new adapter for its paging)                                       | To do            |
+| 7   | Toombs        | —      | Zuercher jail portal (toombs-so-ga.zuercherportal.com); thin guide information                             | To do            |
+
+Not usable: Thomas (charges cut off at 100 characters), Walton (charges cut off at 30 characters;
+the file also carries home addresses), Long and Baker (empty rosters), Lowndes and Floyd
+(maintenance), White (list disabled), Barrow (HTTP only), Decatur and Banks (CAPTCHA), Twiggs
+(copying ban), Terrell (stale scan), Chatham (last 24 to 72 hours only), and the many counties with
+name search only or blocked sites.
+
 ## New states, in order
 
 1. **Florida** (demand 76): approved and started 2026-11-16; see the Florida list above.
-2. **Georgia** (39): next, started 2026-11-29 after the nine live states ran out.
+2. **Georgia** (39): started 2026-11-29 after the nine live states ran out; see the Georgia list
+   above.
 3. **South Carolina** (29; highest per-capita "inmate search" interest in the country).
 4. **Ohio** (38).
 

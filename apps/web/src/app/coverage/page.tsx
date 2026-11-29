@@ -35,11 +35,14 @@ export default async function CoveragePage() {
   const showAlabama = publishedAlabama.length > 0 || coveragePreviewAllowed();
   const publishedFlorida = published.filter(({ entry }) => entry.state === "florida");
   const showFlorida = publishedFlorida.length > 0 || coveragePreviewAllowed();
+  const publishedGeorgia = published.filter(({ entry }) => entry.state === "georgia");
+  const showGeorgia = publishedGeorgia.length > 0 || coveragePreviewAllowed();
   const stateCount =
     2 + (showTexas ? 1 : 0) + (showArkansas ? 1 : 0) + (showOklahoma ? 1 : 0) + (showMissouri ? 1 : 0) +
     (showKansas ? 1 : 0) +
     (showAlabama ? 1 : 0) +
-    (showFlorida ? 1 : 0);
+    (showFlorida ? 1 : 0) +
+    (showGeorgia ? 1 : 0);
   const iowaPublished = publishedIowa.length > 0;
 
   return (
@@ -238,6 +241,24 @@ export default async function CoveragePage() {
               </div>
               <Link className="coverage-state-row__link" href="/coverage/florida/">
                 Explore Florida <span aria-hidden="true">↗</span>
+              </Link>
+            </div>
+          ) : null}
+          {showGeorgia ? (
+            <div className="surface-card coverage-state-row">
+              <div>
+                <StatusPill tone={publishedGeorgia.length > 0 ? "current" : "neutral"}>
+                  {publishedGeorgia.length > 0 ? "Active coverage" : "Under review"}
+                </StatusPill>
+                <h3>Georgia</h3>
+                <p>
+                  {publishedGeorgia.length > 0
+                    ? `${publishedGeorgia.length} public county page${publishedGeorgia.length === 1 ? " is" : "s are"} available.`
+                    : "County pages are prepared for source and publication review."}
+                </p>
+              </div>
+              <Link className="coverage-state-row__link" href="/coverage/georgia/">
+                Explore Georgia <span aria-hidden="true">↗</span>
               </Link>
             </div>
           ) : null}

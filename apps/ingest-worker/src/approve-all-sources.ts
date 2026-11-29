@@ -3,7 +3,7 @@ import { pathToFileURL } from "node:url";
 import { approveSource } from "./approve-source.ts";
 import { liveStateSources, type LiveState } from "./live-state-runner.ts";
 
-const STATES: readonly LiveState[] = ["IA", "MN", "TX", "AR", "OK", "MO", "KS", "AL", "FL"];
+const STATES: readonly LiveState[] = ["IA", "MN", "TX", "AR", "OK", "MO", "KS", "AL", "FL", "GA"];
 
 /**
  * Approves every county in the live state lists, the same way the "Approve live source" workflow
