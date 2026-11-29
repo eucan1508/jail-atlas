@@ -2378,6 +2378,40 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
     sourceStatus: "audit_pending"
   },
   {
+    state: "georgia",
+    stateName: "Georgia",
+    county: "Athens-Clarke County",
+    slug: "athens-clarke-county",
+    publishedAt: "2026-11-29",
+    seatCity: "Athens",
+    h1: "Athens-Clarke County Jail Roster & Inmate Search",
+    title: "Athens-Clarke County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Athens-Clarke County, Georgia current-inmate information for the Clarke County Jail in Athens from the official prisoner listing, with each person's first charge and capture time.",
+    article:
+      "The Clarke County Sheriff's Office runs the Clarke County Jail at 3015 Lexington Road in Athens, and the county publishes a current prisoner listing that shows each person's first charge only. This page reads that listing and leaves out ID numbers, booking dates, bonds, case numbers, and years of birth. New bookings appear on the listing after a 24-hour delay.",
+    officialSourceUrl: "https://enigma.accgov.com/photo/jailcurrent.asp",
+    officialSourceLabel: "Clarke County Jail current prisoner listing",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "georgia",
+    stateName: "Georgia",
+    county: "Houston County",
+    slug: "houston-county",
+    publishedAt: "2026-11-29",
+    seatCity: "Perry",
+    h1: "Houston County Jail Roster & Inmate Search",
+    title: "Houston County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Houston County, Georgia current-inmate information for the Detention Center from the official jail portal, with charges, warrants, holds, bond amounts, and capture time.",
+    article:
+      "The Houston County website links a jail portal as its inmate search for the Houston County Detention Center. This page shows each person still in custody with every charge, warrant, or hold and its bond as the portal lists them, and leaves out ages, photos, and arrest dates.",
+    officialSourceUrl: "https://houston-so-ga.zuercherportal.com/#/inmates",
+    officialSourceLabel: "Houston County Detention Center portal",
+    sourceStatus: "audit_pending"
+  },
+  {
     state: "missouri",
     stateName: "Missouri",
     county: "Cape Girardeau County",

@@ -162,6 +162,8 @@ const liveAdapterKeys: Record<string, string> = {
   "florida/flagler-county": "flagler-county-fl-current-roster",
   "georgia/cherokee-county": "cherokee-county-ga-current-roster",
   "georgia/douglas-county": "douglas-county-ga-current-roster",
+  "georgia/athens-clarke-county": "athens-clarke-county-ga-current-roster",
+  "georgia/houston-county": "houston-county-ga-current-roster",
   "oklahoma/mayes-county": "mayes-county-ok-current-roster"
 };
 

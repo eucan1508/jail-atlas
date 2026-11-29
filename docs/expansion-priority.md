@@ -182,9 +182,9 @@ site on the shared roster template that lists people, and it cuts charge text of
 | #   | County        | People | Source                                                                                                     | Status           |
 | --- | ------------- | ------ | ---------------------------------------------------------------------------------------------------------- | ---------------- |
 | 1   | Cherokee      | 584    | Sheriff's Jail Inmate List (sheriff.cherokeecountyga.gov): one page with everyone and every charge as JSON | Added 2026-11-29 |
-| 2   | Athens-Clarke | 534    | County jail list (enigma.accgov.com); shows each person's first charge only                                | To do            |
+| 2   | Athens-Clarke | 534    | County jail list (enigma.accgov.com); shows each person's first charge only                                | Added 2026-11-29 |
 | 3   | Douglas       | —      | Zuercher jail portal (douglas-so-ga.zuercherportal.com) linked from the Sheriff's jail page                | Added 2026-11-29 |
-| 4   | Houston       | —      | Zuercher jail portal (houston-so-ga.zuercherportal.com); in-custody date limited to 30 days back           | To do            |
+| 4   | Houston       | —      | Zuercher jail portal (houston-so-ga.zuercherportal.com); in-custody date limited to 30 days back           | Added 2026-11-29 |
 | 5   | Catoosa       | —      | Zuercher jail portal (catoosa-so-ga.zuercherportal.com) linked from catoosacountysheriff.com               | To do            |
 | 6   | Emanuel       | 130    | interopweb jail population list (needs a new adapter for its paging)                                       | To do            |
 | 7   | Toombs        | —      | Zuercher jail portal (toombs-so-ga.zuercherportal.com); thin guide information                             | To do            |

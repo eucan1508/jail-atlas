@@ -197,10 +197,12 @@ Georgia was added on 2026-11-29, after the nine earlier states had no counties l
 source rules. Cherokee County publishes its whole jail list on one page; Douglas County links a jail
 portal.
 
-| County   | Official source                                                                                             | Status                                      |
-| -------- | ----------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
-| Cherokee | [Cherokee Sheriff jail inmate list](https://sheriff.cherokeecountyga.gov/jaillist/inmate-search-report.php) | Adapter tested; production approval pending |
-| Douglas  | [Douglas County Jail portal](https://douglas-so-ga.zuercherportal.com/#/inmates)                            | Adapter tested; production approval pending |
+| County        | Official source                                                                                                    | Status                                      |
+| ------------- | ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------- |
+| Cherokee      | [Cherokee Sheriff jail inmate list](https://sheriff.cherokeecountyga.gov/jaillist/inmate-search-report.php)        | Adapter tested; production approval pending |
+| Douglas       | [Douglas County Jail portal](https://douglas-so-ga.zuercherportal.com/#/inmates)                                   | Adapter tested; production approval pending |
+| Athens-Clarke | [Clarke County Jail current prisoner listing](https://enigma.accgov.com/photo/jailcurrent.asp) (first charge only) | Adapter tested; production approval pending |
+| Houston       | [Houston County Detention Center portal](https://houston-so-ga.zuercherportal.com/#/inmates)                       | Adapter tested; production approval pending |
 
 ## What “API content” means here
 
