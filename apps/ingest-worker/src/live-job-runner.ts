@@ -293,6 +293,8 @@ export function createLiveSourceAdapter(
     allowlist: config.sourceHostAllowlist,
     allowedPathPrefixes,
     userAgent: "JailAtlas/1.0 (+official-source-ingest)",
+    // The Athens-Clarke County listing server takes about 50 seconds to build its page.
+    ...(source.adapterKey === ATHENS_CLARKE_COUNTY_GA_ADAPTER_KEY ? { timeoutMs: 60_000 } : {}),
     // myr2m rosters page through ASP.NET form posts back to the roster's own path, the
     // Woodbury County search posts its "All" rows request the same way, and a ProPhoenix
     // locator posts back to itself to select each person's row.
