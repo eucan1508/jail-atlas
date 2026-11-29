@@ -255,14 +255,20 @@ describe("Minnesota jail roster report adapter", () => {
 
   it("reads a county's four-digit local charge code like a statute", async () => {
     const local: SyntheticInmate[] = [
-      { ...inmates[1]!, charges: [["5012 - Synthetic Local Violation"]] }
+      {
+        ...inmates[1]!,
+        charges: [["5012 - Synthetic Local Violation"], ["X1140 - SYNTHETIC PAROLE VIOLATION"]]
+      }
     ];
     const result = await runSourceAdapter(adapter(pages(local)), context());
     expect(result.ok).toBe(true);
     if (!result.ok) return;
     expect(
       result.snapshot.bookings[0]!.charges.map((charge) => [charge.statuteCode, charge.description])
-    ).toEqual([["5012", "Synthetic Local Violation"]]);
+    ).toEqual([
+      ["5012", "Synthetic Local Violation"],
+      ["X1140", "SYNTHETIC PAROLE VIOLATION"]
+    ]);
   });
 
   it("fails closed on a stale, mismatched, changed, duplicate, or empty report", async () => {
