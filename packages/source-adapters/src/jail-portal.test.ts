@@ -13,6 +13,7 @@ import {
   jailPortalSourceUrl,
   jailPortalTokenUrl,
   parseJailPortalHoldReason,
+  unreadableHoldReasonShapes,
   type JailPortalConfig,
   type JailPortalIdFactory
 } from "./jail-portal.js";
@@ -471,6 +472,24 @@ describe("jail portal source adapter", () => {
     if (!marshall.ok) {
       expect(marshall.failure.diagnosticCode).toBe("MARSHALL_COUNTY_PORTAL_SETUP_MISSING");
     }
+  });
+
+  it("describes an unknown hold reason by its form only", () => {
+    const shapes = unreadableHoldReasonShapes({
+      total_record_count: 1,
+      records: [
+        {
+          name: "TESTER, ALPHA",
+          hold_reasons:
+            "Charge: PC 22.01 - SYNTHETIC ASSAULT; Bond - No Bond;<br>Booking Charge: 16-13-30(a) - SYNTHETIC POSSESSION; Bond - Cash, $2500.00;",
+          is_juvenile: false,
+          release_date: null,
+          arrest_date: null
+        }
+      ]
+    });
+    expect(shapes).toEqual(["Booking Charge: 99-99-99(a) | Bond -"]);
+    expect(JSON.stringify(shapes)).not.toMatch(/TESTER|SYNTHETIC|2500/);
   });
 
   it("refuses a source URL other than the approved portal page", async () => {
