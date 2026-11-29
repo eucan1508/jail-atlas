@@ -709,6 +709,16 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
       countySlug: "douglas",
       adapterKey: "douglas-county-ga-current-roster",
       sourceHost: "douglas-so-ga.zuercherportal.com"
+    },
+    {
+      countySlug: "athens-clarke",
+      adapterKey: "athens-clarke-county-ga-current-roster",
+      sourceHost: "enigma.accgov.com"
+    },
+    {
+      countySlug: "houston",
+      adapterKey: "houston-county-ga-current-roster",
+      sourceHost: "houston-so-ga.zuercherportal.com"
     }
   ]
 };

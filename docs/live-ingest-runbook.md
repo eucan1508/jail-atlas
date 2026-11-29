@@ -206,11 +206,12 @@ with the adapter records disabled and publication approval off.
    Georgia runs Cherokee County through `cherokee-county-ga.ts`, which reads the Sheriff's Jail
    Inmate List page: the page carries everyone in the Adult Detention Center and every charge as two
    JSON arrays joined on the booking ID, and the adapter accepts only the page's unfiltered view.
-   Douglas County reads its jail portal through `jail-portal.ts`, like Upshur and Washington in
-   Texas:
+   Athens-Clarke County is read by `athens-clarke-county-ga.ts` from the county's current prisoner
+   listing, which shows each person's first charge only. Douglas and Houston Counties read their
+   jail portals through `jail-portal.ts`, like Upshur and Washington in Texas:
 
    ```text
-   SOURCE_HOST_ALLOWLIST=sheriff.cherokeecountyga.gov,douglas-so-ga.zuercherportal.com
+   SOURCE_HOST_ALLOWLIST=sheriff.cherokeecountyga.gov,douglas-so-ga.zuercherportal.com,enigma.accgov.com,houston-so-ga.zuercherportal.com
    pnpm --filter @jail-atlas/ingest-worker dev -- run --state=GA --dry-run
    ```
 

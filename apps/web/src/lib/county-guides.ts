@@ -3617,6 +3617,118 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
+  "georgia/athens-clarke-county": {
+    facilityName: "Clarke County Jail",
+    address: "3015 Lexington Rd, Athens, GA 30605",
+    phone: "706-613-3270",
+    operatedBy: "Clarke County Sheriff's Office",
+    reviewedAt: "November 29, 2026",
+    overview:
+      "The Clarke County Sheriff's Office runs the Clarke County Jail at 3015 Lexington Road in Athens. The jail answers at 706-613-3270. The county's online listing shows each person's first charge only, and new bookings appear after a 24-hour delay.",
+    contactSourceLabel: "Official inmate mail and telephone page",
+    contactSourceUrl: "https://www.accgov.com/1258/Inmate-Mail-Telephone",
+    sections: [
+      {
+        title: "Visitation",
+        body: "In-person visits at the jail are for attorneys and other professionals only. Family and friends visit by video through JailATM.com, where you need an account first. Remote video visits cost $3.75 for 15 minutes and run daily from 9 to 11 a.m., 1 to 4 p.m., and 6 to 9 p.m. On-site video visits at the jail are free and follow the inmate's last name: A to J on Tuesdays and Saturdays, K to Z on Wednesdays and Sundays. At on-site video visits, children 12 to 17 need an adult with them and children under 12 cannot visit. New inmates may wait up to 24 hours before they can take a video visit.",
+        sourceLabel: "Official visitation page",
+        sourceUrl: "https://www.accgov.com/1259/Inmate-Visitation"
+      },
+      {
+        title: "Money and commissary",
+        body: "Each inmate can hold up to $200 in a jail account. Cash, credit, or debit deposits are made at the Smart Deposit kiosk in the jail lobby, for a fee. Money orders are no longer accepted, and the jail takes no deposit once the balance reaches $200. Money must arrive by Tuesday at 7 p.m. to be used for that week's commissary.",
+        sourceLabel: "Official inmate accounts page",
+        sourceUrl: "https://www.accgov.com/1257/Inmate-Accounts"
+      },
+      {
+        title: "Phone and mail",
+        body: "Personal letters are scanned and shown to the inmate on a device for 14 days. Send them to JailATM.com - Clarke County Jail, inmate name and inmate number, 925B Peachtree St. NE, Box 2062, Atlanta, GA 30309. Legal mail and official documents go to the jail itself at 3015 Lexington Rd, Athens, GA 30605. Phone accounts are run by Pay Tel: call 1-800-729-8355 or use paytelconnect.com.",
+        sourceLabel: "Official inmate mail and telephone page",
+        sourceUrl: "https://www.accgov.com/1258/Inmate-Mail-Telephone"
+      },
+      {
+        title: "Bail and court records",
+        body: "The county's listing shows each person's first charge only, so someone may face other charges too. The county site does not explain how to post bond; call the jail at 706-613-3270 for charges, bond amounts, and how to pay. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official current list of inmates page",
+        sourceUrl: "https://www.accgov.com/1299/Current-List-of-Inmates-Clarke-County-Ja"
+      }
+    ],
+    faq: [
+      {
+        question: "Can I visit someone at the Clarke County Jail in person?",
+        answer:
+          "No. In-person visits are for attorneys and other professionals. Family and friends use video visits through JailATM.com, free at the jail or $3.75 for 15 minutes from home."
+      },
+      {
+        question: "Where do I send a letter to a Clarke County inmate?",
+        answer:
+          "JailATM.com - Clarke County Jail, inmate name and inmate number, 925B Peachtree St. NE, Box 2062, Atlanta, GA 30309. Letters are scanned and shown on a device."
+      },
+      {
+        question: "How do I put money on a Clarke County inmate's account?",
+        answer:
+          "Use the Smart Deposit kiosk in the jail lobby with cash or a card. Money orders are no longer accepted, and accounts top out at $200."
+      },
+      {
+        question: "Why does the roster show only one charge?",
+        answer:
+          "The county's listing shows each person's first charge only. Call the jail at 706-613-3270 for every charge and bond."
+      }
+    ]
+  },
+  "georgia/houston-county": {
+    facilityName: "Houston County Detention Center",
+    address: "Sheriff's Office: 201 Perry Parkway, Perry, GA 31069",
+    phone: "478-218-4900",
+    operatedBy: "Houston County Sheriff's Office",
+    reviewedAt: "November 29, 2026",
+    overview:
+      "The Houston County Sheriff's Office runs the Houston County Detention Center, which opened in 2002 and holds up to 665 men and women aged 17 and older. The Detention Center answers at 478-218-4900.",
+    contactSourceLabel: "Official Sheriff page",
+    contactSourceUrl: "https://www.houstoncountyga.gov/government/sheriff.cms",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Visits are by video through PayTel. Visitors set up an account at paytel.com and submit a photo and a readable photo ID before they are approved. Inmates can take remote video visits of 20 minutes from their housing units, currently at 30 cents a minute. The lobby video kiosks are out of service for now. Every visit is monitored, and posting pictures or video of a visit ends a visitor's privileges for good.",
+        sourceLabel: "Official Detention Center page",
+        sourceUrl: "https://www.houstoncountyga.gov/government/detention-center.cms"
+      },
+      {
+        title: "Money and commissary",
+        body: "The county site does not explain how to put money on an inmate's account. Call the Detention Center at 478-218-4900 to ask.",
+        sourceLabel: "Official Sheriff page",
+        sourceUrl: "https://www.houstoncountyga.gov/government/sheriff.cms"
+      },
+      {
+        title: "Phone and mail",
+        body: "The county site does not post mail rules for the Detention Center. Call 478-218-4900 before you send anything.",
+        sourceLabel: "Official Sheriff page",
+        sourceUrl: "https://www.houstoncountyga.gov/government/sheriff.cms"
+      },
+      {
+        title: "Bail and court records",
+        body: "The jail portal lists each charge or warrant with its bond, but the county site does not explain how to post bond. Call the Detention Center at 478-218-4900 to ask. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Sheriff page",
+        sourceUrl: "https://www.houstoncountyga.gov/government/sheriff.cms"
+      }
+    ],
+    faq: [
+      {
+        question: "How do I visit someone at the Houston County Detention Center?",
+        answer:
+          "By video through PayTel. Set up an account at paytel.com with a photo and a readable photo ID; remote visits last 20 minutes."
+      },
+      {
+        question: "How do I reach the Houston County Detention Center?",
+        answer: "Call 478-218-4900."
+      },
+      {
+        question: "How do I find out about bond in Houston County?",
+        answer:
+          "The roster shows each bond the portal lists. For how to post it, call the Detention Center at 478-218-4900."
+      }
+    ]
+  },
   "florida/flagler-county": {
     facilityName: "Sheriff Perry Hall Inmate Detention Facility",
     address: "1002 Justice Lane, Bunnell, FL 32110",

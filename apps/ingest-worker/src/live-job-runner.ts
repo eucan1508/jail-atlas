@@ -64,6 +64,7 @@ import {
   JEFFERSON_COUNTY_TX_ADAPTER_KEY,
   MOBILE_COUNTY_AL_ADAPTER_KEY,
   CHEROKEE_COUNTY_GA_ADAPTER_KEY,
+  ATHENS_CLARKE_COUNTY_GA_ADAPTER_KEY,
   GALVESTON_COUNTY_TX_ADAPTER_KEY,
   POTTER_COUNTY_TX_ADAPTER_KEY,
   createPulaskiCountyArSourceAdapter,
@@ -134,6 +135,7 @@ import {
   createDallasCountySourceAdapter,
   createMobileCountySourceAdapter,
   createCherokeeCountyGaSourceAdapter,
+  createAthensClarkeCountyGaSourceAdapter,
   createGalvestonCountyTxSourceAdapter,
   createPotterCountyTxSourceAdapter,
   createSebastianCountySourceAdapter,
@@ -478,6 +480,13 @@ export function createLiveSourceAdapter(
   }
   if (source.adapterKey === CHEROKEE_COUNTY_GA_ADAPTER_KEY) {
     return createCherokeeCountyGaSourceAdapter({
+      fetch,
+      facilityId,
+      createId: createAdapterId
+    });
+  }
+  if (source.adapterKey === ATHENS_CLARKE_COUNTY_GA_ADAPTER_KEY) {
+    return createAthensClarkeCountyGaSourceAdapter({
       fetch,
       facilityId,
       createId: createAdapterId

@@ -107,13 +107,24 @@ export const DOUGLAS_COUNTY_GA_JAIL_PORTAL: JailPortalConfig = {
   inCustodyFilter: "timestamp_with_filters"
 };
 
+export const HOUSTON_COUNTY_GA_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "houston-county-ga-current-roster",
+  countyName: "Houston County",
+  diagnosticPrefix: "HOUSTON_COUNTY_GA",
+  origin: "https://houston-so-ga.zuercherportal.com",
+  sourcePath: "/#/inmates",
+  sessionToken: false,
+  inCustodyFilter: "timestamp_with_filters"
+};
+
 const JAIL_PORTALS = [
   CLINTON_COUNTY_JAIL_PORTAL,
   MARSHALL_COUNTY_JAIL_PORTAL,
   WAPELLO_COUNTY_JAIL_PORTAL,
   UPSHUR_COUNTY_JAIL_PORTAL,
   WASHINGTON_COUNTY_TX_JAIL_PORTAL,
-  DOUGLAS_COUNTY_GA_JAIL_PORTAL
+  DOUGLAS_COUNTY_GA_JAIL_PORTAL,
+  HOUSTON_COUNTY_GA_JAIL_PORTAL
 ] as const;
 
 /** The portal configuration for an adapter key, or undefined when the key is not a jail portal. */
