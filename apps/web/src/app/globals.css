@@ -4190,3 +4190,14 @@ textarea {
   font-weight: var(--weight-bold);
   margin-top: 0.75rem;
 }
+
+.county-guide__courts .county-facts + .county-facts {
+  margin-top: 1.5rem;
+}
+
+.county-guide__courts .county-facts caption {
+  caption-side: top;
+  font-weight: 700;
+  padding-bottom: 0.5rem;
+  text-align: start;
+}
