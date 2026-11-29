@@ -474,6 +474,15 @@ describe("jail portal source adapter", () => {
       )
     ).toMatchObject({ label: "Failure to Appear warrant", statuteCode: "40-6-391" });
     expect(
+      parseJailPortalHoldReason(
+        "Charge: Arrest warrant issued by Synthetic, GA (16-13-30(a) - SYNTHETIC POSSESSION); Arrest Date 01/01/2000; Bond - $500.00; Set By Pre-Set Bond;"
+      )
+    ).toMatchObject({
+      label: "Arrest warrant",
+      statuteCode: "16-13-30(a)",
+      bond: { type: null, noBond: false, conflicting: false, amountMinor: 50_000 }
+    });
+    expect(
       parseJailPortalHoldReason("Additional Hold: Unspecified warrant; Arrest Date 01/01/2000;")
     ).toMatchObject({
       label: "Unspecified warrant",
