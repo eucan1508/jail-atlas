@@ -1885,6 +1885,65 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
+  "texas/washington-county": {
+    facilityName: "Washington County Jail",
+    address: "Sheriff's Office: 1206 Old Independence Rd., Brenham, TX 77833",
+    phone: "979-277-6251",
+    operatedBy: "Washington County Sheriff's Office",
+    reviewedAt: "November 29, 2026",
+    overview:
+      "The Washington County Sheriff's Office runs the county jail in Brenham. It has 176 beds and is the only jail in the county, so it holds people arrested by every police agency there. The Sheriff's Office main line is 979-277-6251; for anything that is not an emergency, the county asks you to call dispatch at 979-277-7373.",
+    contactSourceLabel: "Official county Sheriff page",
+    contactSourceUrl: "https://newtools.cira.state.tx.us/page/washington.Sheriff",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Visits last 20 minutes and run from noon to 4 p.m. Men can be visited on Fridays and Sundays, women on Thursdays and Saturdays. Only a Texas-issued ID is accepted; school IDs and out-of-state IDs are turned away. Each inmate gets one visit a day, with one adult visitor, who may bring one or two children. Phones and cameras are not allowed. Sleeves must cover the shoulders, tops must not show cleavage, skirts can be no more than 2 inches above the knee, and short shorts are not allowed; a visit that breaks these rules is ended.",
+        sourceLabel: "Official visitation page",
+        sourceUrl: "https://www.washingtoncosheriff.org/inmate-visitation.html"
+      },
+      {
+        title: "Money and commissary",
+        body: "The jail does not take deposits in person. Money for an inmate's commissary account is added online at connectnetwork.com or by phone: 888-428-1845 for trust deposits and PIN debit, 800-483-8314 for advance pay. Have the inmate's first and last name, birthdate, and inmate ID number ready.",
+        sourceLabel: "Official commissary page",
+        sourceUrl: "https://www.washingtoncosheriff.org/inmate-commissary.html"
+      },
+      {
+        title: "Phone and mail",
+        body: "Letters go to Washington County Jail, TX, the inmate's name and jacket number, P.O. Box 247, Phoenix, MD 21131. The Sheriff's Office does not post other mail rules; call 979-277-6251 before you send anything other than a letter.",
+        sourceLabel: "Official mail page",
+        sourceUrl: "https://www.washingtoncosheriff.org/inmate-mail.html"
+      },
+      {
+        title: "Bail and court records",
+        body: "The jail portal lists each charge or warrant with its bond. Bail bond companies in the county are licensed by the Washington County Bail Bond Board, which posts its approved list on the county site. For how to post bond, call the Sheriff's Office at 979-277-6251. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Bail Bond Board page",
+        sourceUrl: "https://newtools.cira.state.tx.us/page/washington.BailBond"
+      }
+    ],
+    faq: [
+      {
+        question: "When can I visit someone at the Washington County Jail?",
+        answer:
+          "From noon to 4 p.m.: Fridays and Sundays for men, Thursdays and Saturdays for women. Visits last 20 minutes, and you need a Texas-issued ID."
+      },
+      {
+        question: "How do I put money on a Washington County inmate's account?",
+        answer:
+          "Online at connectnetwork.com or by phone at 888-428-1845. The jail does not take deposits in person."
+      },
+      {
+        question: "Where do I send a letter to a Washington County inmate?",
+        answer:
+          "Washington County Jail, TX, with the inmate's name and jacket number, P.O. Box 247, Phoenix, MD 21131."
+      },
+      {
+        question: "How do I find out about bond in Washington County?",
+        answer:
+          "The roster shows each bond the portal lists. For how to post it, call the Sheriff's Office at 979-277-6251."
+      }
+    ]
+  },
   "texas/robertson-county": {
     facilityName: "Robertson County Jail",
     address: "1006 W US Hwy 79, Franklin, TX 77856",

@@ -397,6 +397,23 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
   {
     state: "texas",
     stateName: "Texas",
+    county: "Washington County",
+    slug: "washington-county",
+    publishedAt: "2026-11-29",
+    seatCity: "Brenham",
+    h1: "Washington County Jail Roster & Inmate Search",
+    title: "Washington County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Washington County, Texas current-inmate information for the jail in Brenham from the official jail portal, with charges, warrants, holds, bond amounts, and capture time.",
+    article:
+      "The Washington County Sheriff's website links a jail portal as its inmate roster for the Washington County Jail in Brenham. This page shows each person still in custody with every charge, warrant, or hold and its bond as the portal lists them, and leaves out ages, photos, and arrest dates.",
+    officialSourceUrl: "https://washington-911-tx.zuercherportal.com/#/inmates",
+    officialSourceLabel: "Washington County Jail portal",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "texas",
+    stateName: "Texas",
     county: "Jefferson County",
     slug: "jefferson-county",
     publishedAt: "2026-11-12",

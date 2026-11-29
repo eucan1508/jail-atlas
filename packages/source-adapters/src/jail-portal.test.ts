@@ -401,6 +401,35 @@ describe("jail portal source adapter", () => {
       statuteCode: null,
       description: "SYNTHETIC DETAINER"
     });
+    expect(
+      parseJailPortalHoldReason(
+        "Warrant Charge: Felony - Criminal warrant W000000001 (PC 42.072(b) - SYNTHETIC STALKING); Bond - Cash/Surety, $65000.00; Set By Synthetic;"
+      )
+    ).toEqual({
+      label: "Felony - Criminal warrant",
+      statuteCode: "PC 42.072(b)",
+      description: "SYNTHETIC STALKING",
+      bond: { type: "Cash/Surety", noBond: false, conflicting: false, amountMinor: 6_500_000 }
+    });
+    expect(
+      parseJailPortalHoldReason(
+        "Warrant Charge: Unspecified warrant  (PC 22.04(f) - SYNTHETIC INJURY &gt;=$300K); Arrest Date 01/01/2000; Bond - Bail Bond, $1500000.00; Set By Synthetic;"
+      )
+    ).toMatchObject({
+      label: "Unspecified warrant",
+      statuteCode: "PC 22.04(f)",
+      description: "SYNTHETIC INJURY >=$300K"
+    });
+    expect(
+      parseJailPortalHoldReason(
+        "Charge: PC 49.09(b) - SYNTHETIC DWI; Arrest Date 01/01/2000; Bond - No Bond Allowed, $0.00; Set By Synthetic;"
+      ).bond
+    ).toEqual({ type: "No Bond Allowed", noBond: true, conflicting: false, amountMinor: null });
+    expect(
+      parseJailPortalHoldReason(
+        "Charge: PC 49.09(b) - SYNTHETIC DWI; Bond - No Bond Allowed, $5.00;"
+      ).bond
+    ).toEqual({ type: "No Bond Allowed", noBond: false, conflicting: true, amountMinor: 500 });
     for (const entry of [
       "Detainer: Synthetic; Bond - No Bond;",
       "Charge: Synthetic without a statute;",

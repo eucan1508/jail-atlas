@@ -77,6 +77,7 @@ const liveAdapterKeys: Record<string, string> = {
   "texas/angelina-county": "angelina-county-tx-current-roster",
   "texas/robertson-county": "robertson-county-tx-current-roster",
   "texas/upshur-county": "upshur-county-tx-current-roster",
+  "texas/washington-county": "washington-county-tx-current-roster",
   "texas/jefferson-county": "jefferson-county-tx-current-roster",
   "texas/galveston-county": "galveston-county-tx-current-roster",
   "texas/potter-county": "potter-county-tx-current-roster",

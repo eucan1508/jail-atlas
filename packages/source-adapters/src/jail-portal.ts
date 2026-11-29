@@ -87,11 +87,22 @@ export const UPSHUR_COUNTY_JAIL_PORTAL: JailPortalConfig = {
   inCustodyFilter: "timestamp_with_filters"
 };
 
+export const WASHINGTON_COUNTY_TX_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "washington-county-tx-current-roster",
+  countyName: "Washington County",
+  diagnosticPrefix: "WASHINGTON_COUNTY_TX",
+  origin: "https://washington-911-tx.zuercherportal.com",
+  sourcePath: "/#/inmates",
+  sessionToken: false,
+  inCustodyFilter: "timestamp_with_filters"
+};
+
 const JAIL_PORTALS = [
   CLINTON_COUNTY_JAIL_PORTAL,
   MARSHALL_COUNTY_JAIL_PORTAL,
   WAPELLO_COUNTY_JAIL_PORTAL,
-  UPSHUR_COUNTY_JAIL_PORTAL
+  UPSHUR_COUNTY_JAIL_PORTAL,
+  WASHINGTON_COUNTY_TX_JAIL_PORTAL
 ] as const;
 
 /** The portal configuration for an adapter key, or undefined when the key is not a jail portal. */
@@ -155,9 +166,10 @@ const DETAINER_TEXT = new RegExp(String.raw`^Detainer-Out of County Hold: (${STA
 // "Bench warrant W2600586 issued by Clinton, IA (908.11 - Violation Of Probation - 1985)"; the
 // warrant number, the issuing court, and the charge in parentheses are each sometimes left out,
 // and the charge can carry a short code ("Blue - Blue Warrant") instead of a statute, or no code
-// at all ("Unspecified warrant ETX2711000036 (ICE DETAINER)").
+// at all ("Unspecified warrant ETX2711000036 (ICE DETAINER)"). Some types name the level first
+// ("Felony - Criminal warrant W202600373 (PC 42.072(b) - STALKING)").
 const WARRANT_TEXT = new RegExp(
-  String.raw`^Warrant: ((?:[A-Za-z]+ )*?warrant)(?: +[A-Za-z0-9,-]+)*?(?: +issued by [^()]+)?(?: \((?:(?:(${STATUTE})|[A-Za-z]{1,10}|\d{8}) - )?(.+)\))?$`
+  String.raw`^Warrant: ((?:[A-Za-z]+(?: -)? )*?warrant)(?: +[A-Za-z0-9,-]+)*?(?: +issued by [^()]+)?(?: \((?:(?:(${STATUTE})|[A-Za-z]{1,10}|\d{8}) - )?(.+)\))?$`
 );
 const SENTENCE_TEXT =
   /^(Sentenced|Mittimus|Intermittent Mittimus|Electronic Monitoring Program): (Serving .+)$/;
@@ -264,10 +276,12 @@ function parseBond(text: string): JailPortalBond {
   const amountMinor = match[2] === undefined ? null : Number(match[2]) * 100 + Number(match[3]);
   if (amountMinor !== null && !Number.isSafeInteger(amountMinor))
     throw new Error("BOND_UNREADABLE");
-  // "No Bond, $0.00" is how the portal prints a hold with no bond. Any other amount beside
-  // "No Bond" contradicts it; that entry is kept as unknown and shown with both values.
-  const conflicting = type === "No Bond" && amountMinor !== null && amountMinor !== 0;
-  const noBond = type === "No Bond" && !conflicting;
+  // "No Bond, $0.00" is how the portal prints a hold with no bond ("No Bond Allowed, $0.00" on
+  // some Texas portals). Any other amount beside it contradicts it; that entry is kept as unknown
+  // and shown with both values.
+  const saysNoBond = type === "No Bond" || type === "No Bond Allowed";
+  const conflicting = saysNoBond && amountMinor !== null && amountMinor !== 0;
+  const noBond = saysNoBond && !conflicting;
   return { type, noBond, conflicting, amountMinor: noBond ? null : amountMinor };
 }
 
@@ -317,8 +331,11 @@ export function parseJailPortalHoldReason(entry: string): JailPortalHoldReason {
   if (detainer) {
     return { label: "Detainer", statuteCode: detainer[1]!, description: detainer[2]!, bond };
   }
-  // Texas portals file another county's warrant as "Out of County Charge: <warrant text>".
-  const warrant = head.replace(/^Out of County Charge: /, "Warrant: ").match(WARRANT_TEXT);
+  // Texas portals file another county's warrant as "Out of County Charge: <warrant text>", and
+  // some file their own as "Warrant Charge: <warrant text>".
+  const warrant = head
+    .replace(/^(?:Out of County|Warrant) Charge: /, "Warrant: ")
+    .match(WARRANT_TEXT);
   if (warrant) {
     // Some portals print the type with the word twice ("Arrest Warrant warrant").
     const type = warrant[1]!.replace(/ warrant warrant$/i, " warrant");

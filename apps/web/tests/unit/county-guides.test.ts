@@ -53,6 +53,7 @@ const liveCountyKeys = [
   "texas/angelina-county",
   "texas/robertson-county",
   "texas/upshur-county",
+  "texas/washington-county",
   "texas/jefferson-county",
   "texas/galveston-county",
   "texas/potter-county",
