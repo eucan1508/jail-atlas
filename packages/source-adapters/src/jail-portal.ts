@@ -160,7 +160,9 @@ const SET_CSRF_MESSAGE = "CSRF token set";
 // Iowa code sections ("321J.2(2)(a)"), Texas code sections ("PC 22.01(b-2)"), Arkansas code
 // ("5-64-443(a)(2)"), and city ordinances ("25-76(a)"). Section letters are sometimes typed in
 // lower case ("321j.21").
-const STATUTE = String.raw`(?:[A-Z]{1,4} )?(?:\d{1,3}[A-Za-z]?\.\d+[A-Za-z]?|\d{1,3}(?:-\d{1,4}[A-Z]?)+)(?:\([0-9A-Za-z,-]+\))*`;
+// Georgia code sections can end in a decimal ("16-5-23.1(f)(2)"), and some entries put a space
+// before a subsection ("16-8-12 (B)") or repeat its opening parenthesis ("16-5-23((e)(1)").
+const STATUTE = String.raw`(?:[A-Z]{1,4} )?(?:\d{1,3}[A-Za-z]?\.\d+[A-Za-z]?|\d{1,3}(?:-\d{1,4}[A-Z]?)+(?:\.\d{1,3})?)(?: ?\(\(?[0-9A-Za-z,-]+\))*`;
 const CHARGE_TEXT = new RegExp(String.raw`^Charge: (${STATUTE}) - (.+)$`);
 // Texas portals: "Reportable Charge: PC 22.01(a)(1) - ASSAULT CAUSES BODILY INJURY-13990031",
 // with the code named before the section and the state offense code after the offense. Holds

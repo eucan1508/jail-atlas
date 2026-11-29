@@ -431,6 +431,29 @@ describe("jail portal source adapter", () => {
         "Charge: PC 49.09(b) - SYNTHETIC DWI; Bond - No Bond Allowed, $5.00;"
       ).bond
     ).toEqual({ type: "No Bond Allowed", noBond: false, conflicting: true, amountMinor: 500 });
+    for (const [entry, statuteCode] of [
+      [
+        "Charge: 16-5-23.1(f)(2) - SYNTHETIC BATTERY; Arrest Date 01/01/2000; Bond - Cash, $500.00; Set By Synthetic;",
+        "16-5-23.1(f)(2)"
+      ],
+      ["Charge: 16-13-30.1 - SYNTHETIC POSSESSION; Bond - No Bond, $0.00;", "16-13-30.1"],
+      ["Charge: 16-8-12 (B) - SYNTHETIC THEFT; Bond - Cash, $500.00;", "16-8-12 (B)"],
+      ["Charge: 16-5-23((e)(1) - SYNTHETIC BATTERY; Bond - Cash, $500.00;", "16-5-23((e)(1)"],
+      [
+        "Charge: 40-8-76.1 - SYNTHETIC SAFETY BELTS; REQUIRED USAGE; Arrest Date 01/01/2000; Bond - Cash, $15.00;",
+        "40-8-76.1"
+      ]
+    ] as const) {
+      expect(parseJailPortalHoldReason(entry), entry).toMatchObject({
+        label: "Charge",
+        statuteCode
+      });
+    }
+    expect(
+      parseJailPortalHoldReason(
+        "Charge: 40-8-76.1 - SYNTHETIC SAFETY BELTS; REQUIRED USAGE; Bond - Cash, $15.00;"
+      ).description
+    ).toBe("SYNTHETIC SAFETY BELTS; REQUIRED USAGE");
     for (const entry of [
       "Detainer: Synthetic; Bond - No Bond;",
       "Charge: Synthetic without a statute;",
