@@ -520,6 +520,26 @@ describe("jail portal source adapter", () => {
     }
   });
 
+  it("keeps a large list where a few fresh bookings have no hold reasons yet", async () => {
+    const held = Array.from({ length: 60 }, (_, index) =>
+      record({ name: `TESTER, HELD ${index}` })
+    );
+    const fresh = ["A", "B", "C", "D", "E"].map((letter) =>
+      record({ name: `TESTER, FRESH ${letter}`, hold_reasons: "" })
+    );
+    const kept = await runSourceAdapter(adapter([...held, ...fresh]), context());
+    expect(kept.ok).toBe(true);
+
+    const tooMany = Array.from({ length: 8 }, (_, index) =>
+      record({ name: `TESTER, EMPTY ${index}`, hold_reasons: "" })
+    );
+    const refused = await runSourceAdapter(adapter([...held, ...tooMany]), context());
+    expect(refused.ok).toBe(false);
+    if (!refused.ok) {
+      expect(refused.failure.diagnosticCode).toBe("CLINTON_COUNTY_HOLD_REASONS_MISSING");
+    }
+  });
+
   it("fails closed on a short, empty, duplicated, or reshaped list", async () => {
     const cases: [ReturnType<typeof adapter>, string][] = [
       [adapter(roster, { total: roster.length + 1 }), "ROSTER_COUNT_MISMATCH"],
