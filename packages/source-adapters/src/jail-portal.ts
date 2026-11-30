@@ -163,6 +163,7 @@ export function jailPortalPaths(config: JailPortalConfig): string[] {
 }
 
 const MAX_RECORDS = 900;
+const MAX_SHARE_WITHOUT_HOLD_REASONS = 0.1;
 // Marshall County has listed one person with more than 90 hold reasons.
 // Houston County, GA has listed one person with more than 200.
 const MAX_HOLD_REASONS = 500;
@@ -470,7 +471,10 @@ export function parseJailPortalList(answer: unknown): JailPortalRoster {
   }
   // A county jail is never empty; an empty answer is the portal failing.
   if (records.length === 0) throw new Error("ROSTER_EMPTY");
-  if (records.filter((record) => record.holdReasons.length === 0).length > 2) {
+  // A booking still being entered can show no hold reasons yet. A few are normal at a large jail;
+  // more than 2 people and more than a tenth of the list means the hold reasons stopped loading.
+  const withoutHoldReasons = records.filter((record) => record.holdReasons.length === 0).length;
+  if (withoutHoldReasons > Math.max(2, records.length * MAX_SHARE_WITHOUT_HOLD_REASONS)) {
     throw new Error("HOLD_REASONS_MISSING");
   }
   return JailPortalRosterSchema.parse({ records, validEmptyMarker: false });
