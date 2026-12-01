@@ -491,6 +491,20 @@ describe("jail portal source adapter", () => {
       expect(parseJailPortalHoldReason(entry), entry).toMatchObject({ statuteCode: null });
     }
     expect(
+      parseJailPortalHoldReason(
+        "Charge: Bench(FTA) warrant 0000SUCR000 issued by Synthetic, GA (17-6-12 - Failure to Appear FELONY); Arrest Date 01/01/2000; Bond - Not Set, $0.00;"
+      )
+    ).toMatchObject({
+      label: "Bench(FTA) warrant",
+      statuteCode: "17-6-12",
+      description: "Failure to Appear FELONY"
+    });
+    expect(
+      parseJailPortalHoldReason(
+        "Charge: Probation Non-Comp. warrant RG00000000 RP00000 (42-8-38 - Probation Non-Compliance); Arrest Date 01/01/2000; Bond - No Bond, $0.00;"
+      )
+    ).toMatchObject({ label: "Probation Non-Comp. warrant", statuteCode: "42-8-38" });
+    expect(
       parseJailPortalHoldReason("Additional Hold: Unspecified warrant; Arrest Date 01/01/2000;")
     ).toMatchObject({
       label: "Unspecified warrant",
