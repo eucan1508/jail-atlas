@@ -218,9 +218,10 @@ const DETAINER_TEXT = new RegExp(String.raw`^Detainer-Out of County Hold: (${STA
 // at all ("Unspecified warrant ETX2711000036 (ICE DETAINER)"). Some types name the level first
 // ("Felony - Criminal warrant W202600373 (PC 42.072(b) - STALKING)"), and some warrant numbers
 // end with a period ("Unspecified warrant 26-01-02-0123. (16-8-12 - THEFT)") or list several
-// numbers ("2026MP0000001/2026MP0000002", "WAR#12345").
+// numbers ("2026MP0000001/2026MP0000002", "WAR#12345"). Type words can carry parentheses, hyphens,
+// or periods ("Bench(FTA) warrant", "Probation Non-Comp. warrant").
 const WARRANT_TEXT = new RegExp(
-  String.raw`^Warrant: ((?:[A-Za-z]+(?: -)? )*?warrant)(?: +[A-Za-z0-9.,/#-]+)*?(?: +issued by [^()]+)?(?: \((?:(?:(${STATUTE})|[A-Za-z]{1,10}|\d{8}) - )?(.+)\))?$`
+  String.raw`^Warrant: ((?:[A-Za-z][A-Za-z().-]*(?: -)? )*?warrant)(?: +[A-Za-z0-9.,/#-]+)*?(?: +issued by [^()]+)?(?: \((?:(?:(${STATUTE})|[A-Za-z]{1,10}|\d{8}) - )?(.+)\))?$`
 );
 const SENTENCE_TEXT =
   /^(Sentenced|Mittimus|Intermittent Mittimus|Electronic Monitoring Program): (Serving .+)$/;
@@ -391,7 +392,10 @@ export function parseJailPortalHoldReason(entry: string): JailPortalHoldReason {
   // BATTERY)", "Additional Hold: Unspecified warrant").
   const warrant = head
     .replace(/^(?:Out of County|Warrant) Charge: /, "Warrant: ")
-    .replace(/^[A-Z][A-Za-z .]{0,40}: (?=(?:[A-Za-z]+(?: -)? )*?warrant\b)/, "Warrant: ")
+    .replace(
+      /^[A-Z][A-Za-z .]{0,40}: (?=(?:[A-Za-z][A-Za-z().-]*(?: -)? )*?warrant\b)/,
+      "Warrant: "
+    )
     .match(WARRANT_TEXT);
   if (warrant) {
     // Some portals print the type with the word twice ("Arrest Warrant warrant").
