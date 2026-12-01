@@ -164,6 +164,8 @@ const liveAdapterKeys: Record<string, string> = {
   "georgia/douglas-county": "douglas-county-ga-current-roster",
   "georgia/athens-clarke-county": "athens-clarke-county-ga-current-roster",
   "georgia/houston-county": "houston-county-ga-current-roster",
+  "georgia/catoosa-county": "catoosa-county-ga-current-roster",
+  "georgia/toombs-county": "toombs-county-ga-current-roster",
   "oklahoma/mayes-county": "mayes-county-ok-current-roster"
 };
 

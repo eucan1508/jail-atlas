@@ -203,6 +203,8 @@ portal.
 | Douglas       | [Douglas County Jail portal](https://douglas-so-ga.zuercherportal.com/#/inmates)                                   | Adapter tested; production approval pending |
 | Athens-Clarke | [Clarke County Jail current prisoner listing](https://enigma.accgov.com/photo/jailcurrent.asp) (first charge only) | Adapter tested; production approval pending |
 | Houston       | [Houston County Detention Center portal](https://houston-so-ga.zuercherportal.com/#/inmates)                       | Adapter tested; production approval pending |
+| Catoosa       | [Catoosa County Jail portal](https://catoosa-so-ga.zuercherportal.com/#/inmates)                                   | Adapter tested; production approval pending |
+| Toombs        | [Toombs County Detention Center portal](https://toombs-so-ga.zuercherportal.com/#/inmates)                         | Adapter tested; production approval pending |
 
 ## What “API content” means here
 

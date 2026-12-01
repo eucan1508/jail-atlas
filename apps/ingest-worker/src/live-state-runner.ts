@@ -719,6 +719,16 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
       countySlug: "houston",
       adapterKey: "houston-county-ga-current-roster",
       sourceHost: "houston-so-ga.zuercherportal.com"
+    },
+    {
+      countySlug: "catoosa",
+      adapterKey: "catoosa-county-ga-current-roster",
+      sourceHost: "catoosa-so-ga.zuercherportal.com"
+    },
+    {
+      countySlug: "toombs",
+      adapterKey: "toombs-county-ga-current-roster",
+      sourceHost: "toombs-so-ga.zuercherportal.com"
     }
   ]
 };

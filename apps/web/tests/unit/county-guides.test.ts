@@ -140,6 +140,8 @@ const liveCountyKeys = [
   "georgia/douglas-county",
   "georgia/athens-clarke-county",
   "georgia/houston-county",
+  "georgia/catoosa-county",
+  "georgia/toombs-county",
   "oklahoma/mayes-county"
 ] as const;
 

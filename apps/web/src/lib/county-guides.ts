@@ -3729,6 +3729,114 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
+  "georgia/catoosa-county": {
+    facilityName: "Catoosa County Jail",
+    address: "5842 Highway 41, Ringgold, GA 30736",
+    phone: "706-935-2424",
+    operatedBy: "Catoosa County Sheriff's Office",
+    reviewedAt: "December 1, 2026",
+    overview:
+      "The Catoosa County Sheriff's Office runs the Catoosa County Jail next to its office at 5842 Highway 41 in Ringgold. The jail opened in 2002, holds up to 248 men and women, and takes arrests from across the county, including Fort Oglethorpe and Ringgold. The jail lobby is staffed from 8:30 a.m. to 5 p.m. on weekdays; after hours, an intercom under the reception counter reaches the jail control room.",
+    contactSourceLabel: "Official jail general information page",
+    contactSourceUrl: "https://www.catoosacountysheriff.com/general-information/",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Visits run daily from 9:30 a.m. to 9:30 p.m. and last 20 minutes. Sign up on the scheduler in the visitation room or at inmatesales.com. Visits can be cancelled or delayed for security reasons, and breaking the rules posted in the visitation room ends the visit.",
+        sourceLabel: "Official jail general information page",
+        sourceUrl: "https://www.catoosacountysheriff.com/general-information/"
+      },
+      {
+        title: "Money and commissary",
+        body: "The jail does not accept property drop-offs. Inmates order commissary, hygiene items, and clothing from a kiosk in each cell block, and family and friends can order items at team3.inmatecanteen.com to be shipped straight to the inmate. Cash held for an inmate is released only to a bonding company to post bond.",
+        sourceLabel: "Official jail general information page",
+        sourceUrl: "https://www.catoosacountysheriff.com/general-information/"
+      },
+      {
+        title: "Phone and mail",
+        body: "Letters and envelopes are not delivered; only postcards up to 5 by 7 inches are accepted. Inmates can also get paid electronic messages through the jail kiosk, set up at inmatesales.com with a valid email address. Phones in each dorm are on from after breakfast until dinner and again after dinner until 9:30 p.m.; calls are collect or paid from a phone account set up at inmatesales.com.",
+        sourceLabel: "Official jail general information page",
+        sourceUrl: "https://www.catoosacountysheriff.com/general-information/"
+      },
+      {
+        title: "Bail and court records",
+        body: "Bonds and bond conditions are set at First Appearance Hearings, held by video with the Magistrate Judge at 1 p.m. on weekdays and at other times the judge sets; many people cannot bond out before that hearing. Bonds can be posted as a property bond (Georgia property only), through a bonding company approved by the Sheriff, or in cash with exact change; checks and cards are not accepted. Every bond also needs a $20 state fee paid in cash. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official jail general information and First Appearance Hearings pages",
+        sourceUrl: "https://www.catoosacountysheriff.com/general-information/"
+      }
+    ],
+    faq: [
+      {
+        question: "When can I visit someone at the Catoosa County Jail?",
+        answer:
+          "Daily from 9:30 a.m. to 9:30 p.m., for 20 minutes. Sign up on the scheduler in the visitation room or at inmatesales.com."
+      },
+      {
+        question: "Can I send a letter to a Catoosa County inmate?",
+        answer:
+          "Only postcards up to 5 by 7 inches are accepted; letters and envelopes are not delivered. Electronic messages can be sent through inmatesales.com."
+      },
+      {
+        question: "How do I post bond at the Catoosa County Jail?",
+        answer:
+          "With a Georgia property bond, an approved bonding company, or exact cash, plus a $20 state fee in cash. Bonds are set at the First Appearance Hearing."
+      }
+    ]
+  },
+  "georgia/toombs-county": {
+    facilityName: "Charles Durst Detention Center",
+    address: "357 N.W. Broad St, Lyons, GA 30436",
+    phone: "912-526-1002, ext. 24",
+    operatedBy: "Toombs County Sheriff's Office",
+    reviewedAt: "December 1, 2026",
+    overview:
+      "The Toombs County Sheriff's Office runs the Charles Durst Detention Center, a 220-bed jail in the Sheriff's Office complex at 357 N.W. Broad Street in Lyons. It holds people arrested by the Sheriff's Office, the Lyons and Vidalia police, and state agencies in the county. Detention Center administration answers at 912-526-1002, ext. 24, and non-emergency dispatch at 912-526-9292.",
+    contactSourceLabel: "Official Sheriff's contact page",
+    contactSourceUrl: "https://www.toombscosheriff.org/contact-us/",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Visits are by video through Jail ATM and are started by the visitor; the inmate needs your email address to reach you. Remote visits from a phone or computer are allowed any day from 7 a.m. to 11 p.m. while the inmate's kiosk is free. Free on-site visits from the lobby kiosks are on Tuesday and Friday from 3 to 5 p.m. and Wednesday from 9 to 11 a.m., must be booked a day ahead by calling Correct Solutions, and are cancelled for court conflicts and holidays.",
+        sourceLabel: "Official Detention Center helpful information page",
+        sourceUrl: "https://www.toombscosheriff.org/divisions/detention-center/helpful-information/"
+      },
+      {
+        title: "Money and commissary",
+        body: "Money can be deposited online, at the kiosk in the jail lobby during business hours, or at the night lobby kiosk at the front of the building after hours. Money orders made out to the inmate can be mailed to 357 NW Broad St., Lyons, GA 30436 and are posted within 48 business hours. A care package can be ordered once a week.",
+        sourceLabel: "Official ways to send money page",
+        sourceUrl:
+          "https://www.toombscosheriff.org/divisions/detention-center/ways-to-send-money-online/"
+      },
+      {
+        title: "Phone and mail",
+        body: "Family can set up a phone account at csgpay.com to receive calls, or inmates can pay for calls from their jail funds. The Sheriff's site does not post mail rules; call the Detention Center at 912-526-1002, ext. 24, before sending a letter.",
+        sourceLabel: "Official Detention Center helpful information page",
+        sourceUrl: "https://www.toombscosheriff.org/divisions/detention-center/helpful-information/"
+      },
+      {
+        title: "Bail and court records",
+        body: "The jail portal lists each charge or warrant with its bond, and the Sheriff's site keeps a list of approved bonding companies. For how to post bond, call the Detention Center at 912-526-1002, ext. 24. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Detention Center helpful information page",
+        sourceUrl: "https://www.toombscosheriff.org/divisions/detention-center/helpful-information/"
+      }
+    ],
+    faq: [
+      {
+        question: "When can I visit someone at the Toombs County jail?",
+        answer:
+          "Remote video visits any day from 7 a.m. to 11 p.m.; free on-site visits Tuesday and Friday 3 to 5 p.m. and Wednesday 9 to 11 a.m., booked a day ahead."
+      },
+      {
+        question: "How do I send money to a Toombs County inmate?",
+        answer:
+          "Online, at the lobby kiosks, or by mailing a money order made out to the inmate to 357 NW Broad St., Lyons, GA 30436."
+      },
+      {
+        question: "How do I reach the Toombs County Detention Center?",
+        answer: "Call Detention Center administration at 912-526-1002, ext. 24."
+      }
+    ]
+  },
   "florida/flagler-county": {
     facilityName: "Sheriff Perry Hall Inmate Detention Facility",
     address: "1002 Justice Lane, Bunnell, FL 32110",
