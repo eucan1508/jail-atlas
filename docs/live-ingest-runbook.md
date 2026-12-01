@@ -211,7 +211,7 @@ with the adapter records disabled and publication approval off.
    jail portals through `jail-portal.ts`, like Upshur and Washington in Texas:
 
    ```text
-   SOURCE_HOST_ALLOWLIST=sheriff.cherokeecountyga.gov,douglas-so-ga.zuercherportal.com,enigma.accgov.com,houston-so-ga.zuercherportal.com
+   SOURCE_HOST_ALLOWLIST=sheriff.cherokeecountyga.gov,douglas-so-ga.zuercherportal.com,enigma.accgov.com,houston-so-ga.zuercherportal.com,catoosa-so-ga.zuercherportal.com,toombs-so-ga.zuercherportal.com
    pnpm --filter @jail-atlas/ingest-worker dev -- run --state=GA --dry-run
    ```
 

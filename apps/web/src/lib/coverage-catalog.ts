@@ -2412,6 +2412,40 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
     sourceStatus: "audit_pending"
   },
   {
+    state: "georgia",
+    stateName: "Georgia",
+    county: "Catoosa County",
+    slug: "catoosa-county",
+    publishedAt: "2026-12-01",
+    seatCity: "Ringgold",
+    h1: "Catoosa County Jail Roster & Inmate Search",
+    title: "Catoosa County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Catoosa County, Georgia current-inmate information for the Catoosa County Jail in Ringgold from the official jail portal, with charges, warrants, holds, bond amounts, and capture time.",
+    article:
+      "The Catoosa County Sheriff's Office links a jail portal as its current inmate list for the Catoosa County Jail at 5842 Highway 41 in Ringgold. This page shows each person still in custody with every charge, warrant, or hold and its bond as the portal lists them, and leaves out ages, photos, and arrest dates.",
+    officialSourceUrl: "https://catoosa-so-ga.zuercherportal.com/#/inmates",
+    officialSourceLabel: "Catoosa County Jail portal",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "georgia",
+    stateName: "Georgia",
+    county: "Toombs County",
+    slug: "toombs-county",
+    publishedAt: "2026-12-01",
+    seatCity: "Lyons",
+    h1: "Toombs County Jail Roster & Inmate Search",
+    title: "Toombs County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Toombs County, Georgia current-inmate information for the Charles Durst Detention Center in Lyons from the official jail portal, with charges, warrants, holds, bond amounts, and capture time.",
+    article:
+      "The Toombs County Sheriff's Office links a jail portal as its current inmate list for the Charles Durst Detention Center at 357 N.W. Broad Street in Lyons. This page shows each person still in custody with every charge, warrant, or hold and its bond as the portal lists them, and leaves out ages, photos, and arrest dates.",
+    officialSourceUrl: "https://toombs-so-ga.zuercherportal.com/#/inmates",
+    officialSourceLabel: "Toombs County Detention Center portal",
+    sourceStatus: "audit_pending"
+  },
+  {
     state: "missouri",
     stateName: "Missouri",
     county: "Cape Girardeau County",

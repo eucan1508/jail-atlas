@@ -117,6 +117,26 @@ export const HOUSTON_COUNTY_GA_JAIL_PORTAL: JailPortalConfig = {
   inCustodyFilter: "timestamp_with_filters"
 };
 
+export const CATOOSA_COUNTY_GA_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "catoosa-county-ga-current-roster",
+  countyName: "Catoosa County",
+  diagnosticPrefix: "CATOOSA_COUNTY_GA",
+  origin: "https://catoosa-so-ga.zuercherportal.com",
+  sourcePath: "/#/inmates",
+  sessionToken: false,
+  inCustodyFilter: "timestamp_with_filters"
+};
+
+export const TOOMBS_COUNTY_GA_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "toombs-county-ga-current-roster",
+  countyName: "Toombs County",
+  diagnosticPrefix: "TOOMBS_COUNTY_GA",
+  origin: "https://toombs-so-ga.zuercherportal.com",
+  sourcePath: "/#/inmates",
+  sessionToken: false,
+  inCustodyFilter: "timestamp_with_filters"
+};
+
 const JAIL_PORTALS = [
   CLINTON_COUNTY_JAIL_PORTAL,
   MARSHALL_COUNTY_JAIL_PORTAL,
@@ -124,7 +144,9 @@ const JAIL_PORTALS = [
   UPSHUR_COUNTY_JAIL_PORTAL,
   WASHINGTON_COUNTY_TX_JAIL_PORTAL,
   DOUGLAS_COUNTY_GA_JAIL_PORTAL,
-  HOUSTON_COUNTY_GA_JAIL_PORTAL
+  HOUSTON_COUNTY_GA_JAIL_PORTAL,
+  CATOOSA_COUNTY_GA_JAIL_PORTAL,
+  TOOMBS_COUNTY_GA_JAIL_PORTAL
 ] as const;
 
 /** The portal configuration for an adapter key, or undefined when the key is not a jail portal. */
