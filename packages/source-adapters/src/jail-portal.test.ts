@@ -505,6 +505,15 @@ describe("jail portal source adapter", () => {
       )
     ).toMatchObject({ label: "Probation Non-Comp. warrant", statuteCode: "42-8-38" });
     expect(
+      parseJailPortalHoldReason(
+        "Sheriff&#39;s Hold for Synthetic County Superior Court; Arrest Date 01/01/2000; Bond - Bound Over to Superior, $5000.00; Set By Magistrate- Superior Court;"
+      )
+    ).toMatchObject({
+      label: "Hold",
+      statuteCode: null,
+      description: "Sheriff's Hold for Synthetic County Superior Court"
+    });
+    expect(
       parseJailPortalHoldReason("Additional Hold: Unspecified warrant; Arrest Date 01/01/2000;")
     ).toMatchObject({
       label: "Unspecified warrant",

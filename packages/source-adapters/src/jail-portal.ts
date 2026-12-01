@@ -227,7 +227,8 @@ const SENTENCE_TEXT =
   /^(Sentenced|Mittimus|Intermittent Mittimus|Electronic Monitoring Program): (Serving .+)$/;
 // "Hold-Out of County for Scott County Sheriff's Office", "Additional Hold for State of Iowa",
 // "Hold For Court for Marshall County Court", "Federal for Federal".
-const HOLD_TEXT = /^([A-Z][A-Za-z -]{0,40}) for (.+)$/;
+// "Sheriff's Hold for Toombs County Superior Court".
+const HOLD_TEXT = /^([A-Z][A-Za-z' -]{0,40}) for (.+)$/;
 const ARREST_DATE = /^Arrest Date \d{2}\/\d{2}\/\d{4}$/;
 // "Set By Riddle", "Set By PCT 2 JP", or a bond schedule ("Set By Pre-Set Bond").
 const SET_BY = /^Set By [A-Za-z0-9 .'-]+$/;
