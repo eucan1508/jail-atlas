@@ -31,7 +31,8 @@ const MAX_PRINT_AGE_MS = 72 * 60 * 60 * 1_000;
 const TIMEZONE_ALLOWANCE_MS = 6 * 60 * 60 * 1_000;
 
 const FOOTER_TITLE = "Jefferson County Corrections Inmate Roster";
-const PRINT_TIME = /^(\d{2})\/(\d{2})\/(\d{4}) (\d{1,2}):(\d{2}):(\d{2}) ([AP]M)$/;
+// "11/01/2026 8:05:25 AM"; since November 2026 the month and day can be one digit ("11/1/2026").
+const PRINT_TIME = /^(\d{1,2})\/(\d{1,2})\/(\d{4}) (\d{1,2}):(\d{2}):(\d{2}) ([AP]M)$/;
 const PAGE_LABEL = /^(\d+) \/(?: (\d+))?$/;
 const HEADERS = [
   "Name",
