@@ -297,7 +297,8 @@ export function createNewWorldInquiryAdapter(
       .some((element) => normalizeText($(element).text()) === config.heading);
     const reviewedTitle =
       detailName === undefined
-        ? title === "Inmate Search"
+        ? // Walton County retitled its list page "In Custody Inmate Search" in December 2026.
+          title === "Inmate Search" || title === "In Custody Inmate Search"
         : title === `Inmate Detail - ${detailName}`;
     if (!reviewedTitle || !heading) {
       throw adapterError(
