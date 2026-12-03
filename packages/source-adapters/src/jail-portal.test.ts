@@ -534,6 +534,9 @@ describe("jail portal source adapter", () => {
       parseJailPortalHoldReason("Charge: 0 - Synthetic Bench Warrant; Bond - Cash , $500.00;", sc)
     ).toMatchObject({ statuteCode: null, description: "Synthetic Bench Warrant" });
     expect(
+      parseJailPortalHoldReason("Charge: 5 - Synthetic Bench Warrant; Bond - Cash , $500.00;", sc)
+    ).toMatchObject({ statuteCode: null, description: "Synthetic Bench Warrant" });
+    expect(
       parseJailPortalHoldReason("Commitment: Serving 30 Days - Consecutive; Bond - $0.00;", sc)
     ).toMatchObject({ label: "Commitment", description: "Serving 30 Days - Consecutive" });
     for (const entry of [
