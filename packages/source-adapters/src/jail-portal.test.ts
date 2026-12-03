@@ -514,6 +514,40 @@ describe("jail portal source adapter", () => {
       description: "Sheriff's Hold for Synthetic County Superior Court"
     });
     expect(
+      parseJailPortalHoldReason(
+        "Revoked Bond (Motion to Revoke of Bond): 16-25-0020(e)(1)(a)1 - 2101 - Synthetic Assault / Domestic Violence, 2nd degree; Arrest Date 01/01/2000; Bond - $0.00;"
+      )
+    ).toMatchObject({
+      label: "Revoked Bond (Motion to Revoke of Bond)",
+      statuteCode: "16-25-0020(e)(1)(a)1",
+      description: "Synthetic Assault / Domestic Violence, 2nd degree"
+    });
+    expect(
+      parseJailPortalHoldReason(
+        "Bond Revoked: 2101 - Synthetic Assault; Arrest Date 01/01/2000; Bond - No Bond;"
+      )
+    ).toMatchObject({ label: "Bond Revoked", statuteCode: null, description: "Synthetic Assault" });
+    expect(
+      parseJailPortalHoldReason(
+        "Revoked Bond (Violation of Bond Bench Warrant): Arrest warrant 0000P0000000 issued by County, SC; Arrest Date 01/01/2000; Bond - Surety Bond, $5000.00; Set By Synthetic Clerk (Synthetic Clerk of Court);"
+      )
+    ).toMatchObject({ label: "Arrest warrant", statuteCode: null });
+    expect(
+      parseJailPortalHoldReason(
+        "Warrant Charge: Arrest warrant 0000A0000000000 issued by County, SC (16-25-0020(A) - 2101 - Synthetic Assault); Arrest Date 01/01/2000; Bond - No Bond / Bond Revoked, $0.00;"
+      )
+    ).toMatchObject({ statuteCode: "16-25-0020(A)", description: "Synthetic Assault" });
+    expect(
+      parseJailPortalHoldReason(
+        "Charge: Family Court Bench Warrant; Arrest Date 01/01/2000; Bond - Cash , $500.00; Set By Synthetic Judge-Family;",
+        { chargesWithoutStatute: true }
+      )
+    ).toMatchObject({
+      label: "Charge",
+      statuteCode: null,
+      description: "Family Court Bench Warrant"
+    });
+    expect(
       parseJailPortalHoldReason("Additional Hold: Unspecified warrant; Arrest Date 01/01/2000;")
     ).toMatchObject({
       label: "Unspecified warrant",

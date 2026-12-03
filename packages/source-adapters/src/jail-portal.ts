@@ -45,6 +45,11 @@ export type JailPortalConfig = Readonly<{
    * take the browser's full filter set with a timestamp.
    */
   inCustodyFilter: "local_date" | "timestamp_with_filters";
+  /**
+   * South Carolina portals type some charges without a code section ("Charge: Family Court Bench
+   * Warrant"). Elsewhere a "Charge:" line without one means the format changed, so it fails closed.
+   */
+  chargesWithoutStatute?: boolean;
 }>;
 
 export const CLINTON_COUNTY_JAIL_PORTAL: JailPortalConfig = {
@@ -144,7 +149,8 @@ export const ANDERSON_COUNTY_SC_JAIL_PORTAL: JailPortalConfig = {
   origin: "https://anderson-so-sc.zuercherportal.com",
   sourcePath: "/#/inmates",
   sessionToken: false,
-  inCustodyFilter: "timestamp_with_filters"
+  inCustodyFilter: "timestamp_with_filters",
+  chargesWithoutStatute: true
 };
 
 export const PICKENS_COUNTY_SC_JAIL_PORTAL: JailPortalConfig = {
@@ -154,7 +160,8 @@ export const PICKENS_COUNTY_SC_JAIL_PORTAL: JailPortalConfig = {
   origin: "https://pickens-so-sc.zuercherportal.com",
   sourcePath: "/#/inmates",
   sessionToken: false,
-  inCustodyFilter: "timestamp_with_filters"
+  inCustodyFilter: "timestamp_with_filters",
+  chargesWithoutStatute: true
 };
 
 const JAIL_PORTALS = [
@@ -218,8 +225,9 @@ const SET_CSRF_MESSAGE = "CSRF token set";
 // ("5-64-443(a)(2)"), and city ordinances ("25-76(a)"). Section letters are sometimes typed in
 // lower case ("321j.21").
 // Georgia code sections can end in a decimal ("16-5-23.1(f)(2)"), and some entries put a space
-// before a subsection ("16-8-12 (B)") or repeat its opening parenthesis ("16-5-23((e)(1)").
-const STATUTE = String.raw`(?:[A-Z]{1,4} )?(?:\d{1,3}[A-Za-z]?\.\d+[A-Za-z]?|\d{1,3}(?:-\d{1,4}[A-Z]?)+(?:\.\d{1,3})?)(?: ?\(\(?[0-9A-Za-z,-]+\))*`;
+// before a subsection ("16-8-12 (B)") or repeat its opening parenthesis ("16-5-23((e)(1)"). South
+// Carolina sections can end with a digit after the subsections ("16-25-0020(e)(1)(a)1").
+const STATUTE = String.raw`(?:[A-Z]{1,4} )?(?:\d{1,3}[A-Za-z]?\.\d+[A-Za-z]?|\d{1,3}(?:-\d{1,4}[A-Z]?)+(?:\.\d{1,3})?)(?: ?\(\(?[0-9A-Za-z,-]+\))*\d?`;
 // Some Georgia entries name the level after the section ("16-5-23.1(f)(2) FELONY - BATTERY").
 const CHARGE_TEXT = new RegExp(String.raw`^Charge: (${STATUTE})(?: (FELONY|MISDEMEANOR))? - (.+)$`);
 // Texas portals: "Reportable Charge: PC 22.01(a)(1) - ASSAULT CAUSES BODILY INJURY-13990031",
@@ -245,6 +253,12 @@ const DETAINER_TEXT = new RegExp(String.raw`^Detainer-Out of County Hold: (${STA
 const WARRANT_TEXT = new RegExp(
   String.raw`^Warrant: ((?:[A-Za-z][A-Za-z().-]*(?: -)? )*?warrant)(?: +[A-Za-z0-9.,/#-]+)*?(?: +issued by [^()]+)?(?: \((?:(?:(${STATUTE})|[A-Za-z]{1,10}|\d{8}) - )?(.+)\))?$`
 );
+// The South Carolina offense code ("2101 - ") between a code section and the offense.
+const SC_OFFENSE_CODE = /^\d{3,4} - /;
+const SC_CHARGE_TEXT = new RegExp(
+  String.raw`^([A-Z][A-Za-z .()]{0,60}): (?:(${STATUTE}) - )?\d{3,4} - (.+)$`
+);
+const PLAIN_CHARGE_TEXT = /^Charge: ([A-Za-z][^:]{1,200})$/;
 const SENTENCE_TEXT =
   /^(Sentenced|Mittimus|Intermittent Mittimus|Electronic Monitoring Program): (Serving .+)$/;
 // "Hold-Out of County for Scott County Sheriff's Office", "Additional Hold for State of Iowa",
@@ -253,7 +267,8 @@ const SENTENCE_TEXT =
 const HOLD_TEXT = /^([A-Z][A-Za-z' -]{0,40}) for (.+)$/;
 const ARREST_DATE = /^Arrest Date \d{2}\/\d{2}\/\d{4}$/;
 // "Set By Riddle", "Set By PCT 2 JP", or a bond schedule ("Set By Pre-Set Bond").
-const SET_BY = /^Set By [A-Za-z0-9 .'-]+$/;
+// South Carolina portals add the setter's role in parentheses ("Set By Jane Doe (Clerk of Court)").
+const SET_BY = /^Set By [A-Za-z0-9 .'(),-]+$/;
 // "Bond - Cash Only, $5000.00", "Bond - No Bond", "Bond - Cash / Multiple Cases", "Bond - $0.00".
 const BOND_TEXT = /^Bond - (?:([^$,][^,]*)(?:, (?=\$)|$))?(?:\$(\d+)\.(\d{2}))?$/;
 const NAME_TEXT = /^[^,]+, .+$/;
@@ -366,7 +381,10 @@ function parseBond(text: string): JailPortalBond {
  * The trailing parts are read from the end, so a semicolon inside a charge name stays with the
  * charge. The arrest date is left out; anything else the portal adds fails closed.
  */
-export function parseJailPortalHoldReason(entry: string): JailPortalHoldReason {
+export function parseJailPortalHoldReason(
+  entry: string,
+  { chargesWithoutStatute = false }: { chargesWithoutStatute?: boolean } = {}
+): JailPortalHoldReason {
   // Entities are decoded first so an apostrophe's "&#39;" is not read as a separator.
   const parts = normalizeText(entry)
     .split(";")
@@ -416,7 +434,7 @@ export function parseJailPortalHoldReason(entry: string): JailPortalHoldReason {
   const warrant = head
     .replace(/^(?:Out of County|Warrant) Charge: /, "Warrant: ")
     .replace(
-      /^[A-Z][A-Za-z .]{0,40}: (?=(?:[A-Za-z][A-Za-z().-]*(?: -)? )*?warrant\b)/,
+      /^[A-Z][A-Za-z .()]{0,60}: (?=(?:[A-Za-z][A-Za-z().-]*(?: -)? )*?warrant\b)/,
       "Warrant: "
     )
     .match(WARRANT_TEXT);
@@ -427,7 +445,8 @@ export function parseJailPortalHoldReason(entry: string): JailPortalHoldReason {
     return {
       label,
       statuteCode: warrant[2] ?? null,
-      description: warrant[3]?.replace(TEXAS_OFFENSE_CODE, "").trim() ?? label,
+      description:
+        warrant[3]?.replace(TEXAS_OFFENSE_CODE, "").replace(SC_OFFENSE_CODE, "").trim() ?? label,
       bond
     };
   }
@@ -439,6 +458,24 @@ export function parseJailPortalHoldReason(entry: string): JailPortalHoldReason {
   if (hold && !head.includes(":")) {
     const description = hold[1] === "Federal" && hold[2] === "Federal" ? "Federal hold" : head;
     return { label: "Hold", statuteCode: null, description, bond };
+  }
+  // South Carolina portals print a code section, then the state's offense code, then the offense,
+  // under a heading that says why the person is held ("Revoked Bond (Motion to Revoke of Bond):
+  // 16-25-0020(e)(1)(a)1 - 2101 - Assault / Domestic Violence, 2nd degree"), or the offense code
+  // alone ("Bond Revoked: 2101 - Assault").
+  const scCharge = head.match(SC_CHARGE_TEXT);
+  if (scCharge) {
+    return {
+      label: scCharge[1]!,
+      statuteCode: scCharge[2] ?? null,
+      description: scCharge[3]!,
+      bond
+    };
+  }
+  // A charge typed without a code section ("Charge: Family Court Bench Warrant").
+  const plain = chargesWithoutStatute ? head.match(PLAIN_CHARGE_TEXT) : null;
+  if (plain) {
+    return { label: "Charge", statuteCode: null, description: plain[1]!, bond };
   }
   throw new Error("HOLD_REASON_UNREADABLE");
 }
@@ -486,7 +523,10 @@ async function openPortal(
   if (!parsed.success) throw new Error("PORTAL_SETUP_MISSING");
 }
 
-export function parseJailPortalList(answer: unknown): JailPortalRoster {
+export function parseJailPortalList(
+  answer: unknown,
+  options: { chargesWithoutStatute?: boolean } = {}
+): JailPortalRoster {
   const list = PortalListSchema.safeParse(answer);
   if (!list.success) throw new Error("LIST_SHAPE_CHANGED");
   if (list.data.records.length !== list.data.total_record_count) {
@@ -507,7 +547,7 @@ export function parseJailPortalList(answer: unknown): JailPortalRoster {
       .split(/<br\s*\/?>/i)
       .map((entry) => entry.trim())
       .filter((entry) => entry.length > 0)
-      .map((entry) => parseJailPortalHoldReason(entry));
+      .map((entry) => parseJailPortalHoldReason(entry, options));
     records.push({
       recordKey: `${displayName}|${record.arrest_date ?? ""}`,
       displayName,
@@ -565,12 +605,16 @@ async function requestRoster(
     })
   );
   try {
-    return parseJailPortalList(answer);
+    return parseJailPortalList(answer, {
+      chargesWithoutStatute: config.chargesWithoutStatute === true
+    });
   } catch (error) {
     if (error instanceof Error && error.message === "HOLD_REASON_UNREADABLE") {
       context.logger.warn("jail_portal.hold_reason_unreadable", {
         adapterKey: config.adapterKey,
-        shapes: unreadableHoldReasonShapes(answer)
+        shapes: unreadableHoldReasonShapes(answer, {
+          chargesWithoutStatute: config.chargesWithoutStatute === true
+        })
       });
     }
     throw error;
@@ -621,11 +665,32 @@ const SHAPE_WORDS = new Set([
   "Property",
   "No",
   "Allowed",
+  "Sentenced",
+  "Sentence",
+  "Serving",
+  "Serve",
+  "Days",
+  "Day",
+  "Months",
+  "Weekends",
+  "Weekend",
+  "Revoked",
+  "Revoke",
+  "Revocation",
+  "Motion",
+  "Family",
+  "Magistrate",
+  "Municipal",
+  "General",
+  "Sessions",
   "FELONY",
   "MISDEMEANOR"
 ]);
 
-export function unreadableHoldReasonShapes(answer: unknown): string[] {
+export function unreadableHoldReasonShapes(
+  answer: unknown,
+  options: { chargesWithoutStatute?: boolean } = {}
+): string[] {
   const list = PortalListSchema.safeParse(answer);
   if (!list.success) return [];
   const shapes = new Set<string>();
@@ -635,7 +700,7 @@ export function unreadableHoldReasonShapes(answer: unknown): string[] {
     for (const entry of (record.data.hold_reasons ?? "").split(/<br\s*\/?>/i)) {
       if (!entry.trim()) continue;
       try {
-        parseJailPortalHoldReason(entry);
+        parseJailPortalHoldReason(entry, options);
       } catch {
         const parts = normalizeText(entry)
           .split(";")
