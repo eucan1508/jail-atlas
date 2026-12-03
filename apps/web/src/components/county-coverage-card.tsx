@@ -22,7 +22,8 @@ export function CountyCoverageCard({
     kansas: "KS",
     alabama: "AL",
     florida: "FL",
-    georgia: "GA"
+    georgia: "GA",
+    "south-carolina": "SC"
   }[entry.state];
 
   return (

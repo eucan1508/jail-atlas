@@ -3837,6 +3837,118 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
+  "south-carolina/anderson-county": {
+    facilityName: "Anderson County Detention Center",
+    address: "Sheriff's Office: 305 Camson Road, Anderson, SC",
+    phone: "864-260-4201",
+    operatedBy: "Anderson County Sheriff's Office",
+    reviewedAt: "December 3, 2026",
+    overview:
+      "The Anderson County Sheriff's Office Detention Division runs the county detention center, which holds about 400 people on an average day and takes in about 4,500 new arrests a year. The division also handles courthouse security and transport. For general information about the detention center, call 864-260-4201.",
+    contactSourceLabel: "Official Detention Bureau page",
+    contactSourceUrl: "https://www.andersonsheriff.org/copy-of-detention-bureau",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Each inmate gets one 30-minute visit a week, so visits have to be arranged between the inmate and family. Only the up to ten people on the inmate's visitation list, set at intake and changeable every 90 days, can visit, and a visitor who arrives after the slot has passed is turned away. Adults need photo ID and can be searched; bags, phones, cameras, and weapons are not allowed, and revealing clothing ends the visit. For visitation problems, call 864-260-4363.",
+        sourceLabel: "Official visitor information page",
+        sourceUrl: "https://www.andersonsheriff.org/visitor-info"
+      },
+      {
+        title: "Money and commissary",
+        body: "Money for an inmate's commissary account can be added online through McDaniel Supply Company with the inmate's name and ID number, for a fee from $3.95 (up to $25) to $10.95 (up to $300). Money orders mailed to the detention center on the inmate's behalf are also accepted.",
+        sourceLabel: "Official visitor information page",
+        sourceUrl: "https://www.andersonsheriff.org/visitor-info"
+      },
+      {
+        title: "Phone and mail",
+        body: "Personal mail is scanned and must be sent to Anderson County Sheriff's Office Detention Center, SC, PO Box 18247, Greensboro, NC 27419, with Facility ID 5005, the detainee's name and ID number, and a full return address; personal mail sent to the jail itself is returned. Calls and messages are the fastest way to reach a detainee and are set up at paytelconnect.com.",
+        sourceLabel: "Official visitor information page",
+        sourceUrl: "https://www.andersonsheriff.org/visitor-info"
+      },
+      {
+        title: "Bail and court records",
+        body: "The jail portal lists each charge or warrant with its bond, but the Sheriff's site does not explain how to post bond. Call the detention center at 864-260-4201 to ask. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Detention Bureau page",
+        sourceUrl: "https://www.andersonsheriff.org/copy-of-detention-bureau"
+      }
+    ],
+    faq: [
+      {
+        question: "How often can I visit someone at the Anderson County Detention Center?",
+        answer:
+          "Once a week for 30 minutes, and only if you are on the inmate's visitation list of up to ten people."
+      },
+      {
+        question: "Where do I send a letter to an Anderson County detainee?",
+        answer:
+          "Anderson County Sheriff's Office Detention Center, SC, PO Box 18247, Greensboro, NC 27419, with Facility ID 5005 and the detainee's name and ID number."
+      },
+      {
+        question: "How do I put money on an Anderson County inmate's account?",
+        answer:
+          "Online through McDaniel Supply Company with the inmate's name and ID number, or by mailing a money order to the detention center."
+      }
+    ]
+  },
+  "south-carolina/pickens-county": {
+    facilityName: "Pickens County Detention Center",
+    address: "701 South Catherine Street, Pickens, SC 29671",
+    phone: "864-898-5500",
+    operatedBy: "Pickens County Sheriff's Office",
+    reviewedAt: "December 3, 2026",
+    overview:
+      "The Pickens County Sheriff's Office runs the Pickens County Detention Center at 701 South Catherine Street in Pickens, which opened in 2019 and holds up to 363 people. It holds people arrested by the Sheriff's Office, the police in Central, Clemson, Easley, Liberty, and Pickens, Clemson University police, the Highway Patrol, SLED, and SCDNR. The Sheriff's Office non-emergency line is 864-898-5500.",
+    contactSourceLabel: "Official Detention and Judicial Services page",
+    contactSourceUrl:
+      "https://pickenssheriff.com/divisions/detention__judicial_services_division/index.php",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Public visits are by video, Monday to Friday from 8 a.m. to 4 p.m., with none scheduled after 3:40 p.m., and each inmate can have two a day. Book at least 24 hours ahead with a Securus account, or on the lobby kiosk during those hours; you get a PIN you need for the visit. Visits from home also go through Securus, need a photo of your driver's license, and cost a fee. For visitation problems, call 864-898-1434.",
+        sourceLabel: "Official visitation policy and at-home visitation pages",
+        sourceUrl:
+          "https://pickenssheriff.com/divisions/detention__judicial_services_division/visitation_policy.php"
+      },
+      {
+        title: "Money and commissary",
+        body: "Money can be added at the banking kiosk in the detention center lobby with cash or a card (you need the inmate's MNI number, kept in a notebook beside the kiosk), online through GovPayNow with facility code 5500, or by mailing a U.S. Postal money order. The jail accepts no property for inmates except prescribed medication, and books must come straight from the publisher.",
+        sourceLabel: "Official detention FAQ page",
+        sourceUrl:
+          "https://pickenssheriff.com/divisions/detention__judicial_services_division/faq.php"
+      },
+      {
+        title: "Phone and mail",
+        body: "Inmates call collect through Securus or with phone cards bought from commissary. The jail lists legal mail, publications sent by a publisher or authorized retailer, and money orders as the mail it accepts, addressed with your full name and address, the inmate's full name, ID number, and housing unit, and Pickens County Detention, 701 S. Catherine St., Pickens, SC 29671. Call 864-898-5500 before sending a personal letter.",
+        sourceLabel: "Official contacting inmates page",
+        sourceUrl:
+          "https://pickenssheriff.com/divisions/detention__judicial_services_division/contacting_inmates.php"
+      },
+      {
+        title: "Bail and court records",
+        body: "Magistrates set bonds at 9 a.m. and 4 p.m., seven days a week, and arraigned inmates who are eligible are released at those times. Someone charged by a city police department is taken back to that city's recorder to finish their paperwork. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official detention FAQ page",
+        sourceUrl:
+          "https://pickenssheriff.com/divisions/detention__judicial_services_division/faq.php"
+      }
+    ],
+    faq: [
+      {
+        question: "When can I visit someone at the Pickens County Detention Center?",
+        answer:
+          "By video, Monday to Friday from 8 a.m. to 4 p.m., booked at least 24 hours ahead through Securus."
+      },
+      {
+        question: "When is bond set in Pickens County?",
+        answer: "Magistrates set bonds at 9 a.m. and 4 p.m., seven days a week."
+      },
+      {
+        question: "How do I put money on a Pickens County inmate's account?",
+        answer:
+          "At the lobby kiosk with cash or a card, online through GovPayNow with facility code 5500, or with a U.S. Postal money order by mail."
+      }
+    ]
+  },
   "florida/flagler-county": {
     facilityName: "Sheriff Perry Hall Inmate Detention Facility",
     address: "1002 Justice Lane, Bunnell, FL 32110",

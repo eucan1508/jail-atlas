@@ -65,7 +65,8 @@ export function CountyFinder({
                     kansas: "KS",
                     alabama: "AL",
                     florida: "FL",
-                    georgia: "GA"
+                    georgia: "GA",
+                    "south-carolina": "SC"
                   }[county.state]
                 }
               </span>

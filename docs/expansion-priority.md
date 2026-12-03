@@ -198,12 +198,33 @@ the file also carries home addresses), Long and Baker (empty rosters), Lowndes a
 (copying ban), Terrell (stale scan), Chatham (last 24 to 72 hours only), and the many counties with
 name search only or blocked sites.
 
+## South Carolina list (built 2026-12-03)
+
+Checked at the source on 2026-12-03. No South Carolina sheriff uses the shared roster template;
+seven counties run a Zuercher jail portal, and the large counties' sites are blocked or offer name
+search only.
+
+| #   | County   | People   | Source                                                                                                    | Status           |
+| --- | -------- | -------- | --------------------------------------------------------------------------------------------------------- | ---------------- |
+| 1   | Anderson | ~400     | Zuercher jail portal (anderson-so-sc.zuercherportal.com) linked from the Sheriff's Detention Bureau page  | Added 2026-12-03 |
+| 2   | Pickens  | 363 beds | Zuercher jail portal (pickens-so-sc.zuercherportal.com) linked from the Sheriff's inmate information page | Added 2026-12-03 |
+| 3   | Oconee   | —        | Zuercher jail portal (oconee-so-sc.zuercherportal.com); jail address stated; no bond guidance             | To do            |
+| 4   | Laurens  | —        | Zuercher jail portal (laurens-911-sc.zuercherportal.com); full jail guidance                              | To do            |
+| 5   | Union    | ~100     | Zuercher jail portal (union-so-sc.zuercherportal.com); in-custody date limited to 7 days back             | To do            |
+| 6   | Colleton | —        | Zuercher portal with no in-custody filter; may list people released today; check before adding            | To do            |
+| 7   | Cherokee | —        | Zuercher portal; the county's Inmate Search button has an empty link, so the official link is unconfirmed | To do            |
+
+Not usable: York (portal unreachable, county site 403), Kershaw (county site 403), Greenville (bot
+challenge), Beaufort, Spartanburg, Berkeley, Aiken, Dorchester, Orangeburg (403), Lexington (406),
+Charleston (unreachable).
+
 ## New states, in order
 
 1. **Florida** (demand 76): approved and started 2026-11-16; see the Florida list above.
 2. **Georgia** (39): started 2026-11-29 after the nine live states ran out; see the Georgia list
    above.
-3. **South Carolina** (29; highest per-capita "inmate search" interest in the country).
+3. **South Carolina** (29; highest per-capita "inmate search" interest in the country): started
+   2026-12-03 after the Georgia list ran out; see the South Carolina list above.
 4. **Ohio** (38).
 
 ## Notes

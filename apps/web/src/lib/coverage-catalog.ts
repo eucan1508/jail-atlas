@@ -10,7 +10,8 @@ export type CoverageState =
   | "kansas"
   | "alabama"
   | "florida"
-  | "georgia";
+  | "georgia"
+  | "south-carolina";
 
 export type CountyCoverageBrief = Readonly<{
   state: CoverageState;
@@ -2443,6 +2444,40 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
       "The Toombs County Sheriff's Office links a jail portal as its current inmate list for the Charles Durst Detention Center at 357 N.W. Broad Street in Lyons. This page shows each person still in custody with every charge, warrant, or hold and its bond as the portal lists them, and leaves out ages, photos, and arrest dates.",
     officialSourceUrl: "https://toombs-so-ga.zuercherportal.com/#/inmates",
     officialSourceLabel: "Toombs County Detention Center portal",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "south-carolina",
+    stateName: "South Carolina",
+    county: "Anderson County",
+    slug: "anderson-county",
+    publishedAt: "2026-12-03",
+    seatCity: "Anderson",
+    h1: "Anderson County Jail Roster & Inmate Search",
+    title: "Anderson County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Anderson County, South Carolina current-inmate information for the Anderson County Detention Center in Anderson from the official jail portal, with charges, warrants, holds, bond amounts, and capture time.",
+    article:
+      "The Anderson County Sheriff's Office links a jail portal as its inmate search for the Anderson County Detention Center. This page shows each person still in custody with every charge, warrant, or hold and its bond as the portal lists them, and leaves out ages, photos, and arrest dates.",
+    officialSourceUrl: "https://anderson-so-sc.zuercherportal.com/#/inmates",
+    officialSourceLabel: "Anderson County Detention Center portal",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "south-carolina",
+    stateName: "South Carolina",
+    county: "Pickens County",
+    slug: "pickens-county",
+    publishedAt: "2026-12-03",
+    seatCity: "Pickens",
+    h1: "Pickens County Jail Roster & Inmate Search",
+    title: "Pickens County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Pickens County, South Carolina current-inmate information for the Pickens County Detention Center in Pickens from the official jail portal, with charges, warrants, holds, bond amounts, and capture time.",
+    article:
+      "The Pickens County Sheriff's Office links a jail portal as its inmate search for the Pickens County Detention Center at 701 South Catherine Street in Pickens. This page shows each person still in custody with every charge, warrant, or hold and its bond as the portal lists them, and leaves out ages, photos, and arrest dates.",
+    officialSourceUrl: "https://pickens-so-sc.zuercherportal.com/#/inmates",
+    officialSourceLabel: "Pickens County Detention Center portal",
     sourceStatus: "audit_pending"
   },
   {

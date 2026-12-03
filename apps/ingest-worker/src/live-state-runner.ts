@@ -6,7 +6,7 @@ import {
 import { runCountySequence, type CountyIngestResult } from "./county-sequence.ts";
 import type { WorkerConfig } from "./config.ts";
 
-export type LiveState = "IA" | "MN" | "TX" | "AR" | "OK" | "MO" | "KS" | "AL" | "FL" | "GA";
+export type LiveState = "IA" | "MN" | "TX" | "AR" | "OK" | "MO" | "KS" | "AL" | "FL" | "GA" | "SC";
 
 export type LiveStateSource = Readonly<{
   countySlug: string;
@@ -727,6 +727,18 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
       countySlug: "toombs",
       adapterKey: "toombs-county-ga-current-roster",
       sourceHost: "toombs-so-ga.zuercherportal.com"
+    }
+  ],
+  SC: [
+    {
+      countySlug: "anderson",
+      adapterKey: "anderson-county-sc-current-roster",
+      sourceHost: "anderson-so-sc.zuercherportal.com"
+    },
+    {
+      countySlug: "pickens",
+      adapterKey: "pickens-county-sc-current-roster",
+      sourceHost: "pickens-so-sc.zuercherportal.com"
     }
   ]
 };
