@@ -515,16 +515,38 @@ describe("jail portal source adapter", () => {
     });
     expect(
       parseJailPortalHoldReason(
-        "Revoked Bond (Motion to Revoke of Bond): 16-25-0020(e)(1)(a)1 - 2101 - Synthetic Assault / Domestic Violence, 2nd degree; Arrest Date 01/01/2000; Bond - $0.00;"
+        "Revoked Bond (Motion to Revoke of Bond): 16-25-0020(e)(1)(a)1 - 2101 - Synthetic Assault / Domestic Violence, 2nd degree; Arrest Date 01/01/2000; Bond - $0.00;",
+        { chargesWithoutStatute: true }
       )
     ).toMatchObject({
       label: "Revoked Bond (Motion to Revoke of Bond)",
       statuteCode: "16-25-0020(e)(1)(a)1",
       description: "Synthetic Assault / Domestic Violence, 2nd degree"
     });
+    const sc = { chargesWithoutStatute: true };
     expect(
       parseJailPortalHoldReason(
-        "Bond Revoked: 2101 - Synthetic Assault; Arrest Date 01/01/2000; Bond - No Bond;"
+        "Revoked Bond Motion: 16-25-0020(A) - Synthetic Assault / Domestic Violence, 2nd degree; Bond - No Bond;",
+        sc
+      )
+    ).toMatchObject({ label: "Revoked Bond Motion", statuteCode: "16-25-0020(A)" });
+    expect(
+      parseJailPortalHoldReason("Charge: 0 - Synthetic Bench Warrant; Bond - Cash , $500.00;", sc)
+    ).toMatchObject({ statuteCode: null, description: "Synthetic Bench Warrant" });
+    expect(
+      parseJailPortalHoldReason("Commitment: Serving 30 Days - Consecutive; Bond - $0.00;", sc)
+    ).toMatchObject({ label: "Commitment", description: "Serving 30 Days - Consecutive" });
+    for (const entry of [
+      "Revoked Bond Motion: 16-25-0020(A) - Synthetic Assault; Bond - No Bond;",
+      "Charge: 0 - Synthetic Bench Warrant;",
+      "Commitment: Serving 30 Days - Consecutive;"
+    ]) {
+      expect(() => parseJailPortalHoldReason(entry), entry).toThrow("HOLD_REASON_UNREADABLE");
+    }
+    expect(
+      parseJailPortalHoldReason(
+        "Bond Revoked: 2101 - Synthetic Assault; Arrest Date 01/01/2000; Bond - No Bond;",
+        { chargesWithoutStatute: true }
       )
     ).toMatchObject({ label: "Bond Revoked", statuteCode: null, description: "Synthetic Assault" });
     expect(
