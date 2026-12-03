@@ -262,9 +262,9 @@ const SC_OFFENSE_CODE = /^\d{3,4} - /;
 const SC_CHARGE_TEXT = new RegExp(
   String.raw`^([A-Z][A-Za-z .()]{0,60}): (?:(${STATUTE}) - (?:\d{3,4} - )?|\d{3,4} - )([A-Za-z].*)$`
 );
-// "Charge: Family Court Bench Warrant", or with a placeholder code of 0 ("Charge: 0 - Family Court
-// Bench Warrant").
-const PLAIN_CHARGE_TEXT = /^Charge: (?:0 - )?([A-Za-z][^:]{1,200})$/;
+// "Charge: Family Court Bench Warrant", or with a one-digit placeholder code ("Charge: 0 - Family
+// Court Bench Warrant").
+const PLAIN_CHARGE_TEXT = /^Charge: (?:\d - )?([A-Za-z][^:]{1,200})$/;
 const SENTENCE_TEXT =
   /^(Sentenced|Mittimus|Intermittent Mittimus|Electronic Monitoring Program): (Serving .+)$/;
 // South Carolina portals use other sentence headings before "Serving 30 Days - ...".
