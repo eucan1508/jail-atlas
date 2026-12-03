@@ -108,7 +108,8 @@ export const CAPE_GIRARDEAU_COUNTY_MO_ROSTER = {
   sourceUrl: "https://www.capecountysheriff.org/inmate-roster/filters/current/booking_time=desc/1",
   parserVersion: "1.0.0",
   layout: "inmate-roster-path",
-  textLineBreaksAreSpaces: true
+  textLineBreaksAreSpaces: true,
+  chargesJoinedBySemicolon: true
 } as const satisfies SheriffRosterSiteConfig;
 
 export const CALDWELL_COUNTY_MO_ROSTER = {

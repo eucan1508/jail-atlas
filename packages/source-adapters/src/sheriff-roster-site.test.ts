@@ -487,6 +487,34 @@ describe("sheriff roster site adapter", () => {
     expect(changed.failure.diagnosticCode).toBe("JEFFERSON_COUNTY_AR_CHARGE_BOND_FORMAT_CHANGED");
   });
 
+  it("splits a case's charges joined by semicolons, when the site is set up for it", async () => {
+    const page = rosterPhpPage("Jefferson County", 1, [
+      {
+        bookingNumber: "900001",
+        name: "TESTER, ALPHA — TEST ONLY",
+        charges: [
+          "569.120-001 - SYNTHETIC DAMAGE - 2ND DEGREE; 565.056-004 - SYNTHETIC ASSAULT (1), (5); 217.720 - SYNTHETIC VIOLATION",
+          "SYNTHETIC HOLD; NOT A CODE"
+        ]
+      }
+    ]);
+    const read = async (config: SheriffRosterSiteConfig) => {
+      const result = await runSourceAdapter(
+        adapter(config, new Map([[config.sourceUrl, page]])),
+        context(config)
+      );
+      expect(result.ok).toBe(true);
+      if (!result.ok) return [];
+      return result.snapshot.bookings[0]?.charges.map((charge) => charge.description) ?? [];
+    };
+    expect(await read({ ...JEFFERSON_COUNTY_AR_ROSTER, chargesJoinedBySemicolon: true })).toEqual([
+      "569.120-001 - SYNTHETIC DAMAGE - 2ND DEGREE",
+      "565.056-004 - SYNTHETIC ASSAULT (1), (5)",
+      "217.720 - SYNTHETIC VIOLATION",
+      "SYNTHETIC HOLD; NOT A CODE"
+    ]);
+  });
+
   it("joins a charge the site wraps with a plain line break, when the site is set up for it", async () => {
     const page = rosterPhpPage("Jefferson County", 1, [
       {
