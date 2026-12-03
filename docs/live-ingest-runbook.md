@@ -72,6 +72,10 @@ with the adapter records disabled and publication approval off.
    (`jail-portal.ts`, shared with Marshall and Wapello Counties) and its source row stay in place,
    unapproved.
 
+   Mower is paused: on 2026-12-03 the county replaced its PDF roster with a ProPhoenix inmate search
+   whose in-custody list includes people with past "Released Date" values, so current custody cannot
+   be read from it reliably. Its adapter and guide stay in the repository.
+
    The state command is intentionally limited to Dallas, Cedar, Black Hawk, and the Ramsey, Stearns,
    Anoka, Mower, Wright, and Carlton Minnesota adapters until the remaining Iowa and Minnesota
    source contracts have approved adapters. A dry-run is allowed while the source rows are
