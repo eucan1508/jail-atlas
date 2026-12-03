@@ -206,6 +206,16 @@ portal.
 | Catoosa       | [Catoosa County Jail portal](https://catoosa-so-ga.zuercherportal.com/#/inmates)                                   | Adapter tested; production approval pending |
 | Toombs        | [Toombs County Detention Center portal](https://toombs-so-ga.zuercherportal.com/#/inmates)                         | Adapter tested; production approval pending |
 
+## South Carolina
+
+South Carolina was added on 2026-12-03, after the Georgia list ran out. Both counties link a
+Zuercher jail portal as their inmate search.
+
+| County   | Official source                                                                                | Status                                      |
+| -------- | ---------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| Anderson | [Anderson County Detention Center portal](https://anderson-so-sc.zuercherportal.com/#/inmates) | Adapter tested; production approval pending |
+| Pickens  | [Pickens County Detention Center portal](https://pickens-so-sc.zuercherportal.com/#/inmates)   | Adapter tested; production approval pending |
+
 ## What “API content” means here
 
 The public page will have a stable editorial article, H1, title, meta description, canonical URL,

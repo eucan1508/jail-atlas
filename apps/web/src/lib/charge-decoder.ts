@@ -630,6 +630,25 @@ export const offenseLevels: Partial<Record<CoverageState, OffenseLevelGuide>> = 
           "A crime that can bring more than 12 months in prison, life, or death. The range depends on the offense."
       }
     ]
+  },
+  "south-carolina": {
+    source: "South Carolina Code sections 16-1-10 and 16-1-20",
+    levels: [
+      { name: "Class C misdemeanor", meaning: "Up to one year in prison." },
+      { name: "Class B misdemeanor", meaning: "Up to two years in prison." },
+      { name: "Class A misdemeanor", meaning: "Up to three years in prison." },
+      { name: "Class F felony", meaning: "Up to five years in prison." },
+      { name: "Class E felony", meaning: "Up to 10 years in prison." },
+      { name: "Class D felony", meaning: "Up to 15 years in prison." },
+      { name: "Class C felony", meaning: "Up to 20 years in prison." },
+      { name: "Class B felony", meaning: "Up to 25 years in prison." },
+      { name: "Class A felony", meaning: "Up to 30 years in prison." },
+      {
+        name: "Exempt offenses",
+        meaning:
+          "Some crimes, such as murder and many drug offenses, carry their own penalties set in the statute that creates them."
+      }
+    ]
   }
 };
 

@@ -56,6 +56,11 @@ const stateDetails: Record<
     name: "Georgia",
     correctionsName: "Georgia Department of Corrections",
     path: "/coverage/georgia/"
+  },
+  "south-carolina": {
+    name: "South Carolina",
+    correctionsName: "South Carolina Department of Corrections",
+    path: "/coverage/south-carolina/"
   }
 };
 

@@ -981,6 +981,20 @@
       "when": 1801716800000,
       "tag": "0139_georgia_toombs_source",
       "breakpoints": true
+    },
+    {
+      "idx": 140,
+      "version": "7",
+      "when": 1801803200000,
+      "tag": "0140_south_carolina_anderson_source",
+      "breakpoints": true
+    },
+    {
+      "idx": 141,
+      "version": "7",
+      "when": 1801889600000,
+      "tag": "0141_south_carolina_pickens_source",
+      "breakpoints": true
     }
   ]
 }

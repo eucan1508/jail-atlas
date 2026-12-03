@@ -22,6 +22,7 @@ const stateNames: Readonly<Record<CoverageState, string>> = {
   alabama: "Alabama",
   florida: "Florida",
   georgia: "Georgia",
+  "south-carolina": "South Carolina",
   arkansas: "Arkansas",
   iowa: "Iowa",
   kansas: "Kansas",
@@ -62,6 +63,10 @@ const citationGuides: Partial<Record<CoverageState, readonly string[]>> = {
   georgia: [
     "Georgia rosters cite the Official Code of Georgia Annotated (O.C.G.A.) by title, chapter, and section. In 16-13-30, 16 is the title (crimes and offenses), 13 the chapter (controlled substances), and 30 the section.",
     "Title 16 holds most crimes, and title 40 covers motor vehicles and traffic, such as 40-6-391 for driving under the influence."
+  ],
+  "south-carolina": [
+    "South Carolina rosters cite the South Carolina Code of Laws by title, chapter, and section. In 16-11-311, 16 is the title (crimes and offenses), 11 the chapter (offenses against property), and 311 the section.",
+    "Title 16 holds most crimes, title 44 covers controlled substances, and title 56 covers motor vehicles, such as 56-5-2930 for driving under the influence."
   ],
   texas: [
     "Texas rosters cite a code and section, such as PC 49.04 (Penal Code section 49.04) or HSC 481.115 (Health and Safety Code section 481.115).",

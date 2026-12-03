@@ -166,6 +166,8 @@ const liveAdapterKeys: Record<string, string> = {
   "georgia/houston-county": "houston-county-ga-current-roster",
   "georgia/catoosa-county": "catoosa-county-ga-current-roster",
   "georgia/toombs-county": "toombs-county-ga-current-roster",
+  "south-carolina/anderson-county": "anderson-county-sc-current-roster",
+  "south-carolina/pickens-county": "pickens-county-sc-current-roster",
   "oklahoma/mayes-county": "mayes-county-ok-current-roster"
 };
 
@@ -265,7 +267,7 @@ async function readSourceStatus(
       AND co.publication_status = 'published'
       AND st.publication_status = 'published'
       -- Keep in step with stateByCode below; a state missing here never shows any county page.
-      AND st.code IN ('IA', 'MN', 'TX', 'AR', 'OK', 'MO', 'KS', 'AL', 'FL', 'GA')
+      AND st.code IN ('IA', 'MN', 'TX', 'AR', 'OK', 'MO', 'KS', 'AL', 'FL', 'GA', 'SC')
       AND EXISTS (
         SELECT 1 FROM source_adapters sa
         WHERE sa.source_id = os.id AND sa.adapter_key = os.adapter_key
@@ -285,7 +287,8 @@ async function readSourceStatus(
     KS: "kansas",
     AL: "alabama",
     FL: "florida",
-    GA: "georgia"
+    GA: "georgia",
+    SC: "south-carolina"
   } as const;
   const expectedState = stateByCode[row.state_code as keyof typeof stateByCode];
   const entry = countyCoverageCatalog.find(
