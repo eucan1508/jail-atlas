@@ -47,7 +47,9 @@ export type JailPortalConfig = Readonly<{
   inCustodyFilter: "local_date" | "timestamp_with_filters";
   /**
    * South Carolina portals type some charges without a code section ("Charge: Family Court Bench
-   * Warrant"). Elsewhere a "Charge:" line without one means the format changed, so it fails closed.
+   * Warrant"), put a heading saying why the person is held before a code section or offense code,
+   * and use their own sentence headings. Elsewhere those forms mean the format changed, so they
+   * fail closed.
    */
   chargesWithoutStatute?: boolean;
 }>;
@@ -255,12 +257,18 @@ const WARRANT_TEXT = new RegExp(
 );
 // The South Carolina offense code ("2101 - ") between a code section and the offense.
 const SC_OFFENSE_CODE = /^\d{3,4} - /;
+// Either part can be missing: "Revoked Bond Motion: 16-25-0020(A) - Assault ..." has no offense
+// code, and "Bond Revoked: 2101 - Assault" has no code section.
 const SC_CHARGE_TEXT = new RegExp(
-  String.raw`^([A-Z][A-Za-z .()]{0,60}): (?:(${STATUTE}) - )?\d{3,4} - (.+)$`
+  String.raw`^([A-Z][A-Za-z .()]{0,60}): (?:(${STATUTE}) - (?:\d{3,4} - )?|\d{3,4} - )([A-Za-z].*)$`
 );
-const PLAIN_CHARGE_TEXT = /^Charge: ([A-Za-z][^:]{1,200})$/;
+// "Charge: Family Court Bench Warrant", or with a placeholder code of 0 ("Charge: 0 - Family Court
+// Bench Warrant").
+const PLAIN_CHARGE_TEXT = /^Charge: (?:0 - )?([A-Za-z][^:]{1,200})$/;
 const SENTENCE_TEXT =
   /^(Sentenced|Mittimus|Intermittent Mittimus|Electronic Monitoring Program): (Serving .+)$/;
+// South Carolina portals use other sentence headings before "Serving 30 Days - ...".
+const SC_SENTENCE_TEXT = /^([A-Z][A-Za-z ]{2,40}): (Serving \d{1,4} [A-Za-z]+ - .+)$/;
 // "Hold-Out of County for Scott County Sheriff's Office", "Additional Hold for State of Iowa",
 // "Hold For Court for Marshall County Court", "Federal for Federal".
 // "Sheriff's Hold for Toombs County Superior Court".
@@ -450,7 +458,8 @@ export function parseJailPortalHoldReason(
       bond
     };
   }
-  const sentence = head.match(SENTENCE_TEXT);
+  const sentence =
+    head.match(SENTENCE_TEXT) ?? (chargesWithoutStatute ? head.match(SC_SENTENCE_TEXT) : null);
   if (sentence) {
     return { label: sentence[1]!, statuteCode: null, description: sentence[2]!, bond };
   }
@@ -463,7 +472,7 @@ export function parseJailPortalHoldReason(
   // under a heading that says why the person is held ("Revoked Bond (Motion to Revoke of Bond):
   // 16-25-0020(e)(1)(a)1 - 2101 - Assault / Domestic Violence, 2nd degree"), or the offense code
   // alone ("Bond Revoked: 2101 - Assault").
-  const scCharge = head.match(SC_CHARGE_TEXT);
+  const scCharge = chargesWithoutStatute ? head.match(SC_CHARGE_TEXT) : null;
   if (scCharge) {
     return {
       label: scCharge[1]!,
