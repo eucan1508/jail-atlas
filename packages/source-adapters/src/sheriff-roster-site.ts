@@ -54,6 +54,12 @@ export interface SheriffRosterSiteConfig {
    * inside text is read as a space.
    */
   readonly textLineBreaksAreSpaces?: boolean;
+  /**
+   * Some cards list a case's charges on one line, separated by semicolons ("569.120-001 - PROPERTY
+   * DAMAGE - 2ND DEGREE; 565.056-004 - ASSAULT- 4TH DEGREE"). The line is split before each
+   * Missouri statute code so every charge stays on its own.
+   */
+  readonly chargesJoinedBySemicolon?: boolean;
 }
 
 // Some sites list 10 people a page, so 1,000 records can take 100 pages.
@@ -69,6 +75,8 @@ const MIN_RECORDS_FOR_CHARGE_CHECK = 10;
 const CHARGE_BOND_ENDING = / - \d[\d,]*\.\d{2} - [^-]+$/;
 // A hold with no charge at all is listed as just the bond ending ("- 0.00 - 24 hour hold").
 const BOND_ENDING_ONLY = /^- \d[\d,]*\.\d{2} - [^-]+$/;
+// "; " followed by a Missouri statute code ("565.056-004 - ", "217.720 - ").
+const JOINED_CHARGE_BOUNDARY = /; (?=\d{1,3}\.\d{2,4}(?:-\d{3})? - )/;
 
 function withoutBondEnding(config: SheriffRosterSiteConfig, charge: string): string {
   if (!config.chargeLinesEndWithBond) return charge;
@@ -344,6 +352,9 @@ function parsePage(
     const listedCharges = valuesBetween(lines, CHARGE_LABELS);
     const moreCharges = listedCharges.at(-1)?.match(MORE_CHARGES);
     const charges = (moreCharges ? listedCharges.slice(0, -1) : listedCharges)
+      .flatMap((charge) =>
+        config.chargesJoinedBySemicolon ? charge.split(JOINED_CHARGE_BOUNDARY) : [charge]
+      )
       // Such a line names no charge, so it is left out rather than shown as one.
       .filter((charge) => !(config.chargeLinesEndWithBond && BOND_ENDING_ONLY.test(charge)))
       .map((charge) => withoutBondEnding(config, charge));
