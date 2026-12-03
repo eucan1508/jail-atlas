@@ -80,11 +80,9 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
       adapterKey: "anoka-county-mn-current-roster",
       sourceHost: "incustodysearch.co.anoka.mn.us"
     },
-    {
-      countySlug: "mower",
-      adapterKey: "mower-county-mn-current-roster",
-      sourceHost: "mower-sftp.co.mower.mn.us"
-    },
+    // Mower is paused: on 2026-12-03 its PDF roster was removed for a ProPhoenix inmate search
+    // whose in-custody list includes people with past "Released Date" values, so current custody
+    // cannot be read from it reliably.
     {
       countySlug: "wright",
       adapterKey: "wright-county-mn-current-roster",
