@@ -29,7 +29,9 @@ const MAX_CRAWL_ATTEMPTS = 3;
 const DETAIL_CONCURRENCY = 4;
 const LIST_COLUMNS = ["Date Booked", "Name", "Age", "Date Released", "Housing Facility", "Details"];
 const MAX_NAMELESS_ROWS = 2;
+// More than 2 people and more than a tenth of the list with a blank charge means the tables broke.
 const MAX_PEOPLE_WITH_BLANK_CHARGES = 2;
+const MAX_SHARE_WITH_BLANK_CHARGES = 0.1;
 const MAX_UNAVAILABLE_DETAILS = 2;
 const BOOKED_TEXT = /^\d{1,2}\/\d{1,2}\/\d{4} \d{1,2}:\d{2}(?::\d{2})? [AP]M$/;
 
@@ -283,7 +285,12 @@ async function crawlRoster(
   }
 
   // A blank charge now and then is a booking in progress; many mean the charge tables broke.
-  if (peopleWithBlankCharges > MAX_PEOPLE_WITH_BLANK_CHARGES) throw new Error("EMPTY_CHARGE");
+  if (
+    peopleWithBlankCharges >
+    Math.max(MAX_PEOPLE_WITH_BLANK_CHARGES, list.kept.length * MAX_SHARE_WITH_BLANK_CHARGES)
+  ) {
+    throw new Error("EMPTY_CHARGE");
+  }
   // The jail is never empty; an empty list means the roster broke.
   if (records.length === 0) throw new Error("ROSTER_EMPTY");
   return JohnsonRosterSchema.parse({

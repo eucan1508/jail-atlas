@@ -208,8 +208,8 @@ search only.
 | --- | -------- | -------- | --------------------------------------------------------------------------------------------------------- | ---------------- |
 | 1   | Anderson | ~400     | Zuercher jail portal (anderson-so-sc.zuercherportal.com) linked from the Sheriff's Detention Bureau page  | Added 2026-12-03 |
 | 2   | Pickens  | 363 beds | Zuercher jail portal (pickens-so-sc.zuercherportal.com) linked from the Sheriff's inmate information page | Added 2026-12-03 |
-| 3   | Oconee   | —        | Zuercher jail portal (oconee-so-sc.zuercherportal.com); jail address stated; no bond guidance             | To do            |
-| 4   | Laurens  | —        | Zuercher jail portal (laurens-911-sc.zuercherportal.com); full jail guidance                              | To do            |
+| 3   | Oconee   | —        | Zuercher jail portal (oconee-so-sc.zuercherportal.com); jail address stated; no bond guidance             | Added 2026-12-04 |
+| 4   | Laurens  | —        | Zuercher jail portal (laurens-911-sc.zuercherportal.com); full jail guidance                              | Added 2026-12-04 |
 | 5   | Union    | ~100     | Zuercher jail portal (union-so-sc.zuercherportal.com); in-custody date limited to 7 days back             | To do            |
 | 6   | Colleton | —        | Zuercher portal with no in-custody filter; may list people released today; check before adding            | To do            |
 | 7   | Cherokee | —        | Zuercher portal; the county's Inmate Search button has an empty link, so the official link is unconfirmed | To do            |

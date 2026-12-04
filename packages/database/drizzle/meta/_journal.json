@@ -995,6 +995,20 @@
       "when": 1801889600000,
       "tag": "0141_south_carolina_pickens_source",
       "breakpoints": true
+    },
+    {
+      "idx": 142,
+      "version": "7",
+      "when": 1801976000000,
+      "tag": "0142_south_carolina_oconee_source",
+      "breakpoints": true
+    },
+    {
+      "idx": 143,
+      "version": "7",
+      "when": 1802062400000,
+      "tag": "0143_south_carolina_laurens_source",
+      "breakpoints": true
     }
   ]
 }

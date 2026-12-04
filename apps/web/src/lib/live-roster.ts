@@ -168,11 +168,15 @@ const liveAdapterKeys: Record<string, string> = {
   "georgia/toombs-county": "toombs-county-ga-current-roster",
   "south-carolina/anderson-county": "anderson-county-sc-current-roster",
   "south-carolina/pickens-county": "pickens-county-sc-current-roster",
+  "south-carolina/oconee-county": "oconee-county-sc-current-roster",
+  "south-carolina/laurens-county": "laurens-county-sc-current-roster",
   "oklahoma/mayes-county": "mayes-county-ok-current-roster"
 };
 
-// Two refreshes a day per state; 30 hours covers one failed run plus scheduler delays.
-const maximumSnapshotAgeMs = 30 * 60 * 60 * 1_000;
+// Two refreshes a day per state. GitHub sometimes drops a scheduled run and starts the next one
+// hours late (31 hours between runs on 2026-12-01/02), so 40 hours keeps a page up through one
+// missed run without adding runs.
+const maximumSnapshotAgeMs = 40 * 60 * 60 * 1_000;
 const SourceRowSchema = z.object({
   source_id: z.string().uuid(),
   state_code: z.string().length(2),

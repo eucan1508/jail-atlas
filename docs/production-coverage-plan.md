@@ -208,8 +208,8 @@ portal.
 
 ## South Carolina
 
-South Carolina was added on 2026-12-03, after the Georgia list ran out. Both counties link a
-Zuercher jail portal as their inmate search.
+South Carolina was added on 2026-12-03, after the Georgia list ran out. Each county links a Zuercher
+jail portal as its inmate search.
 
 | County   | Official source                                                                                | Status                                      |
 | -------- | ---------------------------------------------------------------------------------------------- | ------------------------------------------- |
@@ -242,4 +242,8 @@ with a clear label.
    production sitemap.
 
 The current implementation intentionally keeps these planned counties `audit_pending` and `noindex`
-until all five gates pass.
+until all five gates pass. | Oconee |
+[Oconee County Detention Center portal](https://oconee-so-sc.zuercherportal.com/#/inmates) | Adapter
+tested; production approval pending | | Laurens |
+[Laurens County Detention Center portal](https://laurens-911-sc.zuercherportal.com/#/inmates) |
+Adapter tested; production approval pending |

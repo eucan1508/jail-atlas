@@ -3949,6 +3949,112 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
+  "south-carolina/oconee-county": {
+    facilityName: "Oconee County Detention Center",
+    address: "300 South Church St, Walhalla, SC 29691",
+    phone: "864-638-4228",
+    operatedBy: "Oconee County Sheriff's Office",
+    reviewedAt: "December 4, 2026",
+    overview:
+      "The Oconee County Sheriff's Office runs the Oconee County Detention Center at 300 South Church Street in Walhalla, the same address as the Sheriff's Office. The detention center answers at 864-638-4228, and its administrative office at 864-638-4105.",
+    contactSourceLabel: "Official Sheriff's contact page",
+    contactSourceUrl: "https://www.oconeelaw.com/contactus",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Visits and phone service are run by Encartele and are booked only online, through the Cidnet visitor site. On-site visits are free, last 30 minutes, and are allowed twice a week; anyone entering the visitation area must wear a mask. Remote video visits from a phone, tablet, or computer also last 30 minutes, and there is no weekly limit on how many a visitor pays for.",
+        sourceLabel: "Official Detention Center page",
+        sourceUrl: "https://www.oconeelaw.com/jail"
+      },
+      {
+        title: "Money and commissary",
+        body: "Money can be added at the kiosk at the detention center's front entrance with cash or a card, for a fee, or online through the Jail Pack Store. Money orders by mail are accepted only from family and friends who live outside South Carolina; the envelope needs the inmate's name and a return address. Commissary from McDaniel Supply Company is delivered on Fridays, and family can also order snack packs to be sent to an inmate.",
+        sourceLabel: "Official Detention Center page",
+        sourceUrl: "https://www.oconeelaw.com/jail"
+      },
+      {
+        title: "Phone and mail",
+        body: "Inmates can receive letters, cards, and postcards addressed to the inmate's name, Oconee County Detention Center, 300 S Church St, Walhalla SC 29691; only some inmates may receive photos. Phone accounts can be funded at the lobby kiosk, online, or through Encartele at 888-984-1903.",
+        sourceLabel: "Official Detention Center page",
+        sourceUrl: "https://www.oconeelaw.com/jail"
+      },
+      {
+        title: "Bail and court records",
+        body: "The jail portal lists each charge or warrant with its bond, but the Sheriff's site does not explain how to post bond. Call the detention center at 864-638-4228 to ask. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Sheriff's contact page",
+        sourceUrl: "https://www.oconeelaw.com/contactus"
+      }
+    ],
+    faq: [
+      {
+        question: "How do I visit someone at the Oconee County Detention Center?",
+        answer:
+          "Book online through the Cidnet visitor site. On-site visits are free, last 30 minutes, and are allowed twice a week; remote video visits are paid."
+      },
+      {
+        question: "Where do I send a letter to an Oconee County inmate?",
+        answer: "Inmate name, Oconee County Detention Center, 300 S Church St, Walhalla SC 29691."
+      },
+      {
+        question: "How do I put money on an Oconee County inmate's account?",
+        answer:
+          "At the front-entrance kiosk with cash or a card, or online through the Jail Pack Store. Mailed money orders are accepted only from senders outside South Carolina."
+      }
+    ]
+  },
+  "south-carolina/laurens-county": {
+    facilityName: "Johnson Detention Center",
+    address: "154 Templeton Rd, Laurens, SC 29360",
+    phone: "864-683-4055",
+    operatedBy: "Laurens County Sheriff's Office",
+    reviewedAt: "December 4, 2026",
+    overview:
+      "The Laurens County Sheriff's Office runs the Johnson Detention Center at 154 Templeton Road in Laurens. The detention center answers at 864-683-4055, booking at 864-683-4783, and the visitation office at 864-683-4785.",
+    contactSourceLabel: "Official jail information page",
+    contactSourceUrl: "https://www.laurenscountysheriff.org/jail-info",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Visits are by video, either from home or on a kiosk at the detention center, from 8 to 10:30 a.m. and 1 to 3:30 p.m., during the inmate's recreation time. Every visit must be set up at least 24 hours ahead through Combined Public Communications at 1-877-570-4268, the Inmate Sales app, or cpcjail.com. Visits are monitored and recorded; inmates on disciplinary status cannot visit, and people listed as victims cannot visit. For questions, call 864-683-4785.",
+        sourceLabel: "Official jail information page",
+        sourceUrl: "https://www.laurenscountysheriff.org/jail-info"
+      },
+      {
+        title: "Money and commissary",
+        body: "Canteen accounts are run by McDaniel Supply through mcdanielsupplyco.net or jailpackstore.com, or by phone at 912-427-9022. Money can also be added at the kiosk in the detention center lobby or by mailing a money order with the inmate's name on it. Canteen is delivered on Mondays and Thursdays.",
+        sourceLabel: "Official jail information page",
+        sourceUrl: "https://www.laurenscountysheriff.org/jail-info"
+      },
+      {
+        title: "Phone and mail",
+        body: "Inmates can receive postcards only; letters in envelopes and packages are not accepted. Address postcards to the inmate's name, Laurens County Detention Center, PO Box 329, Laurens, SC 29360.",
+        sourceLabel: "Official jail information page",
+        sourceUrl: "https://www.laurenscountysheriff.org/jail-info"
+      },
+      {
+        title: "Bail and court records",
+        body: "The jail portal lists each charge or warrant with its bond. On weekends and county holidays, bond court is held at 9 a.m. only. For bond questions, call the detention center at 864-683-4055. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official jail information page",
+        sourceUrl: "https://www.laurenscountysheriff.org/jail-info"
+      }
+    ],
+    faq: [
+      {
+        question: "When can I visit someone at the Laurens County jail?",
+        answer:
+          "By video from 8 to 10:30 a.m. and 1 to 3:30 p.m., booked at least 24 hours ahead through Combined Public Communications."
+      },
+      {
+        question: "Can I send a letter to a Laurens County inmate?",
+        answer:
+          "Only postcards are accepted, addressed to the inmate's name, Laurens County Detention Center, PO Box 329, Laurens, SC 29360."
+      },
+      {
+        question: "When is bond court in Laurens County?",
+        answer: "On weekends and county holidays, bond court is held at 9 a.m. only."
+      }
+    ]
+  },
   "florida/flagler-county": {
     facilityName: "Sheriff Perry Hall Inmate Detention Facility",
     address: "1002 Justice Lane, Bunnell, FL 32110",

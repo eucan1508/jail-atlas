@@ -166,6 +166,28 @@ export const PICKENS_COUNTY_SC_JAIL_PORTAL: JailPortalConfig = {
   chargesWithoutStatute: true
 };
 
+export const OCONEE_COUNTY_SC_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "oconee-county-sc-current-roster",
+  countyName: "Oconee County",
+  diagnosticPrefix: "OCONEE_COUNTY_SC",
+  origin: "https://oconee-so-sc.zuercherportal.com",
+  sourcePath: "/#/inmates",
+  sessionToken: false,
+  inCustodyFilter: "timestamp_with_filters",
+  chargesWithoutStatute: true
+};
+
+export const LAURENS_COUNTY_SC_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "laurens-county-sc-current-roster",
+  countyName: "Laurens County",
+  diagnosticPrefix: "LAURENS_COUNTY_SC",
+  origin: "https://laurens-911-sc.zuercherportal.com",
+  sourcePath: "/#/inmates",
+  sessionToken: false,
+  inCustodyFilter: "timestamp_with_filters",
+  chargesWithoutStatute: true
+};
+
 const JAIL_PORTALS = [
   CLINTON_COUNTY_JAIL_PORTAL,
   MARSHALL_COUNTY_JAIL_PORTAL,
@@ -177,7 +199,9 @@ const JAIL_PORTALS = [
   CATOOSA_COUNTY_GA_JAIL_PORTAL,
   TOOMBS_COUNTY_GA_JAIL_PORTAL,
   ANDERSON_COUNTY_SC_JAIL_PORTAL,
-  PICKENS_COUNTY_SC_JAIL_PORTAL
+  PICKENS_COUNTY_SC_JAIL_PORTAL,
+  OCONEE_COUNTY_SC_JAIL_PORTAL,
+  LAURENS_COUNTY_SC_JAIL_PORTAL
 ] as const;
 
 /** The portal configuration for an adapter key, or undefined when the key is not a jail portal. */
