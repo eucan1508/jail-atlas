@@ -539,10 +539,43 @@ describe("jail portal source adapter", () => {
     expect(
       parseJailPortalHoldReason("Commitment: Serving 30 Days - Consecutive; Bond - $0.00;", sc)
     ).toMatchObject({ label: "Commitment", description: "Serving 30 Days - Consecutive" });
+    expect(
+      parseJailPortalHoldReason(
+        "Pretrial: 16-25-0020(B) - 21 - Synthetic Assault / Domestic Violence, 2nd degree; Bond - Surety, $10000.00; Set By Synthetic;",
+        sc
+      )
+    ).toMatchObject({
+      label: "Pretrial",
+      statuteCode: "16-25-0020(B)",
+      description: "Synthetic Assault / Domestic Violence, 2nd degree"
+    });
+    expect(
+      parseJailPortalHoldReason(
+        "Pretrial: GS/CC 16-13-30 - Synthetic Petit Larceny; Bond - Surety, $500.00;",
+        sc
+      )
+    ).toMatchObject({ statuteCode: "16-13-30", description: "Synthetic Petit Larceny" });
+    expect(
+      parseJailPortalHoldReason(
+        "Pretrial: 44-53-0375(d)(1) - 44-53-0375(d)(1) Synthetic Poss. of Meth; Bond - Surety, $5000.00;",
+        sc
+      )
+    ).toMatchObject({
+      statuteCode: "44-53-0375(d)(1)",
+      description: "44-53-0375(d)(1) Synthetic Poss. of Meth"
+    });
+    expect(
+      parseJailPortalHoldReason(
+        "Pretrial: Hold for Other Agency - Hold for Other Agency; Arrest Date 01/01/2000;",
+        sc
+      )
+    ).toMatchObject({ label: "Pretrial", statuteCode: null, description: "Hold for Other Agency" });
     for (const entry of [
       "Revoked Bond Motion: 16-25-0020(A) - Synthetic Assault; Bond - No Bond;",
       "Charge: 0 - Synthetic Bench Warrant;",
-      "Commitment: Serving 30 Days - Consecutive;"
+      "Commitment: Serving 30 Days - Consecutive;",
+      "Pretrial: Hold for Other Agency - Hold for Other Agency;",
+      "Pretrial: 16-25-0020(B) - 21 - Synthetic Assault;"
     ]) {
       expect(() => parseJailPortalHoldReason(entry), entry).toThrow("HOLD_REASON_UNREADABLE");
     }
