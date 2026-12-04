@@ -283,9 +283,13 @@ const WARRANT_TEXT = new RegExp(
 const SC_OFFENSE_CODE = /^\d{3,4} - /;
 // Either part can be missing: "Revoked Bond Motion: 16-25-0020(A) - Assault ..." has no offense
 // code, and "Bond Revoked: 2101 - Assault" has no code section.
+// Laurens County uses two-digit offense codes, puts a court prefix before some sections ("GS/CC
+// 16-13-30 - ..."), and sometimes repeats the section before the offense.
 const SC_CHARGE_TEXT = new RegExp(
-  String.raw`^([A-Z][A-Za-z .()]{0,60}): (?:(${STATUTE}) - (?:\d{3,4} - )?|\d{3,4} - )([A-Za-z].*)$`
+  String.raw`^([A-Z][A-Za-z .()]{0,60}): (?:(?:[A-Z]{1,4}/[A-Z]{1,4} )?(${STATUTE}) - (?:\d{2,4} - )?|\d{2,4} - )(?=.*[A-Za-z])(.+)$`
 );
+// "Pretrial: Hold for Other Agency - Hold for Other Agency".
+const SC_REPEATED_HOLD_TEXT = /^([A-Z][A-Za-z .()]{0,60}): ([A-Z][A-Za-z ]{2,60}) - \2$/;
 // "Charge: Family Court Bench Warrant", or with a one-digit placeholder code ("Charge: 0 - Family
 // Court Bench Warrant").
 const PLAIN_CHARGE_TEXT = /^Charge: (?:\d - )?([A-Za-z][^:]{1,200})$/;
@@ -496,6 +500,10 @@ export function parseJailPortalHoldReason(
   // under a heading that says why the person is held ("Revoked Bond (Motion to Revoke of Bond):
   // 16-25-0020(e)(1)(a)1 - 2101 - Assault / Domestic Violence, 2nd degree"), or the offense code
   // alone ("Bond Revoked: 2101 - Assault").
+  const scHold = chargesWithoutStatute ? head.match(SC_REPEATED_HOLD_TEXT) : null;
+  if (scHold) {
+    return { label: scHold[1]!, statuteCode: null, description: scHold[2]!, bond };
+  }
   const scCharge = chargesWithoutStatute ? head.match(SC_CHARGE_TEXT) : null;
   if (scCharge) {
     return {
