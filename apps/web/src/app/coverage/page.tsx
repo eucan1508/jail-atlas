@@ -329,7 +329,7 @@ export default async function CoveragePage() {
         </p>
         <p>
           A county can also drop out for a while. If its roster has not been read successfully for
-          more than 30 hours, because the county site is down for maintenance or its format
+          more than 40 hours, because the county site is down for maintenance or its format
           changed, the page stops listing people until a fresh copy is available. The jail&apos;s
           contacts and guide stay up in the meantime.
         </p>

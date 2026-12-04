@@ -739,6 +739,16 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
       countySlug: "pickens",
       adapterKey: "pickens-county-sc-current-roster",
       sourceHost: "pickens-so-sc.zuercherportal.com"
+    },
+    {
+      countySlug: "oconee",
+      adapterKey: "oconee-county-sc-current-roster",
+      sourceHost: "oconee-so-sc.zuercherportal.com"
+    },
+    {
+      countySlug: "laurens",
+      adapterKey: "laurens-county-sc-current-roster",
+      sourceHost: "laurens-911-sc.zuercherportal.com"
     }
   ]
 };

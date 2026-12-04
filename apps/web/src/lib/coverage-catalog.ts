@@ -2481,6 +2481,40 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
     sourceStatus: "audit_pending"
   },
   {
+    state: "south-carolina",
+    stateName: "South Carolina",
+    county: "Oconee County",
+    slug: "oconee-county",
+    publishedAt: "2026-12-04",
+    seatCity: "Walhalla",
+    h1: "Oconee County Jail Roster & Inmate Search",
+    title: "Oconee County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Oconee County, South Carolina current-inmate information for the Oconee County Detention Center in Walhalla from the official jail portal, with charges, warrants, holds, bond amounts, and capture time.",
+    article:
+      "The Oconee County Sheriff's Office links a jail portal as its inmate search for the Oconee County Detention Center at 300 South Church Street in Walhalla. This page shows each person still in custody with every charge, warrant, or hold and its bond as the portal lists them, and leaves out ages, photos, and arrest dates.",
+    officialSourceUrl: "https://oconee-so-sc.zuercherportal.com/#/inmates",
+    officialSourceLabel: "Oconee County Detention Center portal",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "south-carolina",
+    stateName: "South Carolina",
+    county: "Laurens County",
+    slug: "laurens-county",
+    publishedAt: "2026-12-04",
+    seatCity: "Laurens",
+    h1: "Laurens County Jail Roster & Inmate Search",
+    title: "Laurens County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Laurens County, South Carolina current-inmate information for the Johnson Detention Center in Laurens from the official jail portal, with charges, warrants, holds, bond amounts, and capture time.",
+    article:
+      "The Laurens County Sheriff's Office links a jail portal as its inmate search for the Johnson Detention Center at 154 Templeton Road in Laurens. This page shows each person still in custody with every charge, warrant, or hold and its bond as the portal lists them, and leaves out ages, photos, and arrest dates.",
+    officialSourceUrl: "https://laurens-911-sc.zuercherportal.com/#/inmates",
+    officialSourceLabel: "Laurens County Detention Center portal",
+    sourceStatus: "audit_pending"
+  },
+  {
     state: "missouri",
     stateName: "Missouri",
     county: "Cape Girardeau County",

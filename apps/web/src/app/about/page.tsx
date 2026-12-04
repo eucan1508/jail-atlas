@@ -67,7 +67,7 @@ export default function AboutPage() {
           heading: "How the rosters stay current",
           paragraphs: [
             "Each county page reads one official roster published by the county or its sheriff's office. Every state is refreshed twice a day. If a roster cannot be read in full, or fails the checks set for that source, the page keeps its last complete copy instead of showing a partial list, and the page shows when that copy was taken.",
-            "If a county's roster has not been read successfully for more than 30 hours, its page is taken down until a fresh copy is available, so the site never presents an old list as current."
+            "If a county's roster has not been read successfully for more than 40 hours, its page is taken down until a fresh copy is available, so the site never presents an old list as current."
           ]
         }
       ]}
