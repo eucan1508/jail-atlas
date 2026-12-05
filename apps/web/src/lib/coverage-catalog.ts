@@ -2515,6 +2515,40 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
     sourceStatus: "audit_pending"
   },
   {
+    state: "south-carolina",
+    stateName: "South Carolina",
+    county: "Union County",
+    slug: "union-county",
+    publishedAt: "2026-12-05",
+    seatCity: "Union",
+    h1: "Union County Jail Roster & Inmate Search",
+    title: "Union County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Union County, South Carolina current-inmate information for the Union County Detention Center in Union from the official jail portal, with charges, warrants, holds, bond amounts, and capture time.",
+    article:
+      "Union County links a jail portal as its inmate search for the Union County Detention Center at 1657 Jonesville Highway in Union. This page shows each person still in custody with every charge, warrant, or hold and its bond as the portal lists them, and leaves out ages, photos, and arrest dates.",
+    officialSourceUrl: "https://union-so-sc.zuercherportal.com/#/inmates",
+    officialSourceLabel: "Union County Detention Center portal",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "south-carolina",
+    stateName: "South Carolina",
+    county: "Colleton County",
+    slug: "colleton-county",
+    publishedAt: "2026-12-05",
+    seatCity: "Walterboro",
+    h1: "Colleton County Jail Roster & Inmate Search",
+    title: "Colleton County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Colleton County, South Carolina current-inmate information for the Colleton County Detention Center in Walterboro from the official jail portal, with charges, warrants, holds, bond amounts, and capture time.",
+    article:
+      "The Colleton County Sheriff's Office links a jail portal as its inmate search for the Colleton County Detention Center at 22 Klein Street in Walterboro. This page shows each person still in custody with every charge, warrant, or hold and its bond as the portal lists them, and leaves out ages, photos, and arrest dates.",
+    officialSourceUrl: "https://colleton-so-sc.zuercherportal.com/#/inmates",
+    officialSourceLabel: "Colleton County Detention Center portal",
+    sourceStatus: "audit_pending"
+  },
+  {
     state: "missouri",
     stateName: "Missouri",
     county: "Cape Girardeau County",

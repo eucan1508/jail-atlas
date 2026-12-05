@@ -244,6 +244,10 @@ with a clear label.
 The current implementation intentionally keeps these planned counties `audit_pending` and `noindex`
 until all five gates pass. | Oconee |
 [Oconee County Detention Center portal](https://oconee-so-sc.zuercherportal.com/#/inmates) | Adapter
-tested; production approval pending | | Laurens |
+tested; production approval pending | | Laurens | | Union |
+[Union County Detention Center portal](https://union-so-sc.zuercherportal.com/#/inmates) | Adapter
+tested; production approval pending | | Colleton |
+[Colleton County Detention Center portal](https://colleton-so-sc.zuercherportal.com/#/inmates) |
+Adapter tested; production approval pending |
 [Laurens County Detention Center portal](https://laurens-911-sc.zuercherportal.com/#/inmates) |
 Adapter tested; production approval pending |

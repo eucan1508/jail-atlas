@@ -1009,6 +1009,20 @@
       "when": 1802062400000,
       "tag": "0143_south_carolina_laurens_source",
       "breakpoints": true
+    },
+    {
+      "idx": 144,
+      "version": "7",
+      "when": 1802148800000,
+      "tag": "0144_south_carolina_union_source",
+      "breakpoints": true
+    },
+    {
+      "idx": 145,
+      "version": "7",
+      "when": 1802235200000,
+      "tag": "0145_south_carolina_colleton_source",
+      "breakpoints": true
     }
   ]
 }

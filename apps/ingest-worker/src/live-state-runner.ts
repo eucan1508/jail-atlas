@@ -749,6 +749,16 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
       countySlug: "laurens",
       adapterKey: "laurens-county-sc-current-roster",
       sourceHost: "laurens-911-sc.zuercherportal.com"
+    },
+    {
+      countySlug: "union",
+      adapterKey: "union-county-sc-current-roster",
+      sourceHost: "union-so-sc.zuercherportal.com"
+    },
+    {
+      countySlug: "colleton",
+      adapterKey: "colleton-county-sc-current-roster",
+      sourceHost: "colleton-so-sc.zuercherportal.com"
     }
   ]
 };
