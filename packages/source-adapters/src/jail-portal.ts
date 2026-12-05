@@ -188,6 +188,28 @@ export const LAURENS_COUNTY_SC_JAIL_PORTAL: JailPortalConfig = {
   chargesWithoutStatute: true
 };
 
+export const UNION_COUNTY_SC_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "union-county-sc-current-roster",
+  countyName: "Union County",
+  diagnosticPrefix: "UNION_COUNTY_SC",
+  origin: "https://union-so-sc.zuercherportal.com",
+  sourcePath: "/#/inmates",
+  sessionToken: false,
+  inCustodyFilter: "timestamp_with_filters",
+  chargesWithoutStatute: true
+};
+
+export const COLLETON_COUNTY_SC_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "colleton-county-sc-current-roster",
+  countyName: "Colleton County",
+  diagnosticPrefix: "COLLETON_COUNTY_SC",
+  origin: "https://colleton-so-sc.zuercherportal.com",
+  sourcePath: "/#/inmates",
+  sessionToken: false,
+  inCustodyFilter: "timestamp_with_filters",
+  chargesWithoutStatute: true
+};
+
 const JAIL_PORTALS = [
   CLINTON_COUNTY_JAIL_PORTAL,
   MARSHALL_COUNTY_JAIL_PORTAL,
@@ -201,7 +223,9 @@ const JAIL_PORTALS = [
   ANDERSON_COUNTY_SC_JAIL_PORTAL,
   PICKENS_COUNTY_SC_JAIL_PORTAL,
   OCONEE_COUNTY_SC_JAIL_PORTAL,
-  LAURENS_COUNTY_SC_JAIL_PORTAL
+  LAURENS_COUNTY_SC_JAIL_PORTAL,
+  UNION_COUNTY_SC_JAIL_PORTAL,
+  COLLETON_COUNTY_SC_JAIL_PORTAL
 ] as const;
 
 /** The portal configuration for an adapter key, or undefined when the key is not a jail portal. */

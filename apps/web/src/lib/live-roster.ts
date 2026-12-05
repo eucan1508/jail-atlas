@@ -170,6 +170,8 @@ const liveAdapterKeys: Record<string, string> = {
   "south-carolina/pickens-county": "pickens-county-sc-current-roster",
   "south-carolina/oconee-county": "oconee-county-sc-current-roster",
   "south-carolina/laurens-county": "laurens-county-sc-current-roster",
+  "south-carolina/union-county": "union-county-sc-current-roster",
+  "south-carolina/colleton-county": "colleton-county-sc-current-roster",
   "oklahoma/mayes-county": "mayes-county-ok-current-roster"
 };
 

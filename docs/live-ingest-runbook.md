@@ -219,11 +219,11 @@ with the adapter records disabled and publication approval off.
    pnpm --filter @jail-atlas/ingest-worker dev -- run --state=GA --dry-run
    ```
 
-   South Carolina runs Anderson, Pickens, Oconee, and Laurens Counties through their Zuercher jail
-   portals, read by `jail-portal.ts`:
+   South Carolina runs Anderson, Pickens, Oconee, Laurens, Union, and Colleton Counties through
+   their Zuercher jail portals, read by `jail-portal.ts`:
 
    ```text
-   SOURCE_HOST_ALLOWLIST=anderson-so-sc.zuercherportal.com,pickens-so-sc.zuercherportal.com,oconee-so-sc.zuercherportal.com,laurens-911-sc.zuercherportal.com
+   SOURCE_HOST_ALLOWLIST=anderson-so-sc.zuercherportal.com,pickens-so-sc.zuercherportal.com,oconee-so-sc.zuercherportal.com,laurens-911-sc.zuercherportal.com,union-so-sc.zuercherportal.com,colleton-so-sc.zuercherportal.com
    pnpm --filter @jail-atlas/ingest-worker dev -- run --state=SC --dry-run
    ```
 

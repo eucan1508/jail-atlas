@@ -4055,6 +4055,106 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
+  "south-carolina/union-county": {
+    facilityName: "Union County Detention Center",
+    address: "1657 Jonesville Highway, Union, SC 29379",
+    phone: "864-429-2818",
+    operatedBy: "Union County Detention Center",
+    reviewedAt: "December 5, 2026",
+    overview:
+      "Union County runs the Union County Detention Center at 1657 Jonesville Highway in Union. Its pretrial and work camp divisions hold about 100 people on average: people awaiting trial, people serving sentences of 90 days or less from the Summary and General Sessions courts, Family Court sentences, and up to 20 state inmates who work while serving their sentence. The detention center director answers at 864-429-2818.",
+    contactSourceLabel: "Official Detention Center page",
+    contactSourceUrl: "https://gearupunionsc.com/departments/detention-center",
+    sections: [
+      {
+        title: "Visitation",
+        body: "County-sentenced and pretrial inmates are visited by video, from home or on site. Visits are not booked at the detention center; set them up with a CIDNET account at customer.cidnet.net or by calling 888-984-1903. State inmates have visitation on Saturdays from noon to 3 p.m. A victim or co-defendant in the inmate's case cannot visit or send mail, and visits can be cancelled or shortened for safety.",
+        sourceLabel: "Official Detention Center page",
+        sourceUrl: "https://gearupunionsc.com/departments/detention-center"
+      },
+      {
+        title: "Money and commissary",
+        body: "Orders and deposits to an inmate's account go through McDaniel's Supply at jailpackstore.com or 800-822-9388.",
+        sourceLabel: "Official Detention Center page",
+        sourceUrl: "https://gearupunionsc.com/departments/detention-center"
+      },
+      {
+        title: "Phone and mail",
+        body: "The phone system is also run through CIDNET (customer.cidnet.net or 888-984-1903). All incoming mail is inspected before it is delivered, and mail is not limited without clear cause. The county page does not give a mailing format; call 864-429-2818 before sending.",
+        sourceLabel: "Official Detention Center page",
+        sourceUrl: "https://gearupunionsc.com/departments/detention-center"
+      },
+      {
+        title: "Bail and court records",
+        body: "The jail portal lists each charge or warrant with its bond, but the county page does not explain how to post bond. Call the detention center at 864-429-2818 to ask. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Detention Center page",
+        sourceUrl: "https://gearupunionsc.com/departments/detention-center"
+      }
+    ],
+    faq: [
+      {
+        question: "How do I visit someone at the Union County Detention Center?",
+        answer:
+          "By video, booked through CIDNET at customer.cidnet.net or 888-984-1903; visits are not scheduled at the detention center."
+      },
+      {
+        question: "How do I put money on a Union County inmate's account?",
+        answer: "Through McDaniel's Supply at jailpackstore.com or 800-822-9388."
+      },
+      {
+        question: "How do I reach the Union County Detention Center?",
+        answer: "Call the detention center director at 864-429-2818."
+      }
+    ]
+  },
+  "south-carolina/colleton-county": {
+    facilityName: "Colleton County Detention Center",
+    address: "22 Klein St., Walterboro, SC 29488",
+    phone: "843-549-5742",
+    operatedBy: "Colleton County Sheriff's Office",
+    reviewedAt: "December 5, 2026",
+    overview:
+      "The Colleton County Sheriff's Office runs the county detention center at 22 Klein Street in Walterboro. The detention center answers at 843-549-5742.",
+    contactSourceLabel: "Official Sheriff's divisions page",
+    contactSourceUrl: "https://www.colletoncounty.org/sheriffs-office/sheriffs-divisions",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Family and friends visit by video, scheduled through the video visitation link on the Sheriff's divisions page; the detention center's rules and procedures are posted there too. Attorneys schedule visits through SmartCommunications or by calling 843-549-5742.",
+        sourceLabel: "Official Sheriff's divisions page",
+        sourceUrl: "https://www.colletoncounty.org/sheriffs-office/sheriffs-divisions"
+      },
+      {
+        title: "Money and commissary",
+        body: "Cash, credit cards, or debit cards can be put on an inmate's account at the kiosk in the lobby at 22 Klein St., open 8 a.m. to 5 p.m. on weekdays and 7:30 to 9 a.m. and 5:30 to 7 p.m. on weekends and holidays. Money can also be sent online by card through McDaniel Supply Company.",
+        sourceLabel: "Official Sheriff's divisions page",
+        sourceUrl: "https://www.colletoncounty.org/sheriffs-office/sheriffs-divisions"
+      },
+      {
+        title: "Phone and mail",
+        body: "The Sheriff's page does not give mail or phone rules for inmates. Call the detention center at 843-549-5742 before sending anything.",
+        sourceLabel: "Official Sheriff's divisions page",
+        sourceUrl: "https://www.colletoncounty.org/sheriffs-office/sheriffs-divisions"
+      },
+      {
+        title: "Bail and court records",
+        body: "The jail portal lists each charge or warrant with its bond, but the Sheriff's page does not explain how to post bond. Call the detention center at 843-549-5742 to ask. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Sheriff's divisions page",
+        sourceUrl: "https://www.colletoncounty.org/sheriffs-office/sheriffs-divisions"
+      }
+    ],
+    faq: [
+      {
+        question: "How do I put money on a Colleton County inmate's account?",
+        answer:
+          "At the lobby kiosk at 22 Klein St. in Walterboro with cash or a card, or online through McDaniel Supply Company."
+      },
+      {
+        question: "How do I reach the Colleton County Detention Center?",
+        answer: "Call 843-549-5742."
+      }
+    ]
+  },
   "florida/flagler-county": {
     facilityName: "Sheriff Perry Hall Inmate Detention Facility",
     address: "1002 Justice Lane, Bunnell, FL 32110",
