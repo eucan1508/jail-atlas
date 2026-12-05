@@ -312,6 +312,10 @@ const SC_OFFENSE_CODE = /^\d{3,4} - /;
 const SC_CHARGE_TEXT = new RegExp(
   String.raw`^([A-Z][A-Za-z .()]{0,60}): (?:(?:[A-Z]{1,4}/[A-Z]{1,4} )?(${STATUTE}) - (?:\d{2,4} - )?|\d{2,4} - )(?=.*[A-Za-z])(.+)$`
 );
+// Colleton County numbers offenses with its own dotted code instead of a code section ("Charge:
+// 1.01.001 - Resisting Arrest"); the code is not a statute and is dropped.
+const SC_LOCAL_CODE_CHARGE_TEXT =
+  /^([A-Z][A-Za-z .()]{0,60}): \d{1,2}\.\d{2}\.\d{3} - (?=.*[A-Za-z])(.+)$/;
 // "Pretrial: Hold for Other Agency - Hold for Other Agency".
 const SC_REPEATED_HOLD_TEXT = /^([A-Z][A-Za-z .()]{0,60}): ([A-Z][A-Za-z ]{2,60}) - \2$/;
 // "Charge: Family Court Bench Warrant", or with a one-digit placeholder code ("Charge: 0 - Family
@@ -527,6 +531,10 @@ export function parseJailPortalHoldReason(
   const scHold = chargesWithoutStatute ? head.match(SC_REPEATED_HOLD_TEXT) : null;
   if (scHold) {
     return { label: scHold[1]!, statuteCode: null, description: scHold[2]!, bond };
+  }
+  const localCode = chargesWithoutStatute ? head.match(SC_LOCAL_CODE_CHARGE_TEXT) : null;
+  if (localCode) {
+    return { label: localCode[1]!, statuteCode: null, description: localCode[2]!, bond };
   }
   const scCharge = chargesWithoutStatute ? head.match(SC_CHARGE_TEXT) : null;
   if (scCharge) {

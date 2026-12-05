@@ -570,7 +570,21 @@ describe("jail portal source adapter", () => {
         sc
       )
     ).toMatchObject({ label: "Pretrial", statuteCode: null, description: "Hold for Other Agency" });
+    expect(
+      parseJailPortalHoldReason(
+        "Charge: 1.01.001 - Synthetic Resisting Arrest; Arrest Date 01/01/2000; Bond - PR/OR, $500.00; Set By Synthetic J. Doe - Magistrate;",
+        sc
+      )
+    ).toMatchObject({
+      label: "Charge",
+      statuteCode: null,
+      description: "Synthetic Resisting Arrest"
+    });
+    expect(() => parseJailPortalHoldReason("Charge: 1.01.001 - 123;", sc)).toThrow(
+      "HOLD_REASON_UNREADABLE"
+    );
     for (const entry of [
+      "Charge: 1.01.001 - Synthetic Resisting Arrest;",
       "Revoked Bond Motion: 16-25-0020(A) - Synthetic Assault; Bond - No Bond;",
       "Charge: 0 - Synthetic Bench Warrant;",
       "Commitment: Serving 30 Days - Consecutive;",
