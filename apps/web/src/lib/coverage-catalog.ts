@@ -2584,6 +2584,41 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
     sourceStatus: "audit_pending"
   },
   {
+    state: "ohio",
+    stateName: "Ohio",
+    county: "Lake County",
+    slug: "lake-county",
+    publishedAt: "2026-12-06",
+    seatCity: "Painesville",
+    h1: "Lake County Jail Roster & Inmate Search",
+    title: "Lake County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Lake County, Ohio current-inmate information for the Lake County Adult Detention Facility in Painesville from the Sheriff's daily in-custody report, with every charge and capture time.",
+    article:
+      "The Lake County Sheriff's Office posts a daily in-custody report for the Lake County Adult Detention Facility at 104 East Erie Street in Painesville. This page reads the newest report and shows each adult held with every charge as the report words it, and leaves out photos, birth dates, booking numbers, courts, dockets, and bonds.",
+    officialSourceUrl: "https://webapps.lakecountyohio.gov/JailRoster/JailRosterFiles/",
+    officialSourceLabel: "Lake County Sheriff's daily in-custody reports",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "ohio",
+    stateName: "Ohio",
+    county: "Tuscarawas County",
+    slug: "tuscarawas-county",
+    publishedAt: "2026-12-06",
+    seatCity: "New Philadelphia",
+    h1: "Tuscarawas County Jail Roster & Inmate Search",
+    title: "Tuscarawas County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Tuscarawas County, Ohio current-inmate information for the Tuscarawas County Jail in New Philadelphia from the Sheriff's current inmates report, with each hold reason, its Revised Code section, and capture time.",
+    article:
+      "The Tuscarawas County Sheriff's Office posts a current inmates report on its jail roster page. This page shows each person held in the county jail with every hold reason and its Ohio Revised Code section, and leaves out booking times, birth dates, ages, and physical descriptions.",
+    officialSourceUrl:
+      "https://cms3.revize.com/revize/tuscarawas/_assets_/files/Current_Inmates_list_for_TCSO_Website.pdf",
+    officialSourceLabel: "Tuscarawas County Sheriff's current inmates report",
+    sourceStatus: "audit_pending"
+  },
+  {
     state: "missouri",
     stateName: "Missouri",
     county: "Cape Girardeau County",

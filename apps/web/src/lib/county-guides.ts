@@ -4263,6 +4263,120 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
+  "ohio/lake-county": {
+    facilityName: "Lake County Adult Detention Facility",
+    address: "104 East Erie Street, Painesville, OH 44077",
+    phone: "440-350-5601",
+    operatedBy: "Lake County Sheriff's Office",
+    reviewedAt: "December 6, 2026",
+    overview:
+      "The Lake County Sheriff's Office Corrections Division runs the Lake County Adult Detention Facility, a five-story brick building at 104 East Erie Street in Painesville that opened in January 1990. The Corrections Division answers at 440-350-5601; questions about a bond go to 440-350-5602.",
+    contactSourceLabel: "Official Corrections Division page",
+    contactSourceUrl: "https://www.lakecountyohio.gov/sheriff/corrections-division/",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Men are visited Monday, Tuesday, Thursday, and Friday from 1 to 2:30 p.m. and 6 to 8 p.m., and Sunday from 8 to 10:30 a.m., 1 to 2:30 p.m., and 6 to 8 p.m. Women are visited Wednesday from 1 to 2:30 p.m. and 6 to 8 p.m., and Saturday from 8 to 10:30 a.m., 1 to 2:30 p.m., and 6 to 8 p.m. Each inmate gets two 15-minute visits a week, which can be combined into one half-hour visit. Visitors must be 18 or older and show a driver's license or state ID; passports are not accepted. No one is let in later than 15 minutes before visiting ends.",
+        sourceLabel: "Official inmate visiting page",
+        sourceUrl: "https://www.lakecountyohio.gov/sheriff/inmate-visiting/"
+      },
+      {
+        title: "Money and commissary",
+        body: "Money can be put on an inmate's account at the kiosks in the jail's front lobby, or by money order mailed to 104 East Erie Street; personal checks are not accepted. Inmates order commissary once a week on the tablet system. The jail does not accept items for inmates, except prescription medication in its original bottle.",
+        sourceLabel: "Official jail FAQ",
+        sourceUrl:
+          "https://wpassets.lakecountyohio.gov/wp-content/uploads/sites/46/2023/01/30151009/2023-Jails-Most-Frequently-Asked-Questions.pdf"
+      },
+      {
+        title: "Phone and mail",
+        body: "Letters and postcards go to Lake County Adult Detention Facility, the inmate's name and ID number, PO Box 9137, Seminole, FL 33775-9137; they are scanned so the inmate can read them on a kiosk or tablet. Legal mail, court papers, and money orders go to the facility at 104 E. Erie St., Painesville, OH 44077. Inmates can make collect calls every day from 8 a.m. to 10:45 p.m.",
+        sourceLabel: "Official inmate mail notice",
+        sourceUrl:
+          "https://wpassets.lakecountyohio.gov/wp-content/uploads/sites/46/2021/12/30151102/Inmate-Mail-Change-August-2021.pdf"
+      },
+      {
+        title: "Bail and court records",
+        body: "Bonds are set by the court. Call 440-350-5602 to find out a bond amount and whether it can be posted at the jail; you may be sent to the court or the arresting agency. Once a bond is paid, the person is released as soon as possible. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official jail FAQ",
+        sourceUrl:
+          "https://wpassets.lakecountyohio.gov/wp-content/uploads/sites/46/2023/01/30151009/2023-Jails-Most-Frequently-Asked-Questions.pdf"
+      }
+    ],
+    faq: [
+      {
+        question: "When can I visit someone at the Lake County jail?",
+        answer:
+          "Visiting days depend on the inmate: men on Monday, Tuesday, Thursday, Friday, and Sunday, women on Wednesday and Saturday. Each inmate gets two 15-minute visits a week."
+      },
+      {
+        question: "Where do I send mail to a Lake County inmate?",
+        answer:
+          "To Lake County Adult Detention Facility, the inmate's name and ID number, PO Box 9137, Seminole, FL 33775-9137."
+      },
+      {
+        question: "How do I find out a Lake County inmate's bond?",
+        answer: "Call 440-350-5602; bonds are set by the court."
+      }
+    ]
+  },
+  "ohio/tuscarawas-county": {
+    facilityName: "Tuscarawas County Jail",
+    address: "Sheriff's Office: 2295 Reiser Ave SE, New Philadelphia, OH 44663",
+    phone: "330-339-7783",
+    operatedBy: "Tuscarawas County Sheriff's Office",
+    reviewedAt: "December 6, 2026",
+    overview:
+      "The Tuscarawas County Sheriff's Office runs the county jail in New Philadelphia. The Sheriff's pages give the office address, 2295 Reiser Ave SE, and use it for inmate mail, but do not list a separate jail address. The jail answers at 330-339-7783.",
+    contactSourceLabel: "Official Jail Overview page",
+    contactSourceUrl:
+      "https://www.co.tuscarawas.oh.us/government/sheriff/divisions/jail/jail_overview.php",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Family and friends visit by video, set up through the video visitation link on the Sheriff's Jail Overview page. Clergy and attorneys can see inmates from 7:30 to 10:15 a.m., 11:30 a.m. to 3:45 p.m., and 5:30 to 10:30 p.m., or use video visitation too.",
+        sourceLabel: "Official Jail Overview page",
+        sourceUrl:
+          "https://www.co.tuscarawas.oh.us/government/sheriff/divisions/jail/jail_overview.php"
+      },
+      {
+        title: "Money and commissary",
+        body: "Inmates with money on their account can order commissary twice a week. Money can be added at any hour by calling 866-345-1884, online at accesscorrections.com, or at the kiosk in the Sheriff's Office front lobby. Only life-sustaining medication approved by the medical staff is accepted for inmates; call 330-339-7783, weekdays 8 a.m. to 2 p.m.",
+        sourceLabel: "Official Jail Overview page",
+        sourceUrl:
+          "https://www.co.tuscarawas.oh.us/government/sheriff/divisions/jail/jail_overview.php"
+      },
+      {
+        title: "Phone and mail",
+        body: "Mail goes to the inmate's full name, Tuscarawas County Sheriff's Office, 2295 Reiser Ave SE, New Philadelphia, OH 44663. All inmate calls are collect; a debit account can be set up with ICS Solutions at 888-506-8407 or icsolutions.com, which can also block unwanted calls.",
+        sourceLabel: "Official Jail Overview page",
+        sourceUrl:
+          "https://www.co.tuscarawas.oh.us/government/sheriff/divisions/jail/jail_overview.php"
+      },
+      {
+        title: "Bail and court records",
+        body: "The Sheriff's pages do not explain how to post bond. Call the jail at 330-339-7783 to ask. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Jail Overview page",
+        sourceUrl:
+          "https://www.co.tuscarawas.oh.us/government/sheriff/divisions/jail/jail_overview.php"
+      }
+    ],
+    faq: [
+      {
+        question: "How do I visit someone at the Tuscarawas County Jail?",
+        answer: "By video, through the video visitation link on the Sheriff's Jail Overview page."
+      },
+      {
+        question: "Where do I send mail to a Tuscarawas County inmate?",
+        answer:
+          "To the inmate's full name, Tuscarawas County Sheriff's Office, 2295 Reiser Ave SE, New Philadelphia, OH 44663."
+      },
+      {
+        question: "How do I put money on a Tuscarawas County inmate's account?",
+        answer:
+          "By phone at 866-345-1884, online at accesscorrections.com, or at the Sheriff's Office lobby kiosk."
+      }
+    ]
+  },
   "florida/flagler-county": {
     facilityName: "Sheriff Perry Hall Inmate Detention Facility",
     address: "1002 Justice Lane, Bunnell, FL 32110",

@@ -66,6 +66,8 @@ import {
   CHEROKEE_COUNTY_GA_ADAPTER_KEY,
   CLERMONT_COUNTY_OH_ADAPTER_KEY,
   LICKING_COUNTY_OH_ADAPTER_KEY,
+  LAKE_COUNTY_OH_ADAPTER_KEY,
+  TUSCARAWAS_COUNTY_OH_ADAPTER_KEY,
   ATHENS_CLARKE_COUNTY_GA_ADAPTER_KEY,
   GALVESTON_COUNTY_TX_ADAPTER_KEY,
   POTTER_COUNTY_TX_ADAPTER_KEY,
@@ -140,6 +142,8 @@ import {
   createCherokeeCountyGaSourceAdapter,
   createClermontCountyOhSourceAdapter,
   createLickingCountyOhSourceAdapter,
+  createLakeCountyOhSourceAdapter,
+  createTuscarawasCountyOhSourceAdapter,
   createAthensClarkeCountyGaSourceAdapter,
   createGalvestonCountyTxSourceAdapter,
   createPotterCountyTxSourceAdapter,
@@ -300,9 +304,10 @@ export function createLiveSourceAdapter(
     userAgent: "JailAtlas/1.0 (+official-source-ingest)",
     // The Athens-Clarke County listing server takes about 50 seconds to build its page, and the
     // Anderson County, SC portal list (about 525 people with a photo each) sometimes takes more
-    // than the 15-second default.
+    // than the 15-second default. The Lake County, OH daily report is a PDF of about 20 MB.
     ...(source.adapterKey === ATHENS_CLARKE_COUNTY_GA_ADAPTER_KEY ||
-    source.adapterKey === ANDERSON_COUNTY_SC_JAIL_PORTAL.adapterKey
+    source.adapterKey === ANDERSON_COUNTY_SC_JAIL_PORTAL.adapterKey ||
+    source.adapterKey === LAKE_COUNTY_OH_ADAPTER_KEY
       ? { timeoutMs: 60_000 }
       : {}),
     // myr2m rosters page through ASP.NET form posts back to the roster's own path, the
@@ -332,7 +337,9 @@ export function createLiveSourceAdapter(
     // The St. Louis County report is a ~50-page PDF of about 3 MB, the Cerro Gordo County
     // report grows by about 7 KB per person, the Otter Tail County and Freeborn County
     // lists carry a ~30 KB photo per person, and the Roseau County list runs about 200 KB per
-    // printed page; every other source stays at the 1 MB default.
+    // printed page; every other source stays at the 1 MB default. The Lake County, OH daily
+    // report carries a photo of each person and runs about 20 MB for 360 people.
+    ...(source.adapterKey === LAKE_COUNTY_OH_ADAPTER_KEY ? { maxResponseBytes: 40_000_000 } : {}),
     ...(source.adapterKey === ST_LOUIS_COUNTY_ADAPTER_KEY ||
     source.adapterKey === OTTER_TAIL_COUNTY_ADAPTER_KEY ||
     source.adapterKey === FREEBORN_COUNTY_ADAPTER_KEY ||
@@ -351,6 +358,7 @@ export function createLiveSourceAdapter(
     rosterReport !== undefined ||
     source.adapterKey === POLK_COUNTY_ADAPTER_KEY ||
     source.adapterKey === WOODBURY_COUNTY_ADAPTER_KEY ||
+    source.adapterKey === TUSCARAWAS_COUNTY_OH_ADAPTER_KEY ||
     portal !== undefined
       ? { maxResponseBytes: 3_000_000 }
       : {})
@@ -485,6 +493,20 @@ export function createLiveSourceAdapter(
   }
   if (source.adapterKey === MOBILE_COUNTY_AL_ADAPTER_KEY) {
     return createMobileCountySourceAdapter({
+      fetch,
+      facilityId,
+      createId: createAdapterId
+    });
+  }
+  if (source.adapterKey === LAKE_COUNTY_OH_ADAPTER_KEY) {
+    return createLakeCountyOhSourceAdapter({
+      fetch,
+      facilityId,
+      createId: createAdapterId
+    });
+  }
+  if (source.adapterKey === TUSCARAWAS_COUNTY_OH_ADAPTER_KEY) {
+    return createTuscarawasCountyOhSourceAdapter({
       fetch,
       facilityId,
       createId: createAdapterId

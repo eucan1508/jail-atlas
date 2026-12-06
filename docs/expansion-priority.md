@@ -232,8 +232,8 @@ reader.
 | --- | ---------- | ------ | ------------------------------------------------------------------------------------------------------------------ | ---------------- |
 | 1   | Clermont   | ~270   | Sheriff's Jail Inmate Search page (clermontsheriff.org), every charge with its Revised Code section                | Added 2026-12-06 |
 | 2   | Licking    | ~250   | Sheriff's Active Inmate Listing (apps.lickingcounty.gov); charges whose latest disposition ends in RELEASE dropped | Added 2026-12-06 |
-| 3   | Lake       | ~360   | Daily In Custody Report PDF (webapps.lakecountyohio.gov), 20 MB with photos; charges wrap across lines             | To do            |
-| 4   | Tuscarawas | ~90    | Current inmate list PDF linked from the county's jail roster page; hold reasons with charges                       | To do            |
+| 3   | Lake       | ~360   | Daily In Custody Report PDF (webapps.lakecountyohio.gov), 20 MB with photos; charges wrap across lines             | Added 2026-12-06 |
+| 4   | Tuscarawas | ~90    | Current inmate list PDF linked from the county's jail roster page; hold reasons with charges                       | Added 2026-12-06 |
 | 5   | Huron      | ~80    | Sheriff's HTML jail roster (huroncountysheriff.com) with charges, updated nightly                                  | To do            |
 | 6   | Knox       | ~80    | Jail roster PDF linked from the county's Sheriff page; use the full "Charges for All Hold Reasons" column          | To do            |
 | 7   | Sandusky   | ~70    | Current Inmate Offense List PDF linked from the county's Sheriff page; charges wrap across lines                   | To do            |
