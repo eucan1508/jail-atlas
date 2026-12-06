@@ -215,6 +215,20 @@ jail portal as its inmate search.
 | -------- | ---------------------------------------------------------------------------------------------- | ------------------------------------------- |
 | Anderson | [Anderson County Detention Center portal](https://anderson-so-sc.zuercherportal.com/#/inmates) | Adapter tested; production approval pending |
 | Pickens  | [Pickens County Detention Center portal](https://pickens-so-sc.zuercherportal.com/#/inmates)   | Adapter tested; production approval pending |
+| Oconee   | [Oconee County Detention Center portal](https://oconee-so-sc.zuercherportal.com/#/inmates)     | Adapter tested; production approval pending |
+| Laurens  | [Laurens County Detention Center portal](https://laurens-911-sc.zuercherportal.com/#/inmates)  | Adapter tested; production approval pending |
+| Union    | [Union County Detention Center portal](https://union-so-sc.zuercherportal.com/#/inmates)       | Adapter tested; production approval pending |
+| Colleton | [Colleton County Detention Center portal](https://colleton-so-sc.zuercherportal.com/#/inmates) | Adapter tested; production approval pending |
+
+## Ohio
+
+Ohio was added on 2026-12-06, after the South Carolina list ran out. Neither county uses a shared
+template, so each has its own adapter.
+
+| County   | Official source                                                                                                        | Status                                      |
+| -------- | ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| Clermont | [Clermont County Sheriff jail inmate search](https://clermontsheriff.org/jail-inmate-search)                           | Adapter tested; production approval pending |
+| Licking  | [Licking County Sheriff active inmate listing](https://apps.lickingcounty.gov/sheriff/InmateList/) (open charges only) | Adapter tested; production approval pending |
 
 ## What “API content” means here
 
@@ -242,12 +256,4 @@ with a clear label.
    production sitemap.
 
 The current implementation intentionally keeps these planned counties `audit_pending` and `noindex`
-until all five gates pass. | Oconee |
-[Oconee County Detention Center portal](https://oconee-so-sc.zuercherportal.com/#/inmates) | Adapter
-tested; production approval pending | | Laurens | | Union |
-[Union County Detention Center portal](https://union-so-sc.zuercherportal.com/#/inmates) | Adapter
-tested; production approval pending | | Colleton |
-[Colleton County Detention Center portal](https://colleton-so-sc.zuercherportal.com/#/inmates) |
-Adapter tested; production approval pending |
-[Laurens County Detention Center portal](https://laurens-911-sc.zuercherportal.com/#/inmates) |
-Adapter tested; production approval pending |
+until all five gates pass.

@@ -1023,6 +1023,20 @@
       "when": 1802235200000,
       "tag": "0145_south_carolina_colleton_source",
       "breakpoints": true
+    },
+    {
+      "idx": 146,
+      "version": "7",
+      "when": 1802321600000,
+      "tag": "0146_ohio_clermont_source",
+      "breakpoints": true
+    },
+    {
+      "idx": 147,
+      "version": "7",
+      "when": 1802408000000,
+      "tag": "0147_ohio_licking_source",
+      "breakpoints": true
     }
   ]
 }

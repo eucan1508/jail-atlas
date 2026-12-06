@@ -23,6 +23,7 @@ on:
           - FL
           - GA
           - SC
+          - OH
       county_slug:
         description: "County slug"
         required: true

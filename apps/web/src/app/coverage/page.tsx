@@ -39,13 +39,16 @@ export default async function CoveragePage() {
   const showGeorgia = publishedGeorgia.length > 0 || coveragePreviewAllowed();
   const publishedSouthCarolina = published.filter(({ entry }) => entry.state === "south-carolina");
   const showSouthCarolina = publishedSouthCarolina.length > 0 || coveragePreviewAllowed();
+  const publishedOhio = published.filter(({ entry }) => entry.state === "ohio");
+  const showOhio = publishedOhio.length > 0 || coveragePreviewAllowed();
   const stateCount =
     2 + (showTexas ? 1 : 0) + (showArkansas ? 1 : 0) + (showOklahoma ? 1 : 0) + (showMissouri ? 1 : 0) +
     (showKansas ? 1 : 0) +
     (showAlabama ? 1 : 0) +
     (showFlorida ? 1 : 0) +
     (showGeorgia ? 1 : 0) +
-    (showSouthCarolina ? 1 : 0);
+    (showSouthCarolina ? 1 : 0) +
+    (showOhio ? 1 : 0);
   const iowaPublished = publishedIowa.length > 0;
 
   return (
@@ -280,6 +283,24 @@ export default async function CoveragePage() {
               </div>
               <Link className="coverage-state-row__link" href="/coverage/south-carolina/">
                 Explore South Carolina <span aria-hidden="true">↗</span>
+              </Link>
+            </div>
+          ) : null}
+          {showOhio ? (
+            <div className="surface-card coverage-state-row">
+              <div>
+                <StatusPill tone={publishedOhio.length > 0 ? "current" : "neutral"}>
+                  {publishedOhio.length > 0 ? "Active coverage" : "Under review"}
+                </StatusPill>
+                <h3>Ohio</h3>
+                <p>
+                  {publishedOhio.length > 0
+                    ? `${publishedOhio.length} public county page${publishedOhio.length === 1 ? " is" : "s are"} available.`
+                    : "County pages are prepared for source and publication review."}
+                </p>
+              </div>
+              <Link className="coverage-state-row__link" href="/coverage/ohio/">
+                Explore Ohio <span aria-hidden="true">↗</span>
               </Link>
             </div>
           ) : null}

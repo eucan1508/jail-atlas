@@ -11,7 +11,7 @@ const CliCommandSchema = z.literal("run");
 
 export const LiveExecutionRequestSchema = z.object({
   dryRun: z.boolean(),
-  state: z.enum(["IA", "MN", "TX", "AR", "OK", "MO", "KS", "AL", "FL", "GA", "SC"]).optional()
+  state: z.enum(["IA", "MN", "TX", "AR", "OK", "MO", "KS", "AL", "FL", "GA", "SC", "OH"]).optional()
 });
 export type LiveExecutionRequest = z.infer<typeof LiveExecutionRequestSchema>;
 
@@ -67,7 +67,8 @@ export function parseLiveCliArguments(arguments_: readonly string[]): LiveExecut
     throw new CliArgumentError("Expected command: run");
   }
   let dryRun = false;
-  let state: "IA" | "MN" | "TX" | "AR" | "OK" | "MO" | "KS" | "AL" | "FL" | "GA" | "SC" | undefined;
+  let state:
+    "IA" | "MN" | "TX" | "AR" | "OK" | "MO" | "KS" | "AL" | "FL" | "GA" | "SC" | "OH" | undefined;
   for (const flag of flags) {
     if (flag === "--dry-run") {
       if (dryRun) throw new CliArgumentError("--dry-run may be provided only once");
@@ -88,9 +89,12 @@ export function parseLiveCliArguments(arguments_: readonly string[]): LiveExecut
         value !== "AL" &&
         value !== "FL" &&
         value !== "GA" &&
-        value !== "SC"
+        value !== "SC" &&
+        value !== "OH"
       ) {
-        throw new CliArgumentError("--state must be IA, MN, TX, AR, OK, MO, KS, AL, FL, GA, or SC");
+        throw new CliArgumentError(
+          "--state must be IA, MN, TX, AR, OK, MO, KS, AL, FL, GA, SC, or OH"
+        );
       }
       state = value;
       continue;

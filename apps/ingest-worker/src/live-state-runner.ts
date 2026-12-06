@@ -6,7 +6,8 @@ import {
 import { runCountySequence, type CountyIngestResult } from "./county-sequence.ts";
 import type { WorkerConfig } from "./config.ts";
 
-export type LiveState = "IA" | "MN" | "TX" | "AR" | "OK" | "MO" | "KS" | "AL" | "FL" | "GA" | "SC";
+export type LiveState =
+  "IA" | "MN" | "TX" | "AR" | "OK" | "MO" | "KS" | "AL" | "FL" | "GA" | "SC" | "OH";
 
 export type LiveStateSource = Readonly<{
   countySlug: string;
@@ -759,6 +760,18 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
       countySlug: "colleton",
       adapterKey: "colleton-county-sc-current-roster",
       sourceHost: "colleton-so-sc.zuercherportal.com"
+    }
+  ],
+  OH: [
+    {
+      countySlug: "clermont",
+      adapterKey: "clermont-county-oh-current-roster",
+      sourceHost: "clermontsheriff.org"
+    },
+    {
+      countySlug: "licking",
+      adapterKey: "licking-county-oh-current-roster",
+      sourceHost: "apps.lickingcounty.gov"
     }
   ]
 };

@@ -61,6 +61,11 @@ const stateDetails: Record<
     name: "South Carolina",
     correctionsName: "South Carolina Department of Corrections",
     path: "/coverage/south-carolina/"
+  },
+  ohio: {
+    name: "Ohio",
+    correctionsName: "Ohio Department of Rehabilitation and Correction",
+    path: "/coverage/ohio/"
   }
 };
 
