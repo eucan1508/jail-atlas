@@ -27,7 +27,7 @@ BEGIN
     INSERT INTO "official_institutions" ("county_id", "name", "kind", "official_url", "verified_at")
     VALUES (
       v_county_id,
-      'Clermont County Sheriff's Office',
+      'Clermont County Sheriff''s Office',
       'sheriff',
       'https://clermontsheriff.org/',
       now()
