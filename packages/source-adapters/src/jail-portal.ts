@@ -265,6 +265,7 @@ export function jailPortalPaths(config: JailPortalConfig): string[] {
 
 const MAX_RECORDS = 900;
 const MAX_SHARE_WITHOUT_HOLD_REASONS = 0.1;
+const EXPUNGED_TEXT = /^(?:EXP - )?EXPUNGED$/i;
 // Marshall County has listed one person with more than 90 hold reasons.
 // Houston County, GA has listed one person with more than 200.
 const MAX_HOLD_REASONS = 500;
@@ -620,7 +621,10 @@ export function parseJailPortalList(
       .split(/<br\s*\/?>/i)
       .map((entry) => entry.trim())
       .filter((entry) => entry.length > 0)
-      .map((entry) => parseJailPortalHoldReason(entry, options));
+      .map((entry) => parseJailPortalHoldReason(entry, options))
+      // A charge the portal marks as expunged ("Charge: EXP - EXPUNGED") has been cleared from
+      // the record by law, so it is never shown.
+      .filter((reason) => !EXPUNGED_TEXT.test(reason.description));
     records.push({
       recordKey: `${displayName}|${record.arrest_date ?? ""}`,
       displayName,

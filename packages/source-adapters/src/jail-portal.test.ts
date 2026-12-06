@@ -13,6 +13,7 @@ import {
   jailPortalSourceUrl,
   jailPortalTokenUrl,
   parseJailPortalHoldReason,
+  parseJailPortalList,
   unreadableHoldReasonShapes,
   type JailPortalConfig,
   type JailPortalIdFactory
@@ -647,6 +648,23 @@ describe("jail portal source adapter", () => {
     ]) {
       expect(() => parseJailPortalHoldReason(entry), entry).toThrow();
     }
+  });
+
+  it("leaves out charges the portal marks as expunged", () => {
+    const held = record({
+      hold_reasons: [
+        "Charge: 1.01.001 - Synthetic Resisting Arrest; Bond - PR/OR, $500.00;",
+        "Charge: EXP - EXPUNGED; Arrest Date 01/01/2000;",
+        "Charge: EXPUNGED;"
+      ].join("<br />")
+    });
+    const roster = parseJailPortalList(
+      { records: [held], total_record_count: 1 },
+      { chargesWithoutStatute: true }
+    );
+    expect(roster.records[0]!.holdReasons.map((reason) => reason.description)).toEqual([
+      "Synthetic Resisting Arrest"
+    ]);
   });
 
   it("keeps a large list where a few fresh bookings have no hold reasons yet", async () => {
