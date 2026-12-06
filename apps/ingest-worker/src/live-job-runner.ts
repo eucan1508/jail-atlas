@@ -265,36 +265,39 @@ export function createLiveSourceAdapter(
                   : source.adapterKey === GALVESTON_COUNTY_TX_ADAPTER_KEY
                     ? // The Inmate Inquiry page and the handler its grid posts to.
                       ["/jailinmates.aspx", "/jqHandler.ashx"]
-                    : source.adapterKey === ANGELINA_COUNTY_ADAPTER_KEY
-                      ? // The list is /injail/ and each detail page /injail/inmate/.
-                        ["/injail"]
-                      : source.adapterKey === WAGONER_COUNTY_ADAPTER_KEY ||
-                          source.adapterKey === LINCOLN_COUNTY_OK_ADAPTER_KEY ||
-                          source.adapterKey === PAWNEE_COUNTY_ADAPTER_KEY ||
-                          source.adapterKey === SEMINOLE_COUNTY_ADAPTER_KEY ||
-                          source.adapterKey === CARTER_COUNTY_ADAPTER_KEY ||
-                          source.adapterKey === CANADIAN_COUNTY_ADAPTER_KEY ||
-                          source.adapterKey === SEQUOYAH_COUNTY_ADAPTER_KEY ||
-                          source.adapterKey === MUSKOGEE_COUNTY_ADAPTER_KEY ||
-                          source.adapterKey === OTTAWA_COUNTY_ADAPTER_KEY ||
-                          source.adapterKey === LOVE_COUNTY_ADAPTER_KEY ||
-                          source.adapterKey === GREER_COUNTY_ADAPTER_KEY ||
-                          source.adapterKey === MAJOR_COUNTY_ADAPTER_KEY ||
-                          source.adapterKey === JACKSON_COUNTY_ADAPTER_KEY ||
-                          source.adapterKey === CUSTER_COUNTY_ADAPTER_KEY ||
-                          source.adapterKey === CRAIG_COUNTY_ADAPTER_KEY ||
-                          source.adapterKey === NOBLE_COUNTY_ADAPTER_KEY ||
-                          source.adapterKey === WASHINGTON_COUNTY_OK_ADAPTER_KEY
-                        ? ["/dmxConnect/api/Booking"]
-                        : portal
-                          ? // The portal is opened (its session token or setup), then takes the
-                            // custody list query as a JSON post.
-                            jailPortalPaths(portal)
-                          : rosterSite?.layout === "inmate-roster-path"
-                            ? // Roster pages, plus the profile pages that list every charge when a
-                              // card cuts its list short ("+ 2 more charges").
-                              ["/inmate-roster"]
-                            : [sourceUrl.pathname];
+                    : source.adapterKey === LAKE_COUNTY_OH_ADAPTER_KEY
+                      ? // The report folder listing and the day's PDF inside it.
+                        ["/JailRoster/JailRosterFiles"]
+                      : source.adapterKey === ANGELINA_COUNTY_ADAPTER_KEY
+                        ? // The list is /injail/ and each detail page /injail/inmate/.
+                          ["/injail"]
+                        : source.adapterKey === WAGONER_COUNTY_ADAPTER_KEY ||
+                            source.adapterKey === LINCOLN_COUNTY_OK_ADAPTER_KEY ||
+                            source.adapterKey === PAWNEE_COUNTY_ADAPTER_KEY ||
+                            source.adapterKey === SEMINOLE_COUNTY_ADAPTER_KEY ||
+                            source.adapterKey === CARTER_COUNTY_ADAPTER_KEY ||
+                            source.adapterKey === CANADIAN_COUNTY_ADAPTER_KEY ||
+                            source.adapterKey === SEQUOYAH_COUNTY_ADAPTER_KEY ||
+                            source.adapterKey === MUSKOGEE_COUNTY_ADAPTER_KEY ||
+                            source.adapterKey === OTTAWA_COUNTY_ADAPTER_KEY ||
+                            source.adapterKey === LOVE_COUNTY_ADAPTER_KEY ||
+                            source.adapterKey === GREER_COUNTY_ADAPTER_KEY ||
+                            source.adapterKey === MAJOR_COUNTY_ADAPTER_KEY ||
+                            source.adapterKey === JACKSON_COUNTY_ADAPTER_KEY ||
+                            source.adapterKey === CUSTER_COUNTY_ADAPTER_KEY ||
+                            source.adapterKey === CRAIG_COUNTY_ADAPTER_KEY ||
+                            source.adapterKey === NOBLE_COUNTY_ADAPTER_KEY ||
+                            source.adapterKey === WASHINGTON_COUNTY_OK_ADAPTER_KEY
+                          ? ["/dmxConnect/api/Booking"]
+                          : portal
+                            ? // The portal is opened (its session token or setup), then takes the
+                              // custody list query as a JSON post.
+                              jailPortalPaths(portal)
+                            : rosterSite?.layout === "inmate-roster-path"
+                              ? // Roster pages, plus the profile pages that list every charge when a
+                                // card cuts its list short ("+ 2 more charges").
+                                ["/inmate-roster"]
+                              : [sourceUrl.pathname];
   // Adapter ID factories receive record kind/key arguments; randomUUID accepts
   // an options object instead. Do not forward adapter arguments to this factory.
   const createAdapterId = () => createId();
