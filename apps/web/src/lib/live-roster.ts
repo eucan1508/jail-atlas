@@ -174,6 +174,8 @@ const liveAdapterKeys: Record<string, string> = {
   "south-carolina/colleton-county": "colleton-county-sc-current-roster",
   "ohio/clermont-county": "clermont-county-oh-current-roster",
   "ohio/licking-county": "licking-county-oh-current-roster",
+  "ohio/lake-county": "lake-county-oh-current-roster",
+  "ohio/tuscarawas-county": "tuscarawas-county-oh-current-roster",
   "oklahoma/mayes-county": "mayes-county-ok-current-roster"
 };
 

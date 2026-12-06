@@ -222,13 +222,15 @@ jail portal as its inmate search.
 
 ## Ohio
 
-Ohio was added on 2026-12-06, after the South Carolina list ran out. Neither county uses a shared
+Ohio was added on 2026-12-06, after the South Carolina list ran out. No county uses a shared
 template, so each has its own adapter.
 
-| County   | Official source                                                                                                        | Status                                      |
-| -------- | ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
-| Clermont | [Clermont County Sheriff jail inmate search](https://clermontsheriff.org/jail-inmate-search)                           | Adapter tested; production approval pending |
-| Licking  | [Licking County Sheriff active inmate listing](https://apps.lickingcounty.gov/sheriff/InmateList/) (open charges only) | Adapter tested; production approval pending |
+| County     | Official source                                                                                                                                        | Status                                      |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------- |
+| Clermont   | [Clermont County Sheriff jail inmate search](https://clermontsheriff.org/jail-inmate-search)                                                           | Adapter tested; production approval pending |
+| Licking    | [Licking County Sheriff active inmate listing](https://apps.lickingcounty.gov/sheriff/InmateList/) (open charges only)                                 | Adapter tested; production approval pending |
+| Lake       | [Lake County Sheriff daily in-custody reports](https://webapps.lakecountyohio.gov/JailRoster/JailRosterFiles/) (newest dated PDF)                      | Adapter tested; production approval pending |
+| Tuscarawas | [Tuscarawas County Sheriff current inmates report](https://cms3.revize.com/revize/tuscarawas/_assets_/files/Current_Inmates_list_for_TCSO_Website.pdf) | Adapter tested; production approval pending |
 
 ## What “API content” means here
 

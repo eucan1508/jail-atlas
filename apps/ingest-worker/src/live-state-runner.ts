@@ -772,6 +772,16 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
       countySlug: "licking",
       adapterKey: "licking-county-oh-current-roster",
       sourceHost: "apps.lickingcounty.gov"
+    },
+    {
+      countySlug: "lake",
+      adapterKey: "lake-county-oh-current-roster",
+      sourceHost: "webapps.lakecountyohio.gov"
+    },
+    {
+      countySlug: "tuscarawas",
+      adapterKey: "tuscarawas-county-oh-current-roster",
+      sourceHost: "cms3.revize.com"
     }
   ]
 };

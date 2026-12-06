@@ -150,6 +150,8 @@ const liveCountyKeys = [
   "south-carolina/colleton-county",
   "ohio/clermont-county",
   "ohio/licking-county",
+  "ohio/lake-county",
+  "ohio/tuscarawas-county",
   "oklahoma/mayes-county"
 ] as const;
 
