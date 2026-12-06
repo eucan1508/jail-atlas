@@ -27,7 +27,7 @@ BEGIN
     INSERT INTO "official_institutions" ("county_id", "name", "kind", "official_url", "verified_at")
     VALUES (
       v_county_id,
-      'Licking County Sheriff's Office',
+      'Licking County Sheriff''s Office',
       'sheriff',
       'https://lickingcounty.gov/depts/sheriff/',
       now()
