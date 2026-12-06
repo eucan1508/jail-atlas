@@ -11,7 +11,8 @@ export type CoverageState =
   | "alabama"
   | "florida"
   | "georgia"
-  | "south-carolina";
+  | "south-carolina"
+  | "ohio";
 
 export type CountyCoverageBrief = Readonly<{
   state: CoverageState;
@@ -2546,6 +2547,40 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
       "The Colleton County Sheriff's Office links a jail portal as its inmate search for the Colleton County Detention Center at 22 Klein Street in Walterboro. This page shows each person still in custody with every charge, warrant, or hold and its bond as the portal lists them, and leaves out ages, photos, and arrest dates.",
     officialSourceUrl: "https://colleton-so-sc.zuercherportal.com/#/inmates",
     officialSourceLabel: "Colleton County Detention Center portal",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "ohio",
+    stateName: "Ohio",
+    county: "Clermont County",
+    slug: "clermont-county",
+    publishedAt: "2026-12-06",
+    seatCity: "Batavia",
+    h1: "Clermont County Jail Roster & Inmate Search",
+    title: "Clermont County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Clermont County, Ohio current-inmate information for the Clermont County Jail in Batavia from the Sheriff's jail inmate search, with charges, Ohio Revised Code sections, holds, and capture time.",
+    article:
+      "The Clermont County Sheriff's Office publishes a jail inmate search that lists everyone held in the Clermont County Jail at 4700 East Filager Road in Batavia. This page shows each person with every charge and its Ohio Revised Code section, or the agency holding them, and leaves out birth dates, case numbers, court dates, and bonds.",
+    officialSourceUrl: "https://clermontsheriff.org/jail-inmate-search",
+    officialSourceLabel: "Clermont County Sheriff's jail inmate search",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "ohio",
+    stateName: "Ohio",
+    county: "Licking County",
+    slug: "licking-county",
+    publishedAt: "2026-12-06",
+    seatCity: "Newark",
+    h1: "Licking County Jail Roster & Inmate Search",
+    title: "Licking County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Licking County, Ohio current-inmate information for the Licking County Justice Center in Newark from the Sheriff's active inmate listing, with each open charge, its offense level, and capture time.",
+    article:
+      "The Licking County Sheriff's Office posts an active inmate listing for the Licking County Justice Center in Newark. This page shows each person with every charge that still holds them, as the listing words it, and leaves out charges the court has already released, housing, booking dates, and bonds.",
+    officialSourceUrl: "https://apps.lickingcounty.gov/sheriff/InmateList/",
+    officialSourceLabel: "Licking County Sheriff's active inmate listing",
     sourceStatus: "audit_pending"
   },
   {

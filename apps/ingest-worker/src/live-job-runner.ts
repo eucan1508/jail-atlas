@@ -64,6 +64,8 @@ import {
   JEFFERSON_COUNTY_TX_ADAPTER_KEY,
   MOBILE_COUNTY_AL_ADAPTER_KEY,
   CHEROKEE_COUNTY_GA_ADAPTER_KEY,
+  CLERMONT_COUNTY_OH_ADAPTER_KEY,
+  LICKING_COUNTY_OH_ADAPTER_KEY,
   ATHENS_CLARKE_COUNTY_GA_ADAPTER_KEY,
   GALVESTON_COUNTY_TX_ADAPTER_KEY,
   POTTER_COUNTY_TX_ADAPTER_KEY,
@@ -136,6 +138,8 @@ import {
   createDallasCountySourceAdapter,
   createMobileCountySourceAdapter,
   createCherokeeCountyGaSourceAdapter,
+  createClermontCountyOhSourceAdapter,
+  createLickingCountyOhSourceAdapter,
   createAthensClarkeCountyGaSourceAdapter,
   createGalvestonCountyTxSourceAdapter,
   createPotterCountyTxSourceAdapter,
@@ -481,6 +485,20 @@ export function createLiveSourceAdapter(
   }
   if (source.adapterKey === MOBILE_COUNTY_AL_ADAPTER_KEY) {
     return createMobileCountySourceAdapter({
+      fetch,
+      facilityId,
+      createId: createAdapterId
+    });
+  }
+  if (source.adapterKey === CLERMONT_COUNTY_OH_ADAPTER_KEY) {
+    return createClermontCountyOhSourceAdapter({
+      fetch,
+      facilityId,
+      createId: createAdapterId
+    });
+  }
+  if (source.adapterKey === LICKING_COUNTY_OH_ADAPTER_KEY) {
+    return createLickingCountyOhSourceAdapter({
       fetch,
       facilityId,
       createId: createAdapterId

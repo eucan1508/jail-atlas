@@ -649,6 +649,34 @@ export const offenseLevels: Partial<Record<CoverageState, OffenseLevelGuide>> = 
           "Some crimes, such as murder and many drug offenses, carry their own penalties set in the statute that creates them."
       }
     ]
+  },
+  ohio: {
+    source: "Ohio Revised Code sections 2929.14 and 2929.24",
+    levels: [
+      { name: "Minor misdemeanor (MM)", meaning: "No jail; a fine of up to $150." },
+      { name: "Fourth-degree misdemeanor (M4)", meaning: "Up to 30 days in jail." },
+      { name: "Third-degree misdemeanor (M3)", meaning: "Up to 60 days in jail." },
+      { name: "Second-degree misdemeanor (M2)", meaning: "Up to 90 days in jail." },
+      { name: "First-degree misdemeanor (M1)", meaning: "Up to 180 days in jail." },
+      { name: "Fifth-degree felony (F5)", meaning: "Six to 12 months in prison." },
+      { name: "Fourth-degree felony (F4)", meaning: "Six to 18 months in prison." },
+      {
+        name: "Third-degree felony (F3)",
+        meaning: "Nine to 36 months in prison, or up to 60 months for some offenses."
+      },
+      {
+        name: "Second-degree felony (F2)",
+        meaning: "A minimum term of two to eight years, with a longer maximum term."
+      },
+      {
+        name: "First-degree felony (F1)",
+        meaning: "A minimum term of three to 11 years, with a longer maximum term."
+      },
+      {
+        name: "Murder and aggravated murder",
+        meaning: "Carry their own penalties, up to life in prison."
+      }
+    ]
   }
 };
 

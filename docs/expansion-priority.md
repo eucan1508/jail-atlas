@@ -218,6 +218,36 @@ Not usable: York (portal unreachable, county site 403), Kershaw (county site 403
 challenge), Beaufort, Spartanburg, Berkeley, Aiken, Dorchester, Orangeburg (403), Lexington (406),
 Charleston (unreachable).
 
+## Ohio list (built 2026-12-06)
+
+Checked at the source on 2026-12-06, after the South Carolina list ran out. None of the 13 largest
+counties has a usable list: Franklin offers name search only, Cuyahoga's list is in an app,
+Hamilton, Summit, Stark, and Portage return 403 or a bot challenge, and the southwest counties
+(Montgomery, Butler, Warren, Greene, Clark, Miami, Preble, Highland, Union) link a shared regional
+site whose roster sits behind a CAPTCHA. Counties are ranked by people held, except that the two
+clean HTML lists go before Lake, whose daily report is a 20 MB picture PDF that needs its own layout
+reader.
+
+| #   | County     | People | Source                                                                                                             | Status           |
+| --- | ---------- | ------ | ------------------------------------------------------------------------------------------------------------------ | ---------------- |
+| 1   | Clermont   | ~270   | Sheriff's Jail Inmate Search page (clermontsheriff.org), every charge with its Revised Code section                | Added 2026-12-06 |
+| 2   | Licking    | ~250   | Sheriff's Active Inmate Listing (apps.lickingcounty.gov); charges whose latest disposition ends in RELEASE dropped | Added 2026-12-06 |
+| 3   | Lake       | ~360   | Daily In Custody Report PDF (webapps.lakecountyohio.gov), 20 MB with photos; charges wrap across lines             | To do            |
+| 4   | Tuscarawas | ~90    | Current inmate list PDF linked from the county's jail roster page; hold reasons with charges                       | To do            |
+| 5   | Huron      | ~80    | Sheriff's HTML jail roster (huroncountysheriff.com) with charges, updated nightly                                  | To do            |
+| 6   | Knox       | ~80    | Jail roster PDF linked from the county's Sheriff page; use the full "Charges for All Hold Reasons" column          | To do            |
+| 7   | Sandusky   | ~70    | Current Inmate Offense List PDF linked from the county's Sheriff page; charges wrap across lines                   | To do            |
+| 8   | Ashland    | —      | Zuercher jail portal (ashland-so-oh.zuercherportal.com) linked from the Sheriff's corrections page                 | To do            |
+| 9   | Paulding   | —      | Zuercher jail portal (paulding-so-oh.zuercherportal.com) linked from the Sheriff's corrections page                | To do            |
+| 10  | Ross       | —      | Zuercher jail portal (ross-so-oh.zuercherportal.com); the Sheriff's site links only the portal's home page         | To do            |
+
+Not usable: Franklin (name search only), Cuyahoga (app only), Hamilton, Summit, Stark, Portage,
+Pickaway, Belmont (403, 406, or bot challenge), the Miami Valley counties (CAPTCHA), Mahoning and
+Delaware (charges only on per-person pages), Medina (portal hides charges), Trumbull, Richland,
+Wood, Allen, Muskingum, Hancock (search apps), Scioto (no charges), Lawrence (scanned images),
+Harrison (weekly manual PDF), Shelby (portal not linked), and Fairfield, Wayne, Columbiana,
+Ashtabula, Geauga, Erie, Marion, Jefferson (no online roster found).
+
 ## New states, in order
 
 1. **Florida** (demand 76): approved and started 2026-11-16; see the Florida list above.
@@ -225,7 +255,7 @@ Charleston (unreachable).
    above.
 3. **South Carolina** (29; highest per-capita "inmate search" interest in the country): started
    2026-12-03 after the Georgia list ran out; see the South Carolina list above.
-4. **Ohio** (38).
+4. **Ohio** (38): started 2026-12-06 after the South Carolina list ran out; see the Ohio list above.
 
 ## Notes
 

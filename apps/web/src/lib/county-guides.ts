@@ -4155,6 +4155,114 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
+  "ohio/clermont-county": {
+    facilityName: "Clermont County Jail",
+    address: "4700 East Filager Road, Batavia, OH 45103",
+    phone: "513-732-7500",
+    operatedBy: "Clermont County Sheriff's Office",
+    reviewedAt: "December 6, 2026",
+    overview:
+      "The Clermont County Sheriff's Office runs the county jail at 4700 East Filager Road in Batavia, next to the Municipal Courthouse and the Sheriff's Office. The jail answers at 513-732-7500.",
+    contactSourceLabel: "Official Corrections FAQ",
+    contactSourceUrl: "https://clermontsheriff.org/corrections-frequently-asked-questions",
+    sections: [
+      {
+        title: "Visitation",
+        body: "There is no open visitation. Visit days depend on where the inmate is housed, and the inmate schedules the visit with jail staff and then tells the visitor the day and time. Jail staff will not give out an inmate's visitation schedule.",
+        sourceLabel: "Official Corrections FAQ",
+        sourceUrl: "https://clermontsheriff.org/corrections-frequently-asked-questions"
+      },
+      {
+        title: "Money and commissary",
+        body: "Jail staff cannot take money or money orders for inmates. Money can be added online at accesscorrections.com, by phone to Access Corrections at 1-866-345-1884, at the cash or card kiosk in the jail's main lobby, or by a USPS money order made out to Clermont County Jail with the inmate's name on it. The account pays for snacks, phone cards, and magazines; the jail supplies basic needs.",
+        sourceLabel: "Official Corrections FAQ",
+        sourceUrl: "https://clermontsheriff.org/corrections-frequently-asked-questions"
+      },
+      {
+        title: "Phone and mail",
+        body: "Letters from family and friends go to the inmate's name and ID, Clermont County Jail, OH, PO Box 76550, Highland Heights, KY 41076. Legal mail and money orders go to the inmate's name and ID, Clermont County Jail, 4700 Filager Rd, Batavia, OH 45103. Every letter must have a return address.",
+        sourceLabel: "Official Corrections FAQ",
+        sourceUrl: "https://clermontsheriff.org/corrections-frequently-asked-questions"
+      },
+      {
+        title: "Bail and court records",
+        body: "The Sheriff's FAQ does not explain how to post bond; it points to the jail inmate search and the Clerk of Courts for case and bond information. Call the jail at 513-732-7500 before going. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Corrections FAQ",
+        sourceUrl: "https://clermontsheriff.org/corrections-frequently-asked-questions"
+      }
+    ],
+    faq: [
+      {
+        question: "How do I visit someone at the Clermont County Jail?",
+        answer:
+          "The inmate schedules the visit with jail staff and tells you the day and time; there is no open visitation."
+      },
+      {
+        question: "Where do I send mail to a Clermont County inmate?",
+        answer:
+          "Personal letters go to the inmate's name and ID, Clermont County Jail, OH, PO Box 76550, Highland Heights, KY 41076, with a return address."
+      },
+      {
+        question: "How do I put money on a Clermont County inmate's account?",
+        answer:
+          "Online at accesscorrections.com, by phone at 1-866-345-1884, at the jail lobby kiosk, or by USPS money order."
+      }
+    ]
+  },
+  "ohio/licking-county": {
+    facilityName: "Licking County Justice Center",
+    address: "Sheriff's Office: 155 E Main St., Newark, OH 43055",
+    phone: "740-670-5501",
+    operatedBy: "Licking County Sheriff's Office",
+    reviewedAt: "December 6, 2026",
+    overview:
+      "The Licking County Sheriff's Office runs the Licking County Justice Center in Newark. The Sheriff's pages give the office address, 155 E Main St., but not a separate street address for the jail. The Justice Center answers questions at 740-670-5501.",
+    contactSourceLabel: "Official Jail Inmate Information page",
+    contactSourceUrl: "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Family and friends visit by video. Register for free at icsolutions.com and choose Register for Visitation; only the main visitor has to register. Visits last 30 minutes, are booked at least 12 hours and up to two weeks ahead, and run every day from 8:15 to 10:45 a.m., 11:15 a.m. to 3:45 p.m., 4:15 to 5:15 p.m., and 5:45 to 10 p.m. Attorneys with a current Bar ID can visit in person every day during set hours.",
+        sourceLabel: "Official Jail Inmate Information page",
+        sourceUrl: "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm"
+      },
+      {
+        title: "Money and commissary",
+        body: "Commissary is offered twice a week through Keefe Commissary Network. Deposits are taken around the clock online at Access Corrections, by phone at 866-345-1884, or at the kiosk in the Visitation Lobby. Phone accounts are set up through ICSolutions at icsolutions.com or 1-888-506-8407.",
+        sourceLabel: "Official Jail Inmate Information page",
+        sourceUrl: "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm"
+      },
+      {
+        title: "Phone and mail",
+        body: "Personal mail goes to Smart Communications / Licking Co Jus Ctr, the inmate's name and booking ID, PO Box 9160, Seminole, FL 33775-9137. The inmate's name and booking number must be on the envelope, and the sender's full name and address are required. Cards and photos up to 5 by 7 inches are allowed; packages, cash, checks, and books are not. Legal mail and court papers go to the facility directly.",
+        sourceLabel: "Official Jail Inmate Information page",
+        sourceUrl: "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm"
+      },
+      {
+        title: "Bail and court records",
+        body: "The inmate list shows bond amounts inside each charge's court notes, but the Sheriff's page does not explain how to post bond. Call the Justice Center at 740-670-5501 to ask. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Jail Inmate Information page",
+        sourceUrl: "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm"
+      }
+    ],
+    faq: [
+      {
+        question: "How do I visit someone at the Licking County Justice Center?",
+        answer:
+          "By video, after a free registration at icsolutions.com; book at least 12 hours ahead for a 30-minute visit."
+      },
+      {
+        question: "Where do I send mail to a Licking County inmate?",
+        answer:
+          "To Smart Communications / Licking Co Jus Ctr, the inmate's name and booking ID, PO Box 9160, Seminole, FL 33775-9137."
+      },
+      {
+        question: "How do I put money on a Licking County inmate's account?",
+        answer:
+          "Online at Access Corrections, by phone at 866-345-1884, or at the Visitation Lobby kiosk."
+      }
+    ]
+  },
   "florida/flagler-county": {
     facilityName: "Sheriff Perry Hall Inmate Detention Facility",
     address: "1002 Justice Lane, Bunnell, FL 32110",
