@@ -650,6 +650,28 @@ describe("jail portal source adapter", () => {
     }
   });
 
+  it("reads Ohio Revised Code sections and their offense text", () => {
+    const read = (entry: string) => {
+      const reason = parseJailPortalHoldReason(entry);
+      return [reason.statuteCode, reason.description];
+    };
+    expect(read("Charge: 2911.21A1 - Synthetic Trespass _ land premises of another;")).toEqual([
+      "2911.21A1",
+      "Synthetic Trespass - land premises of another"
+    ]);
+    expect(read("Charge: 2917.11 E3d - Synthetic DOC/P - M4; Bond - Cash Only, $500.00;")).toEqual([
+      "2917.11 E3d",
+      "Synthetic DOC/P (M4)"
+    ]);
+    expect(read("Charge: 2921.12A1 - Synthetic Tampering w/ Evidence _ alter,;")).toEqual([
+      "2921.12A1",
+      "Synthetic Tampering w/ Evidence"
+    ]);
+    expect(() => parseJailPortalHoldReason("Charge: 2921.12A1 - Synthetic alter,;")).toThrow(
+      "HOLD_REASON_UNREADABLE"
+    );
+  });
+
   it("leaves out charges the portal marks as expunged", () => {
     const held = record({
       hold_reasons: [

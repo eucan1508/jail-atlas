@@ -10,6 +10,7 @@ export * from "./clermont-county-oh.js";
 export * from "./licking-county-oh.js";
 export * from "./lake-county-oh.js";
 export * from "./tuscarawas-county-oh.js";
+export * from "./knox-county-oh.js";
 export * from "./pdf-text.js";
 export * from "./athens-clarke-county-ga.js";
 export * from "./potter-county-tx.js";

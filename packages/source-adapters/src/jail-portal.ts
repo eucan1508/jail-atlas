@@ -210,6 +210,16 @@ export const COLLETON_COUNTY_SC_JAIL_PORTAL: JailPortalConfig = {
   chargesWithoutStatute: true
 };
 
+export const ASHLAND_COUNTY_OH_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "ashland-county-oh-current-roster",
+  countyName: "Ashland County",
+  diagnosticPrefix: "ASHLAND_COUNTY_OH",
+  origin: "https://ashland-so-oh.zuercherportal.com",
+  sourcePath: "/#/inmates",
+  sessionToken: false,
+  inCustodyFilter: "timestamp_with_filters"
+};
+
 const JAIL_PORTALS = [
   CLINTON_COUNTY_JAIL_PORTAL,
   MARSHALL_COUNTY_JAIL_PORTAL,
@@ -225,7 +235,8 @@ const JAIL_PORTALS = [
   OCONEE_COUNTY_SC_JAIL_PORTAL,
   LAURENS_COUNTY_SC_JAIL_PORTAL,
   UNION_COUNTY_SC_JAIL_PORTAL,
-  COLLETON_COUNTY_SC_JAIL_PORTAL
+  COLLETON_COUNTY_SC_JAIL_PORTAL,
+  ASHLAND_COUNTY_OH_JAIL_PORTAL
 ] as const;
 
 /** The portal configuration for an adapter key, or undefined when the key is not a jail portal. */
@@ -277,8 +288,10 @@ const SET_CSRF_MESSAGE = "CSRF token set";
 // lower case ("321j.21").
 // Georgia code sections can end in a decimal ("16-5-23.1(f)(2)"), and some entries put a space
 // before a subsection ("16-8-12 (B)") or repeat its opening parenthesis ("16-5-23((e)(1)"). South
-// Carolina sections can end with a digit after the subsections ("16-25-0020(e)(1)(a)1").
-const STATUTE = String.raw`(?:[A-Z]{1,4} )?(?:\d{1,3}[A-Za-z]?\.\d+[A-Za-z]?|\d{1,3}(?:-\d{1,4}[A-Z]?)+(?:\.\d{1,3})?)(?: ?\(\(?[0-9A-Za-z,-]+\))*\d?`;
+// Carolina sections can end with a digit after the subsections ("16-25-0020(e)(1)(a)1"). Ohio
+// Revised Code sections have four digits and run their subsections on ("2911.21A1", "2917.11 E3d").
+const OHIO_SECTION = String.raw`\d{4}\.\d{1,4}(?:[A-Za-z0-9]{1,8}| [A-Z][A-Za-z0-9]{1,6})?`;
+const STATUTE = String.raw`(?:[A-Z]{1,4} )?(?:${OHIO_SECTION}|\d{1,3}[A-Za-z]?\.\d+[A-Za-z]?|\d{1,3}(?:-\d{1,4}[A-Z]?)+(?:\.\d{1,3})?)(?: ?\(\(?[0-9A-Za-z,-]+\))*\d?`;
 // Some Georgia entries name the level after the section ("16-5-23.1(f)(2) FELONY - BATTERY").
 const CHARGE_TEXT = new RegExp(String.raw`^Charge: (${STATUTE})(?: (FELONY|MISDEMEANOR))? - (.+)$`);
 // Texas portals: "Reportable Charge: PC 22.01(a)(1) - ASSAULT CAUSES BODILY INJURY-13990031",
@@ -441,6 +454,24 @@ function parseBond(text: string): JailPortalBond {
   return { type, noBond, conflicting, amountMinor: noBond ? null : amountMinor };
 }
 
+const OHIO_SECTION_ONLY = new RegExp(`^${OHIO_SECTION}$`);
+
+/**
+ * Ohio offense text uses an underscore as a dash ("Theft _ without consent") and can end with the
+ * degree ("- F5"). A long statute detail can be cut off mid-list ("Tampering w/ Evidence _ alter,");
+ * only the offense name before it is kept then, so no cut-off text is shown.
+ */
+function ohioDescription(text: string): string {
+  const description = text
+    .replace(/\s*_\s*/g, " - ")
+    .replace(/ - ([FM][1-5]|MM|UM)$/, " ($1)")
+    .trim();
+  if (!description.endsWith(",")) return description;
+  const name = description.split(" - ")[0]!;
+  if (name === description) throw new Error("HOLD_REASON_UNREADABLE");
+  return name;
+}
+
 /**
  * One hold reason reads "<what>; Arrest Date mm/dd/yyyy; Bond - <type>, $<amount>; Set By <who>;".
  * The trailing parts are read from the end, so a semicolon inside a charge name stays with the
@@ -472,7 +503,15 @@ export function parseJailPortalHoldReason(
   const charge = head.match(CHARGE_TEXT);
   if (charge) {
     const level = charge[2] ? ` (${charge[2]})` : "";
-    return { label: "Charge", statuteCode: charge[1]!, description: `${charge[3]!}${level}`, bond };
+    const description = OHIO_SECTION_ONLY.test(charge[1]!)
+      ? ohioDescription(charge[3]!)
+      : charge[3]!;
+    return {
+      label: "Charge",
+      statuteCode: charge[1]!,
+      description: `${description}${level}`,
+      bond
+    };
   }
   const texasHold = head.match(TEXAS_HOLD_TEXT);
   if (texasHold) {

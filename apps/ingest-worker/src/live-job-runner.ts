@@ -68,6 +68,7 @@ import {
   LICKING_COUNTY_OH_ADAPTER_KEY,
   LAKE_COUNTY_OH_ADAPTER_KEY,
   TUSCARAWAS_COUNTY_OH_ADAPTER_KEY,
+  KNOX_COUNTY_OH_ADAPTER_KEY,
   ATHENS_CLARKE_COUNTY_GA_ADAPTER_KEY,
   GALVESTON_COUNTY_TX_ADAPTER_KEY,
   POTTER_COUNTY_TX_ADAPTER_KEY,
@@ -144,6 +145,7 @@ import {
   createLickingCountyOhSourceAdapter,
   createLakeCountyOhSourceAdapter,
   createTuscarawasCountyOhSourceAdapter,
+  createKnoxCountyOhSourceAdapter,
   createAthensClarkeCountyGaSourceAdapter,
   createGalvestonCountyTxSourceAdapter,
   createPotterCountyTxSourceAdapter,
@@ -362,6 +364,7 @@ export function createLiveSourceAdapter(
     source.adapterKey === POLK_COUNTY_ADAPTER_KEY ||
     source.adapterKey === WOODBURY_COUNTY_ADAPTER_KEY ||
     source.adapterKey === TUSCARAWAS_COUNTY_OH_ADAPTER_KEY ||
+    source.adapterKey === KNOX_COUNTY_OH_ADAPTER_KEY ||
     portal !== undefined
       ? { maxResponseBytes: 3_000_000 }
       : {})
@@ -503,6 +506,13 @@ export function createLiveSourceAdapter(
   }
   if (source.adapterKey === LAKE_COUNTY_OH_ADAPTER_KEY) {
     return createLakeCountyOhSourceAdapter({
+      fetch,
+      facilityId,
+      createId: createAdapterId
+    });
+  }
+  if (source.adapterKey === KNOX_COUNTY_OH_ADAPTER_KEY) {
+    return createKnoxCountyOhSourceAdapter({
       fetch,
       facilityId,
       createId: createAdapterId

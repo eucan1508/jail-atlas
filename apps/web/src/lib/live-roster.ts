@@ -176,6 +176,8 @@ const liveAdapterKeys: Record<string, string> = {
   "ohio/licking-county": "licking-county-oh-current-roster",
   "ohio/lake-county": "lake-county-oh-current-roster",
   "ohio/tuscarawas-county": "tuscarawas-county-oh-current-roster",
+  "ohio/knox-county": "knox-county-oh-current-roster",
+  "ohio/ashland-county": "ashland-county-oh-current-roster",
   "oklahoma/mayes-county": "mayes-county-ok-current-roster"
 };
 
