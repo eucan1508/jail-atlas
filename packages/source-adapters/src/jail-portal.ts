@@ -455,6 +455,9 @@ function parseBond(text: string): JailPortalBond {
 }
 
 const OHIO_SECTION_ONLY = new RegExp(`^${OHIO_SECTION}$`);
+// Ohio portals number some holds with a bare four-digit code instead of a section ("Charge: 2951 -
+// Community Control (Probation Violation)"); the code is not a statute and is dropped.
+const OHIO_LOCAL_CODE_CHARGE_TEXT = /^Charge: \d{4} - ([A-Za-z][^:]{1,200})$/;
 
 /**
  * Ohio offense text uses an underscore as a dash ("Theft _ without consent") and can end with the
@@ -582,6 +585,15 @@ export function parseJailPortalHoldReason(
       label: scCharge[1]!,
       statuteCode: scCharge[2] ?? null,
       description: scCharge[3]!,
+      bond
+    };
+  }
+  const ohioLocal = head.match(OHIO_LOCAL_CODE_CHARGE_TEXT);
+  if (ohioLocal) {
+    return {
+      label: "Charge",
+      statuteCode: null,
+      description: ohioDescription(ohioLocal[1]!),
       bond
     };
   }
