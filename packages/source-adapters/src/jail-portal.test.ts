@@ -667,6 +667,9 @@ describe("jail portal source adapter", () => {
       "2921.12A1",
       "Synthetic Tampering w/ Evidence"
     ]);
+    expect(
+      read("Charge: 2951 - Synthetic Control (Probation Violation); Bond - Cash/Surety, $500.00;")
+    ).toEqual([null, "Synthetic Control (Probation Violation)"]);
     expect(() => parseJailPortalHoldReason("Charge: 2921.12A1 - Synthetic alter,;")).toThrow(
       "HOLD_REASON_UNREADABLE"
     );
