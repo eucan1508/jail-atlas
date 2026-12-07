@@ -2619,6 +2619,40 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
     sourceStatus: "audit_pending"
   },
   {
+    state: "ohio",
+    stateName: "Ohio",
+    county: "Knox County",
+    slug: "knox-county",
+    publishedAt: "2026-12-07",
+    seatCity: "Mount Vernon",
+    h1: "Knox County Jail Roster & Inmate Search",
+    title: "Knox County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Knox County, Ohio current-inmate information for the Knox County Jail in Mount Vernon from the jail roster linked on the Sheriff's page, with each charge, its Revised Code section, and capture time.",
+    article:
+      "The Knox County Sheriff's page links a jail roster report posted on the Clerk of Courts site. This page shows each person held in the county jail with every charge and its Ohio Revised Code section, and leaves out photos and arrest dates.",
+    officialSourceUrl: "https://www.clerkofcourts.co.knox.oh.us/jailroster/jailroster.pdf",
+    officialSourceLabel: "Knox County jail roster",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "ohio",
+    stateName: "Ohio",
+    county: "Ashland County",
+    slug: "ashland-county",
+    publishedAt: "2026-12-07",
+    seatCity: "Ashland",
+    h1: "Ashland County Jail Roster & Inmate Search",
+    title: "Ashland County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Ashland County, Ohio current-inmate information for the Ashland County Jail from the Sheriff's active inmates portal, with each charge or hold, its Revised Code section, bond, and capture time.",
+    article:
+      "The Ashland County Sheriff's Office links an active inmates portal from its corrections page. This page shows each person held in the county jail with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, ages, race, sex, and arrest dates.",
+    officialSourceUrl: "https://ashland-so-oh.zuercherportal.com/#/inmates",
+    officialSourceLabel: "Ashland County Sheriff's active inmates portal",
+    sourceStatus: "audit_pending"
+  },
+  {
     state: "missouri",
     stateName: "Missouri",
     county: "Cape Girardeau County",

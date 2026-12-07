@@ -228,18 +228,18 @@ site whose roster sits behind a CAPTCHA. Counties are ranked by people held, exc
 clean HTML lists go before Lake, whose daily report is a 20 MB picture PDF that needs its own layout
 reader.
 
-| #   | County     | People | Source                                                                                                             | Status           |
-| --- | ---------- | ------ | ------------------------------------------------------------------------------------------------------------------ | ---------------- |
-| 1   | Clermont   | ~270   | Sheriff's Jail Inmate Search page (clermontsheriff.org), every charge with its Revised Code section                | Added 2026-12-06 |
-| 2   | Licking    | ~250   | Sheriff's Active Inmate Listing (apps.lickingcounty.gov); charges whose latest disposition ends in RELEASE dropped | Added 2026-12-06 |
-| 3   | Lake       | ~360   | Daily In Custody Report PDF (webapps.lakecountyohio.gov), 20 MB with photos; charges wrap across lines             | Added 2026-12-06 |
-| 4   | Tuscarawas | ~90    | Current inmate list PDF linked from the county's jail roster page; hold reasons with charges                       | Added 2026-12-06 |
-| 5   | Huron      | ~80    | Sheriff's HTML jail roster (huroncountysheriff.com) with charges, updated nightly                                  | To do            |
-| 6   | Knox       | ~80    | Jail roster PDF linked from the county's Sheriff page; use the full "Charges for All Hold Reasons" column          | To do            |
-| 7   | Sandusky   | ~70    | Current Inmate Offense List PDF linked from the county's Sheriff page; charges wrap across lines                   | To do            |
-| 8   | Ashland    | —      | Zuercher jail portal (ashland-so-oh.zuercherportal.com) linked from the Sheriff's corrections page                 | To do            |
-| 9   | Paulding   | —      | Zuercher jail portal (paulding-so-oh.zuercherportal.com) linked from the Sheriff's corrections page                | To do            |
-| 10  | Ross       | —      | Zuercher jail portal (ross-so-oh.zuercherportal.com); the Sheriff's site links only the portal's home page         | To do            |
+| #   | County     | People | Source                                                                                                             | Status                                                                                        |
+| --- | ---------- | ------ | ------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------- |
+| 1   | Clermont   | ~270   | Sheriff's Jail Inmate Search page (clermontsheriff.org), every charge with its Revised Code section                | Added 2026-12-06                                                                              |
+| 2   | Licking    | ~250   | Sheriff's Active Inmate Listing (apps.lickingcounty.gov); charges whose latest disposition ends in RELEASE dropped | Added 2026-12-06                                                                              |
+| 3   | Lake       | ~360   | Daily In Custody Report PDF (webapps.lakecountyohio.gov), 20 MB with photos; charges wrap across lines             | Added 2026-12-06                                                                              |
+| 4   | Tuscarawas | ~90    | Current inmate list PDF linked from the county's jail roster page; hold reasons with charges                       | Added 2026-12-06                                                                              |
+| 5   | Huron      | ~80    | Sheriff's HTML jail roster (huroncountysheriff.com) with charges, updated nightly                                  | Skipped 2026-12-07 (people listed in custody with past release dates)                         |
+| 6   | Knox       | ~80    | Jail roster PDF linked from the county's Sheriff page; use the full "Charges for All Hold Reasons" column          | Added 2026-12-07                                                                              |
+| 7   | Sandusky   | ~70    | Current Inmate Offense List PDF linked from the county's Sheriff page; charges wrap across lines                   | Skipped 2026-12-07 (dismissed and no-billed charges mixed with current ones; no record count) |
+| 8   | Ashland    | —      | Zuercher jail portal (ashland-so-oh.zuercherportal.com) linked from the Sheriff's corrections page                 | Added 2026-12-07                                                                              |
+| 9   | Paulding   | —      | Zuercher jail portal (paulding-so-oh.zuercherportal.com) linked from the Sheriff's corrections page                | To do                                                                                         |
+| 10  | Ross       | —      | Zuercher jail portal (ross-so-oh.zuercherportal.com); the Sheriff's site links only the portal's home page         | To do                                                                                         |
 
 Not usable: Franklin (name search only), Cuyahoga (app only), Hamilton, Summit, Stark, Portage,
 Pickaway, Belmont (403, 406, or bot challenge), the Miami Valley counties (CAPTCHA), Mahoning and

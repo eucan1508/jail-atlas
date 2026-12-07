@@ -4377,6 +4377,113 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
+  "ohio/knox-county": {
+    facilityName: "Knox County Jail",
+    address: "11540 Upper Gilchrist Road, Mount Vernon, OH 43050",
+    phone: "740-399-3940",
+    operatedBy: "Knox County Sheriff's Office",
+    reviewedAt: "December 7, 2026",
+    overview:
+      "The Knox County Sheriff's Office Jail Division runs the Knox County Jail at 11540 Upper Gilchrist Road in Mount Vernon. The jail answers at 740-399-3940.",
+    contactSourceLabel: "Official Jail Division page",
+    contactSourceUrl: "https://www.co.knox.oh.us/327/Jail-Division",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Visits are by video from 9 a.m. to 10 p.m., seven days a week, with some block-out times. Visitors can use the video terminal in the jail lobby or visit remotely from a computer, tablet, or phone through Jail ATM. A clear photo ID is required to be approved, such as a driver's license, state ID, government ID, or passport.",
+        sourceLabel: "Official Jail Division page",
+        sourceUrl: "https://www.co.knox.oh.us/327/Jail-Division"
+      },
+      {
+        title: "Money and commissary",
+        body: "Money can be added to an inmate's account through the link on the Jail Division page. If the inmate owes jail fees, money put on the account goes to that debt first. Medical visits, sick calls, and some other services carry a co-pay taken from the commissary account.",
+        sourceLabel: "Official Jail Division page",
+        sourceUrl: "https://www.co.knox.oh.us/327/Jail-Division"
+      },
+      {
+        title: "Phone and mail",
+        body: "Personal mail is not accepted at the jail. Letters go to Knox County Jail, Ohio, the inmate's name and ID number, P.O. Box 16120, Jonesboro, AR 72401, with the sender's full name and address in the top left corner. Questions about inmate phone calls go to ICS at 1-800-506-8407.",
+        sourceLabel: "Official Jail Division page",
+        sourceUrl: "https://www.co.knox.oh.us/327/Jail-Division"
+      },
+      {
+        title: "Bail and court records",
+        body: "The Jail Division page does not explain how to post bond. Call the jail at 740-399-3940 to ask. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Jail Division page",
+        sourceUrl: "https://www.co.knox.oh.us/327/Jail-Division"
+      }
+    ],
+    faq: [
+      {
+        question: "When can I visit someone at the Knox County Jail?",
+        answer:
+          "By video from 9 a.m. to 10 p.m. every day, in the jail lobby or remotely through Jail ATM."
+      },
+      {
+        question: "Where do I send mail to a Knox County inmate?",
+        answer:
+          "To Knox County Jail, Ohio, the inmate's name and ID number, P.O. Box 16120, Jonesboro, AR 72401."
+      },
+      {
+        question: "Where is the Knox County Jail?",
+        answer: "At 11540 Upper Gilchrist Road, Mount Vernon, OH 43050; the phone is 740-399-3940."
+      }
+    ]
+  },
+  "ohio/ashland-county": {
+    facilityName: "Ashland County Jail",
+    address: "Sheriff's Office: 1205 East Main Street, Ashland, OH 44805",
+    phone: "419-281-9009",
+    operatedBy: "Ashland County Sheriff's Office",
+    reviewedAt: "December 7, 2026",
+    overview:
+      "The Ashland County Sheriff's Office Corrections Division runs the Ashland County Jail, the only full-service jail in the county, which opened in 2001 with room for 127 people. The Sheriff's page gives the office address, 1205 East Main Street, but not a separate jail address. Corrections answers around the clock at 419-281-9009.",
+    contactSourceLabel: "Official Corrections page",
+    contactSourceUrl: "https://www.ashlandcountysheriff.org/corrections",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Visits are by video through ICSolutions and last 30 minutes. Visitors register at icsolutions.com and schedule at least 24 hours and up to two weeks ahead. Off-site visits from home cost $10; visits on the two kiosks at the Sheriff's Office are free. Minors stay with the adult visitor, though visitors 16 and older may register on their own.",
+        sourceLabel: "Official Corrections page",
+        sourceUrl: "https://www.ashlandcountysheriff.org/corrections"
+      },
+      {
+        title: "Money and commissary",
+        body: "Cash or card deposits can be made at the kiosk in the night lobby, open around the clock, for a $4 fee, or through Access Corrections online or at 866-345-1884. Personal checks and money orders are not accepted. Commissary orders go out Monday and Thursday mornings, and a $50 package can be ordered once a quarter through ashlandpackages.com or 1-800-546-6283.",
+        sourceLabel: "Official Corrections page",
+        sourceUrl: "https://www.ashlandcountysheriff.org/corrections"
+      },
+      {
+        title: "Phone and mail",
+        body: "Letters go to Ashland County Sheriff's Office, the inmate's name and ID number, PO Box 247, Phoenix, MD 21131; mail is scanned to the inmate's tablet. Only standard envelopes and 4x6 photos are accepted. Calls go through ICSolutions at 21 cents a minute, up to 15 minutes, from 7:30 a.m. to 10:30 p.m.; accounts are set up at icsolutions.com or 1-888-506-8407.",
+        sourceLabel: "Official Corrections page",
+        sourceUrl: "https://www.ashlandcountysheriff.org/corrections"
+      },
+      {
+        title: "Bail and court records",
+        body: "The portal lists the bond set for each charge, but the Sheriff's page does not explain how to post it. Call Corrections at 419-281-9009 to ask. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Corrections page",
+        sourceUrl: "https://www.ashlandcountysheriff.org/corrections"
+      }
+    ],
+    faq: [
+      {
+        question: "How do I visit someone at the Ashland County Jail?",
+        answer:
+          "By 30-minute video visit through ICSolutions, scheduled at least 24 hours ahead; kiosk visits at the Sheriff's Office are free."
+      },
+      {
+        question: "Where do I send mail to an Ashland County inmate?",
+        answer:
+          "To Ashland County Sheriff's Office, the inmate's name and ID number, PO Box 247, Phoenix, MD 21131."
+      },
+      {
+        question: "How do I put money on an Ashland County inmate's account?",
+        answer:
+          "At the night lobby kiosk, online through Access Corrections, or by phone at 866-345-1884."
+      }
+    ]
+  },
   "florida/flagler-county": {
     facilityName: "Sheriff Perry Hall Inmate Detention Facility",
     address: "1002 Justice Lane, Bunnell, FL 32110",

@@ -782,6 +782,16 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
       countySlug: "tuscarawas",
       adapterKey: "tuscarawas-county-oh-current-roster",
       sourceHost: "cms3.revize.com"
+    },
+    {
+      countySlug: "knox",
+      adapterKey: "knox-county-oh-current-roster",
+      sourceHost: "www.clerkofcourts.co.knox.oh.us"
+    },
+    {
+      countySlug: "ashland",
+      adapterKey: "ashland-county-oh-current-roster",
+      sourceHost: "ashland-so-oh.zuercherportal.com"
     }
   ]
 };
