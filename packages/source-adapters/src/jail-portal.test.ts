@@ -675,6 +675,36 @@ describe("jail portal source adapter", () => {
         options
       ).statuteCode
     ).toBe("720 ILCS 570/402");
+    expect(
+      parseJailPortalHoldReason(
+        "Charge (ON VIEW): 720 ILCS 5/12-3.05(b-10) - Aggravated Battery (F);",
+        options
+      ).statuteCode
+    ).toBe("720 ILCS 5/12-3.05(b-10)");
+    expect(
+      parseJailPortalHoldReason(
+        "Charge (ON VIEW): 625 ILCS 5/11-501(b)(1.5) - Synthetic Offense (F);",
+        options
+      ).statuteCode
+    ).toBe("625 ILCS 5/11-501(b)(1.5)");
+    expect(
+      parseJailPortalHoldReason("Charge (ON VIEW): 720-5/16-1-1 - Synthetic Theft (M);", options)
+        .statuteCode
+    ).toBe("720-5/16-1-1");
+    expect(
+      parseJailPortalHoldReason("Charge (ON VIEW): 1234 - Failure To Appear (M);", options)
+    ).toMatchObject({ statuteCode: null, description: "Failure To Appear (M)" });
+    expect(
+      parseJailPortalHoldReason(
+        "Warrant: Federal Charge warrant 4:26-cr-40000-SLD-RLH issued by Other, Federal; Bond - No Bond, $0.00;"
+      ).label
+    ).toBe("Federal Charge warrant");
+    expect(() =>
+      parseJailPortalHoldReason(
+        "Charge (ON VIEW): Petition Revoke - 720 ILCS 5/16-1 -:- Retail Theft -:- 26A (M);",
+        options
+      )
+    ).toThrow("HOLD_REASON_UNREADABLE");
     expect(() =>
       parseJailPortalHoldReason(
         "Charge (OTHER): 720 ILCS 5/12-3.2 - Domestic Battery (M);",
