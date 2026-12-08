@@ -344,7 +344,7 @@ const DETAINER_TEXT = new RegExp(String.raw`^Detainer-Out of County Hold: (${STA
 // numbers ("2026MP0000001/2026MP0000002", "WAR#12345"). Type words can carry parentheses, hyphens,
 // or periods ("Bench(FTA) warrant", "Probation Non-Comp. warrant").
 const WARRANT_TEXT = new RegExp(
-  String.raw`^Warrant: ((?:[A-Za-z][A-Za-z().-]*(?: -)? )*?warrant)(?: +[A-Za-z0-9.,/#-]+)*?(?: +issued by [^()]+)?(?: \((?:(?:(${STATUTE})|[A-Za-z]{1,10}|\d{8}) - )?(.+)\))?$`
+  String.raw`^Warrant: ((?:[A-Za-z][A-Za-z().-]*(?: -)? )*?warrant)(?: +[A-Za-z0-9.,/#:-]+)*?(?: +issued by [^()]+)?(?: \((?:(?:(${STATUTE})|[A-Za-z]{1,10}|\d{8}) - )?(.+)\))?$`
 );
 // The South Carolina offense code ("2101 - ") between a code section and the offense.
 const SC_OFFENSE_CODE = /^\d{3,4} - /;
@@ -487,9 +487,11 @@ const OHIO_SECTION_ONLY = new RegExp(`^${OHIO_SECTION}$`);
 // Ohio portals number some holds with a bare four-digit code instead of a section ("Charge: 2951 -
 // Community Control (Probation Violation)"); the code is not a statute and is dropped.
 // Illinois cites the compiled statutes ("720 ILCS 5/12-3.2", "625 ILCS 5/11-501(a)(2)", "720
-// ILCS 570/402") after a heading naming the kind of arrest.
+// ILCS 570/402", or the older "720-5/12-3.2") after a heading naming the kind of arrest; some
+// holds carry the county's four-digit offense code instead ("Charge (ON VIEW): 1234 - Failure To
+// Appear (M)"). Text joined with "-:-" mixes several fields and fails closed.
 const ILLINOIS_CHARGE_TEXT =
-  /^Charge \(([A-Z][A-Z ]{0,30})\): (\d{1,3} ILCS \d{1,4}\/[0-9A-Za-z.-]+(?:\([0-9A-Za-z]{1,4}\))*(?: \([A-Za-z]{1,12}\))?) - (\S.{0,999})$/;
+  /^Charge \(([A-Z][A-Z ]{0,30})\): (?:(\d{1,3}(?: ILCS |-)\d{1,4}\/[0-9A-Za-z.-]+(?:\([0-9A-Za-z.-]{1,6}\))*(?: \([A-Za-z]{1,12}\))?)|\d{4}) - (?!.*-:-)([A-Za-z0-9].{0,999})$/;
 const OHIO_LOCAL_CODE_CHARGE_TEXT = /^Charge: \d{4} - ([A-Za-z][^:]{1,200})$/;
 
 /**
@@ -626,7 +628,7 @@ export function parseJailPortalHoldReason(
   }
   const illinois = head.match(ILLINOIS_CHARGE_TEXT);
   if (illinois && chargeHeadings.includes(illinois[1]!)) {
-    return { label: "Charge", statuteCode: illinois[2]!, description: illinois[3]!, bond };
+    return { label: "Charge", statuteCode: illinois[2] ?? null, description: illinois[3]!, bond };
   }
   const ohioLocal = head.match(OHIO_LOCAL_CODE_CHARGE_TEXT);
   if (ohioLocal) {
