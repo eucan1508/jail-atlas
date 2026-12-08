@@ -232,10 +232,11 @@ with the adapter records disabled and publication approval off.
    (`licking-county-oh.ts`), Lake County through the newest daily in-custody report PDF
    (`lake-county-oh.ts`, about 20 MB), Tuscarawas County through the current inmates report PDF
    (`tuscarawas-county-oh.ts`), Knox County through the jail roster PDF's full charges column
-   (`knox-county-oh.ts`), and Ashland County through its jail portal (`jail-portal.ts`):
+   (`knox-county-oh.ts`), and Ashland and Paulding counties through their jail portals
+   (`jail-portal.ts`):
 
    ```text
-   SOURCE_HOST_ALLOWLIST=clermontsheriff.org,apps.lickingcounty.gov,webapps.lakecountyohio.gov,cms3.revize.com,www.clerkofcourts.co.knox.oh.us,ashland-so-oh.zuercherportal.com
+   SOURCE_HOST_ALLOWLIST=clermontsheriff.org,apps.lickingcounty.gov,webapps.lakecountyohio.gov,cms3.revize.com,www.clerkofcourts.co.knox.oh.us,ashland-so-oh.zuercherportal.com,paulding-so-oh.zuercherportal.com
    pnpm --filter @jail-atlas/ingest-worker dev -- run --state=OH --dry-run
    ```
 

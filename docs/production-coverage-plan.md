@@ -223,7 +223,8 @@ jail portal as its inmate search.
 ## Ohio
 
 Ohio was added on 2026-12-06, after the South Carolina list ran out. No county uses a shared
-template, so each has its own adapter, except Ashland, which uses the shared jail-portal adapter.
+template, so each has its own adapter, except Ashland and Paulding, which use the shared jail-portal
+adapter.
 
 | County     | Official source                                                                                                                                        | Status                                      |
 | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------- |
@@ -233,6 +234,7 @@ template, so each has its own adapter, except Ashland, which uses the shared jai
 | Tuscarawas | [Tuscarawas County Sheriff current inmates report](https://cms3.revize.com/revize/tuscarawas/_assets_/files/Current_Inmates_list_for_TCSO_Website.pdf) | Adapter tested; production approval pending |
 | Knox       | [Knox County jail roster](https://www.clerkofcourts.co.knox.oh.us/jailroster/jailroster.pdf) (full charges column)                                     | Adapter tested; production approval pending |
 | Ashland    | [Ashland County Sheriff active inmates portal](https://ashland-so-oh.zuercherportal.com/#/inmates) (shared jail-portal adapter)                        | Adapter tested; production approval pending |
+| Paulding   | [Paulding County Sheriff current inmates portal](https://paulding-so-oh.zuercherportal.com/#/inmates) (shared jail-portal adapter)                     | Adapter tested; production approval pending |
 
 ## What “API content” means here
 

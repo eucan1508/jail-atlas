@@ -2653,6 +2653,23 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
     sourceStatus: "audit_pending"
   },
   {
+    state: "ohio",
+    stateName: "Ohio",
+    county: "Paulding County",
+    slug: "paulding-county",
+    publishedAt: "2026-12-08",
+    seatCity: "Paulding",
+    h1: "Paulding County Jail Roster & Inmate Search",
+    title: "Paulding County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Paulding County, Ohio current-inmate information for the Paulding County Jail from the Sheriff's current inmates portal, with each charge or hold, its Revised Code section, bond, and capture time.",
+    article:
+      "The Paulding County Sheriff's Office links a current inmates portal under Jail Information on its site. This page shows each person held in the county jail with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
+    officialSourceUrl: "https://paulding-so-oh.zuercherportal.com/#/inmates",
+    officialSourceLabel: "Paulding County Sheriff's current inmates portal",
+    sourceStatus: "audit_pending"
+  },
+  {
     state: "missouri",
     stateName: "Missouri",
     county: "Cape Girardeau County",

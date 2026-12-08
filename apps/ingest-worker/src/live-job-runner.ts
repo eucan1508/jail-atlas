@@ -309,8 +309,10 @@ export function createLiveSourceAdapter(
     userAgent: "JailAtlas/1.0 (+official-source-ingest)",
     // The Athens-Clarke County listing server takes about 50 seconds to build its page, and the
     // Anderson County, SC portal list (about 525 people with a photo each) sometimes takes more
-    // than the 15-second default. The Lake County, OH daily report is a PDF of about 20 MB.
+    // than the 15-second default. The Lake County, OH daily report is a PDF of about 20 MB. The
+    // Mobile County, AL report takes about 7 seconds and sometimes passes 15 at busy hours.
     ...(source.adapterKey === ATHENS_CLARKE_COUNTY_GA_ADAPTER_KEY ||
+    source.adapterKey === MOBILE_COUNTY_AL_ADAPTER_KEY ||
     source.adapterKey === ANDERSON_COUNTY_SC_JAIL_PORTAL.adapterKey ||
     source.adapterKey === LAKE_COUNTY_OH_ADAPTER_KEY
       ? { timeoutMs: 60_000 }
