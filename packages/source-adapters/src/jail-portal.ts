@@ -220,6 +220,16 @@ export const ASHLAND_COUNTY_OH_JAIL_PORTAL: JailPortalConfig = {
   inCustodyFilter: "timestamp_with_filters"
 };
 
+export const PAULDING_COUNTY_OH_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "paulding-county-oh-current-roster",
+  countyName: "Paulding County",
+  diagnosticPrefix: "PAULDING_COUNTY_OH",
+  origin: "https://paulding-so-oh.zuercherportal.com",
+  sourcePath: "/#/inmates",
+  sessionToken: false,
+  inCustodyFilter: "timestamp_with_filters"
+};
+
 const JAIL_PORTALS = [
   CLINTON_COUNTY_JAIL_PORTAL,
   MARSHALL_COUNTY_JAIL_PORTAL,
@@ -236,7 +246,8 @@ const JAIL_PORTALS = [
   LAURENS_COUNTY_SC_JAIL_PORTAL,
   UNION_COUNTY_SC_JAIL_PORTAL,
   COLLETON_COUNTY_SC_JAIL_PORTAL,
-  ASHLAND_COUNTY_OH_JAIL_PORTAL
+  ASHLAND_COUNTY_OH_JAIL_PORTAL,
+  PAULDING_COUNTY_OH_JAIL_PORTAL
 ] as const;
 
 /** The portal configuration for an adapter key, or undefined when the key is not a jail portal. */

@@ -792,6 +792,11 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
       countySlug: "ashland",
       adapterKey: "ashland-county-oh-current-roster",
       sourceHost: "ashland-so-oh.zuercherportal.com"
+    },
+    {
+      countySlug: "paulding",
+      adapterKey: "paulding-county-oh-current-roster",
+      sourceHost: "paulding-so-oh.zuercherportal.com"
     }
   ]
 };

@@ -4484,6 +4484,59 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
+  "ohio/paulding-county": {
+    facilityName: "Paulding County Jail",
+    address: "Sheriff's Office: 500 East Perry Street, Paulding, OH 45879",
+    phone: "419-399-2170",
+    operatedBy: "Paulding County Sheriff's Office",
+    reviewedAt: "December 8, 2026",
+    overview:
+      "The Paulding County Sheriff's Office runs the Paulding County Jail, which reopened as a full-service jail in 2017 and holds up to 52 people. The Sheriff's site gives the office address, 500 East Perry Street in Paulding, but not a separate jail address. The jail answers at 419-399-2170.",
+    contactSourceLabel: "Official Corrections page",
+    contactSourceUrl: "https://www.pauldingohsheriff.com/corrections/",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Visits are scheduled through ICSolutions, which the Sheriff's site links under Jail Information. The site does not post visiting hours; call the jail at 419-399-2170 to ask.",
+        sourceLabel: "Official Sheriff's Office site",
+        sourceUrl: "https://www.pauldingohsheriff.com/"
+      },
+      {
+        title: "Money and commissary",
+        body: "Commissary money and bonds go through Access Corrections, and jail fees can be paid online through the county's LexisNexis payment page. Both are linked under Jail Information on the Sheriff's site.",
+        sourceLabel: "Official Sheriff's Office site",
+        sourceUrl: "https://www.pauldingohsheriff.com/"
+      },
+      {
+        title: "Phone and mail",
+        body: "Prepaid phone service is bought through ICSolutions. The Sheriff's site does not post a mailing address for inmates; call the jail at 419-399-2170 before sending mail.",
+        sourceLabel: "Official Sheriff's Office site",
+        sourceUrl: "https://www.pauldingohsheriff.com/"
+      },
+      {
+        title: "Bail and court records",
+        body: "The portal lists the bond set for each charge, and the Sheriff's site points to Access Corrections for bonds. Call the jail at 419-399-2170 with questions. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Sheriff's Office site",
+        sourceUrl: "https://www.pauldingohsheriff.com/"
+      }
+    ],
+    faq: [
+      {
+        question: "How do I visit someone at the Paulding County Jail?",
+        answer: "Visits are scheduled through ICSolutions; call the jail at 419-399-2170 for hours."
+      },
+      {
+        question: "How do I put money on a Paulding County inmate's account?",
+        answer:
+          "Through Access Corrections, which the Sheriff's site links for commissary and bonds."
+      },
+      {
+        question: "How do I reach the Paulding County Jail?",
+        answer:
+          "Call 419-399-2170. The Sheriff's Office is at 500 East Perry Street, Paulding, OH 45879."
+      }
+    ]
+  },
   "florida/flagler-county": {
     facilityName: "Sheriff Perry Hall Inmate Detention Facility",
     address: "1002 Justice Lane, Bunnell, FL 32110",

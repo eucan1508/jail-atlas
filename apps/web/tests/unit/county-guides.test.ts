@@ -154,6 +154,7 @@ const liveCountyKeys = [
   "ohio/tuscarawas-county",
   "ohio/knox-county",
   "ohio/ashland-county",
+  "ohio/paulding-county",
   "oklahoma/mayes-county"
 ] as const;
 
