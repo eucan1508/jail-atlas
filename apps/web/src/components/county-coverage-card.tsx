@@ -24,7 +24,8 @@ export function CountyCoverageCard({
     florida: "FL",
     georgia: "GA",
     "south-carolina": "SC",
-    ohio: "OH"
+    ohio: "OH",
+    illinois: "IL"
   }[entry.state];
 
   return (

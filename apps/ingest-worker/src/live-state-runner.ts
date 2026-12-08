@@ -7,7 +7,7 @@ import { runCountySequence, type CountyIngestResult } from "./county-sequence.ts
 import type { WorkerConfig } from "./config.ts";
 
 export type LiveState =
-  "IA" | "MN" | "TX" | "AR" | "OK" | "MO" | "KS" | "AL" | "FL" | "GA" | "SC" | "OH";
+  "IA" | "MN" | "TX" | "AR" | "OK" | "MO" | "KS" | "AL" | "FL" | "GA" | "SC" | "OH" | "IL";
 
 export type LiveStateSource = Readonly<{
   countySlug: string;
@@ -797,6 +797,13 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
       countySlug: "paulding",
       adapterKey: "paulding-county-oh-current-roster",
       sourceHost: "paulding-so-oh.zuercherportal.com"
+    }
+  ],
+  IL: [
+    {
+      countySlug: "rock-island",
+      adapterKey: "rock-island-county-il-current-roster",
+      sourceHost: "rockisland-911-il.zuercherportal.com"
     }
   ]
 };

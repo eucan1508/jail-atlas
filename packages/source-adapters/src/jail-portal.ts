@@ -230,6 +230,16 @@ export const PAULDING_COUNTY_OH_JAIL_PORTAL: JailPortalConfig = {
   inCustodyFilter: "timestamp_with_filters"
 };
 
+export const ROCK_ISLAND_COUNTY_IL_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "rock-island-county-il-current-roster",
+  countyName: "Rock Island County",
+  diagnosticPrefix: "ROCK_ISLAND_COUNTY_IL",
+  origin: "https://rockisland-911-il.zuercherportal.com",
+  sourcePath: "/#/inmates",
+  sessionToken: false,
+  inCustodyFilter: "timestamp_with_filters"
+};
+
 const JAIL_PORTALS = [
   CLINTON_COUNTY_JAIL_PORTAL,
   MARSHALL_COUNTY_JAIL_PORTAL,
@@ -247,7 +257,8 @@ const JAIL_PORTALS = [
   UNION_COUNTY_SC_JAIL_PORTAL,
   COLLETON_COUNTY_SC_JAIL_PORTAL,
   ASHLAND_COUNTY_OH_JAIL_PORTAL,
-  PAULDING_COUNTY_OH_JAIL_PORTAL
+  PAULDING_COUNTY_OH_JAIL_PORTAL,
+  ROCK_ISLAND_COUNTY_IL_JAIL_PORTAL
 ] as const;
 
 /** The portal configuration for an adapter key, or undefined when the key is not a jail portal. */

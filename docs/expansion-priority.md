@@ -248,6 +248,56 @@ Wood, Allen, Muskingum, Hancock (search apps), Scioto (no charges), Lawrence (sc
 Harrison (weekly manual PDF), Shelby (portal not linked), and Fairfield, Wayne, Columbiana,
 Ashtabula, Geauga, Erie, Marion, Jefferson (no online roster found).
 
+Checked again 2026-12-08 after Paulding: no other Ohio county links a Zuercher jail portal (Shelby's
+portal is still not linked from the Sheriff's site; Highland's was in maintenance), so the Ohio list
+is done.
+
+## California list (built 2026-12-08)
+
+Checked at the source on 2026-12-08, after the Ohio list ran out. Every large county is name search
+only, behind a CAPTCHA, or blocks automated requests (403, Cloudflare, Akamai). Five counties post a
+full list; none passes the source rules today, so no California county was added.
+
+| #   | County   | People | Source                                                                                      | Status                                                                                                         |
+| --- | -------- | ------ | ------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| 1   | Kings    | ~306   | County inmate locator (inmatelocator.countyofkings.com), charges only on each person's page | Skipped 2026-12-08 (the Sheriff's page that should link it returns 403; about 300 detail requests per refresh) |
+| 2   | Humboldt | ~269   | Daily Alpha Population Profile PDF on the county's Jail Reports page                        | Skipped 2026-12-08 (charge codes only; case numbers run into the charge code; long names wrap without spaces)  |
+| 3   | Napa     | ~259   | County CJNet in-custody report (app.napacounty.gov)                                         | Skipped 2026-12-08 (charge codes only; the county page that should link it returns 403)                        |
+| 4   | Tehama   | ~245   | Sheriff's current inmate listing (inmates.tehamaso.org), plain HTTP                         | Skipped 2026-12-08 (section numbers only, without the code name; a waiting page in front of the list)          |
+| 5   | Sutter   | —      | Zuercher jail portal (sutter-so-ca.zuercherportal.com)                                      | Skipped 2026-12-08 (the Sheriff's site returns 403, so the link cannot be confirmed)                           |
+
+Not usable: Los Angeles, San Bernardino, Alameda, San Joaquin, Sacramento, Sonoma (CAPTCHA), Orange
+(account required), Riverside, Fresno, Kern, Santa Clara, San Mateo, Solano, Santa Barbara, San Luis
+Obispo, Santa Cruz, Nevada (name search only), San Diego, Contra Costa, Stanislaus, Monterey, Yuba,
+San Benito (403), Ventura, Tulare, Placer, Marin, Shasta, Tuolumne, Glenn, Merced, Butte (Cloudflare
+or firewall), El Dorado, Lake, Amador (vendor API refuses requests), San Francisco, Yolo, Trinity,
+Colusa (VINE or locator only), Mendocino (booking log with birth dates), Madera, Siskiyou (portal
+unreachable), and Imperial, Calaveras, Del Norte, Inyo, Mono, Sierra, Mariposa, Lassen, Plumas,
+Modoc, Alpine (no online roster found).
+
+## Illinois list (built 2026-12-08)
+
+Checked at the source on 2026-12-08, after California turned up no usable county. Cook offers name
+search only, and most other large counties are behind a CAPTCHA, a bot check, or a 403. Counties are
+ranked by people held, with the jail portals (no count shown) after the lists that show one.
+
+| #   | County      | People | Source                                                                                                       | Status                                                                     |
+| --- | ----------- | ------ | ------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------- |
+| 1   | Will        | —      | Sheriff's inmate list on the county site                                                                     | Skipped 2026-12-08 (the site's robots.txt disallows automated reading)     |
+| 2   | Coles       | ~211   | Sheriff's current inmate list                                                                                | Skipped 2026-12-08 (charge text cut at 100 characters for about 14 people) |
+| 3   | Adams       | ~155   | Sheriff's current inmate list                                                                                | Skipped 2026-12-08 (charge cells cut off mid-word, e.g. "Use of")          |
+| 4   | Rock Island | —      | Zuercher jail portal (rockisland-911-il.zuercherportal.com) linked as Inmate Listings from the county's site | Added 2026-12-08                                                           |
+| 5   | Menard      | —      | Zuercher jail portal (menard-911-il.zuercherportal.com) linked from the Sheriff's page                       | To do                                                                      |
+| 6   | Clay        | —      | Jail portal linked from the Sheriff's page                                                                   | To do                                                                      |
+| 7   | Sangamon    | —      | Full roster page on sangamonil.gov, loaded by script                                                         | To check (count and charge text not yet confirmed)                         |
+
+Not usable: Cook, Kane, Peoria (name search only), DuPage (CAPTCHA), Lake, Champaign (Cloudflare),
+St. Clair (bot check), Winnebago, Kendall (403), McHenry (PDF a month old; the site points to an
+app), Tazewell (charges cut at 30 characters), Kankakee, Macon, Massac (server errors), LaSalle,
+Vermilion, Williamson, Stephenson (unreachable), Knox (app only), Crawford (letter-paged, no
+charges), McDonough, Whiteside (portal not linked; McDonough's also lists released people), Wayne
+(portal in maintenance), McLean (VINE only), and Madison, DeKalb, Jackson (no online roster found).
+
 ## New states, in order
 
 1. **Florida** (demand 76): approved and started 2026-11-16; see the Florida list above.
@@ -256,6 +306,9 @@ Ashtabula, Geauga, Erie, Marion, Jefferson (no online roster found).
 3. **South Carolina** (29; highest per-capita "inmate search" interest in the country): started
    2026-12-03 after the Georgia list ran out; see the South Carolina list above.
 4. **Ohio** (38): started 2026-12-06 after the South Carolina list ran out; see the Ohio list above.
+5. **California** (41): checked 2026-12-08 after the Ohio list ran out; no county passes the source
+   rules today (see the California list above).
+6. **Illinois** (33): started 2026-12-08 after California; see the Illinois list above.
 
 ## Notes
 

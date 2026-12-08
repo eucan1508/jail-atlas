@@ -4537,6 +4537,59 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
+  "illinois/rock-island-county": {
+    facilityName: "Rock Island County Jail",
+    address: "1317 Third Avenue, Rock Island, IL 61201",
+    phone: "309-558-3432",
+    operatedBy: "Rock Island County Sheriff's Office",
+    reviewedAt: "December 8, 2026",
+    overview:
+      "The Rock Island County Sheriff's Office runs the Rock Island County Jail at 1317 Third Avenue in Rock Island. The county's Inmate Services page links the current inmate list and explains visits, commissary, and mail. The correctional center answers at 309-558-3432.",
+    contactSourceLabel: "Official Inmate Services page",
+    contactSourceUrl: "https://rockislandcountyil.gov/323/Inmate-Services",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Remote video visits run every day from 8 to 11 AM, 12 to 2:30 PM, and 5 to 9 PM. Onsite kiosk visits are on Thursday and Sunday from 5 to 9 PM and must be scheduled at least 24 hours ahead. Visitors register with Combined Public Communications at inmatesales.com.",
+        sourceLabel: "Official Inmate Services page",
+        sourceUrl: "https://rockislandcountyil.gov/323/Inmate-Services"
+      },
+      {
+        title: "Money and commissary",
+        body: "Commissary orders close at 8 PM on Sunday. Family and friends can also send iCare packages, which the Inmate Services page describes.",
+        sourceLabel: "Official Inmate Services page",
+        sourceUrl: "https://rockislandcountyil.gov/323/Inmate-Services"
+      },
+      {
+        title: "Mail",
+        body: "Personal mail goes to the detainee's name and ID number, Rock Island County Jail, IL, PO Box 76550, Highland Heights, KY 41076, where it is scanned. Legal mail and money orders go to the jail itself at 1317 Third Avenue, Rock Island, IL 61201.",
+        sourceLabel: "Official Inmate Mail page",
+        sourceUrl: "https://rockislandcountyil.gov/684/Inmate-Mail"
+      },
+      {
+        title: "Bail and court records",
+        body: "Bond can be paid at the jail or through CourtMoney, as the Inmate Services page explains. The portal lists the bond set for each charge. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Inmate Services page",
+        sourceUrl: "https://rockislandcountyil.gov/323/Inmate-Services"
+      }
+    ],
+    faq: [
+      {
+        question: "When can I visit someone at the Rock Island County Jail?",
+        answer:
+          "Remote video visits run daily, 8 to 11 AM, 12 to 2:30 PM, and 5 to 9 PM. Onsite kiosk visits are Thursday and Sunday, 5 to 9 PM, booked 24 hours ahead."
+      },
+      {
+        question: "Where do I send mail to a Rock Island County inmate?",
+        answer:
+          "Personal mail goes to PO Box 76550, Highland Heights, KY 41076, with the person's name and ID number. Legal mail goes to the jail at 1317 Third Avenue, Rock Island, IL 61201."
+      },
+      {
+        question: "How do I reach the Rock Island County Jail?",
+        answer: "Call the correctional center at 309-558-3432."
+      }
+    ]
+  },
   "florida/flagler-county": {
     facilityName: "Sheriff Perry Hall Inmate Detention Facility",
     address: "1002 Justice Lane, Bunnell, FL 32110",

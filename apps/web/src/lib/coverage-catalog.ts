@@ -12,7 +12,8 @@ export type CoverageState =
   | "florida"
   | "georgia"
   | "south-carolina"
-  | "ohio";
+  | "ohio"
+  | "illinois";
 
 export type CountyCoverageBrief = Readonly<{
   state: CoverageState;
@@ -2667,6 +2668,23 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
       "The Paulding County Sheriff's Office links a current inmates portal under Jail Information on its site. This page shows each person held in the county jail with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
     officialSourceUrl: "https://paulding-so-oh.zuercherportal.com/#/inmates",
     officialSourceLabel: "Paulding County Sheriff's current inmates portal",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "illinois",
+    stateName: "Illinois",
+    county: "Rock Island County",
+    slug: "rock-island-county",
+    publishedAt: "2026-12-08",
+    seatCity: "Rock Island",
+    h1: "Rock Island County Jail Roster & Inmate Search",
+    title: "Rock Island County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Rock Island County, Illinois current-inmate information for the Rock Island County Jail from the Sheriff's inmate listings portal, with each charge or hold, its statute, bond, and capture time.",
+    article:
+      "The Rock Island County Sheriff's Office links an inmate listings portal from its Inmate Services pages. This page shows each person held in the county jail with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
+    officialSourceUrl: "https://rockisland-911-il.zuercherportal.com/#/inmates",
+    officialSourceLabel: "Rock Island County Sheriff's inmate listings portal",
     sourceStatus: "audit_pending"
   },
   {

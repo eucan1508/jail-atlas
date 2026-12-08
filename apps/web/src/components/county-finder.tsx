@@ -67,7 +67,8 @@ export function CountyFinder({
                     florida: "FL",
                     georgia: "GA",
                     "south-carolina": "SC",
-                    ohio: "OH"
+                    ohio: "OH",
+                    illinois: "IL"
                   }[county.state]
                 }
               </span>
