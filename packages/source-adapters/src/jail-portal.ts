@@ -873,7 +873,10 @@ const SHAPE_WORDS = new Set([
   "MISDEMEANOR"
 ]);
 
-const CHARGE_HEADING = /^(Charge \([A-Za-z -]{1,40}\):)(.*)$/;
+// A hold's heading ("Charge (ON VIEW):", "Out of County Hold:") and a bond's type ("Bond - No
+// Bond") are the portal's own form text when at least three people share them.
+const FORM_HEADING = /^([A-Za-z][A-Za-z ()/-]{0,40}:)(.*)$/;
+const FORM_BOND = /^(Bond - [A-Za-z][A-Za-z /-]{0,30})(,.*)?$/;
 
 export function unreadableHoldReasonShapes(
   answer: unknown,
@@ -882,15 +885,23 @@ export function unreadableHoldReasonShapes(
   const list = PortalListSchema.safeParse(answer);
   if (!list.success) return [];
   const shapes = new Set<string>();
-  const headingPeople = new Map<string, Set<number>>();
+  const formPeople = new Map<string, Set<number>>();
+  const note = (text: string | undefined, index: number): void => {
+    if (text) formPeople.set(text, (formPeople.get(text) ?? new Set()).add(index));
+  };
   list.data.records.forEach((raw, index) => {
     const record = PortalRecordSchema.safeParse(raw);
     if (!record.success) return;
     for (const entry of (record.data.hold_reasons ?? "").split(/<br\s*\/?>/i)) {
-      const heading = normalizeText(entry).trim().match(CHARGE_HEADING)?.[1];
-      if (heading) headingPeople.set(heading, (headingPeople.get(heading) ?? new Set()).add(index));
+      const parts = normalizeText(entry)
+        .split(";")
+        .map((part) => part.trim());
+      note(parts[0]?.match(FORM_HEADING)?.[1], index);
+      for (const part of parts.slice(1)) note(part.match(FORM_BOND)?.[1], index);
     }
   });
+  const shared = (text: string | undefined): boolean =>
+    text !== undefined && (formPeople.get(text)?.size ?? 0) >= 3;
   for (const raw of list.data.records) {
     const record = PortalRecordSchema.safeParse(raw);
     if (!record.success) continue;
@@ -917,14 +928,13 @@ export function unreadableHoldReasonShapes(
             )
             .join("")
             .slice(0, 160);
-        // A "Charge (<heading>):" heading shared by at least three people is the portal's own
-        // form text, so it is kept as is; any other heading is masked like the rest.
-        const heading = (parts[0] ?? "").match(CHARGE_HEADING);
-        const head =
-          heading && (headingPeople.get(heading[1]!)?.size ?? 0) >= 3
-            ? `${heading[1]}${mask(heading[2]!)}`
-            : mask(parts[0] ?? "");
-        const tail = parts.slice(1).map(mask);
+        // Shared form text is kept as is; everything else is masked.
+        const keepForm = (text: string, form: RegExp): string => {
+          const match = text.match(form);
+          return match && shared(match[1]) ? `${match[1]}${mask(match[2] ?? "")}` : mask(text);
+        };
+        const head = keepForm(parts[0] ?? "", FORM_HEADING);
+        const tail = parts.slice(1).map((part) => keepForm(part, FORM_BOND));
         shapes.add([head, ...tail].join(" | ").replace(/\d/g, "9"));
         if (shapes.size >= 15) return [...shapes];
       }
