@@ -4537,56 +4537,56 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
-  "illinois/rock-island-county": {
-    facilityName: "Rock Island County Jail",
-    address: "1317 Third Avenue, Rock Island, IL 61201",
-    phone: "309-558-3432",
-    operatedBy: "Rock Island County Sheriff's Office",
+  "illinois/menard-county": {
+    facilityName: "Menard County Detention Facility",
+    address: "315 South Sixth Street, Petersburg, IL 62675",
+    phone: "217-632-2273",
+    operatedBy: "Menard County Sheriff's Office",
     reviewedAt: "December 8, 2026",
     overview:
-      "The Rock Island County Sheriff's Office runs the Rock Island County Jail at 1317 Third Avenue in Rock Island. The county's Inmate Services page links the current inmate list and explains visits, commissary, and mail. The correctional center answers at 309-558-3432.",
-    contactSourceLabel: "Official Inmate Services page",
-    contactSourceUrl: "https://rockislandcountyil.gov/323/Inmate-Services",
+      "The Menard County Sheriff's Office runs the Menard County Detention Facility at 315 South Sixth Street in Petersburg, along Illinois Route 97. It opened in 1984, is staffed around the clock, and holds people arrested or sentenced locally along with some held for federal prosecution. The jail answers at 217-632-2273; the Sheriff's office is on the second floor of the courthouse at 102 South Seventh Street.",
+    contactSourceLabel: "Official Sheriff's page",
+    contactSourceUrl: "https://menardcountyil.com/elected-officials/sh/",
     sections: [
       {
         title: "Visitation",
-        body: "Remote video visits run every day from 8 to 11 AM, 12 to 2:30 PM, and 5 to 9 PM. Onsite kiosk visits are on Thursday and Sunday from 5 to 9 PM and must be scheduled at least 24 hours ahead. Visitors register with Combined Public Communications at inmatesales.com.",
-        sourceLabel: "Official Inmate Services page",
-        sourceUrl: "https://rockislandcountyil.gov/323/Inmate-Services"
+        body: "Visits are on Sunday from 1:30 to 4 PM and Wednesday from 6 to 8 PM, one 20-minute visit per person each visiting day. Sign-in starts half an hour before. There are no contact visits; visitors need photo ID, may be searched, and must be 18 or come with a legal guardian. Electronic devices are not allowed in the booths.",
+        sourceLabel: "Official Sheriff's page",
+        sourceUrl: "https://menardcountyil.com/elected-officials/sh/"
       },
       {
         title: "Money and commissary",
-        body: "Commissary orders close at 8 PM on Sunday. Family and friends can also send iCare packages, which the Inmate Services page describes.",
-        sourceLabel: "Official Inmate Services page",
-        sourceUrl: "https://rockislandcountyil.gov/323/Inmate-Services"
+        body: "Stellar Services runs commissary. Money can be added online through JailATM or at the kiosk in the jail lobby, and correctional staff take money orders at the window. Clothing and hygiene items are not accepted from outside; they are bought through commissary.",
+        sourceLabel: "Official Sheriff's page",
+        sourceUrl: "https://menardcountyil.com/elected-officials/sh/"
       },
       {
-        title: "Mail",
-        body: "Personal mail goes to the detainee's name and ID number, Rock Island County Jail, IL, PO Box 76550, Highland Heights, KY 41076, where it is scanned. Legal mail and money orders go to the jail itself at 1317 Third Avenue, Rock Island, IL 61201.",
-        sourceLabel: "Official Inmate Mail page",
-        sourceUrl: "https://rockislandcountyil.gov/684/Inmate-Mail"
+        title: "Phone and mail",
+        body: "NCIC Inmate Communications runs the phone system, and phone cards are not accepted. The Sheriff's page does not post a mailing address for inmates; call the jail at 217-632-2273 before sending mail. Soft-cover books left at the jail go to the jail library.",
+        sourceLabel: "Official Sheriff's page",
+        sourceUrl: "https://menardcountyil.com/elected-officials/sh/"
       },
       {
         title: "Bail and court records",
-        body: "Bond can be paid at the jail or through CourtMoney, as the Inmate Services page explains. The portal lists the bond set for each charge. A listing is a record of a booking, not a finding of guilt.",
-        sourceLabel: "Official Inmate Services page",
-        sourceUrl: "https://rockislandcountyil.gov/323/Inmate-Services"
+        body: "Cash and card payments, bonds included, go in the lobby kiosk, and bonds can also be posted online through JailATM. The portal lists the bond set for each charge. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Sheriff's page",
+        sourceUrl: "https://menardcountyil.com/elected-officials/sh/"
       }
     ],
     faq: [
       {
-        question: "When can I visit someone at the Rock Island County Jail?",
+        question: "When can I visit someone at the Menard County jail?",
         answer:
-          "Remote video visits run daily, 8 to 11 AM, 12 to 2:30 PM, and 5 to 9 PM. Onsite kiosk visits are Thursday and Sunday, 5 to 9 PM, booked 24 hours ahead."
+          "Sunday 1:30 to 4 PM and Wednesday 6 to 8 PM, one 20-minute visit each day. Sign-in opens half an hour before, and there are no contact visits."
       },
       {
-        question: "Where do I send mail to a Rock Island County inmate?",
+        question: "How do I put money on a Menard County inmate's account?",
         answer:
-          "Personal mail goes to PO Box 76550, Highland Heights, KY 41076, with the person's name and ID number. Legal mail goes to the jail at 1317 Third Avenue, Rock Island, IL 61201."
+          "Online through JailATM, at the lobby kiosk, or with a money order handed to staff at the window."
       },
       {
-        question: "How do I reach the Rock Island County Jail?",
-        answer: "Call the correctional center at 309-558-3432."
+        question: "How do I reach the Menard County jail?",
+        answer: "Call 217-632-2273. The jail is at 315 South Sixth Street, Petersburg, IL 62675."
       }
     ]
   },

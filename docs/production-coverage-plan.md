@@ -239,11 +239,11 @@ adapter.
 ## Illinois
 
 Illinois was added on 2026-12-08, after California turned up no county that passes the source rules.
-Rock Island County uses the shared jail-portal adapter.
+Menard County uses the shared jail-portal adapter.
 
-| County      | Official source                                                                                                                  | Status                                      |
-| ----------- | -------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
-| Rock Island | [Rock Island County inmate listings portal](https://rockisland-911-il.zuercherportal.com/#/inmates) (shared jail-portal adapter) | Adapter tested; production approval pending |
+| County | Official source                                                                                               | Status                                      |
+| ------ | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| Menard | [Menard County Sheriff jail portal](https://menard-911-il.zuercherportal.com/#/) (shared jail-portal adapter) | Adapter tested; production approval pending |
 
 ## What “API content” means here
 

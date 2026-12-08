@@ -240,10 +240,10 @@ with the adapter records disabled and publication approval off.
    pnpm --filter @jail-atlas/ingest-worker dev -- run --state=OH --dry-run
    ```
 
-   Illinois runs Rock Island County through its jail portal (`jail-portal.ts`):
+   Illinois runs Menard County through its jail portal (`jail-portal.ts`):
 
    ```text
-   SOURCE_HOST_ALLOWLIST=rockisland-911-il.zuercherportal.com
+   SOURCE_HOST_ALLOWLIST=menard-911-il.zuercherportal.com
    pnpm --filter @jail-atlas/ingest-worker dev -- run --state=IL --dry-run
    ```
 
