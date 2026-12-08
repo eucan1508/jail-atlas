@@ -764,6 +764,30 @@ describe("jail portal source adapter", () => {
     expect(JSON.stringify(shapes)).not.toMatch(/TESTER|SYNTHETIC|2500/);
   });
 
+  it("keeps a charge heading only when several people share it", () => {
+    const person = (name: string, heading: string) => ({
+      name,
+      hold_reasons: `Charge (${heading}): 720 ILCS 5/12-3.2 - SYNTHETIC BATTERY (M); Bond - No Bond;`,
+      is_juvenile: false,
+      release_date: null,
+      arrest_date: null
+    });
+    const shapes = unreadableHoldReasonShapes({
+      total_record_count: 4,
+      records: [
+        person("TESTER, ALPHA", "Form Words"),
+        person("TESTER, BRAVO", "Form Words"),
+        person("TESTER, CHARLIE", "Form Words"),
+        person("TESTER, DELTA", "Lonely Heading")
+      ]
+    });
+    expect(shapes).toEqual([
+      "Charge (Form Words): 999 ILCS 9/99-9.9 - x x (x) | Bond - No Bond",
+      "Charge (x x): 999 ILCS 9/99-9.9 - x x (x) | Bond - No Bond"
+    ]);
+    expect(JSON.stringify(shapes)).not.toMatch(/TESTER|SYNTHETIC|Lonely/);
+  });
+
   it("refuses a source URL other than the approved portal page", async () => {
     const result = await runSourceAdapter(
       adapter(),
