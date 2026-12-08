@@ -833,7 +833,7 @@ describe("jail portal source adapter", () => {
   it("keeps a charge heading only when several people share it", () => {
     const person = (name: string, heading: string) => ({
       name,
-      hold_reasons: `Charge (${heading}): 720 ILCS 5/12-3.2 - SYNTHETIC BATTERY (M); Bond - No Bond;`,
+      hold_reasons: `Charge (${heading}): 720 ILCS 5/12-3.2 - SYNTHETIC BATTERY (M); Bond - Odd Hold, $5.00;`,
       is_juvenile: false,
       release_date: null,
       arrest_date: null
@@ -848,8 +848,8 @@ describe("jail portal source adapter", () => {
       ]
     });
     expect(shapes).toEqual([
-      "Charge (Form Words): 999 ILCS 9/99-9.9 - x x (x) | Bond - No Bond",
-      "Charge (x x): 999 ILCS 9/99-9.9 - x x (x) | Bond - No Bond"
+      "Charge (Form Words): 999 ILCS 9/99-9.9 - x x (x) | Bond - Odd Hold, $9.99",
+      "Charge (x x): 999 ILCS 9/99-9.9 - x x (x) | Bond - Odd Hold, $9.99"
     ]);
     expect(JSON.stringify(shapes)).not.toMatch(/TESTER|SYNTHETIC|Lonely/);
   });
