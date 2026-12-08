@@ -801,9 +801,9 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
   ],
   IL: [
     {
-      countySlug: "rock-island",
-      adapterKey: "rock-island-county-il-current-roster",
-      sourceHost: "rockisland-911-il.zuercherportal.com"
+      countySlug: "menard",
+      adapterKey: "menard-county-il-current-roster",
+      sourceHost: "menard-911-il.zuercherportal.com"
     }
   ]
 };

@@ -281,15 +281,15 @@ Checked at the source on 2026-12-08, after California turned up no usable county
 search only, and most other large counties are behind a CAPTCHA, a bot check, or a 403. Counties are
 ranked by people held, with the jail portals (no count shown) after the lists that show one.
 
-| #   | County      | People | Source                                                                                                       | Status                                                                     |
-| --- | ----------- | ------ | ------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------- |
-| 1   | Will        | —      | Sheriff's inmate list on the county site                                                                     | Skipped 2026-12-08 (the site's robots.txt disallows automated reading)     |
-| 2   | Coles       | ~211   | Sheriff's current inmate list                                                                                | Skipped 2026-12-08 (charge text cut at 100 characters for about 14 people) |
-| 3   | Adams       | ~155   | Sheriff's current inmate list                                                                                | Skipped 2026-12-08 (charge cells cut off mid-word, e.g. "Use of")          |
-| 4   | Rock Island | —      | Zuercher jail portal (rockisland-911-il.zuercherportal.com) linked as Inmate Listings from the county's site | Added 2026-12-08                                                           |
-| 5   | Menard      | —      | Zuercher jail portal (menard-911-il.zuercherportal.com) linked from the Sheriff's page                       | To do                                                                      |
-| 6   | Clay        | —      | Jail portal linked from the Sheriff's page                                                                   | To do                                                                      |
-| 7   | Sangamon    | —      | Full roster page on sangamonil.gov, loaded by script                                                         | To check (count and charge text not yet confirmed)                         |
+| #   | County      | People | Source                                                                                                       | Status                                                                                                                            |
+| --- | ----------- | ------ | ------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | Will        | —      | Sheriff's inmate list on the county site                                                                     | Skipped 2026-12-08 (the site's robots.txt disallows automated reading)                                                            |
+| 2   | Coles       | ~211   | Sheriff's current inmate list                                                                                | Skipped 2026-12-08 (charge text cut at 100 characters for about 14 people)                                                        |
+| 3   | Adams       | ~155   | Sheriff's current inmate list                                                                                | Skipped 2026-12-08 (charge cells cut off mid-word, e.g. "Use of")                                                                 |
+| 4   | Rock Island | —      | Zuercher jail portal (rockisland-911-il.zuercherportal.com) linked as Inmate Listings from the county's site | Skipped 2026-12-08 (some holds join several fields with "-:-" and sentenced holds are free text, so not every charge can be read) |
+| 5   | Menard      | —      | Zuercher jail portal (menard-911-il.zuercherportal.com) linked from the Sheriff's page (home page link)      | Added 2026-12-08                                                                                                                  |
+| 6   | Clay        | —      | Jail portal linked from the Sheriff's page                                                                   | To do                                                                                                                             |
+| 7   | Sangamon    | —      | Full roster page on sangamonil.gov, loaded by script                                                         | To check (count and charge text not yet confirmed)                                                                                |
 
 Not usable: Cook, Kane, Peoria (name search only), DuPage (CAPTCHA), Lake, Champaign (Cloudflare),
 St. Clair (bot check), Winnebago, Kendall (403), McHenry (PDF a month old; the site points to an

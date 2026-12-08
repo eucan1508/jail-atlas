@@ -2673,18 +2673,18 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
   {
     state: "illinois",
     stateName: "Illinois",
-    county: "Rock Island County",
-    slug: "rock-island-county",
+    county: "Menard County",
+    slug: "menard-county",
     publishedAt: "2026-12-08",
-    seatCity: "Rock Island",
-    h1: "Rock Island County Jail Roster & Inmate Search",
-    title: "Rock Island County Jail Roster & Inmate Search - JailAtlas.com",
+    seatCity: "Petersburg",
+    h1: "Menard County Jail Roster & Inmate Search",
+    title: "Menard County Jail Roster & Inmate Search - JailAtlas.com",
     description:
-      "Search Rock Island County, Illinois current-inmate information for the Rock Island County Jail from the Sheriff's inmate listings portal, with each charge or hold, its statute, bond, and capture time.",
+      "Search Menard County, Illinois current-inmate information for the Menard County Detention Facility in Petersburg from the Sheriff's jail portal, with each charge or hold, its statute, bond, and capture time.",
     article:
-      "The Rock Island County Sheriff's Office links an inmate listings portal from its Inmate Services pages. This page shows each person held in the county jail with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
-    officialSourceUrl: "https://rockisland-911-il.zuercherportal.com/#/inmates",
-    officialSourceLabel: "Rock Island County Sheriff's inmate listings portal",
+      "The Menard County Sheriff's page links a jail portal that shows the current roster of the Menard County Detention Facility in Petersburg. This page shows each person held there with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
+    officialSourceUrl: "https://menard-911-il.zuercherportal.com/#/",
+    officialSourceLabel: "Menard County Sheriff's jail portal",
     sourceStatus: "audit_pending"
   },
   {

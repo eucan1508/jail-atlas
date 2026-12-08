@@ -247,6 +247,18 @@ export const ROCK_ISLAND_COUNTY_IL_JAIL_PORTAL: JailPortalConfig = {
   chargeHeadings: ["ON VIEW"]
 };
 
+export const MENARD_COUNTY_IL_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "menard-county-il-current-roster",
+  countyName: "Menard County",
+  diagnosticPrefix: "MENARD_COUNTY_IL",
+  origin: "https://menard-911-il.zuercherportal.com",
+  // The Sheriff's page links the portal's home page, which says it shows the current roster.
+  sourcePath: "/#/",
+  sessionToken: false,
+  inCustodyFilter: "timestamp_with_filters",
+  chargeHeadings: ["ON VIEW"]
+};
+
 const JAIL_PORTALS = [
   CLINTON_COUNTY_JAIL_PORTAL,
   MARSHALL_COUNTY_JAIL_PORTAL,
@@ -265,7 +277,8 @@ const JAIL_PORTALS = [
   COLLETON_COUNTY_SC_JAIL_PORTAL,
   ASHLAND_COUNTY_OH_JAIL_PORTAL,
   PAULDING_COUNTY_OH_JAIL_PORTAL,
-  ROCK_ISLAND_COUNTY_IL_JAIL_PORTAL
+  ROCK_ISLAND_COUNTY_IL_JAIL_PORTAL,
+  MENARD_COUNTY_IL_JAIL_PORTAL
 ] as const;
 
 /** The portal configuration for an adapter key, or undefined when the key is not a jail portal. */

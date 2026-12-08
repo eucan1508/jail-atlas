@@ -179,7 +179,7 @@ const liveAdapterKeys: Record<string, string> = {
   "ohio/knox-county": "knox-county-oh-current-roster",
   "ohio/ashland-county": "ashland-county-oh-current-roster",
   "ohio/paulding-county": "paulding-county-oh-current-roster",
-  "illinois/rock-island-county": "rock-island-county-il-current-roster",
+  "illinois/menard-county": "menard-county-il-current-roster",
   "oklahoma/mayes-county": "mayes-county-ok-current-roster"
 };
 
