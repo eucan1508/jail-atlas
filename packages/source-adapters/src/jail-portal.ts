@@ -778,6 +778,7 @@ async function requestRoster(
  */
 const SHAPE_WORDS = new Set([
   "Charge",
+  "ILCS",
   "Hold",
   "Additional",
   "For",
@@ -837,6 +838,8 @@ const SHAPE_WORDS = new Set([
   "MISDEMEANOR"
 ]);
 
+const CHARGE_HEADING = /^(Charge \([A-Za-z -]{1,40}\):)(.*)$/;
+
 export function unreadableHoldReasonShapes(
   answer: unknown,
   options: { chargesWithoutStatute?: boolean } = {}
@@ -844,6 +847,15 @@ export function unreadableHoldReasonShapes(
   const list = PortalListSchema.safeParse(answer);
   if (!list.success) return [];
   const shapes = new Set<string>();
+  const headingPeople = new Map<string, Set<number>>();
+  list.data.records.forEach((raw, index) => {
+    const record = PortalRecordSchema.safeParse(raw);
+    if (!record.success) return;
+    for (const entry of (record.data.hold_reasons ?? "").split(/<br\s*\/?>/i)) {
+      const heading = normalizeText(entry).trim().match(CHARGE_HEADING)?.[1];
+      if (heading) headingPeople.set(heading, (headingPeople.get(heading) ?? new Set()).add(index));
+    }
+  });
   for (const raw of list.data.records) {
     const record = PortalRecordSchema.safeParse(raw);
     if (!record.success) continue;
@@ -870,7 +882,13 @@ export function unreadableHoldReasonShapes(
             )
             .join("")
             .slice(0, 160);
-        const head = mask(parts[0] ?? "");
+        // A "Charge (<heading>):" heading shared by at least three people is the portal's own
+        // form text, so it is kept as is; any other heading is masked like the rest.
+        const heading = (parts[0] ?? "").match(CHARGE_HEADING);
+        const head =
+          heading && (headingPeople.get(heading[1]!)?.size ?? 0) >= 3
+            ? `${heading[1]}${mask(heading[2]!)}`
+            : mask(parts[0] ?? "");
         const tail = parts.slice(1).map(mask);
         shapes.add([head, ...tail].join(" | ").replace(/\d/g, "9"));
         if (shapes.size >= 15) return [...shapes];
