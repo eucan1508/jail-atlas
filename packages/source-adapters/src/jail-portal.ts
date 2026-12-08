@@ -52,6 +52,12 @@ export type JailPortalConfig = Readonly<{
    * fail closed.
    */
   chargesWithoutStatute?: boolean;
+  /**
+   * Illinois portals put the kind of arrest in a heading before the code section ("Charge (ON
+   * VIEW): 720 ILCS 5/12-3.2 - Domestic Battery (M)"). Only the headings named here are read;
+   * any other heading fails closed until someone checks what it means.
+   */
+  chargeHeadings?: readonly string[];
 }>;
 
 export const CLINTON_COUNTY_JAIL_PORTAL: JailPortalConfig = {
@@ -237,7 +243,8 @@ export const ROCK_ISLAND_COUNTY_IL_JAIL_PORTAL: JailPortalConfig = {
   origin: "https://rockisland-911-il.zuercherportal.com",
   sourcePath: "/#/inmates",
   sessionToken: false,
-  inCustodyFilter: "timestamp_with_filters"
+  inCustodyFilter: "timestamp_with_filters",
+  chargeHeadings: ["ON VIEW"]
 };
 
 const JAIL_PORTALS = [
@@ -479,6 +486,10 @@ function parseBond(text: string): JailPortalBond {
 const OHIO_SECTION_ONLY = new RegExp(`^${OHIO_SECTION}$`);
 // Ohio portals number some holds with a bare four-digit code instead of a section ("Charge: 2951 -
 // Community Control (Probation Violation)"); the code is not a statute and is dropped.
+// Illinois cites the compiled statutes ("720 ILCS 5/12-3.2", "625 ILCS 5/11-501(a)(2)", "720
+// ILCS 570/402") after a heading naming the kind of arrest.
+const ILLINOIS_CHARGE_TEXT =
+  /^Charge \(([A-Z][A-Z ]{0,30})\): (\d{1,3} ILCS \d{1,4}\/[0-9A-Za-z.-]+(?:\([0-9A-Za-z]{1,4}\))*(?: \([A-Za-z]{1,12}\))?) - (\S.{0,999})$/;
 const OHIO_LOCAL_CODE_CHARGE_TEXT = /^Charge: \d{4} - ([A-Za-z][^:]{1,200})$/;
 
 /**
@@ -504,7 +515,10 @@ function ohioDescription(text: string): string {
  */
 export function parseJailPortalHoldReason(
   entry: string,
-  { chargesWithoutStatute = false }: { chargesWithoutStatute?: boolean } = {}
+  {
+    chargesWithoutStatute = false,
+    chargeHeadings = []
+  }: { chargesWithoutStatute?: boolean; chargeHeadings?: readonly string[] } = {}
 ): JailPortalHoldReason {
   // Entities are decoded first so an apostrophe's "&#39;" is not read as a separator.
   const parts = normalizeText(entry)
@@ -610,6 +624,10 @@ export function parseJailPortalHoldReason(
       bond
     };
   }
+  const illinois = head.match(ILLINOIS_CHARGE_TEXT);
+  if (illinois && chargeHeadings.includes(illinois[1]!)) {
+    return { label: "Charge", statuteCode: illinois[2]!, description: illinois[3]!, bond };
+  }
   const ohioLocal = head.match(OHIO_LOCAL_CODE_CHARGE_TEXT);
   if (ohioLocal) {
     return {
@@ -672,7 +690,7 @@ async function openPortal(
 
 export function parseJailPortalList(
   answer: unknown,
-  options: { chargesWithoutStatute?: boolean } = {}
+  options: { chargesWithoutStatute?: boolean; chargeHeadings?: readonly string[] } = {}
 ): JailPortalRoster {
   const list = PortalListSchema.safeParse(answer);
   if (!list.success) throw new Error("LIST_SHAPE_CHANGED");
@@ -756,14 +774,16 @@ async function requestRoster(
   );
   try {
     return parseJailPortalList(answer, {
-      chargesWithoutStatute: config.chargesWithoutStatute === true
+      chargesWithoutStatute: config.chargesWithoutStatute === true,
+      chargeHeadings: config.chargeHeadings ?? []
     });
   } catch (error) {
     if (error instanceof Error && error.message === "HOLD_REASON_UNREADABLE") {
       context.logger.warn("jail_portal.hold_reason_unreadable", {
         adapterKey: config.adapterKey,
         shapes: unreadableHoldReasonShapes(answer, {
-          chargesWithoutStatute: config.chargesWithoutStatute === true
+          chargesWithoutStatute: config.chargesWithoutStatute === true,
+          chargeHeadings: config.chargeHeadings ?? []
         })
       });
     }
@@ -842,7 +862,7 @@ const CHARGE_HEADING = /^(Charge \([A-Za-z -]{1,40}\):)(.*)$/;
 
 export function unreadableHoldReasonShapes(
   answer: unknown,
-  options: { chargesWithoutStatute?: boolean } = {}
+  options: { chargesWithoutStatute?: boolean; chargeHeadings?: readonly string[] } = {}
 ): string[] {
   const list = PortalListSchema.safeParse(answer);
   if (!list.success) return [];

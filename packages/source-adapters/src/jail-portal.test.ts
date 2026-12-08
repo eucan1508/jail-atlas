@@ -650,6 +650,42 @@ describe("jail portal source adapter", () => {
     }
   });
 
+  it("reads Illinois statute citations only under a known heading", () => {
+    const options = { chargeHeadings: ["ON VIEW"] };
+    expect(
+      parseJailPortalHoldReason(
+        "Charge (ON VIEW): 720 ILCS 5/12-3.2 - Domestic Battery - Bodily Harm (M); Arrest Date 12/01/2026; Bond - No Bond, $0.00; Set By Judge;",
+        options
+      )
+    ).toEqual({
+      label: "Charge",
+      statuteCode: "720 ILCS 5/12-3.2",
+      description: "Domestic Battery - Bodily Harm (M)",
+      bond: { type: "No Bond", noBond: true, conflicting: false, amountMinor: null }
+    });
+    expect(
+      parseJailPortalHoldReason(
+        "Charge (ON VIEW): 625 ILCS 5/11-501(a)(2) - DUI - Alcohol (M); Bond - No Bond;",
+        options
+      ).statuteCode
+    ).toBe("625 ILCS 5/11-501(a)(2)");
+    expect(
+      parseJailPortalHoldReason(
+        "Charge (ON VIEW): 720 ILCS 570/402 - Possession of a Controlled Substance (F);",
+        options
+      ).statuteCode
+    ).toBe("720 ILCS 570/402");
+    expect(() =>
+      parseJailPortalHoldReason(
+        "Charge (OTHER): 720 ILCS 5/12-3.2 - Domestic Battery (M);",
+        options
+      )
+    ).toThrow("HOLD_REASON_UNREADABLE");
+    expect(() =>
+      parseJailPortalHoldReason("Charge (ON VIEW): 720 ILCS 5/12-3.2 - Domestic Battery (M);")
+    ).toThrow("HOLD_REASON_UNREADABLE");
+  });
+
   it("reads Ohio Revised Code sections and their offense text", () => {
     const read = (entry: string) => {
       const reason = parseJailPortalHoldReason(entry);
