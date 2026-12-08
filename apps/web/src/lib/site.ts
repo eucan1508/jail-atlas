@@ -16,6 +16,7 @@ export const publicPaths = [
   "/coverage/georgia/",
   "/coverage/south-carolina/",
   "/coverage/ohio/",
+  "/coverage/illinois/",
   "/iowa/scott-county/custody/",
   "/about/",
   "/contact/",

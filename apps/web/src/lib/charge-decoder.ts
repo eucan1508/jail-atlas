@@ -677,6 +677,21 @@ export const offenseLevels: Partial<Record<CoverageState, OffenseLevelGuide>> = 
         meaning: "Carry their own penalties, up to life in prison."
       }
     ]
+  },
+  illinois: {
+    source: "730 ILCS 5/5-4.5 (Unified Code of Corrections)",
+    levels: [
+      { name: "Petty offense", meaning: "No jail; a fine only." },
+      { name: "Class C misdemeanor", meaning: "Up to 30 days in jail." },
+      { name: "Class B misdemeanor", meaning: "Up to six months in jail." },
+      { name: "Class A misdemeanor", meaning: "Less than one year in jail." },
+      { name: "Class 4 felony", meaning: "One to three years in prison." },
+      { name: "Class 3 felony", meaning: "Two to five years in prison." },
+      { name: "Class 2 felony", meaning: "Three to seven years in prison." },
+      { name: "Class 1 felony", meaning: "Four to 15 years in prison." },
+      { name: "Class X felony", meaning: "Six to 30 years in prison." },
+      { name: "First-degree murder", meaning: "20 to 60 years in prison, or life in some cases." }
+    ]
   }
 };
 

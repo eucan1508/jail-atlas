@@ -236,6 +236,15 @@ adapter.
 | Ashland    | [Ashland County Sheriff active inmates portal](https://ashland-so-oh.zuercherportal.com/#/inmates) (shared jail-portal adapter)                        | Adapter tested; production approval pending |
 | Paulding   | [Paulding County Sheriff current inmates portal](https://paulding-so-oh.zuercherportal.com/#/inmates) (shared jail-portal adapter)                     | Adapter tested; production approval pending |
 
+## Illinois
+
+Illinois was added on 2026-12-08, after California turned up no county that passes the source rules.
+Rock Island County uses the shared jail-portal adapter.
+
+| County      | Official source                                                                                                                  | Status                                      |
+| ----------- | -------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| Rock Island | [Rock Island County inmate listings portal](https://rockisland-911-il.zuercherportal.com/#/inmates) (shared jail-portal adapter) | Adapter tested; production approval pending |
+
 ## What “API content” means here
 
 The public page will have a stable editorial article, H1, title, meta description, canonical URL,

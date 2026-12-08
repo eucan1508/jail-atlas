@@ -24,6 +24,7 @@ const stateNames: Readonly<Record<CoverageState, string>> = {
   georgia: "Georgia",
   "south-carolina": "South Carolina",
   ohio: "Ohio",
+  illinois: "Illinois",
   arkansas: "Arkansas",
   iowa: "Iowa",
   kansas: "Kansas",
@@ -72,6 +73,10 @@ const citationGuides: Partial<Record<CoverageState, readonly string[]>> = {
   ohio: [
     "Ohio rosters cite the Ohio Revised Code by chapter and section. In 2903.13, 2903 is the chapter (homicide and assault) and 13 the section; a letter after it, such as 2921.331B, points to a division of that section.",
     "Chapters 2901 to 2981 hold most crimes, chapter 2925 covers drug offenses, and chapter 4511 covers traffic, such as 4511.19 for operating a vehicle while impaired (OVI)."
+  ],
+  illinois: [
+    "Illinois rosters cite the Illinois Compiled Statutes (ILCS) by chapter, act, and section. In 720 ILCS 5/12-3.2, 720 is the chapter (criminal offenses), 5 the act (the Criminal Code of 2012), and 12-3.2 the section; some rosters write it as 720-5/12-3.2.",
+    "Chapter 720 holds most crimes, 720 ILCS 570 is the Controlled Substances Act, and 625 ILCS 5 is the Vehicle Code, such as 625 ILCS 5/11-501 for driving under the influence."
   ],
   texas: [
     "Texas rosters cite a code and section, such as PC 49.04 (Penal Code section 49.04) or HSC 481.115 (Health and Safety Code section 481.115).",

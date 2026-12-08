@@ -240,6 +240,13 @@ with the adapter records disabled and publication approval off.
    pnpm --filter @jail-atlas/ingest-worker dev -- run --state=OH --dry-run
    ```
 
+   Illinois runs Rock Island County through its jail portal (`jail-portal.ts`):
+
+   ```text
+   SOURCE_HOST_ALLOWLIST=rockisland-911-il.zuercherportal.com
+   pnpm --filter @jail-atlas/ingest-worker dev -- run --state=IL --dry-run
+   ```
+
 4. Review the dry-run output and the source evidence. Only then run the `Approve live source`
    workflow for that specific adapter. The workflow performs the approval transaction with the
    customer-owned `DATABASE_URL`; no one needs to open Neon or paste SQL:
