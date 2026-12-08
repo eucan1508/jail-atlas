@@ -651,7 +651,7 @@ describe("jail portal source adapter", () => {
   });
 
   it("reads Illinois statute citations only under a known heading", () => {
-    const options = { chargeHeadings: ["ON VIEW"] };
+    const options = { chargeHeadings: ["Charge (ON VIEW)", "Charge/Arrest"] };
     expect(
       parseJailPortalHoldReason(
         "Charge (ON VIEW): 720 ILCS 5/12-3.2 - Domestic Battery - Bodily Harm (M); Arrest Date 12/01/2026; Bond - No Bond, $0.00; Set By Judge;",
@@ -699,6 +699,23 @@ describe("jail portal source adapter", () => {
         "Warrant: Federal Charge warrant 4:26-cr-40000-SLD-RLH issued by Other, Federal; Bond - No Bond, $0.00;"
       ).label
     ).toBe("Federal Charge warrant");
+    expect(
+      parseJailPortalHoldReason(
+        "Charge/Arrest: 720-5/16-1(a) - Synthetic Theft - 2 Counts; Bond - Non-Bond Hold;",
+        options
+      )
+    ).toMatchObject({ label: "Charge", statuteCode: "720-5/16-1(a)" });
+    expect(
+      parseJailPortalHoldReason(
+        "Out of County Hold: 730-5/5-6-4 - Violation of Probation; Bond - $0.00;",
+        options
+      )
+    ).toMatchObject({ label: "Out of County Hold", statuteCode: "730-5/5-6-4" });
+    expect(
+      parseJailPortalHoldReason(
+        "FTA Warrant - In County: Failure to Appear warrant WN26-00001; Arrest Date 12/01/2026;"
+      ).label
+    ).toBe("Failure to Appear warrant");
     expect(() =>
       parseJailPortalHoldReason(
         "Charge (ON VIEW): Petition Revoke - 720 ILCS 5/16-1 -:- Retail Theft -:- 26A (M);",

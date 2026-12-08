@@ -53,9 +53,9 @@ export type JailPortalConfig = Readonly<{
    */
   chargesWithoutStatute?: boolean;
   /**
-   * Illinois portals put the kind of arrest in a heading before the code section ("Charge (ON
-   * VIEW): 720 ILCS 5/12-3.2 - Domestic Battery (M)"). Only the headings named here are read;
-   * any other heading fails closed until someone checks what it means.
+   * Illinois portals put a heading of their own before the code section ("Charge (ON VIEW): 720
+   * ILCS 5/12-3.2 - Domestic Battery (M)", "Charge/Arrest: ..."). Only the full headings named
+   * here are read as charges; any other heading fails closed until someone checks what it means.
    */
   chargeHeadings?: readonly string[];
 }>;
@@ -244,7 +244,7 @@ export const ROCK_ISLAND_COUNTY_IL_JAIL_PORTAL: JailPortalConfig = {
   sourcePath: "/#/inmates",
   sessionToken: false,
   inCustodyFilter: "timestamp_with_filters",
-  chargeHeadings: ["ON VIEW"]
+  chargeHeadings: ["Charge (ON VIEW)"]
 };
 
 export const MENARD_COUNTY_IL_JAIL_PORTAL: JailPortalConfig = {
@@ -256,7 +256,7 @@ export const MENARD_COUNTY_IL_JAIL_PORTAL: JailPortalConfig = {
   sourcePath: "/#/",
   sessionToken: false,
   inCustodyFilter: "timestamp_with_filters",
-  chargeHeadings: ["ON VIEW"]
+  chargeHeadings: ["Charge/Arrest"]
 };
 
 const JAIL_PORTALS = [
@@ -504,7 +504,8 @@ const OHIO_SECTION_ONLY = new RegExp(`^${OHIO_SECTION}$`);
 // holds carry the county's four-digit offense code instead ("Charge (ON VIEW): 1234 - Failure To
 // Appear (M)"). Text joined with "-:-" mixes several fields and fails closed.
 const ILLINOIS_CHARGE_TEXT =
-  /^Charge \(([A-Z][A-Z ]{0,30})\): (?:(\d{1,3}(?: ILCS |-)\d{1,4}\/[0-9A-Za-z.-]+(?:\([0-9A-Za-z.-]{1,6}\))*(?: \([A-Za-z]{1,12}\))?)|\d{4}) - (?!.*-:-)([A-Za-z0-9].{0,999})$/;
+  /^([A-Z][A-Za-z ()/]{0,40}): (?:(\d{1,3}(?: ILCS |-)\d{1,4}\/[0-9A-Za-z.-]+(?:\([0-9A-Za-z.-]{1,6}\))*(?: \([A-Za-z]{1,12}\))?)|\d{4}) - (?!.*-:-)([A-Za-z0-9].{0,999})$/;
+const OUT_OF_COUNTY = /^Out of County [A-Z][a-z]{2,15}$/;
 const OHIO_LOCAL_CODE_CHARGE_TEXT = /^Charge: \d{4} - ([A-Za-z][^:]{1,200})$/;
 
 /**
@@ -592,7 +593,7 @@ export function parseJailPortalHoldReason(
   const warrant = head
     .replace(/^(?:Out of County|Warrant) Charge: /, "Warrant: ")
     .replace(
-      /^[A-Z][A-Za-z .()]{0,60}: (?=(?:[A-Za-z][A-Za-z().-]*(?: -)? )*?warrant\b)/,
+      /^[A-Z][A-Za-z .()-]{0,60}: (?=(?:[A-Za-z][A-Za-z().-]*(?: -)? )*?warrant\b)/,
       "Warrant: "
     )
     .match(WARRANT_TEXT);
@@ -639,9 +640,16 @@ export function parseJailPortalHoldReason(
       bond
     };
   }
-  const illinois = head.match(ILLINOIS_CHARGE_TEXT);
-  if (illinois && chargeHeadings.includes(illinois[1]!)) {
-    return { label: "Charge", statuteCode: illinois[2] ?? null, description: illinois[3]!, bond };
+  // Illinois headings: the ones the portal's config names are charges; another county's hold
+  // ("Out of County Hold: ...") keeps its heading as the label.
+  const illinois = chargeHeadings.length > 0 ? head.match(ILLINOIS_CHARGE_TEXT) : null;
+  if (illinois && (chargeHeadings.includes(illinois[1]!) || OUT_OF_COUNTY.test(illinois[1]!))) {
+    return {
+      label: chargeHeadings.includes(illinois[1]!) ? "Charge" : illinois[1]!,
+      statuteCode: illinois[2] ?? null,
+      description: illinois[3]!,
+      bond
+    };
   }
   const ohioLocal = head.match(OHIO_LOCAL_CODE_CHARGE_TEXT);
   if (ohioLocal) {
