@@ -67,9 +67,10 @@ const ARRESTED_ON = /^\d{2}\/\d{2}\/\d{2}$/;
 // that does not start with a section ("attempt to cause physical harm", "2151.34, 2903.213, or
 // 2903.214 of the") continues the charge above it.
 const CHARGE_START = /^(\d{3,4}\.\d{1,4}(?: ?[A-Za-z0-9]{1,8})?) - (\S.*)$/;
+const PLAIN_CHARGE = /^([A-Z][A-Za-z ]{2,80}?)(?: - ([A-Z][A-Za-z ]{2,80}))?$/;
 
 const ChargeSchema = z.object({
-  statuteCode: z.string().min(3).max(20),
+  statuteCode: z.string().min(3).max(20).nullable(),
   description: z.string().trim().min(2).max(1_000)
 });
 const KnoxRecordSchema = z.object({
@@ -120,7 +121,15 @@ function inColumn(x: number, column: number): boolean {
 /** Turns a joined charge into its Revised Code section and offense. */
 export function formatKnoxCharge(text: string): z.infer<typeof ChargeSchema> {
   const match = text.match(CHARGE_START);
-  if (!match) throw new Error("CHARGE_UNREADABLE");
+  if (!match) {
+    // A hold with no section, such as a warrant, repeats its name ("Arrest on Outstanding Warrant
+    // - Arrest on Outstanding Warrant").
+    const plain = text.match(PLAIN_CHARGE);
+    if (!plain) throw new Error("CHARGE_UNREADABLE");
+    const name = plain[1]!.trim();
+    if (plain[2] !== undefined && plain[2].trim() !== name) throw new Error("CHARGE_UNREADABLE");
+    return ChargeSchema.parse({ statuteCode: null, description: name });
+  }
   // The report uses an underscore as a dash ("Theft _ without consent", "harm_Aggravated
   // Assault"), escapes apostrophes ("another\\'s"), and sometimes ends a wrapped charge with a
   // semicolon.
@@ -203,10 +212,12 @@ export function parseKnoxRosterPages(
       if (CHARGE_START.test(item.text)) {
         person.lines.push([item.text]);
       } else {
-        // A wrapped charge continues the one above it.
+        // A wrapped charge continues the one above it. A person's first line with no section opens
+        // a hold that has none, such as a warrant.
         const open = person.lines.at(-1);
-        if (!open) throw new Error("CONTINUATION_WITHOUT_CHARGE");
-        open.push(item.text);
+        if (open) open.push(item.text);
+        else if (/^[A-Z]/.test(item.text)) person.lines.push([item.text]);
+        else throw new Error("CONTINUATION_WITHOUT_CHARGE");
       }
     }
   });

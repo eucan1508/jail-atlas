@@ -130,7 +130,12 @@ describe("Knox County, OH inmate info report adapter", () => {
       statuteCode: "2919.25A",
       description: "Synthetic Violence - harm - Synthetic Assault"
     });
-    expect(() => formatKnoxCharge("Synthetic offense")).toThrow("CHARGE_UNREADABLE");
+    expect(formatKnoxCharge("Synthetic Warrant - Synthetic Warrant")).toEqual({
+      statuteCode: null,
+      description: "Synthetic Warrant"
+    });
+    expect(() => formatKnoxCharge("Synthetic Warrant - Other Thing")).toThrow("CHARGE_UNREADABLE");
+    expect(() => formatKnoxCharge("synthetic offense")).toThrow("CHARGE_UNREADABLE");
     expect(() => formatKnoxCharge("2921.12A1 - Synthetic alter,")).toThrow("CHARGE_CUT_OFF");
   });
 
@@ -154,6 +159,25 @@ describe("Knox County, OH inmate info report adapter", () => {
     for (const excluded of ["12/30/99", "Charge: 2903.13A"]) {
       expect(serialized).not.toContain(excluded);
     }
+  });
+
+  it("reads a first hold that has no section, such as a warrant", () => {
+    const warrant: Person = {
+      ...alpha,
+      charges: [
+        "Synthetic Outstanding Warrant - Synthetic",
+        "Outstanding Warrant",
+        "2925.11A - Synthetic Possession of Drugs"
+      ]
+    };
+    const roster = parseKnoxRosterPages(
+      report([warrant, ...filler(40)]),
+      "2000-01-01T12:00:00.000Z"
+    );
+    expect(roster.records[0]!.charges).toEqual([
+      { statuteCode: null, description: "Synthetic Outstanding Warrant" },
+      { statuteCode: "2925.11A", description: "Synthetic Possession of Drugs" }
+    ]);
   });
 
   it("fails closed on a stale, cut-off, miscounted, or reshaped report", () => {
