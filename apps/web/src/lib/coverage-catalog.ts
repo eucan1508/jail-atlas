@@ -13,7 +13,8 @@ export type CoverageState =
   | "georgia"
   | "south-carolina"
   | "ohio"
-  | "illinois";
+  | "illinois"
+  | "north-carolina";
 
 export type CountyCoverageBrief = Readonly<{
   state: CoverageState;
@@ -2685,6 +2686,23 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
       "The Menard County Sheriff's page links a jail portal that shows the current roster of the Menard County Detention Facility in Petersburg. This page shows each person held there with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
     officialSourceUrl: "https://menard-911-il.zuercherportal.com/#/",
     officialSourceLabel: "Menard County Sheriff's jail portal",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "north-carolina",
+    stateName: "North Carolina",
+    county: "Catawba County",
+    slug: "catawba-county",
+    publishedAt: "2026-12-09",
+    seatCity: "Newton",
+    h1: "Catawba County Jail Roster & Inmate Search",
+    title: "Catawba County Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Catawba County, North Carolina current-inmate information for the Catawba County Detention Facility in Newton from the Sheriff's Who's in Jail list, with every charge and capture time.",
+    article:
+      "The Catawba County Sheriff's Office posts a Who's in Jail list of everyone held in the Catawba County Detention Facility in Newton. This page shows each person with every charge as the list prints it, and leaves out photos, ages, confinement dates, bonds, court dates, and dockets.",
+    officialSourceUrl: "https://injail.catawbacountync.gov/WhosInJail/",
+    officialSourceLabel: "Catawba County Sheriff's Who's in Jail list",
     sourceStatus: "audit_pending"
   },
   {

@@ -71,6 +71,11 @@ const stateDetails: Record<
     name: "Illinois",
     correctionsName: "Illinois Department of Corrections",
     path: "/coverage/illinois/"
+  },
+  "north-carolina": {
+    name: "North Carolina",
+    correctionsName: "North Carolina Department of Adult Correction",
+    path: "/coverage/north-carolina/"
   }
 };
 

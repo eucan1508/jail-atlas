@@ -245,6 +245,15 @@ Menard County uses the shared jail-portal adapter.
 | ------ | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
 | Menard | [Menard County Sheriff jail portal](https://menard-911-il.zuercherportal.com/#/) (shared jail-portal adapter) | Adapter tested; production approval pending |
 
+## North Carolina
+
+North Carolina was added on 2026-12-09, after the Illinois list ran out. Catawba County has its own
+adapter for the Sheriff's Who's in Jail page.
+
+| County  | Official source                                                                             | Status                                      |
+| ------- | ------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| Catawba | [Catawba County Sheriff Who's in Jail list](https://injail.catawbacountync.gov/WhosInJail/) | Adapter tested; production approval pending |
+
 ## What “API content” means here
 
 The public page will have a stable editorial article, H1, title, meta description, canonical URL,

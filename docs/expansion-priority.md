@@ -288,15 +288,44 @@ ranked by people held, with the jail portals (no count shown) after the lists th
 | 3   | Adams       | ~155   | Sheriff's current inmate list                                                                                | Skipped 2026-12-08 (charge cells cut off mid-word, e.g. "Use of")                                                                 |
 | 4   | Rock Island | —      | Zuercher jail portal (rockisland-911-il.zuercherportal.com) linked as Inmate Listings from the county's site | Skipped 2026-12-08 (some holds join several fields with "-:-" and sentenced holds are free text, so not every charge can be read) |
 | 5   | Menard      | —      | Zuercher jail portal (menard-911-il.zuercherportal.com) linked from the Sheriff's page (home page link)      | Added 2026-12-08                                                                                                                  |
-| 6   | Clay        | —      | Jail portal linked from the Sheriff's page                                                                   | To do                                                                                                                             |
-| 7   | Sangamon    | —      | Full roster page on sangamonil.gov, loaded by script                                                         | To check (count and charge text not yet confirmed)                                                                                |
+| 6   | Clay        | —      | Inmate Search page on the Sheriff's site (sheriff.claycounty.illinois.gov)                                   | Skipped 2026-12-09 (the Sheriff's site robots.txt disallows automated reading)                                                    |
+| 7   | Sangamon    | —      | Full roster page on sangamonil.gov, loaded by script                                                         | Skipped 2026-12-09 (robots.txt disallows the roster's data endpoint)                                                              |
+| 8   | Lee         | —      | Daily Jail List PDF linked from the county's Lee County Jail page                                            | Skipped 2026-12-09 (names and booking numbers only, no charges)                                                                   |
 
 Not usable: Cook, Kane, Peoria (name search only), DuPage (CAPTCHA), Lake, Champaign (Cloudflare),
 St. Clair (bot check), Winnebago, Kendall (403), McHenry (PDF a month old; the site points to an
 app), Tazewell (charges cut at 30 characters), Kankakee, Macon, Massac (server errors), LaSalle,
 Vermilion, Williamson, Stephenson (unreachable), Knox (app only), Crawford (letter-paged, no
 charges), McDonough, Whiteside (portal not linked; McDonough's also lists released people), Wayne
-(portal in maintenance), McLean (VINE only), and Madison, DeKalb, Jackson (no online roster found).
+(portal in maintenance), McLean (VINE only), and Madison, DeKalb, Jackson (no online roster found),
+Jefferson (robots.txt disallows all), Christian, Union (403), Woodford, Henry, Marion, Ford, Morgan,
+Douglas (unreachable), and Jersey, Randolph, Livingston, Ogle, Clinton, Monroe, Boone, Effingham (no
+full roster linked). With Clay, Sangamon, and Lee skipped, the Illinois list is done after Menard.
+
+## North Carolina list (built 2026-12-09)
+
+Checked at the source on 2026-12-09, after the Illinois list ran out. Most large counties offer a
+name search only, block automated requests, or use a vendor portal whose data comes only through its
+own API. Charge text on North Carolina lists uses the court system's standard short offense
+descriptions, which are abbreviated by the state, not cut by the site; a list whose own text is cut
+mid-word still fails.
+
+| #   | County     | People | Source                                                                                    | Status                                                                                                                                |
+| --- | ---------- | ------ | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | Catawba    | ~375   | Sheriff's Who's in Jail page (injail.catawbacountync.gov) linked from the Detention pages | Added 2026-12-09                                                                                                                      |
+| 2   | Durham     | ~536   | County inmate population search (www2.dconc.gov), "Incarcerated" view                     | Skipped 2026-12-09 (some charge text cut mid-word; the Sheriff's page that links it returns 403)                                      |
+| 3   | Craven     | ~300   | County GIS active bookings table (gis.cravencountync.gov)                                 | Skipped 2026-12-09 (the county page that links it could not be reached; the data service also exposes birth dates and home addresses) |
+| 4   | Cumberland | —      | Sheriff's Active Inmate Lookup, framed from port 8000                                     | To check (the framed list could not be reached)                                                                                       |
+
+Not usable: Mecklenburg, Buncombe, Union, Onslow, Alamance, Rockingham, Chatham, Wilson, Franklin,
+Granville, Person, Dare (403), Wake (no roster linked), Guilford, Cabarrus, Lincoln (vendor portal
+data only through its API), Forsyth (portal unreachable), Gaston, Pitt, Lee, Moore (search forms
+only), Johnston (click-through terms; commercial use banned), Brunswick (portal robots.txt disallows
+all), Harnett (403 with reCAPTCHA), Iredell, New Hanover (VINE only), Davidson (no charges in the
+list), Caldwell, Nash, Carteret, Rowan (site down), Wayne, Randolph, Robeson, Henderson, Burke,
+Wilkes, Surry, Stanly, Haywood, McDowell, Davie, Yadkin, Hoke, Richmond, Halifax, Scotland, Beaufort
+(unreachable), and Cleveland, Orange, Lenoir, Pender, Columbus, Edgecombe, Stokes, Rutherford,
+Transylvania, Alexander, Pasquotank, Watauga, Vance, Sampson (no roster link found).
 
 ## New states, in order
 
@@ -309,6 +338,8 @@ charges), McDonough, Whiteside (portal not linked; McDonough's also lists releas
 5. **California** (41): checked 2026-12-08 after the Ohio list ran out; no county passes the source
    rules today (see the California list above).
 6. **Illinois** (33): started 2026-12-08 after California; see the Illinois list above.
+7. **North Carolina** (29): started 2026-12-09 after the Illinois list ran out; see the North
+   Carolina list above.
 
 ## Notes
 

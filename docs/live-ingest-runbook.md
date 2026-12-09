@@ -247,6 +247,14 @@ with the adapter records disabled and publication approval off.
    pnpm --filter @jail-atlas/ingest-worker dev -- run --state=IL --dry-run
    ```
 
+   North Carolina runs Catawba County through the Sheriff's Who's in Jail page
+   (`catawba-county-nc.ts`):
+
+   ```text
+   SOURCE_HOST_ALLOWLIST=injail.catawbacountync.gov
+   pnpm --filter @jail-atlas/ingest-worker dev -- run --state=NC --dry-run
+   ```
+
 4. Review the dry-run output and the source evidence. Only then run the `Approve live source`
    workflow for that specific adapter. The workflow performs the approval transaction with the
    customer-owned `DATABASE_URL`; no one needs to open Neon or paste SQL:

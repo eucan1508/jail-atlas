@@ -25,6 +25,7 @@ const stateNames: Readonly<Record<CoverageState, string>> = {
   "south-carolina": "South Carolina",
   ohio: "Ohio",
   illinois: "Illinois",
+  "north-carolina": "North Carolina",
   arkansas: "Arkansas",
   iowa: "Iowa",
   kansas: "Kansas",
