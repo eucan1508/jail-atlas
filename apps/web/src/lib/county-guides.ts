@@ -4701,6 +4701,59 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
+  "kentucky/grayson-county": {
+    facilityName: "Grayson County Detention Center",
+    address: "320 Shaw Station Rd., Leitchfield, KY 42754",
+    phone: "270-259-3636",
+    operatedBy: "Grayson County Jailer",
+    reviewedAt: "December 9, 2026",
+    overview:
+      "The Grayson County Jailer runs the Grayson County Detention Center in Leitchfield. The main (men's) facility is at 320 Shaw Station Rd., 270-259-3636; the female facility is at 300 Shaw Station Road, 270-971-2072; and the annex is at 203 S Heyser Dr., 270-259-8160. The jail also houses state and federal inmates.",
+    contactSourceLabel: "Official Contact Us page",
+    contactSourceUrl: "https://gcdetention.com/contact-us/",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Visits last 15 minutes. County and state inmates have visits on Wednesdays and Saturdays, and federal inmates on Fridays and Sundays, from 8:30 to 10:30 a.m. and 12:30 to 3:00 p.m. Central Time. At the annex, window visits are Thursdays after 3:30 p.m., Saturdays, and Sundays, and contact visits are on Saturdays.",
+        sourceLabel: "Official Contact Us page",
+        sourceUrl: "https://gcdetention.com/contact-us/"
+      },
+      {
+        title: "Money and commissary",
+        body: 'Money can be deposited at the on-site JailATM kiosk from Tech Friends or online at jailatm.com. Postal money orders can be mailed to the jail addressed to "Inmate Accounts," in an envelope with no other mail.',
+        sourceLabel: "Official Services page",
+        sourceUrl: "https://gcdetention.com/posting-bonds/"
+      },
+      {
+        title: "Phone and mail",
+        body: "Phone service is through Combined Public Communications (CPC), 1-877-570-4268, with in-cell phones in permanent housing units. All mail except legal mail is opened and searched. Paper, stamps, envelopes, pens, photos, stickers, musical or recording cards, and large envelopes are not allowed.",
+        sourceLabel: "Official Services page",
+        sourceUrl: "https://gcdetention.com/posting-bonds/"
+      },
+      {
+        title: "Bail and court records",
+        body: "Under an agreement with the Grayson County Circuit Clerk, the jail accepts District and Circuit ROR bonds, and District and Circuit cash bonds after the Clerk's office closes. Surety and partially secured bonds are posted at the Circuit Clerk's office. A listing is a record of custody, not a finding of guilt.",
+        sourceLabel: "Official Services page",
+        sourceUrl: "https://gcdetention.com/posting-bonds/"
+      }
+    ],
+    faq: [
+      {
+        question: "How do I visit someone at the Grayson County jail?",
+        answer:
+          "County and state inmates have 15-minute visits on Wednesdays and Saturdays, and federal inmates on Fridays and Sundays, from 8:30 to 10:30 a.m. and 12:30 to 3:00 p.m. Central Time."
+      },
+      {
+        question: "How do I put money on a Grayson County inmate's account?",
+        answer:
+          'Use the JailATM kiosk at the jail or jailatm.com, or mail a postal money order addressed to "Inmate Accounts."'
+      },
+      {
+        question: "How do I reach the Grayson County jail?",
+        answer: "Call the main facility at 270-259-3636, or the female facility at 270-971-2072."
+      }
+    ]
+  },
   "florida/flagler-county": {
     facilityName: "Sheriff Perry Hall Inmate Detention Facility",
     address: "1002 Justice Lane, Bunnell, FL 32110",

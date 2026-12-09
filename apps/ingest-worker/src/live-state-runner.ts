@@ -21,7 +21,8 @@ export type LiveState =
   | "OH"
   | "IL"
   | "NC"
-  | "TN";
+  | "TN"
+  | "KY";
 
 export type LiveStateSource = Readonly<{
   countySlug: string;
@@ -832,6 +833,13 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
       countySlug: "fayette",
       adapterKey: "fayette-county-tn-current-roster",
       sourceHost: "fayette-911-tn.zuercherportal.com"
+    }
+  ],
+  KY: [
+    {
+      countySlug: "grayson",
+      adapterKey: "grayson-county-ky-current-roster",
+      sourceHost: "jms.combinedpublic.net"
     }
   ]
 };

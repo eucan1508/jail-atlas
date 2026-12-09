@@ -26,7 +26,8 @@ describe("editorial directory content", () => {
       "ohio",
       "illinois",
       "north-carolina",
-      "tennessee"
+      "tennessee",
+      "kentucky"
     ] as const) {
       const items = stateFaqItems(state);
       expect(items).toHaveLength(4);

@@ -263,6 +263,16 @@ shared jail-portal adapter.
 | ------- | ----------------------------------------------------------------------------------------- | ------------------------------------------- |
 | Fayette | [Fayette County Sheriff jail portal](https://fayette-911-tn.zuercherportal.com/#/inmates) | Adapter tested; production approval pending |
 
+## Kentucky
+
+Kentucky was added on 2026-12-09, after the Tennessee list ran out and Pennsylvania had no county
+that passes. Grayson County has its own adapter for the Detention Center's inmate listing, which
+reads one people file and one charges file from the same export.
+
+| County  | Official source                                                                             | Status                                      |
+| ------- | ------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| Grayson | [Grayson County Detention Center inmate listing](https://jms.combinedpublic.net/graysonky/) | Adapter tested; production approval pending |
+
 ## What “API content” means here
 
 The public page will have a stable editorial article, H1, title, meta description, canonical URL,

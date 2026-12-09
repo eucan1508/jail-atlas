@@ -81,6 +81,11 @@ const stateDetails: Record<
     name: "Tennessee",
     correctionsName: "Tennessee Department of Correction",
     path: "/coverage/tennessee/"
+  },
+  kentucky: {
+    name: "Kentucky",
+    correctionsName: "Kentucky Department of Corrections",
+    path: "/coverage/kentucky/"
   }
 };
 

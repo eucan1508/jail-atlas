@@ -44,7 +44,8 @@ describe("live state sources", () => {
       "OH",
       "IL",
       "NC",
-      "TN"
+      "TN",
+      "KY"
     ] as const;
     for (const state of states) {
       for (const source of liveStateSources(state)) {
