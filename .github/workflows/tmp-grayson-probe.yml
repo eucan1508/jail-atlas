@@ -1,0 +1,57 @@
+name: Temporary Grayson reachability probe
+on:
+  pull_request:
+    paths:
+      - .github/workflows/tmp-grayson-probe.yml
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch once and print masked structure only
+        run: |
+          set +e
+          B=https://jms.combinedpublic.net/graysonky
+          for f in inmates charges; do
+            curl -s -m 30 -D h-$f.txt -o $f.csv -w "$f status=%{http_code} bytes=%{size_download} type=%{content_type}\n" $B/data/$f.csv
+            grep -i "^last-modified\|^date:" h-$f.txt
+          done
+          python3 -I - <<'PY'
+          import csv, re, collections, io
+          def load(n):
+              try: return list(csv.DictReader(io.open(n + ".csv", encoding="utf-8-sig", errors="replace")))
+              except Exception as e: print(n, "unreadable", type(e).__name__); return []
+          inm, ch = load("inmates"), load("charges")
+          mask = lambda v: re.sub(r"\d", "9", re.sub(r"[A-Za-z]+", "x", v or ""))[:60]
+          print("inmates rows", len(inm), "columns", list(inm[0].keys()) if inm else None)
+          print("charges rows", len(ch), "columns", list(ch[0].keys()) if ch else None)
+          if not inm or not ch: raise SystemExit
+          ik = [k for k in inm[0] if k.strip().lower() in ("id", "inmate_id", "inmateid")]
+          ck = [k for k in ch[0] if "inmate" in k.lower()]
+          print("id keys", ik, ck)
+          for k in inm[0]:
+              if not re.search(r"name|first|last|middle|pic|photo", k, re.I):
+                  print("inmate col", k, "shapes", collections.Counter(mask(r[k]) for r in inm).most_common(4))
+          ids = {r[ik[0]] for r in inm} if ik else set()
+          by = collections.Counter(r[ck[0]] for r in ch) if ck else collections.Counter()
+          print("people without charges", sum(1 for i in ids if by[i] == 0), "of", len(ids), "charges not matching a person", sum(1 for r in ch if ck and r[ck[0]] not in ids))
+          for k in ch[0]:
+              vals = [r[k] or "" for r in ch]
+              print("charge col", k, "blank", sum(1 for v in vals if not v.strip()), "len max", max(len(v) for v in vals), "len top", collections.Counter(len(v) for v in vals).most_common(3))
+              print("   shapes", collections.Counter(mask(v) for v in vals).most_common(6))
+          dk = [k for k in ch[0] if "date" in k.lower()]
+          if dk:
+              ds = sorted(v for v in (r[dk[0]] for r in ch) if re.match(r"\d\d/\d\d/\d{4}$", v or ""))
+              key = lambda d: d[6:] + d[:2] + d[3:5]
+              ds.sort(key=key); print("charge date range", ds[:1], ds[-1:])
+          sk = [k for k in ch[0] if "disp" in k.lower()]
+          if sk: print("dispositions", collections.Counter(mask((r[sk[0]] or "").strip().upper()) for r in ch).most_common(12))
+          dsk = [k for k in ch[0] if "desc" in k.lower()]
+          if dsk:
+              d = [(r[dsk[0]] or "").strip() for r in ch]
+              print("desc ending mid-word guesses", sum(1 for v in d if re.search(r"[A-Za-z]{1,2}$", v) and len(v) >= 30))
+              print("desc distinct", len(set(d)), "ending with ... or -", sum(1 for v in d if v.endswith(("...", "-"))))
+          PY
+          rm -f inmates.csv charges.csv h-*.txt
