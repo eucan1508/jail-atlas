@@ -341,6 +341,34 @@ Transylvania, Alexander, Pasquotank, Watauga, Vance, Sampson (no roster link fou
 7. **North Carolina** (29): started 2026-12-09 after the Illinois list ran out; see the North
    Carolina list above.
 
+### Next states (ranked 2026-12-09)
+
+Google Trends answered with its robot page (HTTP 429) on 2026-12-09, so the next states are ranked
+by county jail population instead: the Vera Institute incarceration-trends state file, 2023 (the
+last complete year), scaled so Texas = 100. On the thirteen states already scored, this tracks the
+earlier search-interest scores closely (correlation 0.81) but underrates states with unusually high
+search interest, such as Minnesota and South Carolina. Connecticut, Rhode Island, Vermont, Delaware,
+Hawaii, and Alaska are left out because the state runs their jails. Re-rank with the original Trends
+method when it is reachable again.
+
+| #   | State        | Jail score | Jail pop. 2023 | Notes                                                 |
+| --- | ------------ | ---------- | -------------- | ----------------------------------------------------- |
+| 8   | Tennessee    | 35.8       | 25,337         | Started 2026-12-09                                    |
+| 9   | Pennsylvania | 34.9       | 24,646         |                                                       |
+| 10  | Kentucky     | 29.8       | 21,090         | County jails also hold state inmates                  |
+| 11  | Virginia     | 28.9       | 20,394         | Many regional jails serve several counties            |
+| 12  | Indiana      | 27.2       | 19,220         |                                                       |
+| 13  | Louisiana    | 26.9       | 18,991         | Parish jails, many holding state prisoners            |
+| 14  | New York     | 23.0       | 16,223         | About a third is New York City (city-run jails)       |
+| 15  | Arizona      | 15.0       | 10,575         | Mostly Maricopa County                                |
+| 16  | Wisconsin    | 15.0       | 10,568         |                                                       |
+| 17  | Colorado     | 13.9       | 9,844          |                                                       |
+| 18  | Maryland     | 11.9       | 8,408          | Baltimore City's jail is run by the state             |
+| 19  | Michigan     | 11.4       | 8,045          | 2023 figure looks low (half of 2019); may rank higher |
+
+Just below: New Jersey (11.0), Mississippi (10.5), Massachusetts (9.3), Washington (8.6), New Mexico
+(7.7).
+
 ## Notes
 
 - Several top entries exceed today's per-source caps (1,000 records for most adapters, 900 for jail
