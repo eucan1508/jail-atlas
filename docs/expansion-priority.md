@@ -357,6 +357,31 @@ Not usable: Shelby (429), Davidson (503), Hamilton (no charges in the list), Wil
 Turnstile), Montgomery (name search only), Wilson (403), Blount (403), Bradley (CAPTCHA), Loudon
 (reCAPTCHA).
 
+## Pennsylvania list (checked 2026-12-09)
+
+Checked at the source on 2026-12-09, after the Tennessee list ran out. No county passes today. Since
+the state Supreme Court's Mezzacappa v. Northampton County ruling, several counties have stopped
+publishing inmate records (Washington County says so on its Inmate Search page), and most now point
+to VINE or the state DOC locator.
+
+| #   | County       | People | Source                                              | Status                                                                        |
+| --- | ------------ | ------ | --------------------------------------------------- | ----------------------------------------------------------------------------- |
+| 1   | Westmoreland | ~560   | Prison inmates page (apps.westmorelandcountypa.gov) | Skipped 2026-12-09 (no charges; prints birth dates; county site behind a 403) |
+| 2   | Mercer       | ~210   | Jail report (mercercountypa.gov/jail/jailreport)    | Skipped 2026-12-09 (no charges, only admission type)                          |
+| 3   | Cumberland   | ~309   | Inmate listing (ccweb.ccpa.net/inmatelisting)       | Skipped 2026-12-09 (names only)                                               |
+| 4   | Greene       | —      | JailTracker roster                                  | Skipped 2026-12-09 (data only through the vendor's API)                       |
+| 5   | Lancaster    | —      | Who's In Jail page                                  | Skipped 2026-12-09 (name or birth-date search only)                           |
+| 6   | Philadelphia | —      | Incarcerated person locator                         | Skipped 2026-12-09 (needs full name and birth date or police ID)              |
+| 7   | Dauphin      | —      | Inmate Look Up on port 9443                         | Skipped 2026-12-09 (name lookup; unreachable)                                 |
+| 8   | Allegheny    | —      | Daily population report and dashboard               | Skipped 2026-12-09 (totals only, no list of people)                           |
+
+Not usable: Bucks (phone lookup only), Montgomery, Luzerne, Berks, Centre, Crawford, Franklin,
+Mifflin, Columbia, Armstrong (state or VINE locators only), Washington (stopped releasing records),
+Cambria, Lycoming, Clinton, Venango (403), Northampton (unreachable), and Delaware, Chester, York,
+Lehigh, Erie, Lackawanna, Butler, Beaver, Schuylkill, Monroe, Lebanon, Blair, Fayette, Adams,
+Indiana, Jefferson, Clarion, Somerset, Bedford, Lawrence, McKean, Carbon, Pike, Tioga, Union, Perry
+(no roster on the official site).
+
 ## New states, in order
 
 1. **Florida** (demand 76): approved and started 2026-11-16; see the Florida list above.
@@ -384,8 +409,8 @@ method when it is reachable again.
 | #   | State        | Jail score | Jail pop. 2023 | Notes                                                 |
 | --- | ------------ | ---------- | -------------- | ----------------------------------------------------- |
 | 8   | Tennessee    | 35.8       | 25,337         | Started 2026-12-09; Fayette added, list ran out       |
-| 9   | Pennsylvania | 34.9       | 24,646         | Started 2026-12-09                                    |
-| 10  | Kentucky     | 29.8       | 21,090         | County jails also hold state inmates                  |
+| 9   | Pennsylvania | 34.9       | 24,646         | Checked 2026-12-09; no county passes                  |
+| 10  | Kentucky     | 29.8       | 21,090         | Started 2026-12-09; jails also hold state inmates     |
 | 11  | Virginia     | 28.9       | 20,394         | Many regional jails serve several counties            |
 | 12  | Indiana      | 27.2       | 19,220         |                                                       |
 | 13  | Louisiana    | 26.9       | 18,991         | Parish jails, many holding state prisoners            |
