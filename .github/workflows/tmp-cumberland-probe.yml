@@ -1,0 +1,45 @@
+name: Temporary Cumberland reachability probe
+on:
+  pull_request:
+    paths:
+      - .github/workflows/tmp-cumberland-probe.yml
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch once and print masked structure only
+        run: |
+          set +e
+          curl -s -m 30 -o page.html -w "status=%{http_code} bytes=%{size_download} type=%{content_type}\n" \
+            https://cumberlandsheriffnc.gov:8000/active_inmates/Inmates.aspx
+          curl -s -m 20 -o robots.txt -w "robots status=%{http_code}\n" https://cumberlandsheriffnc.gov:8000/robots.txt
+          head -c 300 robots.txt | tr -d '\r'; echo
+          python3 -I - page.html <<'PY'
+          import sys, re, html, collections
+          try:
+              t = open(sys.argv[1], encoding="utf-8", errors="replace").read()
+          except FileNotFoundError:
+              print("no page"); sys.exit(0)
+          print("title", re.findall(r"(?is)<title>(.*?)</title>", t)[:1])
+          print("forms", len(re.findall(r"(?i)<form", t)), "viewstate", "__VIEWSTATE" in t, "captcha", bool(re.search(r"(?i)captcha|recaptcha|turnstile", t)))
+          print("tables", len(re.findall(r"(?i)<table", t)))
+          rows = re.findall(r"(?is)<tr[^>]*>(.*?)</tr>", t)
+          cells = [[html.unescape(re.sub(r"<[^>]+>", " ", c)).split() for c in re.findall(r"(?is)<t[dh][^>]*>(.*?)</t[dh]>", r)] for r in rows]
+          cells = [[" ".join(c) for c in r] for r in cells]
+          print("rows", len(cells), "cell counts", collections.Counter(len(r) for r in cells).most_common(5))
+          ths = [html.unescape(re.sub(r"<[^>]+>", " ", h)).strip() for h in re.findall(r"(?is)<th[^>]*>(.*?)</th>", t)]
+          print("headers", ths[:30])
+          def mask(v):
+              return re.sub(r"\d", "9", re.sub(r"[A-Za-z]+", "x", v))[:80]
+          for r in cells[:12]:
+              print("shape", [mask(c) for c in r])
+          lens = sorted({len(c) for r in cells for c in r})
+          print("cell length max", lens[-5:] if lens else None)
+          links = re.findall(r'(?i)href="([^"#]{0,120})"', t)
+          print("links", collections.Counter(re.sub(r"\d", "9", l) for l in links).most_common(10))
+          print("text sample", mask(re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t)))[:600]))
+          PY
+          rm -f page.html robots.txt
