@@ -379,7 +379,7 @@ const DETAINER_TEXT = new RegExp(String.raw`^Detainer-Out of County Hold: (${STA
 // numbers ("2026MP0000001/2026MP0000002", "WAR#12345"). Type words can carry parentheses, hyphens,
 // or periods ("Bench(FTA) warrant", "Probation Non-Comp. warrant").
 const WARRANT_TEXT = new RegExp(
-  String.raw`^Warrant: ((?:[A-Za-z][A-Za-z().-]*(?: -)? )*?warrant)(?: +[A-Za-z0-9.,/#:-]+)*?(?: +issued by [^()]+)?(?: \((?:(?:(${STATUTE})|[A-Za-z]{1,10}|\d{8}) - )?(.+)\))?$`
+  String.raw`^Warrant: ((?:(?:[A-Za-z][A-Za-z().-]*|/)(?: -)? )*?warrant)(?: +[A-Za-z0-9.,/#:-]+)*?(?: +issued by [^()]+)?(?: \((?:(?:(${STATUTE})|[A-Za-z]{1,10}|\d{8}) - )?(.+)\))?$`
 );
 // The South Carolina offense code ("2101 - ") between a code section and the offense.
 const SC_OFFENSE_CODE = /^\d{3,4} - /;
@@ -398,6 +398,13 @@ const SC_LOCAL_CODE_CHARGE_TEXT =
 const SC_REPEATED_HOLD_TEXT = /^([A-Z][A-Za-z .()]{0,60}): ([A-Z][A-Za-z ]{2,60}) - \2$/;
 // "Charge: Family Court Bench Warrant", or with a one-digit placeholder code ("Charge: 0 - Family
 // Court Bench Warrant").
+// Tennessee portals number some charges with a lettered local code or case number instead of a
+// code section ("Charge: PV-26-123 - Probation Violation", "Charge: RB-RB - Revoked Bond"); the
+// code is not a statute and is dropped. Some pair a short name with the offense ("Charge: FTA /
+// Failure to Appear"), which is kept as printed.
+const LETTER_CODE_CHARGE_TEXT =
+  /^Charge: [A-Za-z]{1,6}(?:-[A-Za-z0-9]{1,6}){0,3} - ([A-Za-z][^:]{1,200})$/;
+const SLASH_CHARGE_TEXT = /^Charge: ([A-Za-z][A-Za-z ]{0,40} \/ [A-Za-z][^:]{1,200})$/;
 const PLAIN_CHARGE_TEXT = /^Charge: (?:\d - )?([A-Za-z][^:]{1,200})$/;
 const SENTENCE_TEXT =
   /^(Sentenced|Mittimus|Intermittent Mittimus|Electronic Monitoring Program): (Serving .+)$/;
@@ -615,7 +622,7 @@ export function parseJailPortalHoldReason(
   const warrant = head
     .replace(/^(?:Out of County|Warrant) Charge: /, "Warrant: ")
     .replace(
-      /^[A-Z][A-Za-z .()-]{0,60}: (?=(?:[A-Za-z][A-Za-z().-]*(?: -)? )*?warrant\b)/,
+      /^[A-Z][A-Za-z .()-]{0,60}: (?=(?:(?:[A-Za-z][A-Za-z().-]*|\/)(?: -)? )*?warrant\b)/,
       "Warrant: "
     )
     .match(WARRANT_TEXT);
@@ -686,6 +693,10 @@ export function parseJailPortalHoldReason(
   const plain = chargesWithoutStatute ? head.match(PLAIN_CHARGE_TEXT) : null;
   if (plain) {
     return { label: "Charge", statuteCode: null, description: plain[1]!, bond };
+  }
+  const letterCode = head.match(LETTER_CODE_CHARGE_TEXT) ?? head.match(SLASH_CHARGE_TEXT);
+  if (letterCode) {
+    return { label: "Charge", statuteCode: null, description: letterCode[1]!, bond };
   }
   throw new Error("HOLD_REASON_UNREADABLE");
 }
