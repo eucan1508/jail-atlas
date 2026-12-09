@@ -259,10 +259,9 @@ adapter for the Sheriff's Who's in Jail page.
 Tennessee was added on 2026-12-09, after the North Carolina list ran out. Both counties use the
 shared jail-portal adapter.
 
-| County     | Official source                                                                                | Status                                      |
-| ---------- | ---------------------------------------------------------------------------------------------- | ------------------------------------------- |
-| Washington | [Washington County Sheriff jail portal](https://washington-so-tn.zuercherportal.com/#/inmates) | Adapter tested; production approval pending |
-| Fayette    | [Fayette County Sheriff jail portal](https://fayette-911-tn.zuercherportal.com/#/inmates)      | Adapter tested; production approval pending |
+| County  | Official source                                                                           | Status                                      |
+| ------- | ----------------------------------------------------------------------------------------- | ------------------------------------------- |
+| Fayette | [Fayette County Sheriff jail portal](https://fayette-911-tn.zuercherportal.com/#/inmates) | Adapter tested; production approval pending |
 
 ## What “API content” means here
 
