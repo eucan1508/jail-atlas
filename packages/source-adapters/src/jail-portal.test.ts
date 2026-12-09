@@ -282,6 +282,41 @@ describe("jail portal source adapter", () => {
     }
   });
 
+  it("reads Tennessee local codes, slashed names, and slashed warrant types", () => {
+    expect(
+      parseJailPortalHoldReason(
+        "Charge: PV-26-123 - Probation Violation Felony; Arrest Date 12/01/2026; Bond - Cash/Surety, $5000.00; Set By Other;"
+      )
+    ).toEqual({
+      label: "Charge",
+      statuteCode: null,
+      description: "Probation Violation Felony",
+      bond: { type: "Cash/Surety", noBond: false, conflicting: false, amountMinor: 500_000 }
+    });
+    expect(
+      parseJailPortalHoldReason("Charge: RB-RB - Revoked Bond; Arrest Date 12/01/2026;")
+    ).toMatchObject({
+      label: "Charge",
+      statuteCode: null,
+      description: "Revoked Bond"
+    });
+    expect(
+      parseJailPortalHoldReason("Charge: FTA / Failure to Appear; Arrest Date 12/01/2026;")
+    ).toMatchObject({
+      label: "Charge",
+      statuteCode: null,
+      description: "FTA / Failure to Appear"
+    });
+    expect(
+      parseJailPortalHoldReason(
+        "Warrant: Capias Pro / Fine Costs warrant W262000001; Arrest Date 12/01/2026;"
+      )
+    ).toMatchObject({ label: "Capias Pro / Fine Costs warrant", statuteCode: null });
+    expect(() => parseJailPortalHoldReason("Charge: PV-26-123 - Probation: Violation")).toThrow(
+      "HOLD_REASON_UNREADABLE"
+    );
+  });
+
   it("reads each kind of hold reason and refuses one it does not know", () => {
     expect(
       parseJailPortalHoldReason(
