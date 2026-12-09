@@ -340,18 +340,18 @@ Checked at the source on 2026-12-09, after the North Carolina list ran out. Many
 use a Zuercher jail portal; under the 2026-12-09 robots.txt decision a portal counts only when the
 Sheriff's or county's own site links it.
 
-| #   | County     | People | Source                                                      | Status                                                                 |
-| --- | ---------- | ------ | ----------------------------------------------------------- | ---------------------------------------------------------------------- |
-| 1   | Washington | —      | Sheriff's jail portal (washington-so-tn.zuercherportal.com) | Added 2026-12-09                                                       |
-| 2   | Fayette    | —      | Sheriff's jail portal (fayette-911-tn.zuercherportal.com)   | Added 2026-12-09                                                       |
-| 3   | Hamblen    | —      | Sheriff's jail portal                                       | Skipped 2026-12-09 (too little official visiting and mail information) |
-| 4   | Knox       | —      | Sheriff's inmate list                                       | To check (the page said it was refreshing and showed no data)          |
-| 5   | Anderson   | —      | Jail portal on port 8001                                    | Not verified (could not be reached from here)                          |
-| 6   | Putnam     | —      | Jail portal on port 8001                                    | Not verified (could not be reached from here)                          |
-| 7   | Carter     | —      | Zuercher portal                                             | Skipped 2026-12-09 (no link from the official site found)              |
-| 8   | Sullivan   | —      | Zuercher portal                                             | Skipped 2026-12-09 (no link from the official site found)              |
-| 9   | Cheatham   | —      | Zuercher portal                                             | Skipped 2026-12-09 (no link from the official site found)              |
-| 10  | Bedford    | —      | Zuercher portal                                             | Skipped 2026-12-09 (no link from the official site found)              |
+| #   | County     | People | Source                                                      | Status                                                                                    |
+| --- | ---------- | ------ | ----------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| 1   | Washington | —      | Sheriff's jail portal (washington-so-tn.zuercherportal.com) | Skipped 2026-12-09 (the portal lists no charges for more than a tenth of the people held) |
+| 2   | Fayette    | ~78    | Sheriff's jail portal (fayette-911-tn.zuercherportal.com)   | Added 2026-12-09                                                                          |
+| 3   | Hamblen    | —      | Sheriff's jail portal                                       | Skipped 2026-12-09 (too little official visiting and mail information)                    |
+| 4   | Knox       | —      | Sheriff's inmate list                                       | To check (the page said it was refreshing and showed no data)                             |
+| 5   | Anderson   | —      | Jail portal on port 8001                                    | Not verified (could not be reached from here)                                             |
+| 6   | Putnam     | —      | Jail portal on port 8001                                    | Not verified (could not be reached from here)                                             |
+| 7   | Carter     | —      | Zuercher portal                                             | Skipped 2026-12-09 (no link from the official site found)                                 |
+| 8   | Sullivan   | —      | Zuercher portal                                             | Skipped 2026-12-09 (no link from the official site found)                                 |
+| 9   | Cheatham   | —      | Zuercher portal                                             | Skipped 2026-12-09 (no link from the official site found)                                 |
+| 10  | Bedford    | —      | Zuercher portal                                             | Skipped 2026-12-09 (no link from the official site found)                                 |
 
 Not usable: Shelby (429), Davidson (503), Hamilton (no charges in the list), Williamson (Cloudflare
 Turnstile), Montgomery (name search only), Wilson (403), Blount (403), Bradley (CAPTCHA), Loudon

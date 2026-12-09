@@ -829,11 +829,6 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
   ],
   TN: [
     {
-      countySlug: "washington",
-      adapterKey: "washington-county-tn-current-roster",
-      sourceHost: "washington-so-tn.zuercherportal.com"
-    },
-    {
       countySlug: "fayette",
       adapterKey: "fayette-county-tn-current-roster",
       sourceHost: "fayette-911-tn.zuercherportal.com"

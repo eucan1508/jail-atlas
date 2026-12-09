@@ -4648,59 +4648,6 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
-  "tennessee/washington-county": {
-    facilityName: "Washington County Detention Center",
-    address: "114 West Jackson Blvd., Jonesborough, TN 37659",
-    phone: "423-753-1701",
-    operatedBy: "Washington County Sheriff's Office",
-    reviewedAt: "December 9, 2026",
-    overview:
-      "The Washington County Sheriff's Office runs the Washington County Detention Center at 114 West Jackson Blvd. in Jonesborough, next to the Sheriff's Office at 112 West Jackson Blvd. The detention center answers at 423-753-1701, and the Sheriff's Office main line is 423-788-1414.",
-    contactSourceLabel: "Official Detention page",
-    contactSourceUrl: "https://www.wcso.net/detention.php",
-    sections: [
-      {
-        title: "Visitation",
-        body: "All visits are by video. Onsite visits take place Monday through Friday, 8:30 AM to 4:30 PM, at the Justice Center, 108 West Jackson Blvd.; visitors need photo ID, and each person gets three free 20-minute onsite visits a week. Remote visits cost $0.20 a minute and run daily from 8 to 11 AM and 12 to 10 PM through inmatesales.com.",
-        sourceLabel: "Official inmate communication page",
-        sourceUrl: "https://www.wcso.net/inmatecom.php"
-      },
-      {
-        title: "Money and commissary",
-        body: "Commissary is run by TBE. Money can be added by phone at (855) 836-3364, online at correctpay.com, or by money order mailed to TBE 557 Commissary, P.O. Box 220, Chuckey, TN 37641.",
-        sourceLabel: "Official inmate communication page",
-        sourceUrl: "https://www.wcso.net/inmatecom.php"
-      },
-      {
-        title: "Phone and mail",
-        body: "Phone accounts are set up through inmatesales.com or (877) 998-5678. Personal mail goes to the person's name and ID, Washington County Jail, PO Box 76550, Highland Heights, KY 41076. Legal mail goes to P.O. Box 97, Jonesborough, TN 37659.",
-        sourceLabel: "Official inmate phones page",
-        sourceUrl: "https://www.wcso.net/phones.php"
-      },
-      {
-        title: "Bail and court records",
-        body: "The Sheriff's pages do not describe how bond is posted; call the detention center at 423-753-1701. The jail portal lists the bond set for each charge. A listing is a record of a booking, not a finding of guilt.",
-        sourceLabel: "Official Detention page",
-        sourceUrl: "https://www.wcso.net/detention.php"
-      }
-    ],
-    faq: [
-      {
-        question: "How do I visit someone at the Washington County, TN jail?",
-        answer:
-          "Visits are by video: free onsite visits at the Justice Center on weekdays, 8:30 AM to 4:30 PM, or paid remote visits through inmatesales.com."
-      },
-      {
-        question: "Where do I send mail to a Washington County, TN inmate?",
-        answer:
-          "Personal mail goes to Washington County Jail, PO Box 76550, Highland Heights, KY 41076, with the person's name and ID. Legal mail goes to P.O. Box 97, Jonesborough, TN 37659."
-      },
-      {
-        question: "How do I reach the Washington County, TN jail?",
-        answer: "Call the detention center at 423-753-1701."
-      }
-    ]
-  },
   "tennessee/fayette-county": {
     facilityName: "Fayette County Jail",
     address:

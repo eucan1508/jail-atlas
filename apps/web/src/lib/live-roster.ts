@@ -181,7 +181,6 @@ const liveAdapterKeys: Record<string, string> = {
   "ohio/paulding-county": "paulding-county-oh-current-roster",
   "illinois/menard-county": "menard-county-il-current-roster",
   "north-carolina/catawba-county": "catawba-county-nc-current-roster",
-  "tennessee/washington-county": "washington-county-tn-current-roster",
   "tennessee/fayette-county": "fayette-county-tn-current-roster",
   "oklahoma/mayes-county": "mayes-county-ok-current-roster"
 };

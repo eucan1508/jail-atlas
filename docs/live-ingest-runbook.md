@@ -255,10 +255,10 @@ with the adapter records disabled and publication approval off.
    pnpm --filter @jail-atlas/ingest-worker dev -- run --state=NC --dry-run
    ```
 
-   Tennessee runs Washington and Fayette counties through the shared jail-portal adapter:
+   Tennessee runs Fayette County through the shared jail-portal adapter:
 
    ```text
-   SOURCE_HOST_ALLOWLIST=washington-so-tn.zuercherportal.com,fayette-911-tn.zuercherportal.com
+   SOURCE_HOST_ALLOWLIST=fayette-911-tn.zuercherportal.com
    pnpm --filter @jail-atlas/ingest-worker dev -- run --state=TN --dry-run
    ```
 
