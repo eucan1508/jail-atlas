@@ -288,15 +288,19 @@ ranked by people held, with the jail portals (no count shown) after the lists th
 | 3   | Adams       | ~155   | Sheriff's current inmate list                                                                                | Skipped 2026-12-08 (charge cells cut off mid-word, e.g. "Use of")                                                                 |
 | 4   | Rock Island | —      | Zuercher jail portal (rockisland-911-il.zuercherportal.com) linked as Inmate Listings from the county's site | Skipped 2026-12-08 (some holds join several fields with "-:-" and sentenced holds are free text, so not every charge can be read) |
 | 5   | Menard      | —      | Zuercher jail portal (menard-911-il.zuercherportal.com) linked from the Sheriff's page (home page link)      | Added 2026-12-08                                                                                                                  |
-| 6   | Clay        | —      | Jail portal linked from the Sheriff's page                                                                   | To do                                                                                                                             |
-| 7   | Sangamon    | —      | Full roster page on sangamonil.gov, loaded by script                                                         | To check (count and charge text not yet confirmed)                                                                                |
+| 6   | Clay        | —      | Inmate Search page on the Sheriff's site (sheriff.claycounty.illinois.gov)                                   | Skipped 2026-12-09 (the Sheriff's site robots.txt disallows automated reading)                                                    |
+| 7   | Sangamon    | —      | Full roster page on sangamonil.gov, loaded by script                                                         | Skipped 2026-12-09 (robots.txt disallows the roster's data endpoint)                                                              |
+| 8   | Lee         | —      | Daily Jail List PDF linked from the county's Lee County Jail page                                            | Skipped 2026-12-09 (names and booking numbers only, no charges)                                                                   |
 
 Not usable: Cook, Kane, Peoria (name search only), DuPage (CAPTCHA), Lake, Champaign (Cloudflare),
 St. Clair (bot check), Winnebago, Kendall (403), McHenry (PDF a month old; the site points to an
 app), Tazewell (charges cut at 30 characters), Kankakee, Macon, Massac (server errors), LaSalle,
 Vermilion, Williamson, Stephenson (unreachable), Knox (app only), Crawford (letter-paged, no
 charges), McDonough, Whiteside (portal not linked; McDonough's also lists released people), Wayne
-(portal in maintenance), McLean (VINE only), and Madison, DeKalb, Jackson (no online roster found).
+(portal in maintenance), McLean (VINE only), and Madison, DeKalb, Jackson (no online roster found),
+Jefferson (robots.txt disallows all), Christian, Union (403), Woodford, Henry, Marion, Ford, Morgan,
+Douglas (unreachable), and Jersey, Randolph, Livingston, Ogle, Clinton, Monroe, Boone, Effingham (no
+full roster linked). With Clay, Sangamon, and Lee skipped, the Illinois list is done after Menard.
 
 ## New states, in order
 
