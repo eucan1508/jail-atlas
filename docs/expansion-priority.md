@@ -315,7 +315,7 @@ mid-word still fails.
 | 1   | Catawba    | ~375   | Sheriff's Who's in Jail page (injail.catawbacountync.gov) linked from the Detention pages | Added 2026-12-09                                                                                                                      |
 | 2   | Durham     | ~536   | County inmate population search (www2.dconc.gov), "Incarcerated" view                     | Skipped 2026-12-09 (some charge text cut mid-word; the Sheriff's page that links it returns 403)                                      |
 | 3   | Craven     | ~300   | County GIS active bookings table (gis.cravencountync.gov)                                 | Skipped 2026-12-09 (the county page that links it could not be reached; the data service also exposes birth dates and home addresses) |
-| 4   | Cumberland | —      | Sheriff's Active Inmate Lookup, framed from port 8000                                     | To check (the framed list could not be reached)                                                                                       |
+| 4   | Cumberland | —      | Sheriff's Active Inmate Lookup, framed from port 8000                                     | Skipped 2026-12-09 (the framed page is a name search form, not a full list)                                                           |
 
 Not usable: Mecklenburg, Buncombe, Union, Onslow, Alamance, Rockingham, Chatham, Wilson, Franklin,
 Granville, Person, Dare (403), Wake (no roster linked), Guilford, Cabarrus, Lincoln (vendor portal
