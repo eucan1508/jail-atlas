@@ -14,7 +14,8 @@ export type CoverageState =
   | "south-carolina"
   | "ohio"
   | "illinois"
-  | "north-carolina";
+  | "north-carolina"
+  | "tennessee";
 
 export type CountyCoverageBrief = Readonly<{
   state: CoverageState;
@@ -2703,6 +2704,40 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
       "The Catawba County Sheriff's Office posts a Who's in Jail list of everyone held in the Catawba County Detention Facility in Newton. This page shows each person with every charge as the list prints it, and leaves out photos, ages, confinement dates, bonds, court dates, and dockets.",
     officialSourceUrl: "https://injail.catawbacountync.gov/WhosInJail/",
     officialSourceLabel: "Catawba County Sheriff's Who's in Jail list",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "tennessee",
+    stateName: "Tennessee",
+    county: "Washington County",
+    slug: "washington-county",
+    publishedAt: "2026-12-09",
+    seatCity: "Jonesborough",
+    h1: "Washington County Jail Roster & Inmate Search",
+    title: "Washington County, TN Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Washington County, Tennessee current-inmate information for the Washington County Detention Center in Jonesborough from the Sheriff's jail portal, with each charge or hold, its statute, bond, and capture time.",
+    article:
+      "The Washington County Sheriff's Office links a jail portal that shows the current roster of the Washington County Detention Center in Jonesborough. This page shows each person held there with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
+    officialSourceUrl: "https://washington-so-tn.zuercherportal.com/#/inmates",
+    officialSourceLabel: "Washington County Sheriff's jail portal",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "tennessee",
+    stateName: "Tennessee",
+    county: "Fayette County",
+    slug: "fayette-county",
+    publishedAt: "2026-12-09",
+    seatCity: "Somerville",
+    h1: "Fayette County Jail Roster & Inmate Search",
+    title: "Fayette County, TN Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Fayette County, Tennessee current-inmate information for the Fayette County Jail in Somerville from the Sheriff's jail portal, with each charge or hold, its statute, bond, and capture time.",
+    article:
+      "The Fayette County Sheriff's Office links a jail portal that shows the current roster of the Fayette County Jail in Somerville. This page shows each person held there with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
+    officialSourceUrl: "https://fayette-911-tn.zuercherportal.com/#/inmates",
+    officialSourceLabel: "Fayette County Sheriff's jail portal",
     sourceStatus: "audit_pending"
   },
   {

@@ -72,7 +72,8 @@ export default async function HomePage() {
     { code: "SC", name: "South Carolina", slug: "south-carolina" },
     { code: "OH", name: "Ohio", slug: "ohio" },
     { code: "IL", name: "Illinois", slug: "illinois" },
-    { code: "NC", name: "North Carolina", slug: "north-carolina" }
+    { code: "NC", name: "North Carolina", slug: "north-carolina" },
+    { code: "TN", name: "Tennessee", slug: "tennessee" }
   ]
     .map((state) => ({
       ...state,
@@ -91,7 +92,8 @@ export default async function HomePage() {
           state.slug !== "south-carolina" &&
           state.slug !== "ohio" &&
           state.slug !== "illinois" &&
-          state.slug !== "north-carolina") ||
+          state.slug !== "north-carolina" &&
+          state.slug !== "tennessee") ||
         state.published > 0 ||
         coveragePreviewAllowed()
     );
