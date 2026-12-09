@@ -302,6 +302,31 @@ Jefferson (robots.txt disallows all), Christian, Union (403), Woodford, Henry, M
 Douglas (unreachable), and Jersey, Randolph, Livingston, Ogle, Clinton, Monroe, Boone, Effingham (no
 full roster linked). With Clay, Sangamon, and Lee skipped, the Illinois list is done after Menard.
 
+## North Carolina list (built 2026-12-09)
+
+Checked at the source on 2026-12-09, after the Illinois list ran out. Most large counties offer a
+name search only, block automated requests, or use a vendor portal whose data comes only through its
+own API. Charge text on North Carolina lists uses the court system's standard short offense
+descriptions, which are abbreviated by the state, not cut by the site; a list whose own text is cut
+mid-word still fails.
+
+| #   | County     | People | Source                                                                                    | Status                                                                                                                                |
+| --- | ---------- | ------ | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | Catawba    | ~375   | Sheriff's Who's in Jail page (injail.catawbacountync.gov) linked from the Detention pages | Added 2026-12-09                                                                                                                      |
+| 2   | Durham     | ~536   | County inmate population search (www2.dconc.gov), "Incarcerated" view                     | Skipped 2026-12-09 (some charge text cut mid-word; the Sheriff's page that links it returns 403)                                      |
+| 3   | Craven     | ~300   | County GIS active bookings table (gis.cravencountync.gov)                                 | Skipped 2026-12-09 (the county page that links it could not be reached; the data service also exposes birth dates and home addresses) |
+| 4   | Cumberland | —      | Sheriff's Active Inmate Lookup, framed from port 8000                                     | To check (the framed list could not be reached)                                                                                       |
+
+Not usable: Mecklenburg, Buncombe, Union, Onslow, Alamance, Rockingham, Chatham, Wilson, Franklin,
+Granville, Person, Dare (403), Wake (no roster linked), Guilford, Cabarrus, Lincoln (vendor portal
+data only through its API), Forsyth (portal unreachable), Gaston, Pitt, Lee, Moore (search forms
+only), Johnston (click-through terms; commercial use banned), Brunswick (portal robots.txt disallows
+all), Harnett (403 with reCAPTCHA), Iredell, New Hanover (VINE only), Davidson (no charges in the
+list), Caldwell, Nash, Carteret, Rowan (site down), Wayne, Randolph, Robeson, Henderson, Burke,
+Wilkes, Surry, Stanly, Haywood, McDowell, Davie, Yadkin, Hoke, Richmond, Halifax, Scotland, Beaufort
+(unreachable), and Cleveland, Orange, Lenoir, Pender, Columbus, Edgecombe, Stokes, Rutherford,
+Transylvania, Alexander, Pasquotank, Watauga, Vance, Sampson (no roster link found).
+
 ## New states, in order
 
 1. **Florida** (demand 76): approved and started 2026-11-16; see the Florida list above.
@@ -313,6 +338,8 @@ full roster linked). With Clay, Sangamon, and Lee skipped, the Illinois list is 
 5. **California** (41): checked 2026-12-08 after the Ohio list ran out; no county passes the source
    rules today (see the California list above).
 6. **Illinois** (33): started 2026-12-08 after California; see the Illinois list above.
+7. **North Carolina** (29): started 2026-12-09 after the Illinois list ran out; see the North
+   Carolina list above.
 
 ## Notes
 

@@ -43,6 +43,8 @@ export default async function CoveragePage() {
   const showOhio = publishedOhio.length > 0 || coveragePreviewAllowed();
   const publishedIllinois = published.filter(({ entry }) => entry.state === "illinois");
   const showIllinois = publishedIllinois.length > 0 || coveragePreviewAllowed();
+  const publishedNorthCarolina = published.filter(({ entry }) => entry.state === "north-carolina");
+  const showNorthCarolina = publishedNorthCarolina.length > 0 || coveragePreviewAllowed();
   const stateCount =
     2 + (showTexas ? 1 : 0) + (showArkansas ? 1 : 0) + (showOklahoma ? 1 : 0) + (showMissouri ? 1 : 0) +
     (showKansas ? 1 : 0) +
@@ -51,7 +53,8 @@ export default async function CoveragePage() {
     (showGeorgia ? 1 : 0) +
     (showSouthCarolina ? 1 : 0) +
     (showOhio ? 1 : 0) +
-    (showIllinois ? 1 : 0);
+    (showIllinois ? 1 : 0) +
+    (showNorthCarolina ? 1 : 0);
   const iowaPublished = publishedIowa.length > 0;
 
   return (
@@ -322,6 +325,24 @@ export default async function CoveragePage() {
               </div>
               <Link className="coverage-state-row__link" href="/coverage/illinois/">
                 Explore Illinois <span aria-hidden="true">↗</span>
+              </Link>
+            </div>
+          ) : null}
+          {showNorthCarolina ? (
+            <div className="surface-card coverage-state-row">
+              <div>
+                <StatusPill tone={publishedNorthCarolina.length > 0 ? "current" : "neutral"}>
+                  {publishedNorthCarolina.length > 0 ? "Active coverage" : "Under review"}
+                </StatusPill>
+                <h3>North Carolina</h3>
+                <p>
+                  {publishedNorthCarolina.length > 0
+                    ? `${publishedNorthCarolina.length} public county page${publishedNorthCarolina.length === 1 ? " is" : "s are"} available.`
+                    : "County pages are prepared for source and publication review."}
+                </p>
+              </div>
+              <Link className="coverage-state-row__link" href="/coverage/north-carolina/">
+                Explore North Carolina <span aria-hidden="true">↗</span>
               </Link>
             </div>
           ) : null}

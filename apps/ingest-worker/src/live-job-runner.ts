@@ -64,6 +64,7 @@ import {
   JEFFERSON_COUNTY_TX_ADAPTER_KEY,
   MOBILE_COUNTY_AL_ADAPTER_KEY,
   CHEROKEE_COUNTY_GA_ADAPTER_KEY,
+  CATAWBA_COUNTY_NC_ADAPTER_KEY,
   CLERMONT_COUNTY_OH_ADAPTER_KEY,
   LICKING_COUNTY_OH_ADAPTER_KEY,
   LAKE_COUNTY_OH_ADAPTER_KEY,
@@ -141,6 +142,7 @@ import {
   createDallasCountySourceAdapter,
   createMobileCountySourceAdapter,
   createCherokeeCountyGaSourceAdapter,
+  createCatawbaCountyNcSourceAdapter,
   createClermontCountyOhSourceAdapter,
   createLickingCountyOhSourceAdapter,
   createLakeCountyOhSourceAdapter,
@@ -357,7 +359,8 @@ export function createLiveSourceAdapter(
     // The Polk County current list is a single page of about 1 MB, the Woodbury County "All"
     // search runs about 1.4 KB per person, the Cottonwood and Redwood County jail roster
     // reports about 10-15 KB, a jail portal list carries a ~4 KB photo per person, and the
-    // Mobile County current-inmates report runs about 400 bytes per person.
+    // Mobile County current-inmates report runs about 400 bytes per person; the Catawba County
+    // list is a single page of about 2 MB.
     ...(source.adapterKey === CERRO_GORDO_COUNTY_ADAPTER_KEY ||
     source.adapterKey === MOBILE_COUNTY_AL_ADAPTER_KEY ||
     source.adapterKey === GALVESTON_COUNTY_TX_ADAPTER_KEY ||
@@ -367,6 +370,7 @@ export function createLiveSourceAdapter(
     source.adapterKey === WOODBURY_COUNTY_ADAPTER_KEY ||
     source.adapterKey === TUSCARAWAS_COUNTY_OH_ADAPTER_KEY ||
     source.adapterKey === KNOX_COUNTY_OH_ADAPTER_KEY ||
+    source.adapterKey === CATAWBA_COUNTY_NC_ADAPTER_KEY ||
     portal !== undefined
       ? { maxResponseBytes: 3_000_000 }
       : {})
@@ -522,6 +526,13 @@ export function createLiveSourceAdapter(
   }
   if (source.adapterKey === TUSCARAWAS_COUNTY_OH_ADAPTER_KEY) {
     return createTuscarawasCountyOhSourceAdapter({
+      fetch,
+      facilityId,
+      createId: createAdapterId
+    });
+  }
+  if (source.adapterKey === CATAWBA_COUNTY_NC_ADAPTER_KEY) {
+    return createCatawbaCountyNcSourceAdapter({
       fetch,
       facilityId,
       createId: createAdapterId

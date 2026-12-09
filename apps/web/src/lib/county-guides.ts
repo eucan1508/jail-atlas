@@ -4590,6 +4590,64 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
+  "north-carolina/catawba-county": {
+    facilityName: "Catawba County Detention Facility",
+    address: "Sheriff's Office: 100 Government Drive, Building E, Newton, NC 28658",
+    phone: "828-465-8999",
+    operatedBy: "Catawba County Sheriff's Office",
+    reviewedAt: "December 9, 2026",
+    overview:
+      "The Catawba County Sheriff's Office runs the Catawba County Detention Facility on the county government campus in Newton. Built in 1980 and expanded in 2007 and 2021, it now holds up to 579 people and has about 100 staff. The Sheriff's page gives the office address, 100 Government Drive, Building E, but not a separate jail street address. The facility answers at 828-465-8999.",
+    contactSourceLabel: "Official Detention General Information page",
+    contactSourceUrl:
+      "https://www.catawbacountync.gov/county-services/sheriffs-office/detention-facilities/general-information/",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Onsite visits are booked on Paytelconnect.com at least one day ahead, between 8 AM and 9 PM, and each person gets one 15-minute visit a week. Visitors need photo ID, and a missed time slot uses up that week's visit. Paid remote visits on the jail's tablets run from 6 AM to 9:45 PM, up to 30 minutes a session.",
+        sourceLabel: "Official Detention General Information page",
+        sourceUrl:
+          "https://www.catawbacountync.gov/county-services/sheriffs-office/detention-facilities/general-information/"
+      },
+      {
+        title: "Money and commissary",
+        body: "Cash can go on a person's account at the ATM in the detention facility lobby, which also takes credit cards, or online at jailpackstore.com, where commissary can be ordered too. Money orders are mailed to Catawba County Detention, Attn: Trust Funds, P.O. Box 385, Newton, NC 28658.",
+        sourceLabel: "Official Detention General Information page",
+        sourceUrl:
+          "https://www.catawbacountync.gov/county-services/sheriffs-office/detention-facilities/general-information/"
+      },
+      {
+        title: "Phone and mail",
+        body: "Phone service is through Pay-tel. Personal mail is scanned: address it to Catawba County Detention Facility, the person's name and inmate ID number, Facility ID Number 5029, PO Box 18247, Greensboro, NC 27419, with a full return address. Legal mail goes to the facility at P.O. Box 385, Newton, NC 28658, marked Legal Mail. Letters are limited to 10 pages per envelope.",
+        sourceLabel: "Official Detention General Information page",
+        sourceUrl:
+          "https://www.catawbacountync.gov/county-services/sheriffs-office/detention-facilities/general-information/"
+      },
+      {
+        title: "Bail and court records",
+        body: "The Sheriff's page lists the Magistrate's Office at 828-695-6119 in Newton and 828-327-9093 in Hickory, and the Clerk of Court at 828-695-6100. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Detention General Information page",
+        sourceUrl:
+          "https://www.catawbacountync.gov/county-services/sheriffs-office/detention-facilities/general-information/"
+      }
+    ],
+    faq: [
+      {
+        question: "How do I visit someone at the Catawba County jail?",
+        answer:
+          "Book an onsite visit on Paytelconnect.com at least a day ahead; each person gets one 15-minute visit a week. Paid tablet visits run from 6 AM to 9:45 PM."
+      },
+      {
+        question: "Where do I send mail to a Catawba County inmate?",
+        answer:
+          "Personal mail goes to the scanning center at PO Box 18247, Greensboro, NC 27419, with the person's name, inmate ID, and Facility ID 5029. Legal mail goes to P.O. Box 385, Newton, NC 28658."
+      },
+      {
+        question: "How do I reach the Catawba County jail?",
+        answer: "Call the detention facility at 828-465-8999."
+      }
+    ]
+  },
   "florida/flagler-county": {
     facilityName: "Sheriff Perry Hall Inmate Detention Facility",
     address: "1002 Justice Lane, Bunnell, FL 32110",
