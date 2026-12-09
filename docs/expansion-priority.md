@@ -4,9 +4,16 @@ When the owner asks to "add places" ("yer ekle"), take the next counties from th
 instead of picking counties at random. Skip an entry only when it fails the standing source rules
 (official source, no cut-off charge or name text beyond what an existing live adapter already
 accepts, few blank charges, official guide information available, no data-specific redistribution
-ban). Record the outcome in the Status column and move on. When the list runs out, move on to the
-next state below without asking first (owner decision, 2026-11-29), build its ranked list here, and
-add from it.
+ban). Record the outcome in the Status column and move on.
+
+When the list runs out, move on to the next state below without asking first (owner decision,
+2026-11-29), build its ranked list here, and add from it.
+
+robots.txt (owner decision, 2026-12-09): a hosting vendor's site-wide default robots.txt (every
+Zuercher and CentralSquare jail portal, revize.com files, OCV sheriff sites) does not block a source
+that the official sheriff or county site links, read a few times a day with one list request and no
+crawling. A robots.txt the sheriff or county sets on its own site that covers the list is still
+respected, and a 403, CAPTCHA, or other block still stops the source.
 
 Built 2026-11-12 from:
 
