@@ -295,15 +295,18 @@ export function createLiveSourceAdapter(
                             source.adapterKey === NOBLE_COUNTY_ADAPTER_KEY ||
                             source.adapterKey === WASHINGTON_COUNTY_OK_ADAPTER_KEY
                           ? ["/dmxConnect/api/Booking"]
-                          : portal
-                            ? // The portal is opened (its session token or setup), then takes the
-                              // custody list query as a JSON post.
-                              jailPortalPaths(portal)
-                            : rosterSite?.layout === "inmate-roster-path"
-                              ? // Roster pages, plus the profile pages that list every charge when a
-                                // card cuts its list short ("+ 2 more charges").
-                                ["/inmate-roster"]
-                              : [sourceUrl.pathname];
+                          : source.adapterKey === GRAYSON_COUNTY_KY_ADAPTER_KEY
+                            ? // The listing app's two data files.
+                              ["/graysonky/data"]
+                            : portal
+                              ? // The portal is opened (its session token or setup), then takes the
+                                // custody list query as a JSON post.
+                                jailPortalPaths(portal)
+                              : rosterSite?.layout === "inmate-roster-path"
+                                ? // Roster pages, plus the profile pages that list every charge when a
+                                  // card cuts its list short ("+ 2 more charges").
+                                  ["/inmate-roster"]
+                                : [sourceUrl.pathname];
   // Adapter ID factories receive record kind/key arguments; randomUUID accepts
   // an options object instead. Do not forward adapter arguments to this factory.
   const createAdapterId = () => createId();
