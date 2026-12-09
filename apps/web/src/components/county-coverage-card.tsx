@@ -27,7 +27,8 @@ export function CountyCoverageCard({
     ohio: "OH",
     illinois: "IL",
     "north-carolina": "NC",
-    tennessee: "TN"
+    tennessee: "TN",
+    kentucky: "KY"
   }[entry.state];
 
   return (

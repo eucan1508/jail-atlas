@@ -182,6 +182,7 @@ const liveAdapterKeys: Record<string, string> = {
   "illinois/menard-county": "menard-county-il-current-roster",
   "north-carolina/catawba-county": "catawba-county-nc-current-roster",
   "tennessee/fayette-county": "fayette-county-tn-current-roster",
+  "kentucky/grayson-county": "grayson-county-ky-current-roster",
   "oklahoma/mayes-county": "mayes-county-ok-current-roster"
 };
 
@@ -283,7 +284,7 @@ async function readSourceStatus(
       AND co.publication_status = 'published'
       AND st.publication_status = 'published'
       -- Keep in step with stateByCode below; a state missing here never shows any county page.
-      AND st.code IN ('IA', 'MN', 'TX', 'AR', 'OK', 'MO', 'KS', 'AL', 'FL', 'GA', 'SC', 'OH', 'IL', 'NC', 'TN')
+      AND st.code IN ('IA', 'MN', 'TX', 'AR', 'OK', 'MO', 'KS', 'AL', 'FL', 'GA', 'SC', 'OH', 'IL', 'NC', 'TN', 'KY')
       AND EXISTS (
         SELECT 1 FROM source_adapters sa
         WHERE sa.source_id = os.id AND sa.adapter_key = os.adapter_key
@@ -308,7 +309,8 @@ async function readSourceStatus(
     OH: "ohio",
     IL: "illinois",
     NC: "north-carolina",
-    TN: "tennessee"
+    TN: "tennessee",
+    KY: "kentucky"
   } as const;
   const expectedState = stateByCode[row.state_code as keyof typeof stateByCode];
   const entry = countyCoverageCatalog.find(

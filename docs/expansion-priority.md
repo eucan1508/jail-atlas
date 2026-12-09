@@ -382,6 +382,30 @@ Lehigh, Erie, Lackawanna, Butler, Beaver, Schuylkill, Monroe, Lebanon, Blair, Fa
 Indiana, Jefferson, Clarion, Somerset, Bedford, Lawrence, McKean, Carbon, Pike, Tioga, Union, Perry
 (no roster on the official site).
 
+## Kentucky list (built 2026-12-09)
+
+Checked at the source on 2026-12-09, after Pennsylvania. About 45 of the reachable jails link a
+JailTracker roster, whose data comes only through the vendor's API; most others use BluHorse (vendor
+API), Cadmus (Turnstile), a login, or a Cloudflare block. Kentucky jails are run by an elected
+jailer, and the jailer's own detention center site counts as the official site.
+
+| #   | County    | People | Source                                                                                          | Status                                                                       |
+| --- | --------- | ------ | ----------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| 1   | Grayson   | ~820   | Detention Center inmate listing (jms.combinedpublic.net/graysonky), linked from gcdetention.com | Added 2026-12-09 (one people file and one charges file from the same export) |
+| 2   | Boone     | ~441   | Jailer's inmate information app                                                                 | Skipped 2026-12-09 (paged list; no charges in the list)                      |
+| 3   | Jefferson | —      | Louisville Metro Corrections inmate inquiry                                                     | Skipped 2026-12-09 (name or booking number search only; 403)                 |
+| 4   | Fayette   | —      | Lexington community corrections                                                                 | Skipped 2026-12-09 (login)                                                   |
+| 5   | Kenton    | —      | Kenton County jail site                                                                         | Skipped 2026-12-09 (site errors and timeouts)                                |
+
+Not usable: Campbell, Warren, Hardin, Daviess, McCracken, Pike, Bullitt, Oldham, Pulaski, Scott,
+Franklin, Hopkins, Calloway, Nelson, Woodford, Adair, Breckinridge, Carroll, Carter, Jackson,
+Jessamine, Knox, LaRue, Mason, Rockcastle, Russell, Taylor, Webster, Bell, Boyle, Big Sandy, Clay,
+Ohio, Harlan, Leslie, Shelby, Simpson, Montgomery, Lewis, Marion, Caldwell (JailTracker, data only
+through its API), Christian, Graves, Muhlenberg, Letcher (BluHorse), Madison, Boyd, Todd (Cadmus
+with Turnstile), Laurel, Whitley (Cloudflare block), Allen (login), Henderson (no roster link
+found), and Barren, Union, Wayne, Logan, Rowan, Perry, Floyd, Marshall, Greenup (site down or no
+roster link).
+
 ## New states, in order
 
 1. **Florida** (demand 76): approved and started 2026-11-16; see the Florida list above.
@@ -410,7 +434,7 @@ method when it is reachable again.
 | --- | ------------ | ---------- | -------------- | ----------------------------------------------------- |
 | 8   | Tennessee    | 35.8       | 25,337         | Started 2026-12-09; Fayette added, list ran out       |
 | 9   | Pennsylvania | 34.9       | 24,646         | Checked 2026-12-09; no county passes                  |
-| 10  | Kentucky     | 29.8       | 21,090         | Started 2026-12-09; jails also hold state inmates     |
+| 10  | Kentucky     | 29.8       | 21,090         | Started 2026-12-09; Grayson added, list ran out       |
 | 11  | Virginia     | 28.9       | 20,394         | Many regional jails serve several counties            |
 | 12  | Indiana      | 27.2       | 19,220         |                                                       |
 | 13  | Louisiana    | 26.9       | 18,991         | Parish jails, many holding state prisoners            |

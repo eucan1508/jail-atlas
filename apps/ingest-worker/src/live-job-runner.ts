@@ -65,6 +65,7 @@ import {
   MOBILE_COUNTY_AL_ADAPTER_KEY,
   CHEROKEE_COUNTY_GA_ADAPTER_KEY,
   CATAWBA_COUNTY_NC_ADAPTER_KEY,
+  GRAYSON_COUNTY_KY_ADAPTER_KEY,
   CLERMONT_COUNTY_OH_ADAPTER_KEY,
   LICKING_COUNTY_OH_ADAPTER_KEY,
   LAKE_COUNTY_OH_ADAPTER_KEY,
@@ -143,6 +144,7 @@ import {
   createMobileCountySourceAdapter,
   createCherokeeCountyGaSourceAdapter,
   createCatawbaCountyNcSourceAdapter,
+  createGraysonCountyKySourceAdapter,
   createClermontCountyOhSourceAdapter,
   createLickingCountyOhSourceAdapter,
   createLakeCountyOhSourceAdapter,
@@ -533,6 +535,13 @@ export function createLiveSourceAdapter(
   }
   if (source.adapterKey === CATAWBA_COUNTY_NC_ADAPTER_KEY) {
     return createCatawbaCountyNcSourceAdapter({
+      fetch,
+      facilityId,
+      createId: createAdapterId
+    });
+  }
+  if (source.adapterKey === GRAYSON_COUNTY_KY_ADAPTER_KEY) {
+    return createGraysonCountyKySourceAdapter({
       fetch,
       facilityId,
       createId: createAdapterId

@@ -158,6 +158,7 @@ const liveCountyKeys = [
   "illinois/menard-county",
   "north-carolina/catawba-county",
   "tennessee/fayette-county",
+  "kentucky/grayson-county",
   "oklahoma/mayes-county"
 ] as const;
 

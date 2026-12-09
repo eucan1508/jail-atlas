@@ -15,7 +15,8 @@ export type CoverageState =
   | "ohio"
   | "illinois"
   | "north-carolina"
-  | "tennessee";
+  | "tennessee"
+  | "kentucky";
 
 export type CountyCoverageBrief = Readonly<{
   state: CoverageState;
@@ -2721,6 +2722,23 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
       "The Fayette County Sheriff's Office links a jail portal that shows the current roster of the Fayette County Jail in Somerville. This page shows each person held there with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
     officialSourceUrl: "https://fayette-911-tn.zuercherportal.com/#/inmates",
     officialSourceLabel: "Fayette County Sheriff's jail portal",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "kentucky",
+    stateName: "Kentucky",
+    county: "Grayson County",
+    slug: "grayson-county",
+    publishedAt: "2026-12-09",
+    seatCity: "Leitchfield",
+    h1: "Grayson County Jail Roster & Inmate Search",
+    title: "Grayson County, KY Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Grayson County, Kentucky current-inmate information for the Grayson County Detention Center in Leitchfield from the Jailer's inmate listing, with every charge and capture time.",
+    article:
+      "The Grayson County Detention Center's website links an inmate listing of everyone held by the Grayson County Jailer in Leitchfield, including the many state and federal inmates the jail houses. This page shows each person with every charge as the listing prints it, and leaves out photos, height, weight, sex, race, age, booking dates, bonds, and dispositions.",
+    officialSourceUrl: "https://jms.combinedpublic.net/graysonky/",
+    officialSourceLabel: "Grayson County Detention Center inmate listing",
     sourceStatus: "audit_pending"
   },
   {
