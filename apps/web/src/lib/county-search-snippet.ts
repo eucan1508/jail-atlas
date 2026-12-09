@@ -15,7 +15,8 @@ const stateCodes: Record<CoverageState, string> = {
   "south-carolina": "SC",
   ohio: "OH",
   illinois: "IL",
-  "north-carolina": "NC"
+  "north-carolina": "NC",
+  tennessee: "TN"
 };
 
 /**

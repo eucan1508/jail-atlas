@@ -254,6 +254,16 @@ adapter for the Sheriff's Who's in Jail page.
 | ------- | ------------------------------------------------------------------------------------------- | ------------------------------------------- |
 | Catawba | [Catawba County Sheriff Who's in Jail list](https://injail.catawbacountync.gov/WhosInJail/) | Adapter tested; production approval pending |
 
+## Tennessee
+
+Tennessee was added on 2026-12-09, after the North Carolina list ran out. Both counties use the
+shared jail-portal adapter.
+
+| County     | Official source                                                                                | Status                                      |
+| ---------- | ---------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| Washington | [Washington County Sheriff jail portal](https://washington-so-tn.zuercherportal.com/#/inmates) | Adapter tested; production approval pending |
+| Fayette    | [Fayette County Sheriff jail portal](https://fayette-911-tn.zuercherportal.com/#/inmates)      | Adapter tested; production approval pending |
+
 ## What “API content” means here
 
 The public page will have a stable editorial article, H1, title, meta description, canonical URL,

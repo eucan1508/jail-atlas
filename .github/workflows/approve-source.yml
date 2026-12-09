@@ -26,6 +26,7 @@ on:
           - OH
           - IL
           - NC
+          - TN
       county_slug:
         description: "County slug"
         required: true

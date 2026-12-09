@@ -7,7 +7,21 @@ import { runCountySequence, type CountyIngestResult } from "./county-sequence.ts
 import type { WorkerConfig } from "./config.ts";
 
 export type LiveState =
-  "IA" | "MN" | "TX" | "AR" | "OK" | "MO" | "KS" | "AL" | "FL" | "GA" | "SC" | "OH" | "IL" | "NC";
+  | "IA"
+  | "MN"
+  | "TX"
+  | "AR"
+  | "OK"
+  | "MO"
+  | "KS"
+  | "AL"
+  | "FL"
+  | "GA"
+  | "SC"
+  | "OH"
+  | "IL"
+  | "NC"
+  | "TN";
 
 export type LiveStateSource = Readonly<{
   countySlug: string;
@@ -811,6 +825,18 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
       countySlug: "catawba",
       adapterKey: "catawba-county-nc-current-roster",
       sourceHost: "injail.catawbacountync.gov"
+    }
+  ],
+  TN: [
+    {
+      countySlug: "washington",
+      adapterKey: "washington-county-tn-current-roster",
+      sourceHost: "washington-so-tn.zuercherportal.com"
+    },
+    {
+      countySlug: "fayette",
+      adapterKey: "fayette-county-tn-current-roster",
+      sourceHost: "fayette-911-tn.zuercherportal.com"
     }
   ]
 };

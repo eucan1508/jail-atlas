@@ -4,9 +4,16 @@ When the owner asks to "add places" ("yer ekle"), take the next counties from th
 instead of picking counties at random. Skip an entry only when it fails the standing source rules
 (official source, no cut-off charge or name text beyond what an existing live adapter already
 accepts, few blank charges, official guide information available, no data-specific redistribution
-ban). Record the outcome in the Status column and move on. When the list runs out, move on to the
-next state below without asking first (owner decision, 2026-11-29), build its ranked list here, and
-add from it.
+ban). Record the outcome in the Status column and move on.
+
+When the list runs out, move on to the next state below without asking first (owner decision,
+2026-11-29), build its ranked list here, and add from it.
+
+robots.txt (owner decision, 2026-12-09): a hosting vendor's site-wide default robots.txt (every
+Zuercher and CentralSquare jail portal, revize.com files, OCV sheriff sites) does not block a source
+that the official sheriff or county site links, read a few times a day with one list request and no
+crawling. A robots.txt the sheriff or county sets on its own site that covers the list is still
+respected, and a 403, CAPTCHA, or other block still stops the source.
 
 Built 2026-11-12 from:
 
@@ -327,6 +334,29 @@ Wilkes, Surry, Stanly, Haywood, McDowell, Davie, Yadkin, Hoke, Richmond, Halifax
 (unreachable), and Cleveland, Orange, Lenoir, Pender, Columbus, Edgecombe, Stokes, Rutherford,
 Transylvania, Alexander, Pasquotank, Watauga, Vance, Sampson (no roster link found).
 
+## Tennessee list (built 2026-12-09)
+
+Checked at the source on 2026-12-09, after the North Carolina list ran out. Many Tennessee counties
+use a Zuercher jail portal; under the 2026-12-09 robots.txt decision a portal counts only when the
+Sheriff's or county's own site links it.
+
+| #   | County     | People | Source                                                      | Status                                                                 |
+| --- | ---------- | ------ | ----------------------------------------------------------- | ---------------------------------------------------------------------- |
+| 1   | Washington | —      | Sheriff's jail portal (washington-so-tn.zuercherportal.com) | Added 2026-12-09                                                       |
+| 2   | Fayette    | —      | Sheriff's jail portal (fayette-911-tn.zuercherportal.com)   | Added 2026-12-09                                                       |
+| 3   | Hamblen    | —      | Sheriff's jail portal                                       | Skipped 2026-12-09 (too little official visiting and mail information) |
+| 4   | Knox       | —      | Sheriff's inmate list                                       | To check (the page said it was refreshing and showed no data)          |
+| 5   | Anderson   | —      | Jail portal on port 8001                                    | Not verified (could not be reached from here)                          |
+| 6   | Putnam     | —      | Jail portal on port 8001                                    | Not verified (could not be reached from here)                          |
+| 7   | Carter     | —      | Zuercher portal                                             | Skipped 2026-12-09 (no link from the official site found)              |
+| 8   | Sullivan   | —      | Zuercher portal                                             | Skipped 2026-12-09 (no link from the official site found)              |
+| 9   | Cheatham   | —      | Zuercher portal                                             | Skipped 2026-12-09 (no link from the official site found)              |
+| 10  | Bedford    | —      | Zuercher portal                                             | Skipped 2026-12-09 (no link from the official site found)              |
+
+Not usable: Shelby (429), Davidson (503), Hamilton (no charges in the list), Williamson (Cloudflare
+Turnstile), Montgomery (name search only), Wilson (403), Blount (403), Bradley (CAPTCHA), Loudon
+(reCAPTCHA).
+
 ## New states, in order
 
 1. **Florida** (demand 76): approved and started 2026-11-16; see the Florida list above.
@@ -340,6 +370,34 @@ Transylvania, Alexander, Pasquotank, Watauga, Vance, Sampson (no roster link fou
 6. **Illinois** (33): started 2026-12-08 after California; see the Illinois list above.
 7. **North Carolina** (29): started 2026-12-09 after the Illinois list ran out; see the North
    Carolina list above.
+
+### Next states (ranked 2026-12-09)
+
+Google Trends answered with its robot page (HTTP 429) on 2026-12-09, so the next states are ranked
+by county jail population instead: the Vera Institute incarceration-trends state file, 2023 (the
+last complete year), scaled so Texas = 100. On the thirteen states already scored, this tracks the
+earlier search-interest scores closely (correlation 0.81) but underrates states with unusually high
+search interest, such as Minnesota and South Carolina. Connecticut, Rhode Island, Vermont, Delaware,
+Hawaii, and Alaska are left out because the state runs their jails. Re-rank with the original Trends
+method when it is reachable again.
+
+| #   | State        | Jail score | Jail pop. 2023 | Notes                                                 |
+| --- | ------------ | ---------- | -------------- | ----------------------------------------------------- |
+| 8   | Tennessee    | 35.8       | 25,337         | Started 2026-12-09                                    |
+| 9   | Pennsylvania | 34.9       | 24,646         |                                                       |
+| 10  | Kentucky     | 29.8       | 21,090         | County jails also hold state inmates                  |
+| 11  | Virginia     | 28.9       | 20,394         | Many regional jails serve several counties            |
+| 12  | Indiana      | 27.2       | 19,220         |                                                       |
+| 13  | Louisiana    | 26.9       | 18,991         | Parish jails, many holding state prisoners            |
+| 14  | New York     | 23.0       | 16,223         | About a third is New York City (city-run jails)       |
+| 15  | Arizona      | 15.0       | 10,575         | Mostly Maricopa County                                |
+| 16  | Wisconsin    | 15.0       | 10,568         |                                                       |
+| 17  | Colorado     | 13.9       | 9,844          |                                                       |
+| 18  | Maryland     | 11.9       | 8,408          | Baltimore City's jail is run by the state             |
+| 19  | Michigan     | 11.4       | 8,045          | 2023 figure looks low (half of 2019); may rank higher |
+
+Just below: New Jersey (11.0), Mississippi (10.5), Massachusetts (9.3), Washington (8.6), New Mexico
+(7.7).
 
 ## Notes
 

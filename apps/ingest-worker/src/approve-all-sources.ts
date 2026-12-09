@@ -17,7 +17,8 @@ const STATES: readonly LiveState[] = [
   "SC",
   "OH",
   "IL",
-  "NC"
+  "NC",
+  "TN"
 ];
 
 /**

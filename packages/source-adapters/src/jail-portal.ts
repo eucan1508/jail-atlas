@@ -259,6 +259,26 @@ export const MENARD_COUNTY_IL_JAIL_PORTAL: JailPortalConfig = {
   chargeHeadings: ["Charge/Arrest"]
 };
 
+export const WASHINGTON_COUNTY_TN_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "washington-county-tn-current-roster",
+  countyName: "Washington County",
+  diagnosticPrefix: "WASHINGTON_COUNTY_TN",
+  origin: "https://washington-so-tn.zuercherportal.com",
+  sourcePath: "/#/inmates",
+  sessionToken: false,
+  inCustodyFilter: "timestamp_with_filters"
+};
+
+export const FAYETTE_COUNTY_TN_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "fayette-county-tn-current-roster",
+  countyName: "Fayette County",
+  diagnosticPrefix: "FAYETTE_COUNTY_TN",
+  origin: "https://fayette-911-tn.zuercherportal.com",
+  sourcePath: "/#/inmates",
+  sessionToken: false,
+  inCustodyFilter: "timestamp_with_filters"
+};
+
 const JAIL_PORTALS = [
   CLINTON_COUNTY_JAIL_PORTAL,
   MARSHALL_COUNTY_JAIL_PORTAL,
@@ -278,7 +298,9 @@ const JAIL_PORTALS = [
   ASHLAND_COUNTY_OH_JAIL_PORTAL,
   PAULDING_COUNTY_OH_JAIL_PORTAL,
   ROCK_ISLAND_COUNTY_IL_JAIL_PORTAL,
-  MENARD_COUNTY_IL_JAIL_PORTAL
+  MENARD_COUNTY_IL_JAIL_PORTAL,
+  WASHINGTON_COUNTY_TN_JAIL_PORTAL,
+  FAYETTE_COUNTY_TN_JAIL_PORTAL
 ] as const;
 
 /** The portal configuration for an adapter key, or undefined when the key is not a jail portal. */
