@@ -438,7 +438,7 @@ const SLASH_CHARGE_TEXT = /^Charge: ([A-Za-z][A-Za-z ]{0,40} \/ [A-Za-z][^:]{1,2
 // [12H]"); some entries put the offense right after the section with no dash ("35-48-4-6.1(A)
 // Possession of Methamphetamine (L6)").
 const INDIANA_CHARGE_TEXT =
-  /^Charge: (\d{1,3}(?:\.\d{1,3})?(?:-\d{1,4}(?:\.\d{1,3})?){2,4}(?: ?\([0-9A-Za-z]{1,4}\))*(?:\[[0-9A-Za-z]{1,6}\])?)(?: - | )([A-Za-z].{1,999})$/;
+  /^Charge: (\d{1,3}(?:\.\d{1,3})?(?:-\d{1,4}(?:\.\d{1,3})?){1,4}(?: ?\([0-9A-Za-z]{1,4}\)\d?)*(?:\[[0-9A-Za-z]{1,6}\])?)(?: - | )([A-Za-z].{1,999})$/;
 // A hold named by its heading: "Parole Hold: Indiana Parole", "72 Hour Hold : 72 hour hold".
 const NAMED_HOLD_TEXT = /^([0-9A-Z][0-9A-Za-z ]{0,30} Hold) ?: ([0-9A-Za-z][^:]{0,150})$/;
 const PLAIN_CHARGE_TEXT = /^Charge: (?:\d - )?([A-Za-z][^:]{1,200})$/;

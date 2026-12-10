@@ -307,6 +307,18 @@ describe("jail portal source adapter", () => {
     expect(read("Charge: 35-44.1-3-1 (c)(1) - L6-RESISTING SYNTHETIC;")).toMatchObject({
       statuteCode: "35-44.1-3-1 (c)(1)"
     });
+    expect(
+      read("Charge: 35-43-4-2(a)1(B) - L6-THEFT-MOTOR SYNTHETIC (Warrant Arrest);")
+    ).toMatchObject({
+      statuteCode: "35-43-4-2(a)1(B)",
+      description: "L6-THEFT-MOTOR SYNTHETIC (Warrant Arrest)"
+    });
+    expect(
+      read("Charge: 35-42 Synthetic Battery (L6-DOMESTIC BATTERY-W/ SYNTHETIC) (L6);")
+    ).toMatchObject({
+      statuteCode: "35-42",
+      description: "Synthetic Battery (L6-DOMESTIC BATTERY-W/ SYNTHETIC) (L6)"
+    });
     expect(read("Charge: 7.1-5-7-7 - SYNTHETIC MINOR OFFENSE (C);")).toMatchObject({
       statuteCode: "7.1-5-7-7"
     });
