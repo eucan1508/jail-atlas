@@ -21,7 +21,8 @@ const ArgumentsSchema = z.object({
     "IL",
     "NC",
     "TN",
-    "KY"
+    "KY",
+    "IN"
   ]),
   confirm: z.literal("APPROVE")
 });

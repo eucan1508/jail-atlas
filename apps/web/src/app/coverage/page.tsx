@@ -49,6 +49,8 @@ export default async function CoveragePage() {
   const showTennessee = publishedTennessee.length > 0 || coveragePreviewAllowed();
   const publishedKentucky = published.filter(({ entry }) => entry.state === "kentucky");
   const showKentucky = publishedKentucky.length > 0 || coveragePreviewAllowed();
+  const publishedIndiana = published.filter(({ entry }) => entry.state === "indiana");
+  const showIndiana = publishedIndiana.length > 0 || coveragePreviewAllowed();
   const stateCount =
     2 + (showTexas ? 1 : 0) + (showArkansas ? 1 : 0) + (showOklahoma ? 1 : 0) + (showMissouri ? 1 : 0) +
     (showKansas ? 1 : 0) +
@@ -60,7 +62,8 @@ export default async function CoveragePage() {
     (showIllinois ? 1 : 0) +
     (showNorthCarolina ? 1 : 0) +
     (showTennessee ? 1 : 0) +
-    (showKentucky ? 1 : 0);
+    (showKentucky ? 1 : 0) +
+    (showIndiana ? 1 : 0);
   const iowaPublished = publishedIowa.length > 0;
 
   return (
@@ -385,6 +388,24 @@ export default async function CoveragePage() {
               </div>
               <Link className="coverage-state-row__link" href="/coverage/kentucky/">
                 Explore Kentucky <span aria-hidden="true">↗</span>
+              </Link>
+            </div>
+          ) : null}
+          {showIndiana ? (
+            <div className="surface-card coverage-state-row">
+              <div>
+                <StatusPill tone={publishedIndiana.length > 0 ? "current" : "neutral"}>
+                  {publishedIndiana.length > 0 ? "Active coverage" : "Under review"}
+                </StatusPill>
+                <h3>Indiana</h3>
+                <p>
+                  {publishedIndiana.length > 0
+                    ? `${publishedIndiana.length} public county page${publishedIndiana.length === 1 ? " is" : "s are"} available.`
+                    : "County pages are prepared for source and publication review."}
+                </p>
+              </div>
+              <Link className="coverage-state-row__link" href="/coverage/indiana/">
+                Explore Indiana <span aria-hidden="true">↗</span>
               </Link>
             </div>
           ) : null}

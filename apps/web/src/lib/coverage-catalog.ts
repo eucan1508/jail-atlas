@@ -16,7 +16,8 @@ export type CoverageState =
   | "illinois"
   | "north-carolina"
   | "tennessee"
-  | "kentucky";
+  | "kentucky"
+  | "indiana";
 
 export type CountyCoverageBrief = Readonly<{
   state: CoverageState;
@@ -2739,6 +2740,40 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
       "The Grayson County Detention Center's website links an inmate listing of everyone held by the Grayson County Jailer in Leitchfield, including the many state and federal inmates the jail houses. This page shows each person with every charge as the listing prints it, and leaves out photos, height, weight, sex, race, age, booking dates, bonds, and dispositions.",
     officialSourceUrl: "https://jms.combinedpublic.net/graysonky/",
     officialSourceLabel: "Grayson County Detention Center inmate listing",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "indiana",
+    stateName: "Indiana",
+    county: "Jefferson County",
+    slug: "jefferson-county",
+    publishedAt: "2026-12-10",
+    seatCity: "Madison",
+    h1: "Jefferson County Jail Roster & Inmate Search",
+    title: "Jefferson County, IN Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Jefferson County, Indiana current-inmate information for the Jefferson County Jail in Madison from the Sheriff's jail portal, with each charge or hold, its statute, bond, and capture time.",
+    article:
+      "The Jefferson County Sheriff's Office links a jail portal that shows the current roster of the Jefferson County Jail in Madison. This page shows each person held there with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
+    officialSourceUrl: "https://jefferson-911-in.zuercherportal.com/#/inmates",
+    officialSourceLabel: "Jefferson County Sheriff's jail portal",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "indiana",
+    stateName: "Indiana",
+    county: "Wayne County",
+    slug: "wayne-county",
+    publishedAt: "2026-12-10",
+    seatCity: "Richmond",
+    h1: "Wayne County Jail Roster & Inmate Search",
+    title: "Wayne County, IN Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Wayne County, Indiana current-inmate information for the Wayne County Detention Center in Richmond from the Sheriff's jail portal, with each charge or hold, its statute, bond, and capture time.",
+    article:
+      "The Wayne County Sheriff's Office links a jail portal that shows the current roster of the Wayne County Detention Center in Richmond. This page shows each person held there with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
+    officialSourceUrl: "https://wayne-so-in.zuercherportal.com/#/inmates",
+    officialSourceLabel: "Wayne County Sheriff's jail portal",
     sourceStatus: "audit_pending"
   },
   {

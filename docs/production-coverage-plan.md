@@ -273,6 +273,16 @@ reads one people file and one charges file from the same export.
 | ------- | ------------------------------------------------------------------------------------------- | ------------------------------------------- |
 | Grayson | [Grayson County Detention Center inmate listing](https://jms.combinedpublic.net/graysonky/) | Adapter tested; production approval pending |
 
+## Indiana
+
+Indiana was added on 2026-12-10, after Virginia had no jail that passes. Both counties use the
+shared jail-portal adapter.
+
+| County    | Official source                                                                               | Status                                      |
+| --------- | --------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| Jefferson | [Jefferson County Sheriff jail portal](https://jefferson-911-in.zuercherportal.com/#/inmates) | Adapter tested; production approval pending |
+| Wayne     | [Wayne County Sheriff jail portal](https://wayne-so-in.zuercherportal.com/#/inmates)          | Adapter tested; production approval pending |
+
 ## What “API content” means here
 
 The public page will have a stable editorial article, H1, title, meta description, canonical URL,

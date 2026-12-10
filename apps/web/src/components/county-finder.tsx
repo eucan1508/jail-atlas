@@ -71,7 +71,8 @@ export function CountyFinder({
                     illinois: "IL",
                     "north-carolina": "NC",
                     tennessee: "TN",
-                    kentucky: "KY"
+                    kentucky: "KY",
+                    indiana: "IN"
                   }[county.state]
                 }
               </span>
