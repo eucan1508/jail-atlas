@@ -282,6 +282,52 @@ describe("jail portal source adapter", () => {
     }
   });
 
+  it("reads Indiana Code sections and holds named by their heading", () => {
+    const read = (entry: string) =>
+      parseJailPortalHoldReason(entry, { chargesWithoutStatute: true });
+    expect(
+      read("Charge: 35-44.1-3-1 - L6-RESISTING LAW ENFORCEMENT; Bond - No Bond;")
+    ).toMatchObject({
+      label: "Charge",
+      statuteCode: "35-44.1-3-1",
+      description: "L6-RESISTING LAW ENFORCEMENT"
+    });
+    expect(
+      read("Charge: 35-48-4-6.1(A) Possession of Synthetic (L6); Bond - Concurrent To;")
+    ).toMatchObject({
+      statuteCode: "35-48-4-6.1(A)",
+      description: "Possession of Synthetic (L6)"
+    });
+    expect(
+      read("Charge: 35-43-4-2(a)(1)(A)[12H] - L6-THEFT- SYNTHETIC (Warrant Arrest);")
+    ).toMatchObject({
+      statuteCode: "35-43-4-2(a)(1)(A)[12H]",
+      description: "L6-THEFT- SYNTHETIC (Warrant Arrest)"
+    });
+    expect(read("Charge: 35-44.1-3-1 (c)(1) - L6-RESISTING SYNTHETIC;")).toMatchObject({
+      statuteCode: "35-44.1-3-1 (c)(1)"
+    });
+    expect(read("Charge: 7.1-5-7-7 - SYNTHETIC MINOR OFFENSE (C);")).toMatchObject({
+      statuteCode: "7.1-5-7-7"
+    });
+    expect(read("Charge: Operating While Intoxicated BAC .08 (L6);")).toMatchObject({
+      statuteCode: null,
+      description: "Operating While Intoxicated BAC .08 (L6)"
+    });
+    expect(read("72 Hour Hold : 72 hour hold; Bond - No Bond;")).toMatchObject({
+      label: "72 Hour Hold",
+      description: "72 hour hold"
+    });
+    expect(read("Parole Hold: Synthetic Parole; Arrest Date 12/01/2026;")).toMatchObject({
+      label: "Parole Hold",
+      description: "Synthetic Parole"
+    });
+    expect(read("Court Order Sentenced: Serving 30 Days - Synthetic;")).toMatchObject({
+      label: "Court Order Sentenced",
+      description: "Serving 30 Days - Synthetic"
+    });
+  });
+
   it("reads a South Carolina hold that names only the other agency", () => {
     expect(
       parseJailPortalHoldReason(
