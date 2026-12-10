@@ -397,6 +397,38 @@ function parsePage(
   return { records, pageUrls, declaredCount, truncated: [...truncated.values()] };
 }
 
+// Some roster.php pagers leave out the last page: "Inmate Roster (71)" in groups of 10 links grp=10
+// through grp=70, while the 71st person is on grp=80. One page past the highest linked group is
+// read when the crawl is still short of the declared total.
+const MAX_UNLINKED_PAGES = 1;
+
+function unlinkedRosterPhpPage(
+  config: SheriffRosterSiteConfig,
+  visited: ReadonlySet<string>,
+  found: number,
+  declaredTotal: number | null
+): string | null {
+  if (config.layout !== "roster-php" || declaredTotal === null || found >= declaredTotal) {
+    return null;
+  }
+  const groups = [...visited]
+    .map((url) => new URL(url).searchParams.get("grp"))
+    .filter((group): group is string => group !== null)
+    .map(Number)
+    .sort((a, b) => a - b);
+  if (groups.length < 2) return null;
+  const step = groups[1]! - groups[0]!;
+  if (step <= 0 || step > PAGE_SIZE || groups.some((group, i) => group !== groups[0]! + i * step)) {
+    return null;
+  }
+  const next = groups.at(-1)! + step;
+  if (next > MAX_RECORDS) return null;
+  const url = new URL(config.sourceUrl);
+  url.search = "";
+  url.searchParams.set("grp", String(next));
+  return visited.has(url.href) ? null : url.href;
+}
+
 /** Reads every charge from a person's profile page, which repeats a "Charge:" row per charge. */
 export function parseProfileCharges(
   html: string,
@@ -448,8 +480,15 @@ async function crawlRoster(
   const recordsByBooking = new Map<string, SheriffRoster["records"][number]>();
   const truncatedByBooking = new Map<string, TruncatedCharges>();
   let declaredTotal: number | null = null;
+  let unlinkedPages = 0;
 
-  while (pending.length > 0) {
+  for (;;) {
+    if (pending.length === 0) {
+      const next = unlinkedRosterPhpPage(config, visited, recordsByBooking.size, declaredTotal);
+      if (next === null || unlinkedPages >= MAX_UNLINKED_PAGES) break;
+      unlinkedPages += 1;
+      pending.push(next);
+    }
     const currentUrl = site.canonicalPageUrl(pending.shift() ?? "");
     if (currentUrl === null || visited.has(currentUrl)) continue;
     if (visited.size >= MAX_PAGES) throw new Error("PAGE_LIMIT_REACHED");
