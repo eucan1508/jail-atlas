@@ -619,6 +619,44 @@ describe("sheriff roster site adapter", () => {
     expect(result.snapshot.recordCount).toBe(2);
   });
 
+  it("reads the one roster.php page a pager leaves out after its last link", async () => {
+    const config = JEFFERSON_COUNTY_AR_ROSTER;
+    const one = { bookingNumber: "900001", name: "TESTER, ALPHA — TEST ONLY", charges: ["HOLD"] };
+    const two = { bookingNumber: "900002", name: "TESTER, BETA — TEST ONLY", charges: ["HOLD"] };
+    const three = { bookingNumber: "900003", name: "TESTER, GAMMA — TEST ONLY", charges: ["HOLD"] };
+    const pages = new Map([
+      [
+        config.sourceUrl,
+        rosterPhpPage("Jefferson County", 3, [one], ["roster.php?grp=10", "roster.php?grp=20"])
+      ],
+      [
+        jeffersonPage(10),
+        rosterPhpPage("Jefferson County", 3, [one], ["roster.php?grp=10", "roster.php?grp=20"])
+      ],
+      [
+        jeffersonPage(20),
+        rosterPhpPage("Jefferson County", 3, [two], ["roster.php?grp=10", "roster.php?grp=20"])
+      ],
+      [
+        jeffersonPage(30),
+        rosterPhpPage("Jefferson County", 3, [three], ["roster.php?grp=10", "roster.php?grp=20"])
+      ]
+    ]);
+    const result = await runSourceAdapter(adapter(config, pages), context(config));
+    expect(result.ok).toBe(true);
+    if (!result.ok) return;
+    expect(result.snapshot.recordCount).toBe(3);
+
+    // Only one page past the last link is read; a crawl still short after it fails.
+    pages.set(
+      jeffersonPage(30),
+      rosterPhpPage("Jefferson County", 3, [], ["roster.php?grp=10", "roster.php?grp=20"])
+    );
+    pages.set(jeffersonPage(40), rosterPhpPage("Jefferson County", 3, [three]));
+    const short = await runSourceAdapter(adapter(config, pages), context(config));
+    expect(short.ok).toBe(false);
+  });
+
   it("fails closed when the crawl collects fewer records than the roster heading", async () => {
     const config = JEFFERSON_COUNTY_AR_ROSTER;
     const result = await runSourceAdapter(

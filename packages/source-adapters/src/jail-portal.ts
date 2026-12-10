@@ -394,6 +394,10 @@ const SC_CHARGE_TEXT = new RegExp(
 // 1.01.001 - Resisting Arrest"); the code is not a statute and is dropped.
 const SC_LOCAL_CODE_CHARGE_TEXT =
   /^([A-Z][A-Za-z .()]{0,60}): \d{1,2}\.\d{2}\.\d{3} - (?=.*[A-Za-z])(.+)$/;
+// "Holding for Other Agency: Synthetic County Sheriff", naming only the agency the person is held
+// for.
+const SC_OTHER_AGENCY_HOLD_TEXT =
+  /^([A-Z][A-Za-z ]{0,30} [Ff]or Other Agency): ([A-Za-z][A-Za-z0-9 .,'&()/]{1,100})$/;
 // "Pretrial: Hold for Other Agency - Hold for Other Agency".
 const SC_REPEATED_HOLD_TEXT = /^([A-Z][A-Za-z .()]{0,60}): ([A-Z][A-Za-z ]{2,60}) - \2$/;
 // "Charge: Family Court Bench Warrant", or with a one-digit placeholder code ("Charge: 0 - Family
@@ -655,6 +659,10 @@ export function parseJailPortalHoldReason(
   const scHold = chargesWithoutStatute ? head.match(SC_REPEATED_HOLD_TEXT) : null;
   if (scHold) {
     return { label: scHold[1]!, statuteCode: null, description: scHold[2]!, bond };
+  }
+  const otherAgency = chargesWithoutStatute ? head.match(SC_OTHER_AGENCY_HOLD_TEXT) : null;
+  if (otherAgency) {
+    return { label: otherAgency[1]!, statuteCode: null, description: otherAgency[2]!, bond };
   }
   const localCode = chargesWithoutStatute ? head.match(SC_LOCAL_CODE_CHARGE_TEXT) : null;
   if (localCode) {

@@ -282,6 +282,23 @@ describe("jail portal source adapter", () => {
     }
   });
 
+  it("reads a South Carolina hold that names only the other agency", () => {
+    expect(
+      parseJailPortalHoldReason(
+        "Holding for Other Agency: Synthetic County Sheriff; Arrest Date 12/01/2026;",
+        { chargesWithoutStatute: true }
+      )
+    ).toEqual({
+      label: "Holding for Other Agency",
+      statuteCode: null,
+      description: "Synthetic County Sheriff",
+      bond: null
+    });
+    expect(() =>
+      parseJailPortalHoldReason("Holding for Other Agency: Synthetic County Sheriff;")
+    ).toThrow("HOLD_REASON_UNREADABLE");
+  });
+
   it("reads Tennessee local codes, slashed names, and slashed warrant types", () => {
     expect(
       parseJailPortalHoldReason(

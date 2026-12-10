@@ -406,6 +406,29 @@ with Turnstile), Laurel, Whitley (Cloudflare block), Allen (login), Henderson (n
 found), and Barren, Union, Wayne, Logan, Rowan, Perry, Floyd, Marshall, Greenup (site down or no
 roster link).
 
+## Virginia list (checked 2026-12-10)
+
+Checked at the source on 2026-12-10, after the Kentucky list ran out. No jail passes today. Almost
+every published roster is a JailTracker page whose data comes only through the vendor's API; the
+rest are name searches, blocked sites, totals, or no roster at all.
+
+| #   | Jail                                        | People | Source                                 | Status                                                           |
+| --- | ------------------------------------------- | ------ | -------------------------------------- | ---------------------------------------------------------------- |
+| 1   | Middle Peninsula Regional Security Center   | ~159   | Current inmate listing (mprsc.org/dcn) | Skipped 2026-12-10 (100-row pages behind a postback; no charges) |
+| 2   | Pamunkey Regional Jail                      | ~380   | Who's in Jail list (pamunkeyjail.gov)  | Skipped 2026-12-10 (5 people a page over many pages)             |
+| 3   | Henrico County Jail                         | —      | Sheriff's inmate search                | Skipped 2026-12-10 (name or letter search; no charges)           |
+| 4   | Arlington, Chesapeake, Roanoke County       | —      | Tyler New World inmate inquiry         | Skipped 2026-12-10 (search forms)                                |
+| 5   | Virginia Beach, New River Valley, Riverside | —      | IML inmate lookup on another port      | Skipped 2026-12-10 (lookup tools; unreachable)                   |
+
+Not usable: Rappahannock, Southwest Virginia, Blue Ridge, Meherrin River, Middle River, RSW, Western
+Tidewater, Virginia Peninsula, Rockbridge, Piedmont, Northern Neck, Richmond City, Danville
+(JailTracker, data only through its API), Newport News, Norfolk (third-party name search),
+Alexandria, Chesterfield (totals only), Patrick, Martinsville, Page, Hampton, Roanoke City,
+Northwestern Regional, Culpeper, Fauquier (403), and Fairfax, Loudoun, Prince William-Manassas,
+Portsmouth, Albemarle-Charlottesville, Central Virginia, Western Virginia, Eastern Shore,
+Rockingham-Harrisonburg, Montgomery, Franklin, Gloucester, Henry, Pittsylvania, Accomack, Alleghany,
+Botetourt-Craig, Charlotte, Southside, Lancaster, Southampton (no online roster).
+
 ## New states, in order
 
 1. **Florida** (demand 76): approved and started 2026-11-16; see the Florida list above.
@@ -435,8 +458,8 @@ method when it is reachable again.
 | 8   | Tennessee    | 35.8       | 25,337         | Started 2026-12-09; Fayette added, list ran out       |
 | 9   | Pennsylvania | 34.9       | 24,646         | Checked 2026-12-09; no county passes                  |
 | 10  | Kentucky     | 29.8       | 21,090         | Started 2026-12-09; Grayson added, list ran out       |
-| 11  | Virginia     | 28.9       | 20,394         | Many regional jails serve several counties            |
-| 12  | Indiana      | 27.2       | 19,220         |                                                       |
+| 11  | Virginia     | 28.9       | 20,394         | Checked 2026-12-10; no jail passes                    |
+| 12  | Indiana      | 27.2       | 19,220         | Started 2026-12-10                                    |
 | 13  | Louisiana    | 26.9       | 18,991         | Parish jails, many holding state prisoners            |
 | 14  | New York     | 23.0       | 16,223         | About a third is New York City (city-run jails)       |
 | 15  | Arizona      | 15.0       | 10,575         | Mostly Maricopa County                                |
