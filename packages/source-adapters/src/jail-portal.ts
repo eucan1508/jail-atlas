@@ -286,7 +286,8 @@ export const JEFFERSON_COUNTY_IN_JAIL_PORTAL: JailPortalConfig = {
   origin: "https://jefferson-911-in.zuercherportal.com",
   sourcePath: "/#/inmates",
   sessionToken: false,
-  inCustodyFilter: "timestamp_with_filters"
+  inCustodyFilter: "timestamp_with_filters",
+  chargesWithoutStatute: true
 };
 
 export const WAYNE_COUNTY_IN_JAIL_PORTAL: JailPortalConfig = {
@@ -296,7 +297,8 @@ export const WAYNE_COUNTY_IN_JAIL_PORTAL: JailPortalConfig = {
   origin: "https://wayne-so-in.zuercherportal.com",
   sourcePath: "/#/inmates",
   sessionToken: false,
-  inCustodyFilter: "timestamp_with_filters"
+  inCustodyFilter: "timestamp_with_filters",
+  chargesWithoutStatute: true
 };
 
 const JAIL_PORTALS = [
@@ -431,6 +433,14 @@ const SC_REPEATED_HOLD_TEXT = /^([A-Z][A-Za-z .()]{0,60}): ([A-Z][A-Za-z ]{2,60}
 const LETTER_CODE_CHARGE_TEXT =
   /^Charge: [A-Za-z]{1,6}(?:-[A-Za-z0-9]{1,6}){0,3} - ([A-Za-z][^:]{1,200})$/;
 const SLASH_CHARGE_TEXT = /^Charge: ([A-Za-z][A-Za-z ]{0,40} \/ [A-Za-z][^:]{1,200})$/;
+// Indiana Code sections have three or four parts, some with a decimal ("35-44.1-3-1", "7.1-5-7-7"),
+// subsections that may follow a space, and sometimes a bracketed level code ("35-43-4-2(a)(1)(A)
+// [12H]"); some entries put the offense right after the section with no dash ("35-48-4-6.1(A)
+// Possession of Methamphetamine (L6)").
+const INDIANA_CHARGE_TEXT =
+  /^Charge: (\d{1,3}(?:\.\d{1,3})?(?:-\d{1,4}(?:\.\d{1,3})?){2,4}(?: ?\([0-9A-Za-z]{1,4}\))*(?:\[[0-9A-Za-z]{1,6}\])?)(?: - | )([A-Za-z].{1,999})$/;
+// A hold named by its heading: "Parole Hold: Indiana Parole", "72 Hour Hold : 72 hour hold".
+const NAMED_HOLD_TEXT = /^([0-9A-Z][0-9A-Za-z ]{0,30} Hold) ?: ([0-9A-Za-z][^:]{0,150})$/;
 const PLAIN_CHARGE_TEXT = /^Charge: (?:\d - )?([A-Za-z][^:]{1,200})$/;
 const SENTENCE_TEXT =
   /^(Sentenced|Mittimus|Intermittent Mittimus|Electronic Monitoring Program): (Serving .+)$/;
@@ -727,6 +737,14 @@ export function parseJailPortalHoldReason(
   const letterCode = head.match(LETTER_CODE_CHARGE_TEXT) ?? head.match(SLASH_CHARGE_TEXT);
   if (letterCode) {
     return { label: "Charge", statuteCode: null, description: letterCode[1]!, bond };
+  }
+  const indiana = head.match(INDIANA_CHARGE_TEXT);
+  if (indiana) {
+    return { label: "Charge", statuteCode: indiana[1]!, description: indiana[2]!, bond };
+  }
+  const namedHold = head.match(NAMED_HOLD_TEXT);
+  if (namedHold) {
+    return { label: namedHold[1]!, statuteCode: null, description: namedHold[2]!, bond };
   }
   throw new Error("HOLD_REASON_UNREADABLE");
 }
