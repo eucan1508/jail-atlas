@@ -28,7 +28,8 @@ export const LiveExecutionRequestSchema = z.object({
       "IL",
       "NC",
       "TN",
-      "KY"
+      "KY",
+      "IN"
     ])
     .optional()
 });
@@ -103,6 +104,7 @@ export function parseLiveCliArguments(arguments_: readonly string[]): LiveExecut
     | "NC"
     | "TN"
     | "KY"
+    | "IN"
     | undefined;
   for (const flag of flags) {
     if (flag === "--dry-run") {
@@ -129,10 +131,11 @@ export function parseLiveCliArguments(arguments_: readonly string[]): LiveExecut
         value !== "IL" &&
         value !== "NC" &&
         value !== "TN" &&
-        value !== "KY"
+        value !== "KY" &&
+        value !== "IN"
       ) {
         throw new CliArgumentError(
-          "--state must be IA, MN, TX, AR, OK, MO, KS, AL, FL, GA, SC, OH, IL, NC, TN, or KY"
+          "--state must be IA, MN, TX, AR, OK, MO, KS, AL, FL, GA, SC, OH, IL, NC, TN, KY, or IN"
         );
       }
       state = value;

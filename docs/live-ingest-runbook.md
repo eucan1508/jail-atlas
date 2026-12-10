@@ -270,6 +270,13 @@ with the adapter records disabled and publication approval off.
    pnpm --filter @jail-atlas/ingest-worker dev -- run --state=KY --dry-run
    ```
 
+   Indiana runs Jefferson and Wayne counties through the shared jail-portal adapter:
+
+   ```text
+   SOURCE_HOST_ALLOWLIST=jefferson-911-in.zuercherportal.com,wayne-so-in.zuercherportal.com
+   pnpm --filter @jail-atlas/ingest-worker dev -- run --state=IN --dry-run
+   ```
+
 4. Review the dry-run output and the source evidence. Only then run the `Approve live source`
    workflow for that specific adapter. The workflow performs the approval transaction with the
    customer-owned `DATABASE_URL`; no one needs to open Neon or paste SQL:

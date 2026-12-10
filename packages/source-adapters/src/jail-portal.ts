@@ -279,6 +279,26 @@ export const FAYETTE_COUNTY_TN_JAIL_PORTAL: JailPortalConfig = {
   inCustodyFilter: "timestamp_with_filters"
 };
 
+export const JEFFERSON_COUNTY_IN_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "jefferson-county-in-current-roster",
+  countyName: "Jefferson County",
+  diagnosticPrefix: "JEFFERSON_COUNTY_IN",
+  origin: "https://jefferson-911-in.zuercherportal.com",
+  sourcePath: "/#/inmates",
+  sessionToken: false,
+  inCustodyFilter: "timestamp_with_filters"
+};
+
+export const WAYNE_COUNTY_IN_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "wayne-county-in-current-roster",
+  countyName: "Wayne County",
+  diagnosticPrefix: "WAYNE_COUNTY_IN",
+  origin: "https://wayne-so-in.zuercherportal.com",
+  sourcePath: "/#/inmates",
+  sessionToken: false,
+  inCustodyFilter: "timestamp_with_filters"
+};
+
 const JAIL_PORTALS = [
   CLINTON_COUNTY_JAIL_PORTAL,
   MARSHALL_COUNTY_JAIL_PORTAL,
@@ -300,7 +320,9 @@ const JAIL_PORTALS = [
   ROCK_ISLAND_COUNTY_IL_JAIL_PORTAL,
   MENARD_COUNTY_IL_JAIL_PORTAL,
   WASHINGTON_COUNTY_TN_JAIL_PORTAL,
-  FAYETTE_COUNTY_TN_JAIL_PORTAL
+  FAYETTE_COUNTY_TN_JAIL_PORTAL,
+  JEFFERSON_COUNTY_IN_JAIL_PORTAL,
+  WAYNE_COUNTY_IN_JAIL_PORTAL
 ] as const;
 
 /** The portal configuration for an adapter key, or undefined when the key is not a jail portal. */

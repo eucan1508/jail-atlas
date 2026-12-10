@@ -22,7 +22,8 @@ export type LiveState =
   | "IL"
   | "NC"
   | "TN"
-  | "KY";
+  | "KY"
+  | "IN";
 
 export type LiveStateSource = Readonly<{
   countySlug: string;
@@ -840,6 +841,18 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
       countySlug: "grayson",
       adapterKey: "grayson-county-ky-current-roster",
       sourceHost: "jms.combinedpublic.net"
+    }
+  ],
+  IN: [
+    {
+      countySlug: "jefferson",
+      adapterKey: "jefferson-county-in-current-roster",
+      sourceHost: "jefferson-911-in.zuercherportal.com"
+    },
+    {
+      countySlug: "wayne",
+      adapterKey: "wayne-county-in-current-roster",
+      sourceHost: "wayne-so-in.zuercherportal.com"
     }
   ]
 };

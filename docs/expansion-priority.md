@@ -429,6 +429,30 @@ Portsmouth, Albemarle-Charlottesville, Central Virginia, Western Virginia, Easte
 Rockingham-Harrisonburg, Montgomery, Franklin, Gloucester, Henry, Pittsylvania, Accomack, Alleghany,
 Botetourt-Craig, Charlotte, Southside, Lancaster, Southampton (no online roster).
 
+## Indiana list (built 2026-12-10)
+
+Checked at the source on 2026-12-10, after Virginia. Five county Zuercher portals exist; only
+Jefferson's and Wayne's are linked from an official site. Most other counties use JailTracker, a
+name search, a paged list, or link no roster.
+
+| #   | County     | People | Source                                                      | Status                                                           |
+| --- | ---------- | ------ | ----------------------------------------------------------- | ---------------------------------------------------------------- |
+| 1   | Jefferson  | —      | Sheriff's jail portal (jefferson-911-in.zuercherportal.com) | Added 2026-12-10                                                 |
+| 2   | Wayne      | —      | Sheriff's jail portal (wayne-so-in.zuercherportal.com)      | Added 2026-12-10                                                 |
+| 3   | Marshall   | ~300   | Sheriff's roster (marshallso.org)                           | Skipped 2026-12-10 (20 a page over 16 pages; portal not linked)  |
+| 4   | Owen       | —      | Zuercher portal                                             | Skipped 2026-12-10 (not linked from the official site)           |
+| 5   | Pike       | —      | Zuercher portal                                             | Skipped 2026-12-10 (county site returns 403)                     |
+| 6   | Ripley     | ~77    | Current inmate list PDF (ripleycounty.in.gov)               | Skipped 2026-12-10 (more than half the people have no charge)    |
+| 7   | Hamilton   | ~200   | County inmate app                                           | Skipped 2026-12-10 (no charges in the list; release dates shown) |
+| 8   | Washington | ~116   | Sheriff's roster.php                                        | Skipped 2026-12-10 (paged and letter-paged)                      |
+
+Not usable: Marion, Tippecanoe, Madison, Morgan, Kosciusko, Shelby (name search or third-party
+search), Hendricks, LaPorte, Hancock, Boone, St. Joseph (JailTracker or 403), Allen, Vanderburgh,
+DeKalb, Delaware (search, paging, or release dates), Porter, Howard, Dearborn (OCV list paged), Vigo
+(reCAPTCHA), Elkhart, Warrick (403 or a challenge), Scott, Jackson (offline or paged), and Lake,
+Johnson, Monroe, Clark, Bartholomew, Floyd, Grant, Henry, Dubois, Knox, Putnam, Noble, Lawrence (no
+roster linked from an official site).
+
 ## New states, in order
 
 1. **Florida** (demand 76): approved and started 2026-11-16; see the Florida list above.
@@ -459,7 +483,7 @@ method when it is reachable again.
 | 9   | Pennsylvania | 34.9       | 24,646         | Checked 2026-12-09; no county passes                  |
 | 10  | Kentucky     | 29.8       | 21,090         | Started 2026-12-09; Grayson added, list ran out       |
 | 11  | Virginia     | 28.9       | 20,394         | Checked 2026-12-10; no jail passes                    |
-| 12  | Indiana      | 27.2       | 19,220         | Started 2026-12-10                                    |
+| 12  | Indiana      | 27.2       | 19,220         | Started 2026-12-10; Jefferson and Wayne added         |
 | 13  | Louisiana    | 26.9       | 18,991         | Parish jails, many holding state prisoners            |
 | 14  | New York     | 23.0       | 16,223         | About a third is New York City (city-run jails)       |
 | 15  | Arizona      | 15.0       | 10,575         | Mostly Maricopa County                                |

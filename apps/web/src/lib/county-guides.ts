@@ -4754,6 +4754,111 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
+  "indiana/jefferson-county": {
+    facilityName: "Jefferson County Jail",
+    address: "1150 JA Berry Lane, Madison, IN 47250",
+    phone: "812-265-2649",
+    operatedBy: "Jefferson County Sheriff's Office",
+    reviewedAt: "December 10, 2026",
+    overview:
+      "The Jefferson County Sheriff's Office Jail Division runs the Jefferson County Jail in Madison, a facility that opened in 2023. The county lists the Jail Control and Communication Center at 1150 JA Berry Lane, 812-265-2649; the Jail Commander answers at 812-274-3962, ext. 1201.",
+    contactSourceLabel: "Official Visitation page",
+    contactSourceUrl: "https://www.jeffersoncounty.in.gov/312/Visitation",
+    sections: [
+      {
+        title: "Visitation",
+        body: "Visits are by video, Monday through Sunday from 9 a.m. to 9:30 p.m., and last 15 minutes. They are booked online or at the kiosk, ideally 24 hours ahead, not by phone. Each person gets one free onsite visit a week; remote visits cost money through Combined Public Communications (inmatesales.com, 1-866-340-7879). Onsite visitors need ID.",
+        sourceLabel: "Official Visitation page",
+        sourceUrl: "https://www.jeffersoncounty.in.gov/312/Visitation"
+      },
+      {
+        title: "Money and commissary",
+        body: "Deposits are made online at jailatm.com or at the ATM kiosk in the Sheriff's Office lobby; the jail does not take cash or money orders for commissary. JailATM answers at 812-627-5476.",
+        sourceLabel: "Official Inmate Information page",
+        sourceUrl: "https://www.jeffersoncounty.in.gov/273/Inmate-Information-Roster"
+      },
+      {
+        title: "Phone and mail",
+        body: "Calls are collect calls placed by the inmate; to block a number, contact the Jail Division. The county's mailing address for inmates is the person's first and last name, C/O Jefferson County Jail, 317 Walnut Street, Madison, IN 47250, with the sender's full name and return address. No payments, stickers, glitter, cards, coloring pages, or Polaroid photos.",
+        sourceLabel: "Official Inmate Information page",
+        sourceUrl: "https://www.jeffersoncounty.in.gov/273/Inmate-Information-Roster"
+      },
+      {
+        title: "Bail and court records",
+        body: "Before the first hearing, or when the Clerk's Office is closed, bond can be paid at the Sheriff's Office at any hour, by debit or credit card at the jail. After the first hearing, bond is paid at the Clerk's Office with a $5 fee, and any bond over $10,000 goes to the Clerk. Bonds cannot be split, and photo ID is required. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Inmate Information page",
+        sourceUrl: "https://www.jeffersoncounty.in.gov/273/Inmate-Information-Roster"
+      }
+    ],
+    faq: [
+      {
+        question: "How do I visit someone at the Jefferson County, IN jail?",
+        answer:
+          "Book a 15-minute video visit online or at the kiosk, ideally 24 hours ahead; visits run daily from 9 a.m. to 9:30 p.m."
+      },
+      {
+        question: "How do I put money on a Jefferson County, IN inmate's account?",
+        answer:
+          "Use jailatm.com or the ATM kiosk in the Sheriff's Office lobby. Cash and money orders are not accepted."
+      },
+      {
+        question: "How do I reach the Jefferson County, IN jail?",
+        answer: "Call Jail Control at 812-265-2649."
+      }
+    ]
+  },
+  "indiana/wayne-county": {
+    facilityName: "Wayne County Detention Center",
+    address: "Sheriff's Office: 200 E Main Street, Richmond, IN 47374",
+    phone: "765-973-9393",
+    operatedBy: "Wayne County Sheriff's Office",
+    reviewedAt: "December 10, 2026",
+    overview:
+      "The Wayne County Sheriff's Office runs the Wayne County Detention Center in Richmond. The Sheriff's site gives the office address, 200 E Main Street, and its line, 765-973-9393 (8 a.m. to 5 p.m. weekdays), but not a separate jail street address. Jail information answers at 765-973-9397.",
+    contactSourceLabel: "Official Bonding page",
+    contactSourceUrl: "https://www.sheriff.co.wayne.in.us/bonding",
+    sections: [
+      {
+        title: "Visitation",
+        body: "The jail encourages remote video visits, which are set up at cpcjail.com.",
+        sourceLabel: "Official Visitation page",
+        sourceUrl: "https://www.sheriff.co.wayne.in.us/visitation"
+      },
+      {
+        title: "Money and commissary",
+        body: "Money can be deposited at any hour at the Turn Key Corrections kiosk in the lobby, which takes cash and cards but gives no receipt, or online at inmatecanteen.com (kiosk problems: 1-715-386-5700). Commissary orders are processed every Tuesday at 11 a.m. and handed out on Friday or Saturday.",
+        sourceLabel: "Official Leaving Money for an Inmate page",
+        sourceUrl: "https://www.sheriff.co.wayne.in.us/inmateMoney"
+      },
+      {
+        title: "Phone and messages",
+        body: "Phones run through Combined Public Communications (CPC) from 7 a.m. to 11 p.m.; calls are collect unless the person has money on a PIN debit account. Emails, photo emails, and text messages can be sent through inmatecanteen.com. The Sheriff's site does not give a postal mailing address for inmates.",
+        sourceLabel: "Official Inmate Phones page",
+        sourceUrl: "https://www.sheriff.co.wayne.in.us/inmatePhones"
+      },
+      {
+        title: "Bail and court records",
+        body: "Bond is paid at a kiosk in the Detention Center lobby, 24 hours a day; credit card and remote bonds are not accepted. For the bond amount, type, and charges, call jail information at 765-973-9397. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Bonding page",
+        sourceUrl: "https://www.sheriff.co.wayne.in.us/bonding"
+      }
+    ],
+    faq: [
+      {
+        question: "How do I post bond at the Wayne County, IN jail?",
+        answer:
+          "Use the kiosk in the Detention Center lobby, open 24 hours a day. Credit card and remote bonds are not accepted."
+      },
+      {
+        question: "How do I put money on a Wayne County, IN inmate's account?",
+        answer: "Use the Turn Key Corrections kiosk in the lobby or inmatecanteen.com."
+      },
+      {
+        question: "How do I reach the Wayne County, IN jail?",
+        answer: "Call jail information at 765-973-9397, or the Sheriff's Office at 765-973-9393."
+      }
+    ]
+  },
   "florida/flagler-county": {
     facilityName: "Sheriff Perry Hall Inmate Detention Facility",
     address: "1002 Justice Lane, Bunnell, FL 32110",
