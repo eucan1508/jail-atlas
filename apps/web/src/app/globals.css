@@ -4216,6 +4216,10 @@ textarea {
   margin-top: var(--space-2);
 }
 
+.jail-guide__section {
+  scroll-margin-top: 6rem;
+}
+
 .jail-guide__section h2 {
   margin-top: 0;
 }
