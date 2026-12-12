@@ -282,6 +282,16 @@ describe("jail portal source adapter", () => {
     }
   });
 
+  it("reads a sentence under a longer Sentenced heading", () => {
+    expect(
+      parseJailPortalHoldReason("Sentenced To Jail: Serving 1095 Days - Synthetic; Bond - No Bond;")
+    ).toMatchObject({
+      label: "Sentenced To Jail",
+      statuteCode: null,
+      description: "Serving 1095 Days - Synthetic"
+    });
+  });
+
   it("reads Indiana Code sections and holds named by their heading", () => {
     const read = (entry: string) =>
       parseJailPortalHoldReason(entry, { chargesWithoutStatute: true });
