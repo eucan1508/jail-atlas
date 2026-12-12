@@ -444,8 +444,10 @@ const NAMED_HOLD_TEXT = /^([0-9A-Z][0-9A-Za-z ]{0,30} Hold) ?: ([0-9A-Za-z][^:]{
 const PLAIN_CHARGE_TEXT = /^Charge: (?:\d - )?([A-Za-z][^:]{1,200})$/;
 const SENTENCE_TEXT =
   /^(Sentenced|Mittimus|Intermittent Mittimus|Electronic Monitoring Program): (Serving .+)$/;
-// A longer sentence heading: "Sentenced To Jail: Serving 1095 Days - ...".
-const NAMED_SENTENCE_TEXT = /^(Sentenced [A-Za-z ]{1,30}): (Serving \d{1,4} [A-Za-z]+ - .+)$/;
+// A longer sentence heading: "Sentenced To Jail: Serving 1095 Days - ...",
+// "Weekend Sentenced: Serving 30 Days - ...".
+const NAMED_SENTENCE_TEXT =
+  /^((?:[A-Za-z]{1,20} )?Sentenced(?: [A-Za-z ]{1,30})?): (Serving \d{1,4} [A-Za-z]+ - .+)$/;
 // South Carolina portals use other sentence headings before "Serving 30 Days - ...".
 const SC_SENTENCE_TEXT = /^([A-Z][A-Za-z ]{2,40}): (Serving \d{1,4} [A-Za-z]+ - .+)$/;
 // "Hold-Out of County for Scott County Sheriff's Office", "Additional Hold for State of Iowa",

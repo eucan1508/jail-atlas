@@ -204,6 +204,25 @@ describe("Roseau County, Minnesota source adapter", () => {
     }
   });
 
+  it("joins a long name that wraps after its comma", async () => {
+    // The wrapped line pushes the rest of that person's block one line down.
+    const nameRow = 476 - 12.5;
+    const wrapped = pages([[{ ...alpha, name: "TESTER SYNTHETICLONG," }]]).map((page) =>
+      page.map((entry) =>
+        entry.y < nameRow - 1 && entry.y > 100 ? { ...entry, y: entry.y - 12.5 } : entry
+      )
+    );
+    wrapped[0]!.push(item("ALPHA", 259.2, nameRow - 12.6));
+    const { source } = adapter(wrapped);
+    const result = await runSourceAdapter(source, context());
+    expect(result.ok).toBe(true);
+    if (!result.ok) return;
+    expect(result.snapshot.bookings[0]?.person.displayName).toBe("TESTER SYNTHETICLONG, ALPHA");
+    expect(await failureCode(pages([[{ ...alpha, name: "TESTER SYNTHETICLONG," }]]))).toBe(
+      "ROSEAU_COUNTY_NAME_UNREADABLE"
+    );
+  });
+
   it("fails closed on a cut-off list, a missing page, or another office's report", async () => {
     expect(await failureCode(pages([[alpha]], { endMarker: false }))).toBe(
       "ROSEAU_COUNTY_LIST_TRUNCATED"

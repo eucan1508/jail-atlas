@@ -41,6 +41,7 @@ const PAGE_NUMBER = /^Page (\d+) of (\d+)$/;
 const PRINT_DATE = /^(\d{2})\/(\d{2})\/(\d{2})$/;
 const JAIL_ID = /^\d{2}BK\d{5}$/;
 const NAME = /^\p{L}[\p{L}' .-]*, \p{L}[\p{L}' .-]*$/u;
+const WRAPPED_NAME_START = /^\p{L}[\p{L}' .-]*,$/u;
 // "F - Assault-2nd Degree-Dangerous" starts a charge; its wrapped lines carry no level.
 const CHARGE_START = /^(F|GM|M|PM) - (\S.*)$/;
 const LEVELS: Readonly<Record<string, string>> = {
@@ -205,8 +206,13 @@ export function parseRoseauPages(pages: readonly RoseauPdfPage[]): RoseauRoster 
 
   const printDates = new Set<string>();
   const drafts: Draft[] = [];
-  let expect: "id_header" | "id_values" | "booking_header" | "booking_values" | "charge_header" =
-    "id_header";
+  let expect:
+    | "id_header"
+    | "id_values"
+    | "name_rest"
+    | "booking_header"
+    | "booking_values"
+    | "charge_header" = "id_header";
   let inCharges = false;
 
   pages.forEach((page, pageIndex) => {
@@ -251,8 +257,25 @@ export function parseRoseauPages(pages: readonly RoseauPdfPage[]): RoseauRoster 
           throw new Error("LAYOUT_CHANGED");
         }
         if (!id || !JAIL_ID.test(id.text)) throw new Error("JAIL_ID_UNREADABLE");
+        // A long name wraps after its comma: "LAST OTHERLAST," with the first name on the next line.
+        if (name && WRAPPED_NAME_START.test(name.text)) {
+          drafts.push({ jailId: id.text, displayName: name.text, charges: [] });
+          expect = "name_rest";
+          continue;
+        }
         if (!name || !NAME.test(name.text)) throw new Error("NAME_UNREADABLE");
         drafts.push({ jailId: id.text, displayName: name.text, charges: [] });
+        expect = "booking_header";
+        continue;
+      }
+      if (expect === "name_rest") {
+        const person = drafts.at(-1)!;
+        const rest = row[0];
+        const displayName = `${person.displayName} ${rest?.text ?? ""}`;
+        if (row.length !== 1 || !rest || !near(rest, NAME_X) || !NAME.test(displayName)) {
+          throw new Error("NAME_UNREADABLE");
+        }
+        person.displayName = displayName;
         expect = "booking_header";
         continue;
       }
