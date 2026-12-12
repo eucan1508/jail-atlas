@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { hasPublishedScottCounty } from "@/lib/publication";
 import { getIndexedCountyCoverage } from "@/lib/published-coverage";
 import { countyCoveragePath } from "@/lib/coverage-catalog";
+import { jailGuideKeys } from "@/lib/jail-guides";
 import { absoluteUrl, trustPaths } from "@/lib/site";
 
 // Rendered on each request: a time-revalidated sitemap stayed on its first copy past its expiry,
@@ -19,7 +20,12 @@ export function indexableSitemapPaths(): string[] {
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const indexed = await getIndexedCountyCoverage();
   const paths = new Set(indexableSitemapPaths());
-  for (const entry of indexed) paths.add(countyCoveragePath(entry));
+  for (const entry of indexed) {
+    paths.add(countyCoveragePath(entry));
+    if (jailGuideKeys.includes(`${entry.state}/${entry.slug}`)) {
+      paths.add(`/${entry.state}/${entry.slug}/jail-guide/`);
+    }
+  }
   const publishedStates = new Set(indexed.map((entry) => entry.state));
   if (publishedStates.has("iowa")) paths.add("/coverage/iowa/");
   if (publishedStates.has("minnesota")) paths.add("/coverage/minnesota/");
