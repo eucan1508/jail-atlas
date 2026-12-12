@@ -290,6 +290,9 @@ describe("jail portal source adapter", () => {
       statuteCode: null,
       description: "Serving 1095 Days - Synthetic"
     });
+    expect(
+      parseJailPortalHoldReason("County Sentenced: Serving 30 Days - Synthetic; Bond - $0.00;")
+    ).toMatchObject({ label: "County Sentenced", description: "Serving 30 Days - Synthetic" });
   });
 
   it("reads Indiana Code sections and holds named by their heading", () => {
