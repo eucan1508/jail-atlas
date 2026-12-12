@@ -14,6 +14,7 @@ import {
 import { absoluteUrl, createPageMetadata } from "@/lib/site";
 import { readEnvironment } from "@/lib/env";
 import { findCountyGuide, type CountyGuideProfile } from "@/lib/county-guides";
+import { findJailGuide, jailGuidePath } from "@/lib/jail-guides";
 import { countyAnswerSummary, reviewedDateIso } from "@/lib/county-summary";
 import { countySearchDescription, countySearchTitle } from "@/lib/county-search-snippet";
 import type { CountyCoverageBrief } from "@/lib/coverage-catalog";
@@ -223,6 +224,14 @@ export default async function CountyCustodyBriefPage({
                 </>
               ) : null}
             </p>
+            {findJailGuide(entry.state, entry.slug) ? (
+              <p className="county-live-header__guide">
+                <Link href={jailGuidePath(entry.state, entry.slug)}>
+                  Full guide to visits, mail, money, and bail at{" "}
+                  {profile?.facilityName ?? `the ${entry.county} jail`}
+                </Link>
+              </p>
+            ) : null}
           </div>
         </header>
         <section className="content-section roster-section" aria-labelledby="roster-heading">

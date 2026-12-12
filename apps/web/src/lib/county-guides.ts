@@ -7835,9 +7835,9 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "3701 28th Street, Sioux City, IA 51105",
     phone: "712-279-6040",
     operatedBy: "Woodbury County Sheriff's Office",
-    reviewedAt: "October 17, 2026",
+    reviewedAt: "December 12, 2026",
     overview:
-      "The Woodbury County Jail sits inside the Law Enforcement Center in Sioux City, which was finished in 2024. It holds up to 498 people, both awaiting trial and serving sentences, along with federal prisoners kept under a contract with the U.S. Marshals Service. Jail Administration is open 8 a.m. to 3 p.m., Monday through Friday.",
+      "The Woodbury County Jail sits inside the Law Enforcement Center in Sioux City, which was finished in 2024. It holds up to 498 people, both awaiting trial and serving sentences, along with federal prisoners kept under a contract with the U.S. Marshals Service. The jail front desk is open 8 to 11 a.m. and again from 12:30 p.m., until 3:30 p.m. Monday through Thursday and 3:15 p.m. on Friday.",
     contactSourceLabel: "Official jail page",
     contactSourceUrl: "https://www.woodburycountyiowa.gov/sheriff/jail/",
     sections: [
@@ -7849,7 +7849,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Money and commissary",
-        body: "Jail Administration no longer takes cash. Deposits go through the ATM in the Law Enforcement Center vestibule, open around the clock, or online through Inmate Canteen. Property from home is not accepted either; inmates buy what they need through their commissary account. Soft-cover Bibles are taken weekdays from 8 a.m. to 3:15 p.m., and on Wednesdays you can drop off up to two new soft-cover books with a receipt. Bring ID to the Jail Administration window.",
+        body: "Jail Administration no longer takes cash. Deposits go through the ATM in the Law Enforcement Center vestibule, open around the clock, or online through Inmate Canteen. Property from home is not accepted either; inmates buy what they need through their commissary account. New soft-cover religious books with a receipt are taken during front desk hours, and on Wednesdays you can drop off up to two new soft-cover books with a receipt. Bring ID to the Jail Administration window.",
         sourceLabel: "Official jail page",
         sourceUrl: "https://www.woodburycountyiowa.gov/sheriff/jail/"
       },
