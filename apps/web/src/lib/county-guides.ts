@@ -541,11 +541,11 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "325 E. Jackson St., Anoka, MN 55303",
     phone: "763-324-5100",
     operatedBy: "Anoka County Sheriff's Office",
-    reviewedAt: "October 1, 2026",
+    reviewedAt: "December 13, 2026",
     overview:
       "The Anoka County Sheriff's Office operates the county jail in Anoka and publishes an official inmate locator. County pages separately document video visitation, phone and message services, and commissary deposits.",
     contactSourceLabel: "Official Anoka County jail information",
-    contactSourceUrl: "https://www.anokacountymn.gov/437/Jail-Division",
+    contactSourceUrl: "https://www.anokacountymn.gov/443/Jail-Warrants",
     sections: [
       {
         title: "Visitation",
@@ -555,7 +555,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Money and commissary",
-        body: "Anoka County identifies Inmate Canteen/TurnKey as its online deposit service. The jail-lobby kiosk accepts cash, credit, and debit cards and is listed as available daily from 7 a.m. to 10 p.m.",
+        body: "Anoka County identifies Inmate Canteen/TurnKey as its online deposit service. The jail-lobby kiosk takes cash only and is available daily from 7 a.m. to 10 p.m.",
         sourceLabel: "Official commissary account instructions",
         sourceUrl: "https://www.anokacountymn.gov/444/Commissary-Account"
       },
@@ -567,7 +567,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Anoka County District Court is at 2100 3rd Ave. in Anoka. The main line is 763-760-6700 and the court lists 763-760-6540 for district-court bail questions.",
+        body: "Anoka County District Court is at 2100 3rd Ave. in Anoka. The main line is 763-760-6700. The Sheriff's pages do not explain how to post bail, so call the jail at 763-324-5100 first.",
         sourceLabel: "Minnesota Judicial Branch — Anoka County",
         sourceUrl: "https://www.mncourts.gov/Find-Courts/Anoka.aspx"
       }
@@ -581,7 +581,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "How can I put money on an Anoka County inmate's account?",
         answer:
-          "Set up an Inmate Canteen/TurnKey account online, or use the kiosk in the jail lobby in Anoka, which takes cash and credit or debit cards from 7 a.m. to 10 p.m. every day. The funds cover phone calls, vending items, and commissary orders, which are delivered on Tuesdays and Fridays."
+          "Set up an Inmate Canteen/TurnKey account online, or use the kiosk in the jail lobby in Anoka, which takes cash only from 7 a.m. to 10 p.m. every day. The funds cover phone calls, vending items, and commissary orders, which are delivered on Tuesdays and Fridays."
       }
     ]
   },
@@ -827,7 +827,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "4334 Haines Road, Duluth, MN 55811",
     phone: "218-726-2345",
     operatedBy: "St. Louis County Sheriff's Office",
-    reviewedAt: "October 5, 2026",
+    reviewedAt: "December 13, 2026",
     overview:
       "The St. Louis County Sheriff's Office runs a 197-bed jail in Duluth, plus 72-hour lockups in Hibbing (8 beds) and Virginia (12 beds). Besides people arrested in the county, the jail holds fugitives wanted elsewhere and U.S. Marshals prisoners. Its roster is updated every hour and also lists people the county boards in other jails; this page shows only those held in Duluth.",
     contactSourceLabel: "Official St. Louis County Jail page",
@@ -835,13 +835,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Visits use the video kiosks in the jail lobby in Duluth: Monday to Friday 8 to 10 a.m., and Saturday and Sunday 8 to 11 a.m. and 3 to 5 p.m. Every lobby visit must be registered 1 to 8 days ahead on the Reliance Telephone website. Reliance also runs video calls from home through its Reliance Connect app at $0.25 a minute.",
+        body: "Visits use the video kiosks in the jail lobby in Duluth: Monday to Friday 8 to 10 a.m., and Saturday and Sunday 8 to 11 a.m. and 3 to 5 p.m. Every lobby visit must be registered 1 to 8 days ahead on the Reliance Telephone website. The county lists video calls from home through Reliance's app at $0.25 a minute as coming soon.",
         sourceLabel: "Official St. Louis County Jail page",
         sourceUrl: "https://www.stlouiscountymn.gov/departments-a-z/sheriff/jail"
       },
       {
         title: "Money and commissary",
-        body: "Each inmate has an account for commissary, phone time, and other necessities, managed by Stellar Services. Money deposited is first applied to any fees the inmate owes before it can be used. Do not mail money orders, checks, or cash; the jail's mail service returns them.",
+        body: "Each inmate has an account for commissary, phone time, and other necessities, managed by Stellar Services. Deposits are made online through JailATM, and money deposited is first applied to any fees the inmate owes before it can be used. Do not mail money orders, checks, or cash; the jail's mail service returns them.",
         sourceLabel: "Official inmate funds page",
         sourceUrl: "https://www.stlouiscountymn.gov/departments-a-z/sheriff/jail/inmate-funds"
       },
@@ -853,7 +853,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The court sets bail. A family member can post it, or a bail agent can post it for a nonrefundable fee, usually 10 to 20 percent of the amount. Call the jail at 218-726-2345 to confirm the amount and how to pay. Property pickup also needs a call to that number first and a picture ID.",
+        body: "The court sets bail. A family member can post it, or a bail agent can post it for a nonrefundable fee, usually 10 to 20 percent of the amount. The county does not post where or how to pay bail at the jail. Property pickup needs a call to that number first and a picture ID.",
         sourceLabel: "Official bail bonds page",
         sourceUrl: "https://www.stlouiscountymn.gov/departments-a-z/sheriff/jail/bail-bonds"
       }
@@ -867,7 +867,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "How do I put money on an inmate's account in St. Louis County?",
         answer:
-          "The jail uses Stellar Services for inmate accounts. Deposits pay off any fees the inmate owes first, and the rest can be used for commissary and phone time. Do not send money through the mail."
+          "The jail uses Stellar Services for inmate accounts, and deposits are made online through JailATM. Deposits pay off any fees the inmate owes first, and the rest can be used for commissary and phone time. Do not send money through the mail."
       },
       {
         question: "What is the mailing address for St. Louis County Jail?",
