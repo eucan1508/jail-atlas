@@ -2593,6 +2593,1175 @@ const guides: Readonly<Record<string, JailGuide>> = {
       "Deposit and records fees",
       "Work release"
     ]
+  },
+
+  "minnesota/washington-county": {
+    facilityName: "Washington County Jail",
+    reviewedAt: "December 15, 2026",
+    reviewedIso: "2026-12-15",
+    title:
+      "Washington County Jail Guide (Stillwater): Visits, Deposits, Bail, Release, and Property",
+    description:
+      "Visiting hours and ID rules, video visits, phone and message prices, deposit fees and limits, mail scanning, where and how to post bail, release times, property pickup, medication drop-off, programs, and records fees at the Washington County Jail in Stillwater, Minnesota.",
+    intro: [
+      "The Washington County Jail is in the Law Enforcement Center at 15015 62nd Street North in Stillwater, run by the Washington County Sheriff's Office. It opened in June 1993 as a 228-bed direct-supervision jail for men and women, both awaiting trial and sentenced. The Minnesota Department of Corrections' 2025 inspection lists an approved capacity of 240 and an operating capacity of 228. The jail has its own kitchen, laundry, medical unit, and dentist's office, and a separate holding area keeps juveniles for up to eight business days.",
+      "The jail's number is 651-430-7900. The Sheriff's main office is 651-430-7600, open weekdays from 8 a.m. to 4:30 p.m., and the non-emergency line is 651-439-9381."
+    ],
+    sections: [
+      {
+        id: "visiting",
+        heading: "Visiting",
+        paragraphs: [
+          "In-person visits run Friday through Monday from 6 to 10 p.m., and Saturday and Sunday from 8:30 to 10:30 a.m. Families with children get priority on Saturday and Sunday during both sessions. You must be on the person's visiting list, and staff cannot tell you who is on it. Children are welcome if they are on the list. Call 651-430-7900 before you leave home to make sure visits have not been canceled.",
+          "Bring a valid government photo ID that shows your date of birth; school, work, and store IDs are not accepted. Visitors pass through a metal detector, and free lockers are available. Clothing that is too revealing will cost you the visit. Strollers, car seats, and baby bottles are not allowed, and you cannot leave and come back during a visit.",
+          "Breaking a rule means a ban of at least 30 days. Anyone who was arrested and held at this jail cannot visit for 60 days. People in segregation get one pre-approved visit a week, and there are no visits during a lockdown."
+        ],
+        sources: [
+          {
+            label: "Washington County, Inmate Information",
+            url: "https://washingtoncountymn.gov/3214/Inmate-Information"
+          }
+        ]
+      },
+      {
+        id: "video-phones",
+        heading: "Video visits, calls, and messages",
+        paragraphs: [
+          "Video visits are made through Inmate Canteen, must be approved by jail administration, and cost 39 cents a minute.",
+          "Each person gets a phone debit account at booking with a zero balance, and families add money through Inmate Canteen. Collect calls are not possible. Calls can go to landlines and cell phones, including long distance and international numbers. Text messages and emails cost 16 cents each, and photo messages 32 cents; jail staff review photos, and people in custody can reply by email."
+        ],
+        sources: [
+          {
+            label: "Washington County, Inmate Information",
+            url: "https://washingtoncountymn.gov/3214/Inmate-Information"
+          }
+        ]
+      },
+      {
+        id: "money",
+        heading: "Putting money on an account",
+        paragraphs: [
+          "Do not send money by mail. Each person can receive no more than $300 every 14 days."
+        ],
+        list: [
+          "Lobby kiosk, cash: no monthly limit, $2 fee per deposit.",
+          "Lobby kiosk, card: limited to $150 per card each month, $8.95 fee per deposit.",
+          "Online through Inmate Canteen: $8.95 fee per deposit."
+        ],
+        sources: [
+          {
+            label: "Washington County, Inmate Information",
+            url: "https://washingtoncountymn.gov/3214/Inmate-Information"
+          }
+        ]
+      },
+      {
+        id: "mail",
+        heading: "Mail",
+        paragraphs: [
+          "Mail must come through the U.S. Postal Service or a carrier such as UPS, FedEx, or DHL, and is delivered on weekdays except holidays. It is opened, checked, and scanned, and the person reads it electronically while the originals go into their property. Legal mail is opened and checked in front of the person. Nude or sexual photos are not delivered and are put in property. Mail for someone who has left the jail is returned to the sender."
+        ],
+        list: [
+          "The person's full name, Washington County Jail, 15015 62nd St. N., P.O. Box 3801, Stillwater, MN 55082."
+        ],
+        sources: [
+          {
+            label: "Washington County, Inmate Information",
+            url: "https://washingtoncountymn.gov/3214/Inmate-Information"
+          }
+        ]
+      },
+      {
+        id: "bail",
+        heading: "Posting bail",
+        paragraphs: [
+          "On weekdays from 8 a.m. to 4:15 p.m., bail is paid at Court Administration in the County Courthouse. After 4:15 p.m. and on weekends, it is paid at the Jail Administration window in the Law Enforcement Center. Payment must be cash or a certified cashier's check for the exact amount, or a bond from an approved bonding agent. Hours can change, so call 651-430-7900 before going on a weekend or after 4 p.m. on a weekday.",
+          "The lobby kiosk takes bail around the clock. Use the wall phone to ask Master Control for the amount, and tell them once you have paid. The kiosk takes only bills of $20 or more, up to what the machine can hold, and cards up to $1,000 with an $8.95 fee. Release after paying at the kiosk can take a couple of hours.",
+          "Bail for warrants from other Minnesota counties is taken at the window at any hour, but only if the person is held at this jail. Bail for out-of-state warrants is not accepted."
+        ],
+        sources: [
+          {
+            label: "Washington County, Inmate Information",
+            url: "https://washingtoncountymn.gov/3214/Inmate-Information"
+          }
+        ]
+      },
+      {
+        id: "release-property",
+        heading: "Release and property",
+        paragraphs: [
+          "Release can take four to six hours while the jail gets court updates and processes paperwork. People finishing a sentence are usually released after 8:30 a.m. They leave through the lobby, which has a phone for free local and collect calls. Someone who is intoxicated or vulnerable is released only to a sober adult with a valid driver's license.",
+          "To pick up property, the person in custody must ask for it in writing 24 hours ahead, and you need a government photo ID with your date of birth. A single key or money can be released on its own; everything else goes out at once, and one full set of clothes stays at the jail. You can drop off up to five sets of clothes for someone on work release or Sentence to Service, and up to three sets for a jury trial."
+        ],
+        sources: [
+          {
+            label: "Washington County, Inmate Information",
+            url: "https://washingtoncountymn.gov/3214/Inmate-Information"
+          }
+        ]
+      },
+      {
+        id: "medical",
+        heading: "Medical care and medication",
+        paragraphs: [
+          "The jail provides medical, dental, and mental health care, and bills insurance when the person has it. Medication and medical devices can be dropped off with jail staff at any time, but the jail nurse must approve them first. Only valid, unexpired prescriptions are accepted, and items such as contact lens solution must be new and unopened. Staff will not discuss medical questions by phone without a signed release."
+        ],
+        sources: [
+          {
+            label: "Washington County, Inmate Information",
+            url: "https://washingtoncountymn.gov/3214/Inmate-Information"
+          }
+        ]
+      },
+      {
+        id: "programs",
+        heading: "Programs, work release, and fees",
+        paragraphs: [
+          "Programs include GED and college prep, Decision Points, anger management, Seeking Safety, parenting classes, a library with law resources, job readiness help, chemical dependency assessments and outpatient treatment, AA, chaplains, social workers, and a re-entry assistance program.",
+          "Work release, home monitoring, and Sentence to Service must be ordered by the judge. Work release and electronic home monitoring each cost $25 a day under the county's fee schedule. People coming in on a warrant can turn themselves in at the jail window by 5:45 a.m. on any weekday that is not a holiday."
+        ],
+        sources: [
+          {
+            label: "Washington County, Jail Programs",
+            url: "https://washingtoncountymn.gov/3216/Jail-Programs"
+          },
+          {
+            label: "Washington County, Fee Schedule",
+            url: "https://washingtoncountymn.gov/DocumentCenter/View/50266/Washington-County-Fee-Schedule-PDF"
+          },
+          {
+            label: "Washington County, Jail Division",
+            url: "https://washingtoncountymn.gov/3197/Jail-Division"
+          }
+        ]
+      },
+      {
+        id: "courts-records",
+        heading: "Court and records",
+        paragraphs: [
+          "The County Courthouse is at 14949 62nd Street North in Stillwater (651-413-8030), open weekdays from 8 a.m. to 4:30 p.m., and holds the Tenth Judicial District courts. Minnesota Court Records Online shows cases and hearing dates.",
+          "Sheriff's reports are requested through the Sheriff's online records portal, which may add a convenience fee, or in person. The Records Unit is at 651-430-7600 and WCSO-RecordsReq@co.washington.mn.us, and accepts cash, checks, and major credit cards. Reports cost $1 per 10 pages, booking photos are free, and background checks and clearance letters cost $5. The county fee schedule lists jail arrest summaries at 10 cents a page, free under 10 pages. Victims can register for release notices through VINE at 1-877-664-8463."
+        ],
+        sources: [
+          {
+            label: "Washington County, County Courthouse",
+            url: "https://washingtoncountymn.gov/Facilities/Facility/Details/County-Courthouse-21"
+          },
+          {
+            label: "Washington County, Request a Report",
+            url: "https://washingtoncountymn.gov/3446/Request-a-Report"
+          },
+          {
+            label: "Washington County, Victim/Witness",
+            url: "https://washingtoncountymn.gov/415/VictimWitness"
+          }
+        ]
+      }
+    ],
+    notPublished: [
+      "Whether people in custody have tablets",
+      "Kiosk hours for account deposits",
+      "Rules for sending books or magazines",
+      "A direct phone number for Court Administration"
+    ]
+  },
+
+  "alabama/mobile-county": {
+    facilityName: "Mobile County Metro Jail",
+    reviewedAt: "December 15, 2026",
+    reviewedIso: "2026-12-15",
+    title:
+      "Mobile County Metro Jail Guide: Video Visits, Postcard Mail, Deposits, Property, and Courts",
+    description:
+      "How to register for video visits, remote visit costs, the postcard-only mail rule, books and magazines, deposit kiosks, property and medication pickup days, the court filing fee, and the criminal court clerks for the Mobile County Metro Jail in Mobile, Alabama.",
+    intro: [
+      "The Mobile County Metro Jail is run by the Mobile County Sheriff's Office, and its lobby is at 450 St. Emmanuel Street in Mobile. It holds an average of about 1,500 people a day for both the county and the City of Mobile, and it also runs a minimum-security barracks. Medical care is provided under contract by NaphCare.",
+      "The automated inmate information line is 251-574-6412. Jail administration is 251-574-4702, and the Sheriff's Office at 510 South Royal Street answers at 251-574-2423."
+    ],
+    sections: [
+      {
+        id: "visiting",
+        heading: "Video visits",
+        paragraphs: [
+          "Family and friends visit by video only. Register and book through GettingOut, by phone at 866-516-0115, or in the jail lobby on weekdays from 8 to 11 a.m. or 2 to 5:30 p.m. Book at least one day and no more than seven days ahead, and check in 15 minutes early. Each person can have up to four approved visitors, and all visits are watched and recorded. For visitation questions, call 855-208-7349.",
+          "Video visits at the jail are free. Remote visits from home cost 25 cents a minute and can be paid by credit card, check card, or Visa gift card. Every visit needs a valid state driver's license or ID, and visitors at the jail may be searched.",
+          "The Sheriff's web page and the inmate handbook list different remote hours. The web page says 8 to 11 a.m. and 2 to 5:30 p.m. every day; the March 2025 handbook says 8 to 11 a.m. and 2 to 5 p.m. on weekdays, and 8 a.m. to 2 p.m. on weekends. Check the available times when you book. Only clergy, medical staff, and lawyers meet face to face."
+        ],
+        sources: [
+          {
+            label: "Mobile County Sheriff, Metro Jail",
+            url: "https://www.mobileso.com/metro-jail-2/"
+          },
+          {
+            label: "Mobile County Metro Jail, Inmate Handbook (March 2025)",
+            url: "https://www.mobileso.com/wp-content/uploads/2025/04/Inmate-Handbook-March-2025.pdf"
+          }
+        ]
+      },
+      {
+        id: "phones",
+        heading: "Phone calls",
+        paragraphs: [
+          "Phones are run by ViaPath (877-650-4249). Calls from the housing units are collect and last 15 minutes, and people in custody can also buy phone time through the commissary kiosk. At booking, local calls in the 251 area code are free for up to five minutes. People inside use kiosks and tablets for commissary, requests, and messages with photos."
+        ],
+        sources: [
+          {
+            label: "Mobile County Metro Jail, Inmate Handbook (March 2025)",
+            url: "https://www.mobileso.com/wp-content/uploads/2025/04/Inmate-Handbook-March-2025.pdf"
+          }
+        ]
+      },
+      {
+        id: "money",
+        heading: "Putting money on an account",
+        paragraphs: [
+          "Deposits are made online through Inmate Canteen. The Sheriff asks families to send deposit problems to Inmate Canteen's support team, not the jail. Since September 1, 2023, the jail's money clerks no longer take money orders.",
+          "There are deposit kiosks in the Metro Jail visitation lobby, open weekdays from 8 a.m. to 6:30 p.m., and in the docket lobby, open around the clock. They take cash, debit cards, and credit cards. Every deposit needs the person's PIN and carries a fee. Care packages can be ordered through Inmate Canteen."
+        ],
+        sources: [
+          {
+            label: "Mobile County Sheriff, Metro Jail",
+            url: "https://www.mobileso.com/metro-jail-2/"
+          },
+          {
+            label: "Mobile County Metro Jail, Inmate Handbook (March 2025)",
+            url: "https://www.mobileso.com/wp-content/uploads/2025/04/Inmate-Handbook-March-2025.pdf"
+          }
+        ]
+      },
+      {
+        id: "mail",
+        heading: "Mail, photos, and books",
+        paragraphs: [
+          "Personal mail must be a metered postcard no larger than 4 by 6 inches, without stamps, and with your full return address. Picture postcards are allowed, but photos in envelopes are not. Padded envelopes are refused, and mail that arrives after someone is released goes back to the sender. Legal mail is opened in front of the person.",
+          "Each person can receive two magazine subscriptions, two newspaper subscriptions, and three new paperback books, all sent straight from the publisher or a bookstore. Hardback books are thrown away after 10 days."
+        ],
+        list: [
+          "The person's full name and date of birth, Mobile County Metro Jail, P.O. Box 104, Mobile, Alabama 36601."
+        ],
+        sources: [
+          {
+            label: "Mobile County Sheriff, Metro Jail",
+            url: "https://www.mobileso.com/metro-jail-2/"
+          },
+          {
+            label: "Mobile County Metro Jail, Inmate Handbook (March 2025)",
+            url: "https://www.mobileso.com/wp-content/uploads/2025/04/Inmate-Handbook-March-2025.pdf"
+          }
+        ]
+      },
+      {
+        id: "bond",
+        heading: "Bond and the filing fee",
+        paragraphs: [
+          "Under a 2012 state law, the court clerks charge a $35 filing fee for each charge. If it is not paid within two days, the clerks notify the district attorney. People in custody can release their own money to a bonding company at any time.",
+          "The Sheriff's pages do not explain where or how families post bond. Call the inmate information line at 251-574-6412 or jail administration at 251-574-4702 before going."
+        ],
+        sources: [
+          {
+            label: "Mobile County Metro Jail, Inmate Handbook (March 2025)",
+            url: "https://www.mobileso.com/wp-content/uploads/2025/04/Inmate-Handbook-March-2025.pdf"
+          }
+        ]
+      },
+      {
+        id: "release",
+        heading: "Property, medication, and release",
+        paragraphs: [
+          "Property is released at the docket window in the docket lobby on Saturday, Sunday, Tuesday, and Wednesday, from 9 a.m. to 4 p.m. The handbook says unclaimed property is thrown away after 10 days, but also gives seven days for property worth more than $50, so pick it up as soon as you can. Commissary orders that arrive after release can be collected at the money clerk's office within five business days.",
+          "Medication is kept for three business days after release and can be picked up on weekdays from 8 a.m. to noon and 2 to 4 p.m. with a photo ID. To leave a medical message, call 251-574-3368 with the person's name and your contact details. Sick calls cost $10, plus $3 per prescription."
+        ],
+        sources: [
+          {
+            label: "Mobile County Metro Jail, Inmate Handbook (March 2025)",
+            url: "https://www.mobileso.com/wp-content/uploads/2025/04/Inmate-Handbook-March-2025.pdf"
+          },
+          {
+            label: "Mobile County Sheriff, Metro Jail",
+            url: "https://www.mobileso.com/metro-jail-2/"
+          }
+        ]
+      },
+      {
+        id: "programs",
+        heading: "Programs and work release",
+        paragraphs: [
+          "The jail offers adult basic education and GED classes, AA and NA meetings, religious services, and volunteer programs. People in the barracks work on inmate labor crews. For the work release program, call the coordinator at 251-574-2323."
+        ],
+        sources: [
+          {
+            label: "Mobile County Metro Jail, Inmate Handbook (March 2025)",
+            url: "https://www.mobileso.com/wp-content/uploads/2025/04/Inmate-Handbook-March-2025.pdf"
+          },
+          {
+            label: "Mobile County Sheriff, Phone Directory",
+            url: "https://www.mobileso.com/phone-directory/"
+          }
+        ]
+      },
+      {
+        id: "courts-records",
+        heading: "Courts and records",
+        paragraphs: [
+          "Felony cases are handled by the Circuit Clerk's Criminal Division, Room C-927 in the North Tower of the Government Plaza at 205 Government Street (251-574-8430). Misdemeanors go to the District Clerk's Criminal Division in Room 338 of the same tower (251-574-8511). Both are open weekdays from 8 a.m. to 5 p.m. The circuit payment window closes at 4:30 p.m. and takes cash, cashier's checks, money orders, and Visa, Mastercard, or Discover, but not personal checks.",
+          "Sheriff's records are requested with the Sheriff's open records request form. The jail's classification and records office is at 251-574-2329."
+        ],
+        sources: [
+          {
+            label: "Mobile County Circuit Clerk, Criminal Division",
+            url: "https://mobile.alacourt.gov/circuit-criminal/"
+          },
+          {
+            label: "Mobile County District Clerk, Criminal Division",
+            url: "https://mobile.alacourt.gov/district-criminal/"
+          },
+          {
+            label: "Mobile County Sheriff, Central Records",
+            url: "https://www.mobileso.com/civil-division-central-records/"
+          }
+        ]
+      }
+    ],
+    notPublished: [
+      "Where and how families post bond, and which payments are accepted",
+      "How much deposits cost and any weekly limits",
+      "A dress code for visitors",
+      "Rules for dropping off medication",
+      "Records fees",
+      "How victims sign up for release notices"
+    ]
+  },
+
+  "arkansas/pulaski-county": {
+    facilityName: "Pulaski County Regional Detention Facility",
+    reviewedAt: "December 15, 2026",
+    reviewedIso: "2026-12-15",
+    title:
+      "Pulaski County Regional Detention Facility Guide (Little Rock): Visits, Mail, Money, and Bond",
+    description:
+      "Visiting days by last name, video visits, money orders and kiosk deposits, the new mail address and book rules, where cash bonds are processed, medical care, re-entry programs, court clerks, and records requests for the Pulaski County jail in Little Rock, Arkansas.",
+    intro: [
+      "The Pulaski County Regional Detention Facility at 3201 West Roosevelt Road in Little Rock is run by the Pulaski County Sheriff's Office. It opened in 1994 and is the largest county detention facility in Arkansas, holding more than 1,200 people a day for 12 law enforcement agencies and 33 courts. Aramark runs the kitchen and commissary, and TurnKey provides medical care.",
+      "The main line is 501-340-7001: option 1 for visitation and option 3 for intake. Some Sheriff pages still show 2900 South Woodrow as the address, but the Detention page and phone guide give West Roosevelt Road."
+    ],
+    sections: [
+      {
+        id: "visiting",
+        heading: "Visiting",
+        paragraphs: [
+          "The visitation page says in-person visits are suspended until further notice, but it also says the facility offers both in-person and video visits. Call 501-340-7001, option 1, before you go. Video visits are set up through a Jail ATM account.",
+          "When in-person visits run, book 24 hours ahead. Visits are between 9 a.m. and 7 p.m., with one 30-minute visit a week and up to three visitors. Visitors who arrive 10 or more minutes late lose the visit. Adults need a valid photo ID, and anyone under 18 must come with an adult. Special visits are possible for visitors traveling more than 100 miles, or after a death or serious illness in the family. The visitation desk does not accept property."
+        ],
+        list: [
+          "Last names A–M: Monday or Saturday.",
+          "Last names N–Z: Tuesday or Sunday.",
+          "A, B, and W units: Wednesday or Thursday."
+        ],
+        sources: [
+          {
+            label: "Pulaski County Sheriff, Visitation",
+            url: "https://pcso.org/detention/visitation/"
+          },
+          {
+            label: "Pulaski County Sheriff, Phone Guide",
+            url: "https://pcso.org/contact-us/pcso-phone-guide/"
+          }
+        ]
+      },
+      {
+        id: "money-phones",
+        heading: "Money and phone accounts",
+        paragraphs: [
+          "Money orders are taken in person on weekdays from 8 a.m. to 3:30 p.m., with a slip listing the person's name, book-in number, S.O. number, unit, and the date; cash is not taken at the window. The lobby kiosk takes cash or credit cards, and commissary money can also be deposited online through Access. Fresh Favorite food orders are suspended.",
+          "Calls are made from a PIN debit account, which family and friends fund online through CSG."
+        ],
+        sources: [
+          {
+            label: "Pulaski County Sheriff, Commissary",
+            url: "https://pcso.org/detention/commissary/"
+          }
+        ]
+      },
+      {
+        id: "mail",
+        heading: "Mail and books",
+        paragraphs: [
+          "Letters go to the mailing address below, not the facility. Checks and cash are not accepted, and neither are photos, copies of photos, stamps, or writing paper.",
+          "The commissary page says books from publishers and booksellers, and magazines and newspapers, are no longer accepted. The only exception is a softbound Bible marked as a Bible. The older visitation page still mentions publisher subscriptions, but the commissary page has the newer rule."
+        ],
+        list: [
+          "Pulaski County Regional Detention Facility, the person's ID number and name, 500 Amity Road, Ste. 5B, PMB53, Conway, AR 72032."
+        ],
+        sources: [
+          {
+            label: "Pulaski County Sheriff, Commissary",
+            url: "https://pcso.org/detention/commissary/"
+          },
+          {
+            label: "Pulaski County Sheriff, Visitation",
+            url: "https://pcso.org/detention/visitation/"
+          }
+        ]
+      },
+      {
+        id: "bond",
+        heading: "Cash bonds and release",
+        paragraphs: [
+          "Cash bonds for people at the Detention Facility are processed by the Sheriff's Judicial Division in the basement of the Pulaski County Courthouse, 401 West Markham, during courthouse business hours (501-340-8450). The Sheriff's pages do not list which forms of payment are accepted, so call first. The Court Liaison Office handles releases ordered by a court."
+        ],
+        sources: [
+          {
+            label: "Pulaski County Sheriff, Judicial Division",
+            url: "https://pcso.org/enforcement/judicial-division/"
+          },
+          { label: "Pulaski County Sheriff, Detention", url: "https://pcso.org/detention/" }
+        ]
+      },
+      {
+        id: "medical-programs",
+        heading: "Medical care and programs",
+        paragraphs: [
+          "TurnKey holds sick call seven days a week, has nurses on duty around the clock, and gives out medication twice a day.",
+          "The CSI Academy is a re-entry program. Its first phase runs 12 weeks, four hours a day, five days a week, and the second phase is six weeks and includes 144 hours of welding training. For re-entry questions, call 501-340-4341. The jail also offers GED classes, chaplains, and self-help classes, and about 220 people take part in a weekend and day work program."
+        ],
+        sources: [
+          { label: "Pulaski County Sheriff, Detention", url: "https://pcso.org/detention/" },
+          {
+            label: "Pulaski County Sheriff, CSI Academy",
+            url: "https://pcso.org/detention/csi-academy/"
+          },
+          {
+            label: "Pulaski County Sheriff, Phone Guide",
+            url: "https://pcso.org/contact-us/pcso-phone-guide/"
+          }
+        ]
+      },
+      {
+        id: "courts-records",
+        heading: "Courts and records",
+        paragraphs: [
+          "Felony cases are filed with the Pulaski County Circuit Clerk, 401 West Markham Street, Suite 100, Little Rock, open weekdays from 8 a.m. to 5 p.m. The main line is 501-340-8500, and the court clerks are in Room 121 at 501-340-8431. Arkansas court cases can be looked up on the state judiciary's CourtConnect site. The state directory lists Little Rock District Court's criminal division, which hears many misdemeanors, at 501-371-4739.",
+          "Freedom of information requests to the Sheriff go through its online records portal. For records and warrants, call 501-340-6625."
+        ],
+        sources: [
+          {
+            label: "Pulaski County Circuit Clerk, Contact",
+            url: "https://pulaskiclerkar.gov/about-us/contact-us/"
+          },
+          {
+            label: "Arkansas Judiciary, District Court Directory",
+            url: "https://arcourts.gov/directories/district-courts?page=16"
+          },
+          { label: "Pulaski County Sheriff, Detention", url: "https://pcso.org/detention/" }
+        ]
+      }
+    ],
+    notPublished: [
+      "Whether in-person visits are running right now",
+      "A dress code for visitors",
+      "Deposit fees and limits, and whether people inside have tablets or messaging",
+      "How legal mail is handled",
+      "Which payments the Judicial Division takes for cash bonds",
+      "Property pickup, medication drop-off, and records fees"
+    ]
+  },
+
+  "oklahoma/canadian-county": {
+    facilityName: "Canadian County Jail",
+    reviewedAt: "December 15, 2026",
+    reviewedIso: "2026-12-15",
+    title: "Canadian County Jail Guide (El Reno): Video Visits, Mail, Cash Bonds, and Records Fees",
+    description:
+      "Video visiting through Prodigy and blocked hours, dress code, deposits, scanned mail and book rules, the Court Clerk's cash-bond rules, court phone numbers, and Sheriff's records fees for the Canadian County Jail in El Reno, Oklahoma.",
+    intro: [
+      "The Canadian County Jail is at 304 N. Evans in El Reno and is run by the Canadian County Sheriff's Office. It has 194 beds. The Sheriff's page reported about 300 people a day and about 4,000 bookings in 2017, with people moved to jails in other counties when it is full. A private medical company provides a full-time nurse, regular doctor visits, and mental health care.",
+      "The jail's number is 405-422-3188. The Sheriff's Office is at 208 West Rogers (405-262-3434)."
+    ],
+    sections: [
+      {
+        id: "visiting",
+        heading: "Video visits",
+        paragraphs: [
+          "Visits are by video through Prodigy, whose support line is 866-700-4545. Each visitor needs their own account. Visitors must be 18, or come with a parent or guardian. Remote visits are not available from 11 a.m. to 1 p.m., 5 to 7 p.m., or 10 p.m. to 7 a.m.",
+          "Mini-skirts, halter tops, short shorts, see-through clothes, and swimwear are not allowed. Anyone released from the jail cannot visit for six months. Family from out of state can ask for one special visit with 24 hours' notice.",
+          "Lawyers book visits 24 hours ahead through Judicial Services at 405-295-6216 or 405-434-2829, and must bring a photo ID and bar card. There are no attorney visits from 7 p.m. to 7 a.m."
+        ],
+        sources: [
+          {
+            label: "Canadian County Sheriff, Inmate Mail and Visitation",
+            url: "https://ccsheriff.net/inmate-mail-visitation"
+          }
+        ]
+      },
+      {
+        id: "money",
+        heading: "Money and commissary",
+        paragraphs: [
+          "Prodigy also handles commissary and online deposits. The lobby kiosk takes cash, debit cards, and credit cards, but money orders are not accepted. Commissary orders close on Tuesday. When someone is released, any money left on the account goes only to them."
+        ],
+        sources: [
+          {
+            label: "Canadian County Sheriff, Inmate Commissary",
+            url: "https://ccsheriff.net/inmate-commissary"
+          }
+        ]
+      },
+      {
+        id: "mail",
+        heading: "Mail, photos, and books",
+        paragraphs: [
+          "Letters are scanned and read on the Prodigy kiosk. Legal mail, special-purpose mail, and allowed publications are delivered on paper. Each envelope can hold up to three photos, no larger than 4 by 6 inches and no Polaroids. Do not send money by mail; the only exception is checks from law enforcement agencies.",
+          "People in custody can get two paperback books a month, shipped directly from an online bookseller. Anyone released from the jail cannot write to someone inside for six months."
+        ],
+        list: [
+          "Canadian County Jail, the person's name and PID number, 304 N. Evans, El Reno, Oklahoma 73036."
+        ],
+        sources: [
+          {
+            label: "Canadian County Sheriff, Inmate Mail and Visitation",
+            url: "https://ccsheriff.net/inmate-mail-visitation"
+          }
+        ]
+      },
+      {
+        id: "bond",
+        heading: "Cash bonds and bondsmen",
+        paragraphs: [
+          "Bonds are handled by the Court Clerk in the Judicial Building at 301 N. Choctaw in El Reno. All cash bonds must be posted in cash before 3:30 p.m.; cashier's checks, money orders, and cards are not accepted for cash bonds. The office takes no payments after 4:15 p.m. Bondsmen who are signed in with the Court Clerk post bonds at the jail. The bonds desk is at 405-295-6259 or 405-295-6220."
+        ],
+        sources: [
+          {
+            label: "Canadian County, Court Clerk",
+            url: "https://www.canadiancounty.org/157/Court-Clerk"
+          },
+          {
+            label: "Canadian County, Court Clerk Criminal",
+            url: "https://canadiancounty.org/1074/Criminal"
+          },
+          {
+            label: "Canadian County, Court Clerk directory",
+            url: "https://www.canadiancounty.org/directory.aspx?did=33"
+          }
+        ]
+      },
+      {
+        id: "courts",
+        heading: "Court Clerk",
+        paragraphs: [
+          "The Court Clerk's office is in the Judicial Building, 301 N. Choctaw, P.O. Box 730, El Reno, OK 73036, open weekdays from 8 a.m. to 4:30 p.m. (405-295-6100). Felony questions go to 405-295-6166, and misdemeanor questions to 405-295-6144. Criminal fines and costs are paid on weekdays from 8 a.m. to 4 p.m. by money order, cashier's check, or Discover, Visa, Mastercard, or American Express. The clerk points people to Oklahoma's statewide court records site for case lookups."
+        ],
+        sources: [
+          {
+            label: "Canadian County, Court Clerk",
+            url: "https://www.canadiancounty.org/157/Court-Clerk"
+          },
+          {
+            label: "Canadian County, Court Clerk Criminal",
+            url: "https://canadiancounty.org/1074/Criminal"
+          },
+          {
+            label: "Canadian County, Court Clerk directory",
+            url: "https://www.canadiancounty.org/directory.aspx?did=33"
+          }
+        ]
+      },
+      {
+        id: "records",
+        heading: "Sheriff's records",
+        paragraphs: [
+          "Open records requests go to the Sheriff's Records Division (405-422-3187, sheriff@ccsheriff.net), and records must be picked up in person."
+        ],
+        list: [
+          "Copies: 25 cents a page.",
+          "Research: $20 an hour.",
+          "Background check: $10.",
+          "Fingerprints: $5 a card.",
+          "Audio or video: $5 per USB drive."
+        ],
+        sources: [
+          { label: "Canadian County Sheriff, Records", url: "https://ccsheriff.net/records" }
+        ]
+      }
+    ],
+    notPublished: [
+      "The phone provider, and whether people inside have tablets or messaging",
+      "Deposit fees and limits, and kiosk hours",
+      "Which IDs visitors need",
+      "Release times and property pickup",
+      "Rules for dropping off medication",
+      "Programs and work release",
+      "How victims sign up for release notices"
+    ]
+  },
+
+  "georgia/cherokee-county": {
+    facilityName: "Cherokee County Adult Detention Center",
+    reviewedAt: "December 15, 2026",
+    reviewedIso: "2026-12-15",
+    title:
+      "Cherokee County Adult Detention Center Guide (Canton): Video Visits, Mail, Bonds, and Property",
+    description:
+      "On-site and remote video visit schedules and prices, collect calls, deposits, the mail-scanning address, cash, online, bondsman, and property bonds, property pickup hours, programs, and the Clerk of Courts for the Cherokee County jail in Canton, Georgia.",
+    intro: [
+      "The Cherokee County Adult Detention Center is at 498 Chattin Drive in Canton, next to the Sheriff's headquarters and visitation center, and is run by the Cherokee Sheriff's Office. It has been accredited for health care by the National Commission on Correctional Health Care since 2004 and by the American Correctional Association since 2019. Medical care is provided by Correct Health.",
+      "The jail and headquarters answer at 678-493-4200, and the non-emergency line is 678-493-4080."
+    ],
+    sections: [
+      {
+        id: "visiting",
+        heading: "Video visits",
+        paragraphs: [
+          "All visits are by video and are booked through iWebVisit. Visits at the visitation center are free, last 30 minutes, and must be booked a day ahead. Each person gets one on-site visit a day on their housing area's assigned days, with up to two visitors at each screen. There are no visits on Wednesdays.",
+          "Remote visits from home can be booked from one hour to three weeks ahead, any day of the week. Each person can have three 15-minute remote visits a day. A standard visit costs $6 and a confidential one $7. Remote hours are 7:30 to 10 a.m., 1 to 3 p.m., and 6:30 to 9:40 p.m.",
+          "Visitors must be 18 or come with an adult; anyone who looks younger and comes alone must show a government photo ID. Phones, purses, food, and drinks are not allowed, and visitors may be searched. Everyone on camera must be dressed properly, and non-confidential visits are recorded."
+        ],
+        list: [
+          "On-site hours, every visiting day: 7:30 to 9:30 a.m. and 6:30 to 9:10 p.m.",
+          "Monday, Thursday, and Saturday: housing groups F, N, P, Q, R, IMWF, G1–G7, V1, V2, V4, J, K, L, and M.",
+          "Tuesday, Friday, and Sunday: housing groups A, H, O1–O7, and V5–V7."
+        ],
+        sources: [
+          {
+            label: "Cherokee Sheriff, Visitation",
+            url: "https://sheriff.cherokeecountyga.gov/jail/visitation.php"
+          }
+        ]
+      },
+      {
+        id: "phones-money",
+        heading: "Calls and money",
+        paragraphs: [
+          "People in custody make collect calls between 6 a.m. and 10 p.m., billed through Inmate Sales (877-998-5678).",
+          "Money can be deposited online through JailATM or at the lobby machine, which takes cash, credit cards, and debit cards. Money orders, cashier's checks, and government checks are accepted by mail in any amount; cash and personal checks are not. Send them to Inmate Records, Cherokee Sheriff's Office, with the person's name and ID number, at 498 Chattin Drive, Canton, GA 30115. For account questions, call the inmate records manager at 678-493-4209. People without money get an indigent pack twice a week."
+        ],
+        sources: [
+          {
+            label: "Cherokee Sheriff, Inmate Information",
+            url: "https://sheriff.cherokeecountyga.gov/jail/inmate.php"
+          },
+          {
+            label: "Cherokee Sheriff, Inmate Mail notice",
+            url: "https://sheriff.cherokeecountyga.gov/jail/assets/docs/Inmate%20Mail%20Posting.pdf"
+          }
+        ]
+      },
+      {
+        id: "mail",
+        heading: "Mail",
+        paragraphs: [
+          "Since December 18, 2023, personal mail has been scanned and read on the jail kiosk. Each envelope can hold up to 100 pages, no larger than 8½ by 11 inches. Polaroids, glitter, glue, tape, books, magazines, and packages are not allowed, and mail without a return address is refused. Originals are thrown away within 60 days.",
+          "Legal mail goes straight to the jail at 498 Chattin Drive and must come from an attorney of record or another approved legal sender. It is opened only in front of the person."
+        ],
+        list: [
+          "JAILATM.com – Cherokee Sheriff's Office, the person's name and inmate number, 925B Peachtree St. NE, Box 2062, Atlanta, GA 30309."
+        ],
+        sources: [
+          {
+            label: "Cherokee Sheriff, Inmate Mail notice",
+            url: "https://sheriff.cherokeecountyga.gov/jail/assets/docs/Inmate%20Mail%20Posting.pdf"
+          }
+        ]
+      },
+      {
+        id: "bonds",
+        heading: "Posting bond",
+        paragraphs: [
+          "Cash bonds are paid at the Detention Center in cash or by cashier's check. A $20 state fee must also be paid in cash, in the exact amount, because the Sheriff's Office does not make change. Bonds can also be paid online by card through Bail.cash, which adds a $10 automation fee and a 5% administrative fee.",
+          "Bondsmen charge 15% of the bond or $50 per charge, whichever is more, and the Sheriff's bond page lists the approved companies. For a property bond, bring the original or a certified copy of the deed, a current tax receipt, and the latest mortgage statement. The property must have equity of twice the bond plus a $5,000 homestead exemption, and everyone on the deed must come with ID. Property in another county uses a sealed-envelope process. The bond administrator is at 678-493-4164."
+        ],
+        sources: [
+          {
+            label: "Cherokee Sheriff, Bond Information",
+            url: "https://sheriff.cherokeecountyga.gov/jail/bond.php"
+          }
+        ]
+      },
+      {
+        id: "property",
+        heading: "Property and account money",
+        paragraphs: [
+          "To pick up property, the person in custody fills out a release form naming you. You can then collect everything except clothing on weekdays, except holidays, from 9:30 a.m. to 5:30 p.m., with a government photo ID. The property deputy is at 678-493-4212. Account money is released on weekdays from 8 a.m. to 5 p.m. For medical questions, call 678-493-4547."
+        ],
+        sources: [
+          {
+            label: "Cherokee Sheriff, Inmate Information",
+            url: "https://sheriff.cherokeecountyga.gov/jail/inmate.php"
+          }
+        ]
+      },
+      {
+        id: "courts-records",
+        heading: "Courts, records, and programs",
+        paragraphs: [
+          "The Cherokee County Clerk of Courts handles Superior Court felonies, State Court misdemeanors, and Magistrate Court. The office is at 90 North Street, Suite G-170, Canton, and is open weekdays from 8 a.m. to 5 p.m. (main line 678-493-6511). Superior Court criminal is 678-493-6508, State Court criminal and traffic is 678-493-6550, and Magistrate Court is 678-493-6431. The clerk's website has a case search. Copies cost 50 cents a page at a public terminal and $1 a page with help or by mail.",
+          "Incident reports are requested by calling 678-493-4140 on weekdays from 8 a.m. to 5 p.m., and other records through the county's open records portal. The jail offers voluntary GED and adult education classes, AA meetings, and chaplains."
+        ],
+        sources: [
+          {
+            label: "Cherokee County Clerk of Courts, Contact",
+            url: "https://www.cherokeecourtclerk.com/contact"
+          },
+          {
+            label: "Cherokee County Clerk of Courts, Copies",
+            url: "https://www.cherokeecourtclerk.com/obtaining-copies"
+          },
+          {
+            label: "Cherokee Sheriff, Records",
+            url: "https://sheriff.cherokeecountyga.gov/forms/records.php"
+          },
+          {
+            label: "Cherokee Sheriff, Inmate Information",
+            url: "https://sheriff.cherokeecountyga.gov/jail/inmate.php"
+          }
+        ]
+      }
+    ],
+    notPublished: [
+      "Hours for posting a bond at the Detention Center",
+      "Deposit fees and limits",
+      "Whether people inside have tablets or messaging",
+      "Rules for dropping off medication",
+      "Work release, and how victims sign up for release notices"
+    ]
+  },
+
+  "georgia/athens-clarke-county": {
+    facilityName: "Clarke County Jail",
+    reviewedAt: "December 15, 2026",
+    reviewedIso: "2026-12-15",
+    title:
+      "Clarke County Jail Guide (Athens): Video Visits, Dress Code, Mail, Accounts, and First Appearance",
+    description:
+      "Remote and on-site video visiting schedules, the visitor dress code, Pay Tel calls, the $200 account cap, mail scanning, books and items people can receive, first appearance hearings, the court clerk, records, and VINE for the Clarke County Jail in Athens, Georgia.",
+    intro: [
+      "The Clarke County Jail is at 3015 Lexington Road in Athens and is run by the Athens-Clarke County Sheriff's Office. The jail's number is 706-613-3270. The Sheriff's Office is at 325 East Washington Street, Suite 125 (706-613-3250).",
+      "A few older county pages still mention Securus phones and COVID-era rules on property and lobby deposits. The newer visitation, mail, and accounts pages below describe current practice."
+    ],
+    sections: [
+      {
+        id: "visiting",
+        heading: "Video visits",
+        paragraphs: [
+          "Visits are by video through JailATM, and you need an account before you visit. In-person visits at the jail are only for lawyers and other professionals. Someone who was just booked may not be able to have a video visit for up to 24 hours.",
+          "Remote visits from home cost $3.75 for 15 minutes and run every day from 9 to 11 a.m., 1 to 4 p.m., and 6 to 9 p.m. Since October 26, 2026, free 15-minute video visits are also offered at the jail. Visitors must be 18, children 12 to 17 must come with an adult, and children under 12 cannot come. Each person can have one adult guest at a time. Emails cost 50 cents."
+        ],
+        list: [
+          "On-site, last names A–J: Tuesday and Saturday.",
+          "On-site, last names K–Z: Wednesday and Sunday.",
+          "On-site hours: 9 to 10:45 a.m., 1 to 3:45 p.m., and 6 to 7:30 p.m."
+        ],
+        sources: [
+          {
+            label: "Athens-Clarke County, Inmate Visitation",
+            url: "https://www.accgov.com/1259/Inmate-Visitation"
+          }
+        ]
+      },
+      {
+        id: "dress-code",
+        heading: "Dress code and visitor rules",
+        paragraphs: [
+          "Visitors who break the dress code are turned away. Weapons and tobacco are not allowed, and valuables should be left in your car."
+        ],
+        list: [
+          "No athletic shorts, spandex, or skirts more than 4 inches above the knee.",
+          "No tank tops, mesh tops, or see-through clothing.",
+          "No hats or hoods, nothing that looks like a uniform, and no double layers."
+        ],
+        sources: [
+          {
+            label: "Athens-Clarke County, Visitor Dress Code",
+            url: "https://www.accgov.com/1256/Visitor-Dress-Code"
+          },
+          {
+            label: "Athens-Clarke County, Visitor Rules",
+            url: "https://www.accgov.com/1255/Visitor-Rules"
+          }
+        ]
+      },
+      {
+        id: "phones-money",
+        heading: "Calls and accounts",
+        paragraphs: [
+          "Phones are run by Pay Tel (800-729-8355), which also has its own website and app.",
+          "Accounts are capped at $200, and no deposit is taken once the balance reaches that amount. Deposits are made at the Smart Deposit kiosk in the front lobby with cash, credit cards, or debit cards, with a service fee. Since September 8, 2026, money orders are no longer accepted. Commissary orders close on Tuesday at 7 p.m."
+        ],
+        sources: [
+          {
+            label: "Athens-Clarke County, Inmate Mail and Telephone",
+            url: "https://www.accgov.com/1258/Inmate-Mail-Telephone"
+          },
+          {
+            label: "Athens-Clarke County, Inmate Accounts",
+            url: "https://www.accgov.com/1257/Inmate-Accounts"
+          }
+        ]
+      },
+      {
+        id: "mail",
+        heading: "Mail, books, and items",
+        paragraphs: [
+          "Personal mail is scanned and can be viewed for 14 days; bulk mail is not delivered. Legal mail must come from an approved legal sender and goes to the jail at 3015 Lexington Road. ID documents and checks also go to the jail, marked Attn: Business Office.",
+          "Property is not accepted in the jail lobby. The items below must be mailed or shipped."
+        ],
+        list: [
+          "Personal mail: JailATM.com – Clarke County Jail, the person's name and inmate number, 925B Peachtree St. NE, Box 2062, Atlanta, GA 30309.",
+          "Books: softcover only, from Amazon or the publisher; titles about gangs, sex, or drugs are rejected.",
+          "Photos: up to six, no larger than 4 by 6 inches, no Polaroids.",
+          "Underwear: white only, up to six, shipped by Amazon or another mail-order seller."
+        ],
+        sources: [
+          {
+            label: "Athens-Clarke County, Inmate Mail and Telephone",
+            url: "https://www.accgov.com/1258/Inmate-Mail-Telephone"
+          },
+          {
+            label: "Athens-Clarke County, Inmate Personal Property",
+            url: "https://www.accgov.com/3299/Inmate-Personal-Property"
+          }
+        ]
+      },
+      {
+        id: "first-appearance",
+        heading: "First appearance and bond",
+        paragraphs: [
+          "First appearance hearings are held every day. On weekdays they are usually at 8:30 a.m. at the Clarke County Courthouse. On weekends and holidays they are held at the jail at a time the judge sets, so call 706-613-3270. Anyone who cannot post bail sees a magistrate within 72 hours. The county's pages do not explain how to pay a bond, so call the jail before you go."
+        ],
+        sources: [
+          {
+            label: "Athens-Clarke County, First Appearance Hearings",
+            url: "https://www.accgov.com/684/First-Appearance-Hearings"
+          },
+          {
+            label: "Athens-Clarke County, More About the Jail",
+            url: "https://www.accgov.com/1254/More-About-the-Jail"
+          }
+        ]
+      },
+      {
+        id: "courts-records",
+        heading: "Courts, records, and programs",
+        paragraphs: [
+          "Felonies go to Superior Court and misdemeanors to State Court, and one clerk handles both. The Clerk of Superior and State Courts is at 325 East Washington Street, Suite 450, and is open weekdays from 8:30 a.m. to 5 p.m. (706-613-3190). The clerk's website has a case docket. Copies cost 50 cents a page if you make them yourself and $1 a page with help or by mail. Certified copies are $2.50 for the first page and 50 cents for each page after that, and cards carry a 3% fee.",
+          "Sheriff's open records requests go through the county's records portal, or to 762-400-8013 and sheriff_orr@accgov.com. Victims can get custody notices from VINE at 1-800-467-4975. The jail offers GED classes on tablets, AA and NA meetings, the MATRIX program, job readiness and re-entry courses, and a construction training program for women."
+        ],
+        sources: [
+          {
+            label: "Athens-Clarke County, Clerk of Superior and State Courts",
+            url: "https://www.accgov.com/324/Clerk-of-Superior-State-Courts"
+          },
+          { label: "Athens-Clarke County, Clerk Fees", url: "https://www.accgov.com/343/Fees" },
+          {
+            label: "Athens-Clarke County, Open Records Request",
+            url: "https://www.accgov.com/4987/Open-Records-Request"
+          },
+          {
+            label: "Athens-Clarke County, VINE",
+            url: "https://www.accgov.com/6267/VINE-Victim-Information-and-Notification"
+          },
+          {
+            label: "Athens-Clarke County, Inmate Services",
+            url: "https://www.accgov.com/1260/Inmate-Services-Offered"
+          }
+        ]
+      }
+    ],
+    notPublished: [
+      "How and where to pay a bond",
+      "Which IDs visitors need",
+      "Call prices and the kiosk deposit fee",
+      "Release times and property pickup",
+      "The medical provider and rules for dropping off medication",
+      "Sheriff's records fees and work release"
+    ]
+  },
+
+  "georgia/douglas-county": {
+    facilityName: "Douglas County Jail",
+    reviewedAt: "December 15, 2026",
+    reviewedIso: "2026-12-15",
+    title:
+      "Douglas County Jail Guide (Douglasville): Visits, Messages, Commissary, Bond Hearings, and Records",
+    description:
+      "How to schedule video and in-person visits, dress code, calls, voicemail and messages, deposits and store limits, the mail-scanning address and book rules, bond hearing times, property bonds, the work program, court clerk, and Sheriff's records fees for the Douglas County Jail in Georgia.",
+    intro: [
+      "The Douglas County Jail is at 8470 Earl D. Lee Boulevard in Douglasville and is run by the Douglas County Sheriff's Office. It holds more than 740 people on an average day. Mail for people in custody uses 8472 Earl D. Lee Boulevard, as shown below.",
+      "The main line is 770-942-2121, and emergency dispatch is 770-949-5656."
+    ],
+    sections: [
+      {
+        id: "visiting",
+        heading: "Visits",
+        paragraphs: [
+          "Every visit must be registered online at least 24 hours ahead, and the last visits start no later than 7:40 p.m. Video visits are booked through GettingOut, and in-person visits through the county's GTL visit scheduling site. For help, call 678-486-1273 or 770-920-4917 on weekdays from 8 a.m. to 5 p.m. Professional visits are scheduled between 8 a.m. and 5 p.m., and lawyers must show proof of their bar license."
+        ],
+        list: [
+          "No low-cut shirts, shorts shorter than your fingertips, or spandex and other tight clothing.",
+          "No obscene clothing, and pants must be worn at the waist."
+        ],
+        sources: [
+          {
+            label: "Douglas County Sheriff, Jail Information",
+            url: "https://sheriff.douglas.ga.us/jail-division/jail-information/"
+          }
+        ]
+      },
+      {
+        id: "phones",
+        heading: "Calls, voicemail, and messages",
+        paragraphs: [
+          "Phones and messages run through GettingOut, and only people in custody can place calls. You can leave a voicemail of up to three minutes for $1.25 at 866-516-0115. Messages can be up to 300 characters and are approved before delivery. Tablets show scanned mail and EDOVO education programs."
+        ],
+        sources: [
+          {
+            label: "Douglas County Sheriff, Jail Information",
+            url: "https://sheriff.douglas.ga.us/jail-division/jail-information/"
+          }
+        ]
+      },
+      {
+        id: "money",
+        heading: "Money and commissary",
+        paragraphs: [
+          "Deposits can be made at any hour through GettingOut, online or at 866-516-0115. By mail, the jail takes only money orders sent through the U.S. Postal Service, addressed to the person's name, Douglas County Jail, unit number, 8472 Earl D. Lee Blvd., Douglasville, GA 30134. Commissary deposits can take up to 72 hours to post.",
+          "The Monday store allows up to $75 in food and $55 in hygiene items. The Thursday store sells only soup, snacks, and hygiene items. JailATM gift packs are limited to $40 and one a week, ordered by Thursday. For commissary questions, call Legacy Commissary Services at 770-920-4972 on weekdays from 8 a.m. to 5 p.m."
+        ],
+        sources: [
+          {
+            label: "Douglas County Sheriff, Jail Information",
+            url: "https://sheriff.douglas.ga.us/jail-division/jail-information/"
+          }
+        ]
+      },
+      {
+        id: "mail",
+        heading: "Mail and books",
+        paragraphs: [
+          "Since August 15, 2025, personal mail has been scanned and delivered free to the person's tablet. Mail sent to the jail itself is returned. Legal mail and books go to 8472 Earl D. Lee Blvd., Douglasville, GA 30134. Books must be softcover and come from a publisher or bookstore, with no more than three every 30 days. Mail questions go to 770-920-4974."
+        ],
+        list: [
+          "Douglas County, GA, the person's name and booking number, P.O. Box 247, Phoenix, MD 21131."
+        ],
+        sources: [
+          {
+            label: "Douglas County Sheriff, Jail Information",
+            url: "https://sheriff.douglas.ga.us/jail-division/jail-information/"
+          }
+        ]
+      },
+      {
+        id: "bond",
+        heading: "Bond hearings and property bonds",
+        paragraphs: [
+          "Bond hearings are held in Courtroom 2 on the third floor of the Douglas County Courthouse, 8700 Hospital Drive. They start at 9 a.m. on Monday, Wednesday, and Friday and at 8:30 a.m. on Tuesday and Thursday. Probation violations have no bond.",
+          "For a property bond, bring the deed, a current tax statement showing fair market value, and the latest mortgage statement; internet printouts are not accepted. The Sheriff's page lists several bonding companies. It does not say how to pay a cash bond, so call 770-942-2121 first."
+        ],
+        sources: [
+          {
+            label: "Douglas County Sheriff, Jail Information",
+            url: "https://sheriff.douglas.ga.us/jail-division/jail-information/"
+          }
+        ]
+      },
+      {
+        id: "programs",
+        heading: "Work program and re-entry",
+        paragraphs: [
+          "More than 125 people a day work in the inmate work program, which excludes anyone with violent charges or history. Crews work on roads, at the landfill, in parks, and in the jail kitchen and laundry. The re-entry program covers substance abuse, life skills, job readiness, and career counseling with West Georgia Technical College. People apply from the housing-unit kiosk, and the coordinator can be reached at 678-486-1232."
+        ],
+        sources: [
+          {
+            label: "Douglas County Sheriff, Inmate Work Program",
+            url: "https://sheriff.douglas.ga.us/jail-division/inmate-work-program/"
+          },
+          {
+            label: "Douglas County Sheriff, Re-Entry Program",
+            url: "https://sheriff.douglas.ga.us/jail-division/re-entry-program/"
+          }
+        ]
+      },
+      {
+        id: "courts-records",
+        heading: "Courts and records",
+        paragraphs: [
+          "The Clerk of Superior and State Court is in the Douglas County Courthouse at 8700 Hospital Drive and is open from 8 a.m. to 5 p.m. Superior Court, which hears felonies, is 770-920-7252. State Court, which hears misdemeanors, is 770-489-5232. For case files, call 770-920-7441.",
+          "The Sheriff's Records Division is open weekdays from 8 a.m. to 5 p.m. and takes no payments after 4:30 p.m. Card payments are taken in person only, by Visa, Mastercard, or Discover, with a $2 fee. Proof of incarceration is requested in person at Records. Email records@sheriff.douglas.ga.us."
+        ],
+        list: [
+          "Incident or accident report: $2.",
+          "Background check, in person with ID: $20.",
+          "Expungement: $25.",
+          "Open records: first 15 minutes free, then $20.21 an hour plus 10 cents a page."
+        ],
+        sources: [
+          {
+            label: "Douglas County, Clerk of Superior and State Court",
+            url: "https://www.douglascountyga.gov/392/Clerk-of-Superior-State-Court-Annetta-St"
+          },
+          {
+            label: "Douglas County, Records Department",
+            url: "https://www.douglascountyga.gov/330/Records-Department"
+          },
+          {
+            label: "Douglas County Sheriff, Records Division",
+            url: "https://sheriff.douglas.ga.us/records-division/"
+          }
+        ]
+      }
+    ],
+    notPublished: [
+      "Visiting days, which IDs visitors need, and rules for children",
+      "Deposit fees",
+      "How and where to pay a cash bond",
+      "Release times and property pickup",
+      "Medical care and medication drop-off",
+      "How victims sign up for release notices"
+    ]
+  },
+
+  "south-carolina/anderson-county": {
+    facilityName: "Anderson County Detention Center",
+    reviewedAt: "December 15, 2026",
+    reviewedIso: "2026-12-15",
+    title:
+      "Anderson County Detention Center Guide: Visits, Calls, Deposits, Mail, Bond Court, and Records",
+    description:
+      "Visiting lists, ID and dress rules, Pay Tel calls and photos, deposit fees, the mail-scanning address and legal mail, bond court times, the felony clerk and magistrate courts, and Sheriff's records fees for the Anderson County Detention Center in Anderson, South Carolina.",
+    intro: [
+      "The Anderson County Detention Center is at 1009 David Lee Coffee Place in Anderson and is run by the Anderson County Sheriff's Office. It holds about 400 people on an average day, and the county makes about 4,500 arrests a year.",
+      "The Detention Center is at 864-260-4363, and general information is 864-260-4201 or DetentionCenterInfo@andersonsheriff.com. The Sheriff's Law Enforcement Center is at 305 Camson Road (864-260-4400)."
+    ],
+    sections: [
+      {
+        id: "visiting",
+        heading: "Visiting",
+        paragraphs: [
+          "Each person gets one 30-minute visit a week. Up to 10 people can be on their visiting list, which is set at intake and can be changed every 90 days. The visiting days and times are posted on the Sheriff's visitor page as an image; if you cannot read it, call 864-260-4363.",
+          "Adults need a photo ID, and visitors may be patted down. Purses, bags, phones, and cameras are not allowed, and children must stay supervised. Shoes and shirts are required. Halter tops, tank tops, see-through clothes, miniskirts, and short shorts are not allowed."
+        ],
+        sources: [
+          {
+            label: "Anderson County Sheriff, Visitor Info",
+            url: "https://www.andersonsheriff.org/visitor-info"
+          }
+        ]
+      },
+      {
+        id: "phones",
+        heading: "Calls and photos",
+        paragraphs: [
+          "Phones are run by Pay Tel (800-729-8355), and calls are collect only. People in custody can also buy $10 calling cards through commissary. Mail is read on tablets, and photos sent through Pay Tel Connect cost 25 cents for each approved photo."
+        ],
+        sources: [
+          {
+            label: "Anderson County Sheriff, Visitor Info",
+            url: "https://www.andersonsheriff.org/visitor-info"
+          }
+        ]
+      },
+      {
+        id: "money",
+        heading: "Deposits",
+        paragraphs: [
+          "Online deposits go through McDaniel Supply. Money orders are mailed to the Detention Center. The Sheriff's Detention Bureau page also links a different deposit company, so check the visitor page before you send money."
+        ],
+        list: [
+          "$10 to $25: $3.95 fee.",
+          "$25.01 to $100: $6.95 fee.",
+          "$100.01 to $200: $8.95 fee.",
+          "$200.01 to $300: $10.95 fee."
+        ],
+        sources: [
+          {
+            label: "Anderson County Sheriff, Visitor Info",
+            url: "https://www.andersonsheriff.org/visitor-info"
+          },
+          {
+            label: "Anderson County Sheriff, Detention Bureau",
+            url: "https://www.andersonsheriff.org/copy-of-detention-bureau"
+          }
+        ]
+      },
+      {
+        id: "mail",
+        heading: "Mail",
+        paragraphs: [
+          "Since December 8, 2025, personal mail has been scanned at an outside processing center and read on tablets. Include the person's name and ID number, the facility ID 5005, and your full return address. Letters can be up to 10 pages, no larger than 8½ by 11 inches. Polaroids, books, and magazines are not allowed. After release, people can ask for copies of their scanned mail at releasedinmatemail@andersonsheriff.com.",
+          "Legal mail goes to the Detention Center, marked Legal Mail."
+        ],
+        list: [
+          "Personal mail: Anderson County Sheriff's Office Detention Center, the person's name and ID number, PO Box 18247, Greensboro, NC 27419.",
+          "Legal mail: the person's full name, 1009 David Lee Coffee Place, Anderson, SC 29625."
+        ],
+        sources: [
+          {
+            label: "Anderson County Sheriff, Visitor Info",
+            url: "https://www.andersonsheriff.org/visitor-info"
+          }
+        ]
+      },
+      {
+        id: "bond",
+        heading: "Bond court",
+        paragraphs: [
+          "Anderson County Bond Court is at 2404 North Main Street and holds bond hearings every day at 6:30 a.m. and 4 p.m. (864-231-3119). Outlying magistrate courts also hold bond hearings: Belton on Tuesday at 9 a.m., Williamston on Wednesday at 10 a.m., and Powdersville-Piedmont on Tuesday or Wednesday at 2 p.m. The county does not explain how to pay a bond, so call the Detention Center at 864-260-4201 before you go."
+        ],
+        sources: [
+          {
+            label: "Anderson County, Magistrates",
+            url: "https://www.andersoncountysc.org/departments-a-z/magistrates/"
+          },
+          {
+            label: "South Carolina Judicial Branch, Anderson County courts",
+            url: "https://www.sccourts.org/courts/courthouse-search/anderson/"
+          }
+        ]
+      },
+      {
+        id: "courts",
+        heading: "Courts",
+        paragraphs: [
+          "Felony cases are heard in General Sessions Court. The Clerk of Court is at 100 South Main Street in Anderson, mailing address PO Box 8002, Anderson, SC 29622, and is open weekdays from 8:30 a.m. to 5 p.m. (864-260-4053). Magistrate and summary courts hear cases with fines up to $500 or up to 30 days in jail. The central summary court is at 2404 North Main Street (864-260-4156 or 864-260-4055). South Carolina's court website has a statewide case search and a public index for Anderson County."
+        ],
+        sources: [
+          {
+            label: "Anderson County, Clerk of Court",
+            url: "https://www.andersoncountysc.org/departments-a-z/clerk-of-court/"
+          },
+          {
+            label: "Anderson County, Magistrates",
+            url: "https://www.andersoncountysc.org/departments-a-z/magistrates/"
+          }
+        ]
+      },
+      {
+        id: "records",
+        heading: "Records and victim services",
+        paragraphs: [
+          "Freedom of information requests go to the Sheriff's Office, Attn: Freedom of Information Act, 305 Camson Road, or by email to foia@andersonsheriff.com. Records are due within 30 calendar days, or 35 days for records more than two years old, and a 25% deposit may be required. Victim Services can be reached at 864-260-1067."
+        ],
+        list: [
+          "Copies: 25 cents a page in black and white, 35 cents in color.",
+          "Staff time: $20 an hour.",
+          "CD or DVD: $5. USB drive: $15."
+        ],
+        sources: [
+          { label: "Anderson County Sheriff, FOIA", url: "https://www.andersonsheriff.org/foia" },
+          {
+            label: "Anderson County Sheriff, Victim Services",
+            url: "https://www.andersonsheriff.org/victim-services"
+          }
+        ]
+      }
+    ],
+    notPublished: [
+      "Whether visits are in person or by video",
+      "How and where to pay a bond",
+      "Release times and property pickup",
+      "Medical care and medication drop-off",
+      "Programs and work release",
+      "Lobby hours"
+    ]
   }
 };
 
