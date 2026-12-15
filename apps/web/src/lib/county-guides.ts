@@ -3560,10 +3560,10 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
   },
   "georgia/douglas-county": {
     facilityName: "Douglas County Jail",
-    address: "8472 Earl D. Lee Blvd., Douglasville, GA 30134",
+    address: "8470 Earl D. Lee Blvd., Douglasville, GA 30134",
     phone: "770-942-2121",
     operatedBy: "Douglas County Sheriff's Office",
-    reviewedAt: "November 29, 2026",
+    reviewedAt: "December 15, 2026",
     overview:
       "The Douglas County Sheriff's Office runs the Douglas County Jail on Earl D. Lee Boulevard in Douglasville. The Sheriff's Office main number is 770-942-2121, and visitation answers at 770-920-4917.",
     contactSourceLabel: "Official jail information page",
@@ -3622,7 +3622,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "3015 Lexington Rd, Athens, GA 30605",
     phone: "706-613-3270",
     operatedBy: "Clarke County Sheriff's Office",
-    reviewedAt: "November 29, 2026",
+    reviewedAt: "December 15, 2026",
     overview:
       "The Clarke County Sheriff's Office runs the Clarke County Jail at 3015 Lexington Road in Athens. The jail answers at 706-613-3270. The county's online listing shows each person's first charge only, and new bookings appear after a 24-hour delay.",
     contactSourceLabel: "Official inmate mail and telephone page",
@@ -3648,7 +3648,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The county's listing shows each person's first charge only, so someone may face other charges too. The county site does not explain how to post bond; call the jail at 706-613-3270 for charges, bond amounts, and how to pay. A listing is a record of a booking, not a finding of guilt.",
+        body: "The county's listing shows each person's first charge only, so someone may face other charges too. First appearance hearings, where bond is considered, are held every day: on weekdays usually at 8:30 a.m. at the Clarke County Courthouse, and on weekends and holidays at the jail. The county site does not explain how to pay a bond; call the jail at 706-613-3270. A listing is a record of a booking, not a finding of guilt.",
         sourceLabel: "Official current list of inmates page",
         sourceUrl: "https://www.accgov.com/1299/Current-List-of-Inmates-Clarke-County-Ja"
       }
@@ -3839,10 +3839,10 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
   },
   "south-carolina/anderson-county": {
     facilityName: "Anderson County Detention Center",
-    address: "Sheriff's Office: 305 Camson Road, Anderson, SC",
+    address: "1009 David Lee Coffee Place, Anderson, SC 29625",
     phone: "864-260-4201",
     operatedBy: "Anderson County Sheriff's Office",
-    reviewedAt: "December 3, 2026",
+    reviewedAt: "December 15, 2026",
     overview:
       "The Anderson County Sheriff's Office Detention Division runs the county detention center, which holds about 400 people on an average day and takes in about 4,500 new arrests a year. The division also handles courthouse security and transport. For general information about the detention center, call 864-260-4201.",
     contactSourceLabel: "Official Detention Bureau page",
@@ -3868,7 +3868,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The jail portal lists each charge or warrant with its bond, but the Sheriff's site does not explain how to post bond. Call the detention center at 864-260-4201 to ask. A listing is a record of a booking, not a finding of guilt.",
+        body: "The jail portal lists each charge or warrant with its bond, and Anderson County Bond Court at 2404 North Main Street holds bond hearings daily at 6:30 a.m. and 4 p.m. (864-231-3119). The county does not explain how to pay a bond, so call the detention center at 864-260-4201 to ask. A listing is a record of a booking, not a finding of guilt.",
         sourceLabel: "Official Detention Bureau page",
         sourceUrl: "https://www.andersonsheriff.org/copy-of-detention-bureau"
       }
@@ -6368,7 +6368,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "304 N. Evans, El Reno, OK 73036",
     phone: "405-422-3188",
     operatedBy: "Canadian County Sheriff's Office",
-    reviewedAt: "October 26, 2026",
+    reviewedAt: "December 15, 2026",
     overview:
       "The Canadian County Jail in El Reno has 194 beds and holds both people awaiting trial and people serving sentences. It has long held more people than it has beds for, so some inmates are housed in other counties' jails, such as Grant, Dewey, Washita, Ellis, and Pottawatomie. The Sheriff's Office main line, 405-262-3434, is at 208 West Rogers.",
     contactSourceLabel: "Official jail information page",
@@ -6388,15 +6388,15 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Address letters to Canadian County Jail, the inmate's name and PID number, 304 N. Evans, El Reno, Oklahoma 73036. Mail is scanned and read on the Prodigy kiosk, except legal mail, and originals are not returned. Up to three photos per envelope, none larger than 4 by 6 inches and no Polaroids; no stamps, stickers, blank paper or envelopes, staples, clippings, perfume, or anything printed from the internet. Each adult mails their own signed letter. Inmates can get two paperback books a month shipped straight from an online bookseller. Anyone released from the jail cannot write to an inmate for six months without the Jail Administrator's approval.",
+        body: "Address letters to Canadian County Jail, the inmate's name and PID number, 304 N. Evans, El Reno, Oklahoma 73036. Mail is scanned and read on the Prodigy kiosk, except legal mail and allowed publications. Up to three photos per envelope, none larger than 4 by 6 inches and no Polaroids; no stamps, stickers, blank paper or envelopes, staples, clippings, perfume, or anything printed from the internet. Each adult mails their own signed letter. Inmates can get two paperback books a month shipped straight from an online bookseller. Anyone released from the jail cannot write to an inmate for six months without the Jail Administrator's approval.",
         sourceLabel: "Official mail and visitation page",
         sourceUrl: "https://ccsheriff.net/inmate-mail-visitation"
       },
       {
         title: "Bail and court records",
-        body: "The inmate search does not show bond amounts. Call the jail at 405-422-3188 to ask about a bond and how to post it; the Sheriff's Office also keeps a list of licensed bondsmen. A listing is a record of a booking, not a finding of guilt.",
-        sourceLabel: "Official bondsmen page",
-        sourceUrl: "https://ccsheriff.net/bondsmen"
+        body: "The inmate search does not show bond amounts. The Court Clerk says cash bonds must be posted in cash, not checks, money orders, or cards, before 3:30 p.m., and bondsmen post bonds at the jail. The bonds desk is at 405-295-6259. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Court Clerk page",
+        sourceUrl: "https://www.canadiancounty.org/157/Court-Clerk"
       }
     ],
     faq: [
@@ -6413,12 +6413,12 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "Where do I send a letter to a Canadian County inmate?",
         answer:
-          "Canadian County Jail, the inmate's name and PID number, 304 N. Evans, El Reno, Oklahoma 73036. Mail is scanned for the inmate and originals are not returned."
+          "Canadian County Jail, the inmate's name and PID number, 304 N. Evans, El Reno, Oklahoma 73036. Mail is scanned and read on the Prodigy kiosk."
       },
       {
         question: "How do I find out a bond amount in Canadian County?",
         answer:
-          "The roster does not list bond amounts. Call the jail at 405-422-3188, and see the Sheriff's list of licensed bondsmen if you plan to use one."
+          "The roster does not list bond amounts. Cash bonds are posted in cash before 3:30 p.m. through the Court Clerk (bonds desk 405-295-6259), and bondsmen post at the jail."
       }
     ]
   },
@@ -8874,10 +8874,10 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
   },
   "arkansas/pulaski-county": {
     facilityName: "Pulaski County Regional Detention Facility",
-    address: "2900 South Woodrow, Little Rock, AR 72204",
+    address: "3201 West Roosevelt Road, Little Rock, AR 72204",
     phone: "501-340-7001",
     operatedBy: "Pulaski County Sheriff's Office",
-    reviewedAt: "November 12, 2026",
+    reviewedAt: "December 15, 2026",
     overview:
       "The Pulaski County Sheriff's Office runs the Regional Detention Facility in Little Rock, the largest county detention facility in Arkansas. Opened in 1994, it holds more than 1,200 people a day for twelve law enforcement agencies and thirty-three courts. The non-emergency line is 501-340-7001.",
     contactSourceLabel: "Official Detention page",
@@ -8885,34 +8885,34 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "The Sheriff's page says in-person visitation is suspended until further notice; video visits are set up through a Jail ATM account. When in-person visits run, they are scheduled 24 hours ahead, from 9 a.m. to 7 p.m., one 30-minute visit a week with up to three visitors, on days set by last name and housing unit. Adults need photo ID, and anyone under 18 must be with an adult. Call 501-340-7001, option 1, for visitation.",
+        body: "The Sheriff's visitation page still says in-person visits are suspended, but it also says the facility offers both in-person and video visits, so call 501-340-7001, option 1, to confirm. Video visits are set up through a Jail ATM account. When in-person visits run, they are scheduled 24 hours ahead, from 9 a.m. to 7 p.m., one 30-minute visit a week with up to three visitors, on days set by last name and housing unit. Adults need photo ID, and anyone under 18 must be with an adult. Call 501-340-7001, option 1, for visitation.",
         sourceLabel: "Official visitation page",
         sourceUrl: "https://pcso.org/detention/visitation/"
       },
       {
         title: "Money and commissary",
-        body: "Money orders are taken in person Monday through Friday from 8 a.m. to 3:30 p.m. with a slip listing the inmate's name, book-in number, S.O. number, unit, and date; no cash. Visitors can also use the lobby kiosk with cash or a card. Phone funds go to an inmate's PIN Debit account online, and commissary funds can be deposited online as well.",
+        body: "Money orders are taken in person Monday through Friday from 8 a.m. to 3:30 p.m. with a slip listing the inmate's name, book-in number, S.O. number, unit, and date; no cash. Visitors can also use the lobby kiosk with cash or a card. Phone funds go to an inmate's PIN Debit account through CSG, and commissary funds can be deposited online through Access.",
         sourceLabel: "Official commissary page",
         sourceUrl: "https://pcso.org/detention/commissary/"
       },
       {
         title: "Phone and mail",
-        body: "Inmates make calls from a PIN Debit account that family and friends can fund online or by phone. The Sheriff's site notes that checks and cash are not accepted in inmate mail; call 501-340-7001 for current mail rules.",
-        sourceLabel: "Official visitation page",
-        sourceUrl: "https://pcso.org/detention/visitation/"
+        body: "Inmates make calls from a PIN Debit account that family and friends can fund online. Letters go to Pulaski County Regional Detention Facility, the inmate's ID and name, 500 Amity Road, Ste. 5B, PMB53, Conway, AR 72032. Checks, cash, photos, stamps, and writing paper are not accepted, and books, magazines, and newspapers from publishers are no longer allowed; only softbound Bibles marked as a Bible are.",
+        sourceLabel: "Official commissary page",
+        sourceUrl: "https://pcso.org/detention/commissary/"
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's site does not explain how to post bond; call 501-340-7001 to ask. A listing is a record of a booking, not a finding of guilt.",
-        sourceLabel: "Official Detention page",
-        sourceUrl: "https://pcso.org/detention/"
+        body: "Cash bonds for the Detention Facility are processed by the Sheriff's Judicial Division in the basement of the Pulaski County Courthouse, 401 West Markham, during courthouse hours (501-340-8450). A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Judicial Division page",
+        sourceUrl: "https://pcso.org/enforcement/judicial-division/"
       }
     ],
     faq: [
       {
         question: "Is in-person visitation open at the Pulaski County jail?",
         answer:
-          "The Sheriff's page says it is suspended until further notice; video visits run through Jail ATM."
+          "The visitation page says both that in-person visits are suspended and that they are offered, so call 501-340-7001, option 1, to confirm. Video visits run through Jail ATM."
       },
       {
         question: "How do I put money on a Pulaski County inmate's account?",
@@ -8921,7 +8921,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "Where is the Pulaski County Regional Detention Facility?",
-        answer: "2900 South Woodrow, Little Rock, AR 72204."
+        answer: "3201 West Roosevelt Road, Little Rock, AR 72204."
       },
       {
         question: "What is the non-emergency number?",

@@ -53,7 +53,9 @@ describe("long-form jail guides", () => {
       ]
         .join("\n")
         // Email addresses are contact details, not links.
-        .replace(/\S+@\S+/g, "");
+        .replace(/\S+@\S+/g, "")
+        // The mail-scanning company's postal recipient line must be copied exactly.
+        .replace(/\bJailATM\.com – /gi, "");
       expect(text, key).not.toMatch(/https?:\/\/|www\.|\b[a-z0-9-]+\.(com|net|org|gov)\b/i);
     }
   });
