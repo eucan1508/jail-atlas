@@ -488,6 +488,9 @@ const LOUISIANA_LOCAL_CODE = String.raw`(?:[A-Za-z]{1,12}(?: [A-Za-z]{1,12}){0,2
 const LOUISIANA_CHARGE_TEXT = new RegExp(
   String.raw`^${LOUISIANA_HEADING} ?: (?:(${LOUISIANA_STATUTE}|${LOUISIANA_LOCAL_CODE})|\.) - (\S.{0,999})$`
 );
+// "Probation & Parole Detainer for State of Louisiana", kept as printed.
+const LOUISIANA_DETAINER_TEXT =
+  /^[A-Z][A-Za-z]{0,20} & [A-Z][A-Za-z]{0,20}(?: [A-Za-z]{1,20})? Detainer for [A-Za-z][A-Za-z .,'&-]{1,80}$/;
 // A warrant or hold named with its court ("Charge: Warrant - 29th JDC Bench Warrant"), kept as
 // printed.
 const LOUISIANA_COURT_CHARGE_TEXT = new RegExp(
@@ -681,6 +684,14 @@ export function parseJailPortalHoldReason(
   const head = parts.join("; ");
 
   if (louisianaStatutes) {
+    // State prisoners held in the parish jail: "DOC Housing: Serving 1825 Days - Sentence".
+    const sentence = head.match(SC_SENTENCE_TEXT);
+    if (sentence) {
+      return { label: sentence[1]!, statuteCode: null, description: sentence[2]!, bond };
+    }
+    if (LOUISIANA_DETAINER_TEXT.test(head)) {
+      return { label: "Detainer", statuteCode: null, description: head, bond };
+    }
     const statute = head.match(LOUISIANA_CHARGE_TEXT);
     const court = statute ? null : head.match(LOUISIANA_COURT_CHARGE_TEXT);
     const heading = statute?.[1] ?? court?.[1];

@@ -374,6 +374,20 @@ describe("jail portal source adapter", () => {
       description: "Warrant - 29th JDC Bench Warrant",
       bond: { type: "10%", amountMinor: null }
     });
+    expect(read("DOC Housing: Serving 1825 Days - Sentence; Bond - No Bond, $0.00;")).toMatchObject(
+      { label: "DOC Housing", statuteCode: null, description: "Serving 1825 Days - Sentence" }
+    );
+    expect(
+      read("Probation Revocation: Serving 365 Days - Sentence; Arrest Date 12/01/2026;")
+    ).toMatchObject({ label: "Probation Revocation" });
+    expect(
+      read("Probation & Parole Detainer for State of Louisiana; Arrest Date 12/01/2026;")
+    ).toMatchObject({
+      label: "Detainer",
+      statuteCode: null,
+      description: "Probation & Parole Detainer for State of Louisiana",
+      bond: null
+    });
     expect(() => parseJailPortalHoldReason("Charge: 14:30.1 - SYNTHETIC;")).toThrow(
       "HOLD_REASON_UNREADABLE"
     );
