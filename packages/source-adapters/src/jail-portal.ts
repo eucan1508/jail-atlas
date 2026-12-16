@@ -439,6 +439,11 @@ const SLASH_CHARGE_TEXT = /^Charge: ([A-Za-z][A-Za-z ]{0,40} \/ [A-Za-z][^:]{1,2
 // Possession of Methamphetamine (L6)").
 const INDIANA_CHARGE_TEXT =
   /^Charge: (\d{1,3}(?:\.\d{1,3})?(?:-\d{1,4}(?:\.\d{1,3})?){1,4}(?: ?\([0-9A-Za-z]{1,4}\)\d?)*(?:\[[0-9A-Za-z]{1,6}\])?)(?: - | )([A-Za-z].{1,999})$/;
+// The same Indiana entry when the person is held on a court order
+// ("Court Order : 35-44.1-3-1 - L6-Obstruction of Justice").
+const INDIANA_COURT_ORDER_TEXT = new RegExp(
+  INDIANA_CHARGE_TEXT.source.replace("^Charge: ", "^Court Order ?: ")
+);
 // A hold named by its heading: "Parole Hold: Indiana Parole", "72 Hour Hold : 72 hour hold".
 const NAMED_HOLD_TEXT = /^([0-9A-Z][0-9A-Za-z ]{0,30} Hold) ?: ([0-9A-Za-z][^:]{0,150})$/;
 const PLAIN_CHARGE_TEXT = /^Charge: (?:\d - )?([A-Za-z][^:]{1,200})$/;
@@ -747,6 +752,10 @@ export function parseJailPortalHoldReason(
   const indiana = head.match(INDIANA_CHARGE_TEXT);
   if (indiana) {
     return { label: "Charge", statuteCode: indiana[1]!, description: indiana[2]!, bond };
+  }
+  const courtOrder = head.match(INDIANA_COURT_ORDER_TEXT);
+  if (courtOrder) {
+    return { label: "Court Order", statuteCode: courtOrder[1]!, description: courtOrder[2]!, bond };
   }
   const namedHold = head.match(NAMED_HOLD_TEXT);
   if (namedHold) {

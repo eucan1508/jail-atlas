@@ -347,6 +347,22 @@ describe("jail portal source adapter", () => {
       label: "Parole Hold",
       description: "Synthetic Parole"
     });
+    expect(
+      read("Court Order : 35-44.1-3-1 - L6-OBSTRUCTION OF SYNTHETIC; Arrest Date 12/01/2026;")
+    ).toMatchObject({
+      label: "Court Order",
+      statuteCode: "35-44.1-3-1",
+      description: "L6-OBSTRUCTION OF SYNTHETIC"
+    });
+    expect(
+      read(
+        "Court Order : 9-30-5-1(b) Operating .08 BAC - Synthetic with.15% Or More; Arrest Date 12/01/2026; Bond - No Bond;"
+      )
+    ).toMatchObject({
+      label: "Court Order",
+      statuteCode: "9-30-5-1(b)",
+      description: "Operating .08 BAC - Synthetic with.15% Or More"
+    });
     expect(read("Court Order Sentenced: Serving 30 Days - Synthetic;")).toMatchObject({
       label: "Court Order Sentenced",
       description: "Serving 30 Days - Synthetic"
