@@ -2871,9 +2871,9 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "100 18th St. North, Pell City, AL 35125",
     phone: "205-814-3525",
     operatedBy: "St. Clair County Sheriff's Office",
-    reviewedAt: "November 7, 2026",
+    reviewedAt: "December 16, 2026",
     overview:
-      "The St. Clair County Sheriff's Office runs one jail, in Pell City, for people awaiting sentencing and serving sentences. The jail lobby is open around the clock; call the jail at 205-814-3525 or booking at 205-814-3676.",
+      "The St. Clair County Sheriff's Office runs one jail, in Pell City, for people awaiting sentencing and serving sentences. The jail lobby is open around the clock; call the jail at 205-814-3525.",
     contactSourceLabel: "Official corrections page",
     contactSourceUrl: "https://www.stclairsheriff.org/corrections",
     sections: [
@@ -6251,7 +6251,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "122 South 3rd Street, Muskogee, OK 74401",
     phone: "918-682-7851",
     operatedBy: "Muskogee County Sheriff's Office",
-    reviewedAt: "October 29, 2026",
+    reviewedAt: "December 16, 2026",
     overview:
       "The Muskogee County Sheriff's Office runs the county jail on South 3rd Street in Muskogee. The jail's line is 918-682-7851; the Sheriff's Office at 220 State Street answers at 918-687-0202, with administration open 8:30 a.m. to 4:30 p.m. on weekdays.",
     contactSourceLabel: "Official contact page",
@@ -6265,13 +6265,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Money and commissary",
-        body: "Commissary orders close at lockdown on Wednesday night and are usually delivered on Friday, or the next business day after a holiday. Add money at the lobby kiosk, which takes cash or credit cards, online through the commissary company's website, or by mailing a money order with the inmate's name.",
+        body: "Commissary orders close at lockdown on Wednesday night and are usually delivered on Friday, or the next business day after a holiday. Add money at the lobby kiosk, which takes cash or credit cards, online through JailATM, or by mailing a money order with the inmate's name. Money orders sent to the Longview mail center are returned.",
         sourceLabel: "Official commissary page",
         sourceUrl: "https://www.muskogeeso.org/commissary"
       },
       {
         title: "Phone and mail",
-        body: "Since September 24, 2026, mail sent straight to the jail is returned. Send letters to the inmate's name and SO number, Muskogee County Jail, PO Box 591, Longview, Texas 75606, with a full return address. Each letter is scanned for the inmate: no more than five pages up to 8.5 by 11 inches, writing on the front only, and one photo per mailing, or the whole letter is sent back. Do not send legal or medical mail, magazines, books, or money orders to Longview. Messages, photos, and documents can also be sent through the NCIC messaging system for 25 to 35 cents each.",
+        body: "Since September 24, 2026, mail sent straight to the jail is returned. Send letters to the inmate's name and SO number, Muskogee County Jail, PO Box 591, Longview, Texas 75606, with a full return address. Each letter is scanned for the inmate: no more than five pages up to 8.5 by 11 inches, writing on the front only, and one photo per mailing, or the whole letter is sent back. Do not send legal or medical mail, magazines, books, or money orders to Longview. Legal and medical mail goes to the inmate's name and SO number, Muskogee County Jail, 122 S. 3rd St., Muskogee, OK 74401, and magazines, newspapers, and books are sent directly to the jail. Messages, photos, and documents can also be sent through the NCIC messaging system for 25 to 35 cents each.",
         sourceLabel: "Official inmate mail page",
         sourceUrl: "https://www.muskogeeso.org/inmate-mail"
       },
@@ -6291,7 +6291,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "How do I put money on a Muskogee County inmate's account?",
         answer:
-          "Use the lobby kiosk (cash or card), deposit online through the commissary company, or mail a money order with the inmate's name. Commissary orders close Wednesday night."
+          "Use the lobby kiosk (cash or card), deposit online through JailATM, or mail a money order with the inmate's name. Commissary orders close Wednesday night."
       },
       {
         question: "Where do I send a letter to a Muskogee County inmate?",
