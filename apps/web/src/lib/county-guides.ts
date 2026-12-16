@@ -4859,6 +4859,112 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
+  "louisiana/terrebonne-parish": {
+    facilityName: "Jerry J. Larpenter Criminal Justice Complex",
+    address: "3211 Grand Caillou Road, Houma, LA 70363",
+    phone: "985-857-0361",
+    operatedBy: "Terrebonne Parish Sheriff's Office",
+    reviewedAt: "December 16, 2026",
+    overview:
+      "The Terrebonne Parish Sheriff's Office runs the Jerry J. Larpenter Criminal Justice Complex at 3211 Grand Caillou Road in Houma; some Sheriff's pages still call it the Terrebonne Parish Criminal Justice Complex. The jail answers at 985-857-0361. The Sheriff's headquarters is in Gray, and dispatch is 985-876-2500.",
+    contactSourceLabel: "Official Contact Us page",
+    contactSourceUrl: "https://www.tpso.net/contact-us",
+    sections: [
+      {
+        title: "Visits, calls, and messages",
+        body: "Family video visits, messaging, and phone calls all go through City Tele Coin, by its website or app; to set up calls, phone 1-318-746-1114. The Sheriff's site gives no family visiting schedule and does not mention in-person family visits. Attorneys can visit in person, through glass, from 8 a.m. to 9 p.m. outside the meal breaks (10:30 a.m. to 12:30 p.m. and 3:30 to 5 p.m.), after emailing booking@tpso.net a day ahead.",
+        sourceLabel: "Official Inmate Services page",
+        sourceUrl: "https://www.tpso.net/inmateservices"
+      },
+      {
+        title: "Money and commissary",
+        body: "Commissary money goes through TouchPay: call 1-866-232-1899 or go online with facility number 270360. Kiosks are in the jail lobby and at the Courthouse Annex, 7856 Main Street, Houma, from 8 a.m. to 4 p.m. on weekdays. Phone deposits post at once and online deposits take 24 hours. Money orders, made out to the inmate, are mailed to JJLCJC, 3211 Grand Caillou Road, Houma, LA 70363.",
+        sourceLabel: "Official Inmate Services page",
+        sourceUrl: "https://www.tpso.net/inmateservices"
+      },
+      {
+        title: "Mail and property",
+        body: "Letters and legal mail are not sent to Houma. Address them to the inmate's name and BOI number, Terrebonne Parish Jail, 4506 Marlena St, Unit 22, Bossier City, LA 71111. Property can be picked up at the jail Monday through Friday from 1 to 3 p.m., by appointment only. A letter of incarceration costs $15 per incarceration.",
+        sourceLabel: "Official Inmate Services page",
+        sourceUrl: "https://www.tpso.net/inmateservices"
+      },
+      {
+        title: "Court records",
+        body: "The Terrebonne Parish Clerk of Court is at 7856 Main Street, Houma, open 8:30 a.m. to 4:30 p.m. on weekdays (985-868-5660). Its Criminal Records Department on the first floor keeps felony, misdemeanor, and traffic records. Online criminal dockets need a paid subscription. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Clerk of Court criminal records page",
+        sourceUrl: "https://terrebonneclerk.org/criminal-records/"
+      }
+    ],
+    faq: [
+      {
+        question: "Where do I send mail to someone in the Terrebonne Parish jail?",
+        answer:
+          "Write the inmate's name and BOI number, then Terrebonne Parish Jail, 4506 Marlena St, Unit 22, Bossier City, LA 71111. Legal mail goes to the same address."
+      },
+      {
+        question: "How do I put money on a Terrebonne Parish inmate's account?",
+        answer:
+          "Use TouchPay at 1-866-232-1899 or online with facility number 270360, a lobby kiosk at the jail or the Courthouse Annex, or mail a money order made out to the inmate."
+      },
+      {
+        question: "How do I call or video visit someone in the Terrebonne Parish jail?",
+        answer: "Both go through City Tele Coin. For phone calls, start at 1-318-746-1114."
+      }
+    ]
+  },
+  "louisiana/st-charles-parish": {
+    facilityName: "Nelson Coleman Correctional Center",
+    address: "5061 Highway 3127, Killona, LA 70057",
+    phone: "985-783-1164",
+    operatedBy: "St. Charles Parish Sheriff's Office",
+    reviewedAt: "December 16, 2026",
+    overview:
+      "The St. Charles Parish Sheriff's Office runs the Nelson Coleman Correctional Center at 5061 Highway 3127 in Killona, open 24 hours a day (985-783-1164). It opened in 2001, holds up to 600 people, and averages about 550. The Sheriff's site does not give mail, deposit, or phone instructions, so call the jail for those.",
+    contactSourceLabel: "Official Corrections page",
+    contactSourceUrl: "https://www.stcharlessheriff.org/116/Corrections",
+    sections: [
+      {
+        title: "Visits and court appearances",
+        body: "The jail has video visitation and video arraignment. The Sheriff's site does not list a visiting schedule, rules, or the company that runs the visits; ask the jail at 985-783-1164.",
+        sourceLabel: "Official Corrections page",
+        sourceUrl: "https://www.stcharlessheriff.org/116/Corrections"
+      },
+      {
+        title: "Medical care and programs",
+        body: "The jail clinic has doctors, nurses, a dentist, pharmacists, and an x-ray technician. Care it cannot give is sent to a state hospital. More than 80 volunteers lead religious services, and the jail also runs Alcoholics Anonymous classes, outreach crews, and work release.",
+        sourceLabel: "Official Religious and Medical Services page",
+        sourceUrl: "https://www.stcharlessheriff.org/119/Religious-Medical-Services"
+      },
+      {
+        title: "Fines and bond refunds",
+        body: "The Sheriff's Bonds and Fines Section is on the second floor of the courthouse at 15045 River Road, Hahnville, open 8 a.m. to 4:30 p.m. on weekdays (985-783-1151). It takes traffic and criminal fines in person, by mail to P.O. Box 426, Hahnville, LA 70057, or online through nCourt. Bond refunds go out twice a month. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Bonds and Fines page",
+        sourceUrl: "https://www.stcharlessheriff.org/109/Bonds-Fines"
+      },
+      {
+        title: "Records requests",
+        body: "Public records requests must be in writing, mailed to the Sheriff's Office at P.O. Box 426, Hahnville, LA 70057, or brought to 260 Judge Edward Dufresne Parkway in Luling. Copies cost $1 a page, and audio or video $1 a minute plus $10 a disk. Inmates asking for their own medical records also need a HIPAA form.",
+        sourceLabel: "Official Public Records page",
+        sourceUrl: "https://www.stcharlessheriff.org/95/Public-Records-and-Legal-Affairs"
+      }
+    ],
+    faq: [
+      {
+        question: "Where is the St. Charles Parish jail?",
+        answer:
+          "The Nelson Coleman Correctional Center is at 5061 Highway 3127, Killona, LA 70057. It answers at 985-783-1164, 24 hours a day."
+      },
+      {
+        question: "How do I pay a St. Charles Parish fine or get a bond refund?",
+        answer:
+          "Contact the Sheriff's Bonds and Fines Section at 15045 River Road, Hahnville, 985-783-1151. Fines can also be paid online through nCourt; bond refunds are issued twice a month."
+      },
+      {
+        question: "How do I send money or mail to someone in the St. Charles Parish jail?",
+        answer: "The Sheriff's site does not explain this. Call the jail at 985-783-1164 and ask."
+      }
+    ]
+  },
   "florida/flagler-county": {
     facilityName: "Sheriff Perry Hall Inmate Detention Facility",
     address: "1002 Justice Lane, Bunnell, FL 32110",

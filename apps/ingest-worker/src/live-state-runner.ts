@@ -23,7 +23,8 @@ export type LiveState =
   | "NC"
   | "TN"
   | "KY"
-  | "IN";
+  | "IN"
+  | "LA";
 
 export type LiveStateSource = Readonly<{
   countySlug: string;
@@ -853,6 +854,18 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
       countySlug: "wayne",
       adapterKey: "wayne-county-in-current-roster",
       sourceHost: "wayne-so-in.zuercherportal.com"
+    }
+  ],
+  LA: [
+    {
+      countySlug: "terrebonne",
+      adapterKey: "terrebonne-parish-la-current-roster",
+      sourceHost: "portal-la-terrebonne-911.centralsquarecloud.com"
+    },
+    {
+      countySlug: "st-charles",
+      adapterKey: "st-charles-parish-la-current-roster",
+      sourceHost: "stcharles-so-la.zuercherportal.com"
     }
   ]
 };

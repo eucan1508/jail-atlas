@@ -17,7 +17,8 @@ export type CoverageState =
   | "north-carolina"
   | "tennessee"
   | "kentucky"
-  | "indiana";
+  | "indiana"
+  | "louisiana";
 
 export type CountyCoverageBrief = Readonly<{
   state: CoverageState;
@@ -2776,6 +2777,41 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
     officialSourceLabel: "Wayne County Sheriff's jail portal",
     sourceStatus: "audit_pending"
   },
+  {
+    state: "louisiana",
+    stateName: "Louisiana",
+    county: "Terrebonne Parish",
+    slug: "terrebonne-parish",
+    publishedAt: "2026-12-16",
+    seatCity: "Houma",
+    h1: "Terrebonne Parish Jail Roster & Inmate Search",
+    title: "Terrebonne Parish, LA Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Terrebonne Parish, Louisiana current-inmate information for the Jerry J. Larpenter Criminal Justice Complex in Houma from the Sheriff's jail portal, with each charge or hold, its statute, bond, and capture time.",
+    article:
+      "The Terrebonne Parish Sheriff's Office links a jail portal from its Inmate Services page that shows who is held at the Jerry J. Larpenter Criminal Justice Complex in Houma. This page shows each person held there with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
+    officialSourceUrl: "https://portal-la-terrebonne-911.centralsquarecloud.com/inmates",
+    officialSourceLabel: "Terrebonne Parish Sheriff's jail portal",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "louisiana",
+    stateName: "Louisiana",
+    county: "St. Charles Parish",
+    slug: "st-charles-parish",
+    publishedAt: "2026-12-16",
+    seatCity: "Hahnville",
+    h1: "St. Charles Parish Jail Roster & Inmate Search",
+    title: "St. Charles Parish, LA Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search St. Charles Parish, Louisiana current-inmate information for the Nelson Coleman Correctional Center in Killona from the Sheriff's jail portal, with each charge or hold, its statute, bond, and capture time.",
+    article:
+      "The St. Charles Parish Sheriff's Office links a jail portal from its Jail Roster page that shows who is held at the Nelson Coleman Correctional Center in Killona. This page shows each person held there with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
+    officialSourceUrl: "https://stcharles-so-la.zuercherportal.com/#/inmates",
+    officialSourceLabel: "St. Charles Parish Sheriff's jail portal",
+    sourceStatus: "audit_pending"
+  },
+
   {
     state: "missouri",
     stateName: "Missouri",

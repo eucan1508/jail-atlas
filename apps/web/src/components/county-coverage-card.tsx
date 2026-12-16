@@ -29,7 +29,8 @@ export function CountyCoverageCard({
     "north-carolina": "NC",
     tennessee: "TN",
     kentucky: "KY",
-    indiana: "IN"
+    indiana: "IN",
+    louisiana: "LA"
   }[entry.state];
 
   return (

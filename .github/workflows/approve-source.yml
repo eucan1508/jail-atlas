@@ -29,6 +29,7 @@ on:
           - TN
           - KY
           - IN
+          - LA
       county_slug:
         description: "County slug"
         required: true

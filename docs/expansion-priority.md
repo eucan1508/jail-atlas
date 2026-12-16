@@ -453,6 +453,29 @@ DeKalb, Delaware (search, paging, or release dates), Porter, Howard, Dearborn (O
 Johnson, Monroe, Clark, Bartholomew, Floyd, Grant, Henry, Dubois, Knox, Putnam, Noble, Lawrence (no
 roster linked from an official site).
 
+## Louisiana list (built 2026-12-16)
+
+Checked at the source on 2026-12-16, after the Indiana list ran out. Louisiana's jails are run by
+parish sheriffs. Ranked by parish size; blank-charge rates are checked in the GitHub dry run.
+
+| #   | Parish               | Source                                                                  | Status                                                                    |
+| --- | -------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| 1   | Jefferson            | Sheriff's inmate list                                                   | Skipped 2026-12-16 (about 1% of charges cut off at 30 letters; shows DOB) |
+| 2   | Terrebonne           | Sheriff's jail portal (portal-la-terrebonne-911.centralsquarecloud.com) | Added 2026-12-16                                                          |
+| 3   | St. Charles          | Sheriff's jail portal (stcharles-so-la.zuercherportal.com)              | Added 2026-12-16                                                          |
+| 4   | St. John the Baptist | Sheriff's jail portal (stjohn-so-la.zuercherportal.com)                 | Next                                                                      |
+| 5   | Iberville            | Sheriff's jail portal (iberville-911-la.zuercherportal.com)             | Next                                                                      |
+| 6   | Assumption           | Sheriff's jail portal (portal.la-assumption-so.centralsquarecloud.com)  | Next                                                                      |
+| 7   | St. Mary, Evangeline | Paged rosters                                                           | Owner's call (paged lists)                                                |
+
+Not usable: Lafourche (406 block), East Baton Rouge (its robots.txt disallows ClaudeBot), Calcasieu,
+Iberia, Concordia (5 a page), Ouachita, Ascension (paged, with release dates), Livingston,
+Tangipahoa (paged), Caddo (no charges; reCAPTCHA), St. Tammany (Cloudflare), Orleans (403, search
+only), Lafayette, St. Martin, Vernon, DeSoto, Acadia (403), Rapides, St. Landry (redistribution
+ban), Bossier, Lincoln (vendor app), Vermilion (search only), Washington (app on a bare IP address),
+St. James, Jackson (portal not linked from an official site), and Natchitoches, Sabine, Morehouse
+(no roster linked).
+
 ## New states, in order
 
 1. **Florida** (demand 76): approved and started 2026-11-16; see the Florida list above.
@@ -484,7 +507,7 @@ method when it is reachable again.
 | 10  | Kentucky     | 29.8       | 21,090         | Started 2026-12-09; Grayson added, list ran out       |
 | 11  | Virginia     | 28.9       | 20,394         | Checked 2026-12-10; no jail passes                    |
 | 12  | Indiana      | 27.2       | 19,220         | Started 2026-12-10; Jefferson and Wayne added         |
-| 13  | Louisiana    | 26.9       | 18,991         | Parish jails, many holding state prisoners            |
+| 13  | Louisiana    | 26.9       | 18,991         | Started 2026-12-16; Terrebonne and St. Charles added  |
 | 14  | New York     | 23.0       | 16,223         | About a third is New York City (city-run jails)       |
 | 15  | Arizona      | 15.0       | 10,575         | Mostly Maricopa County                                |
 | 16  | Wisconsin    | 15.0       | 10,568         |                                                       |
