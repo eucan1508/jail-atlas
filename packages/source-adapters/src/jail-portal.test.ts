@@ -295,6 +295,36 @@ describe("jail portal source adapter", () => {
     ).toMatchObject({ label: "County Sentenced", description: "Serving 30 Days - Synthetic" });
   });
 
+  it("reads Louisiana Revised Statutes and court-named warrants", () => {
+    const read = (entry: string) => parseJailPortalHoldReason(entry);
+    expect(
+      read(
+        "Charge: 14:30.1 - SYNTHETIC SECOND DEGREE (FELONY); Arrest Date 12/01/2026; Bond - 10%, $50000.00; Set By Judge Doe;"
+      )
+    ).toMatchObject({
+      label: "Charge",
+      statuteCode: "14:30.1",
+      description: "SYNTHETIC SECOND DEGREE (FELONY)",
+      bond: { type: "10%", amountMinor: 5_000_000 }
+    });
+    expect(read("Charge: 40:966 A(1) - SYNTHETIC POSSESSION (FELONY);").statuteCode).toBe(
+      "40:966 A(1)"
+    );
+    expect(read("Charge: 40:967 C(2) - SYNTHETIC CDS 2 (FELONY);").statuteCode).toBe("40:967 C(2)");
+    expect(read("Charge: 14:98A(1) - SYNTHETIC OPERATING (FELONY);").statuteCode).toBe("14:98A(1)");
+    expect(read("Charge: 32:1 - SYNTHETIC TRAFFIC;").statuteCode).toBe("32:1");
+    expect(
+      read(
+        "Charge: Warrant - 29th JDC Bench Warrant; Arrest Date 12/01/2026; Bond - 10%; Set By Doe Bond;"
+      )
+    ).toMatchObject({
+      label: "Charge",
+      statuteCode: null,
+      description: "Warrant - 29th JDC Bench Warrant",
+      bond: { type: "10%", amountMinor: null }
+    });
+  });
+
   it("reads Indiana Code sections and holds named by their heading", () => {
     const read = (entry: string) =>
       parseJailPortalHoldReason(entry, { chargesWithoutStatute: true });

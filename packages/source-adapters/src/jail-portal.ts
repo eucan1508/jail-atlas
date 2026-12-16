@@ -466,6 +466,14 @@ const INDIANA_CHARGE_TEXT =
 const INDIANA_COURT_ORDER_TEXT = new RegExp(
   INDIANA_CHARGE_TEXT.source.replace("^Charge: ", "^Court Order ?: ")
 );
+// Louisiana Revised Statutes cite title and section with a colon ("14:30.1", "40:966 A(1)",
+// "14:98A(1)"); some offenses end with the level ("14:30.1 - Second Degree Murder (FELONY)").
+const LOUISIANA_CHARGE_TEXT =
+  /^Charge: (\d{1,2}:\d{1,4}(?:\.\d{1,3})?(?: ?[A-Z]{1,2})?(?: ?\([0-9A-Za-z]{1,3}\))*) - ([A-Za-z].{1,999})$/;
+// A Louisiana warrant or hold named with its court ("Charge: Warrant - 29th JDC Bench Warrant"),
+// kept as printed.
+const LOUISIANA_COURT_CHARGE_TEXT =
+  /^Charge: ([A-Za-z][A-Za-z ]{0,30} - \d{1,2}(?:st|nd|rd|th) .{1,200})$/;
 // A hold named by its heading: "Parole Hold: Indiana Parole", "72 Hour Hold : 72 hour hold".
 const NAMED_HOLD_TEXT = /^([0-9A-Z][0-9A-Za-z ]{0,30} Hold) ?: ([0-9A-Za-z][^:]{0,150})$/;
 const PLAIN_CHARGE_TEXT = /^Charge: (?:\d - )?([A-Za-z][^:]{1,200})$/;
@@ -770,6 +778,14 @@ export function parseJailPortalHoldReason(
   const letterCode = head.match(LETTER_CODE_CHARGE_TEXT) ?? head.match(SLASH_CHARGE_TEXT);
   if (letterCode) {
     return { label: "Charge", statuteCode: null, description: letterCode[1]!, bond };
+  }
+  const louisiana = head.match(LOUISIANA_CHARGE_TEXT);
+  if (louisiana) {
+    return { label: "Charge", statuteCode: louisiana[1]!, description: louisiana[2]!, bond };
+  }
+  const louisianaCourt = head.match(LOUISIANA_COURT_CHARGE_TEXT);
+  if (louisianaCourt) {
+    return { label: "Charge", statuteCode: null, description: louisianaCourt[1]!, bond };
   }
   const indiana = head.match(INDIANA_CHARGE_TEXT);
   if (indiana) {
