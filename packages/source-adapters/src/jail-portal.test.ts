@@ -349,6 +349,22 @@ describe("jail portal source adapter", () => {
       description: "SYNTHETIC HOLD"
     });
     expect(
+      read("DISTRICT COURT: 14:35.3L - 14:35.3L SYNTHETIC (FELONY); Bond - SURETY; Set By A B C;")
+    ).toMatchObject({ label: "District Court", statuteCode: "14:35.3L" });
+    expect(read("CITY COURT: 14:67/B - SYNTHETIC (MISD); Bond - NO BOND;")).toMatchObject({
+      label: "City Court",
+      statuteCode: "14:67/B"
+    });
+    expect(
+      read("HOLDING OTHER AGENCY: Art 99 - SYNTHETIC AGENCY HOLD; Bond - NO BOND;")
+    ).toMatchObject({ label: "Holding Other Agency", statuteCode: "Art 99" });
+    expect(
+      read("WARRANT: LA RS 32-1(B) - SYNTHETIC TRAFFIC (12 A B 34 C); Bond - SURETY, $500.00;")
+    ).toMatchObject({ label: "Warrant", statuteCode: "LA RS 32-1(B)" });
+    expect(
+      read("CITY COURT: 14:35.3 - 14:35.3 - SYNTHETIC; PART TWO; Bond - NO BOND; Set By A B C;")
+    ).toMatchObject({ statuteCode: "14:35.3", description: "14:35.3 - SYNTHETIC; PART TWO" });
+    expect(
       read(
         "Charge: Warrant - 29th JDC Bench Warrant; Arrest Date 12/01/2026; Bond - 10%; Set By Doe Bond;"
       )
