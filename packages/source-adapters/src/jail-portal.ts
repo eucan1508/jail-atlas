@@ -58,6 +58,14 @@ export type JailPortalConfig = Readonly<{
    * here are read as charges; any other heading fails closed until someone checks what it means.
    */
   chargeHeadings?: readonly string[];
+  /** Louisiana parishes cite Revised Statutes with a colon and use their own headings. */
+  louisianaStatutes?: boolean;
+}>;
+
+export type JailPortalParseOptions = Readonly<{
+  chargesWithoutStatute?: boolean;
+  chargeHeadings?: readonly string[];
+  louisianaStatutes?: boolean;
 }>;
 
 export const CLINTON_COUNTY_JAIL_PORTAL: JailPortalConfig = {
@@ -297,7 +305,8 @@ export const TERREBONNE_PARISH_LA_JAIL_PORTAL: JailPortalConfig = {
   origin: "https://portal-la-terrebonne-911.centralsquarecloud.com",
   sourcePath: "/inmates",
   sessionToken: true,
-  inCustodyFilter: "local_date"
+  inCustodyFilter: "local_date",
+  louisianaStatutes: true
 };
 
 export const ST_CHARLES_PARISH_LA_JAIL_PORTAL: JailPortalConfig = {
@@ -307,7 +316,8 @@ export const ST_CHARLES_PARISH_LA_JAIL_PORTAL: JailPortalConfig = {
   origin: "https://stcharles-so-la.zuercherportal.com",
   sourcePath: "/#/inmates",
   sessionToken: false,
-  inCustodyFilter: "timestamp_with_filters"
+  inCustodyFilter: "timestamp_with_filters",
+  louisianaStatutes: true
 };
 
 export const WAYNE_COUNTY_IN_JAIL_PORTAL: JailPortalConfig = {
@@ -466,14 +476,22 @@ const INDIANA_CHARGE_TEXT =
 const INDIANA_COURT_ORDER_TEXT = new RegExp(
   INDIANA_CHARGE_TEXT.source.replace("^Charge: ", "^Court Order ?: ")
 );
-// Louisiana Revised Statutes cite title and section with a colon ("14:30.1", "40:966 A(1)",
-// "14:98A(1)"); some offenses end with the level ("14:30.1 - Second Degree Murder (FELONY)").
-const LOUISIANA_CHARGE_TEXT =
-  /^Charge: (\d{1,2}:\d{1,4}(?:\.\d{1,3})?(?: ?[A-Z]{1,2})?(?: ?\([0-9A-Za-z]{1,3}\))*) - ([A-Za-z].{1,999})$/;
-// A Louisiana warrant or hold named with its court ("Charge: Warrant - 29th JDC Bench Warrant"),
-// kept as printed.
-const LOUISIANA_COURT_CHARGE_TEXT =
-  /^Charge: ([A-Za-z][A-Za-z ]{0,30} - \d{1,2}(?:st|nd|rd|th) .{1,200})$/;
+// Louisiana portals file entries under "Charge:", "ONSITE CHARGE:", "WARRANT:", or an agency
+// heading ("P & P : ..."). The code is a Revised Statute with a colon ("14:30.1", "40:966 A(1)",
+// "14:98A(1)", "15:571.11.1"), a local ordinance, article, or bare number ("City Ord 123", "123"), or a lone
+// period when none was entered; the offense can start with a digit ("2ND DEGREE BATTERY").
+const LOUISIANA_HEADING = String.raw`(Charge|ONSITE CHARGE|WARRANT|[A-Z][A-Za-z]{0,20} & [A-Z][A-Za-z]{0,20})`;
+const LOUISIANA_STATUTE = String.raw`\d{1,2}:\d{1,4}(?:[.-]\d{1,4}){0,3}(?: ?[A-Z]{1,2})?(?: ?\([0-9A-Za-z]{1,3}\))*`;
+const LOUISIANA_LOCAL_CODE = String.raw`(?:[A-Za-z]{1,12}(?: [A-Za-z]{1,12})? )?\d{1,5}[A-Za-z]?`;
+const LOUISIANA_CHARGE_TEXT = new RegExp(
+  String.raw`^${LOUISIANA_HEADING} ?: (?:(${LOUISIANA_STATUTE}|${LOUISIANA_LOCAL_CODE})|\.) - (\S.{0,999})$`
+);
+// A warrant or hold named with its court ("Charge: Warrant - 29th JDC Bench Warrant"), kept as
+// printed.
+const LOUISIANA_COURT_CHARGE_TEXT = new RegExp(
+  String.raw`^${LOUISIANA_HEADING} ?: ([A-Za-z][A-Za-z ]{0,30} - \d{1,2}(?:st|nd|rd|th) .{1,200})$`
+);
+
 // A hold named by its heading: "Parole Hold: Indiana Parole", "72 Hour Hold : 72 hour hold".
 const NAMED_HOLD_TEXT = /^([0-9A-Z][0-9A-Za-z ]{0,30} Hold) ?: ([0-9A-Za-z][^:]{0,150})$/;
 const PLAIN_CHARGE_TEXT = /^Charge: (?:\d - )?([A-Za-z][^:]{1,200})$/;
@@ -492,7 +510,7 @@ const HOLD_TEXT = /^([A-Z][A-Za-z' -]{0,40}) for (.+)$/;
 const ARREST_DATE = /^Arrest Date \d{2}\/\d{2}\/\d{4}$/;
 // "Set By Riddle", "Set By PCT 2 JP", or a bond schedule ("Set By Pre-Set Bond").
 // South Carolina portals add the setter's role in parentheses ("Set By Jane Doe (Clerk of Court)").
-const SET_BY = /^Set By [A-Za-z0-9 .'(),-]+$/;
+const SET_BY = /^Set By(?: [A-Za-z0-9 .'(),-]+)?$/;
 // "Bond - Cash Only, $5000.00", "Bond - No Bond", "Bond - Cash / Multiple Cases", "Bond - $0.00".
 const BOND_TEXT = /^Bond - (?:([^$,][^,]*)(?:, (?=\$)|$))?(?:\$(\d+)\.(\d{2}))?$/;
 const NAME_TEXT = /^[^,]+, .+$/;
@@ -637,8 +655,9 @@ export function parseJailPortalHoldReason(
   entry: string,
   {
     chargesWithoutStatute = false,
-    chargeHeadings = []
-  }: { chargesWithoutStatute?: boolean; chargeHeadings?: readonly string[] } = {}
+    chargeHeadings = [],
+    louisianaStatutes = false
+  }: JailPortalParseOptions = {}
 ): JailPortalHoldReason {
   // Entities are decoded first so an apostrophe's "&#39;" is not read as a separator.
   const parts = normalizeText(entry)
@@ -659,6 +678,21 @@ export function parseJailPortalHoldReason(
   }
   const head = parts.join("; ");
 
+  if (louisianaStatutes) {
+    const statute = head.match(LOUISIANA_CHARGE_TEXT);
+    const court = statute ? null : head.match(LOUISIANA_COURT_CHARGE_TEXT);
+    const heading = statute?.[1] ?? court?.[1];
+    if (heading !== undefined) {
+      const label = /charge$/i.test(heading)
+        ? "Charge"
+        : heading === "WARRANT"
+          ? "Warrant"
+          : heading;
+      return statute
+        ? { label, statuteCode: statute[2] ?? null, description: statute[3]!, bond }
+        : { label, statuteCode: null, description: court![2]!, bond };
+    }
+  }
   const charge = head.match(CHARGE_TEXT);
   if (charge) {
     const level = charge[2] ? ` (${charge[2]})` : "";
@@ -779,14 +813,6 @@ export function parseJailPortalHoldReason(
   if (letterCode) {
     return { label: "Charge", statuteCode: null, description: letterCode[1]!, bond };
   }
-  const louisiana = head.match(LOUISIANA_CHARGE_TEXT);
-  if (louisiana) {
-    return { label: "Charge", statuteCode: louisiana[1]!, description: louisiana[2]!, bond };
-  }
-  const louisianaCourt = head.match(LOUISIANA_COURT_CHARGE_TEXT);
-  if (louisianaCourt) {
-    return { label: "Charge", statuteCode: null, description: louisianaCourt[1]!, bond };
-  }
   const indiana = head.match(INDIANA_CHARGE_TEXT);
   if (indiana) {
     return { label: "Charge", statuteCode: indiana[1]!, description: indiana[2]!, bond };
@@ -847,7 +873,7 @@ async function openPortal(
 
 export function parseJailPortalList(
   answer: unknown,
-  options: { chargesWithoutStatute?: boolean; chargeHeadings?: readonly string[] } = {}
+  options: JailPortalParseOptions = {}
 ): JailPortalRoster {
   const list = PortalListSchema.safeParse(answer);
   if (!list.success) throw new Error("LIST_SHAPE_CHANGED");
@@ -932,7 +958,8 @@ async function requestRoster(
   try {
     return parseJailPortalList(answer, {
       chargesWithoutStatute: config.chargesWithoutStatute === true,
-      chargeHeadings: config.chargeHeadings ?? []
+      chargeHeadings: config.chargeHeadings ?? [],
+      louisianaStatutes: config.louisianaStatutes === true
     });
   } catch (error) {
     if (error instanceof Error && error.message === "HOLD_REASON_UNREADABLE") {
@@ -940,7 +967,8 @@ async function requestRoster(
         adapterKey: config.adapterKey,
         shapes: unreadableHoldReasonShapes(answer, {
           chargesWithoutStatute: config.chargesWithoutStatute === true,
-          chargeHeadings: config.chargeHeadings ?? []
+          chargeHeadings: config.chargeHeadings ?? [],
+          louisianaStatutes: config.louisianaStatutes === true
         })
       });
     }
@@ -1022,7 +1050,7 @@ const FORM_BOND = /^(Bond - [A-Za-z][A-Za-z /-]{0,30})(,.*)?$/;
 
 export function unreadableHoldReasonShapes(
   answer: unknown,
-  options: { chargesWithoutStatute?: boolean; chargeHeadings?: readonly string[] } = {}
+  options: JailPortalParseOptions = {}
 ): string[] {
   const list = PortalListSchema.safeParse(answer);
   if (!list.success) return [];
