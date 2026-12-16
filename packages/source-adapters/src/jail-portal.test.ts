@@ -295,8 +295,8 @@ describe("jail portal source adapter", () => {
     ).toMatchObject({ label: "County Sentenced", description: "Serving 30 Days - Synthetic" });
   });
 
-  it("reads Louisiana Revised Statutes and court-named warrants", () => {
-    const read = (entry: string) => parseJailPortalHoldReason(entry);
+  it("reads Louisiana Revised Statutes, local codes, and headings", () => {
+    const read = (entry: string) => parseJailPortalHoldReason(entry, { louisianaStatutes: true });
     expect(
       read(
         "Charge: 14:30.1 - SYNTHETIC SECOND DEGREE (FELONY); Arrest Date 12/01/2026; Bond - 10%, $50000.00; Set By Judge Doe;"
@@ -310,9 +310,44 @@ describe("jail portal source adapter", () => {
     expect(read("Charge: 40:966 A(1) - SYNTHETIC POSSESSION (FELONY);").statuteCode).toBe(
       "40:966 A(1)"
     );
-    expect(read("Charge: 40:967 C(2) - SYNTHETIC CDS 2 (FELONY);").statuteCode).toBe("40:967 C(2)");
     expect(read("Charge: 14:98A(1) - SYNTHETIC OPERATING (FELONY);").statuteCode).toBe("14:98A(1)");
-    expect(read("Charge: 32:1 - SYNTHETIC TRAFFIC;").statuteCode).toBe("32:1");
+    expect(read("Charge: 15:571.11.1 - SYNTHETIC SECTION (FELONY);").statuteCode).toBe(
+      "15:571.11.1"
+    );
+    expect(read("Charge: 14:34-1.1 - SYNTHETIC RANGE (FELONY) - 2 COUNTS;").statuteCode).toBe(
+      "14:34-1.1"
+    );
+    expect(read("Charge: 14:35.3 - 2ND DEGREE SYNTHETIC (FELONY);")).toMatchObject({
+      statuteCode: "14:35.3",
+      description: "2ND DEGREE SYNTHETIC (FELONY)"
+    });
+    expect(read("Charge: City Ord 123 - SYNTHETIC LOCAL; Arrest Date 12/01/2026;")).toMatchObject({
+      label: "Charge",
+      statuteCode: "City Ord 123",
+      description: "SYNTHETIC LOCAL"
+    });
+    expect(read("Charge: . - SYNTHETIC NO CODE; Arrest Date 12/01/2026; Set By;")).toMatchObject({
+      statuteCode: null,
+      description: "SYNTHETIC NO CODE",
+      bond: null
+    });
+    expect(
+      read(
+        "ONSITE CHARGE: 14:67 - SYNTHETIC THEFT (FELONY); Bond - SURETY, $5000.00; Set By A B C;"
+      )
+    ).toMatchObject({ label: "Charge", statuteCode: "14:67", bond: { type: "SURETY" } });
+    expect(
+      read("WARRANT: Art 899 - SYNTHETIC PROBATION; Bond - NO BOND; Set By A B;")
+    ).toMatchObject({
+      label: "Warrant",
+      statuteCode: "Art 899",
+      description: "SYNTHETIC PROBATION"
+    });
+    expect(read("P & P : 123 - SYNTHETIC HOLD; Bond - NO BOND; Set By A;")).toMatchObject({
+      label: "P & P",
+      statuteCode: "123",
+      description: "SYNTHETIC HOLD"
+    });
     expect(
       read(
         "Charge: Warrant - 29th JDC Bench Warrant; Arrest Date 12/01/2026; Bond - 10%; Set By Doe Bond;"
@@ -323,6 +358,9 @@ describe("jail portal source adapter", () => {
       description: "Warrant - 29th JDC Bench Warrant",
       bond: { type: "10%", amountMinor: null }
     });
+    expect(() => parseJailPortalHoldReason("Charge: 14:30.1 - SYNTHETIC;")).toThrow(
+      "HOLD_REASON_UNREADABLE"
+    );
   });
 
   it("reads Indiana Code sections and holds named by their heading", () => {
