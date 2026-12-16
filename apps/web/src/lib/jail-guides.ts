@@ -3762,6 +3762,999 @@ const guides: Readonly<Record<string, JailGuide>> = {
       "Programs and work release",
       "Lobby hours"
     ]
+  },
+
+  "minnesota/wright-county": {
+    facilityName: "Wright County Jail",
+    reviewedAt: "December 16, 2026",
+    reviewedIso: "2026-12-16",
+    title:
+      "Wright County Jail Guide (Buffalo): Visiting Hours, Mail, Deposits, Bail, and Jail Fees",
+    description:
+      "Visiting sessions and holidays, ID and dress rules, remote visits, Reliance phones and voicemail, deposits, the mail-scanning address, bail and bond companies, pay-for-stay and booking fees, work release, court administration, and records fees at the Wright County Jail in Buffalo, Minnesota.",
+    intro: [
+      "The Wright County Jail is at 3800 NE Braddock Avenue in Buffalo and is run by the Corrections Division of the Wright County Sheriff's Office. It opened in April 2009 and is licensed by the Minnesota Department of Corrections for 288 people. The county's 2025 report counted 3,842 bookings, an average of about 158 people a day, and an average stay of about 15 days.",
+      "The jail's number is 763-684-2381. The Sheriff's Office answers at 763-682-7622 on weekdays from 8 a.m. to 4:30 p.m., and the 24-hour non-emergency line is 763-682-1162."
+    ],
+    sections: [
+      {
+        id: "visiting",
+        heading: "Visiting",
+        paragraphs: [
+          "Visits at the jail are free and take place over a video monitor. Each visit lasts 20 minutes, with up to two adults, and children are allowed. You can visit once per session, and every adult needs a current government photo ID. Tank tops and other low-cut or revealing tops are not allowed, and shoulders must be covered.",
+          "You can also visit from your phone or computer through Inmate Canteen, at your own cost. There is no visiting on Sundays or on New Year's Eve, New Year's Day, Martin Luther King Day, Presidents Day, Memorial Day, Juneteenth, Independence Day, Labor Day, Veterans Day, Thanksgiving and the day after, Christmas Eve, or Christmas Day."
+        ],
+        list: [
+          "Monday through Friday: 9 to 11:30 a.m. and 2:30 to 4 p.m.",
+          "Tuesday and Wednesday evenings: 6 to 8 p.m.",
+          "Saturday: 9 to 11:30 a.m."
+        ],
+        sources: [
+          { label: "Wright County, Jail", url: "https://www.wrightcountymn.gov/237/Jail" },
+          {
+            label: "Wright County, Jail FAQ",
+            url: "https://www.wrightcountymn.gov/Faq.aspx?TID=24"
+          }
+        ]
+      },
+      {
+        id: "phones-money",
+        heading: "Calls, voicemail, and money",
+        paragraphs: [
+          "Reliance Telephone runs the phones. You can set up your own account or add money to the person's wallet through Reliance. You can also put money on their Inmate Canteen account, and they can move it to their phone. To leave a voicemail, call 763-515-4160, and do not leave personal information or phone card numbers.",
+          "Deposits are made online through Inmate Canteen with a credit card, or in cash at the kiosk in the jail lobby. Turnkey Corrections runs the canteen. Booking and medical debts are paid before someone can buy canteen items. People released with money on their account get it on a Visa debit card. Special meals can be bought through iCare."
+        ],
+        sources: [
+          {
+            label: "Wright County, Jail FAQ",
+            url: "https://www.wrightcountymn.gov/Faq.aspx?TID=24"
+          },
+          {
+            label: "Wright County Sheriff, 2025 year-end report",
+            url: "https://www.wrightcountymn.gov/DocumentCenter/View/37239/2025-year-end-report-"
+          },
+          { label: "Wright County, Jail", url: "https://www.wrightcountymn.gov/237/Jail" }
+        ]
+      },
+      {
+        id: "mail",
+        heading: "Mail",
+        paragraphs: [
+          "Since July 6, 2026, personal mail has gone to a processing center run by Reliance. Letters are scanned to the person's tablet, and the originals are destroyed; they are not returned or passed on. Write the person's full first and last name, and your full name and return address. Sexually explicit photos are not allowed. Personal mail sent straight to the jail is returned to the sender.",
+          "Legal, medical, and other privileged mail still goes directly to the jail at 3800 Braddock Ave. NE, Buffalo, MN 55313. The processing center does not take books, magazines, newspapers, or bulk mail."
+        ],
+        list: [
+          "The person's first and last name, Wright County Jail – Buffalo, MN, 1533 S. 42nd Street, Suite 200, Grand Forks, ND 58201."
+        ],
+        sources: [
+          {
+            label: "Wright County Jail, Personal Mail Process Change Notice",
+            url: "https://www.wrightcountymn.gov/DocumentCenter/View/37745/Wright-County-Jail-Personal-Mail-Process-Change-Notice"
+          }
+        ]
+      },
+      {
+        id: "bail",
+        heading: "Bail and bond companies",
+        paragraphs: [
+          "First, check the bail amount and conditions with the jail. Then bring the exact amount in cash to the jail and speak to jail reception. Do not give your cash to anyone else to post for you.",
+          "A list of verified bond companies is posted in the jail lobby and the housing units. Bond companies charge at least 10% of the bail as their fee and may also ask for collateral. The jail publishes a daily in-custody court calendar."
+        ],
+        sources: [
+          {
+            label: "Wright County, Jail FAQ",
+            url: "https://www.wrightcountymn.gov/Faq.aspx?TID=24"
+          },
+          { label: "Wright County, Jail", url: "https://www.wrightcountymn.gov/237/Jail" }
+        ]
+      },
+      {
+        id: "fees-medical",
+        heading: "Jail fees and medical costs",
+        paragraphs: [
+          "Since 2003, people convicted and held at the jail pay $20 a day for their stay, along with a $25 booking fee. They also pay the actual cost of outside medical care and medication. Unpaid bills go to a billing company and then to collections. For a fee waiver or payment plan, use the county's ability-to-pay form, call 763-684-4538, or email sheriffaccounttechs@wrightcountymn.gov."
+        ],
+        sources: [
+          {
+            label: "Wright County, Jail FAQ",
+            url: "https://www.wrightcountymn.gov/Faq.aspx?TID=24"
+          },
+          {
+            label: "Wright County Sheriff, 2025 year-end report",
+            url: "https://www.wrightcountymn.gov/DocumentCenter/View/37239/2025-year-end-report-"
+          },
+          { label: "Wright County, Jail", url: "https://www.wrightcountymn.gov/237/Jail" }
+        ]
+      },
+      {
+        id: "programs",
+        heading: "Work release and programs",
+        paragraphs: [
+          "The FAQ says people on work release, also called Huber, pay the county $20 a day. The older work release application lists $18 a day if paid a week ahead, plus $10 a day for GPS monitoring, so confirm the current rate with the work release office at 763-682-7656 or 763-684-8454. Work release allows up to 60 hours a week, and $20 in cash is due at intake for drug and alcohol testing.",
+          "Programs, paid for with canteen revenue, include adult basic education, MN Teen Challenge, AA and NA, chaplains and worship services, Veterans Justice Outreach, IN2WORK, and OSHA 10 safety training. The jail also helps Wright County residents plan for release."
+        ],
+        sources: [
+          {
+            label: "Wright County, Jail FAQ",
+            url: "https://www.wrightcountymn.gov/Faq.aspx?TID=24"
+          },
+          {
+            label: "Wright County, Work Release Application",
+            url: "https://mn-wrightcounty.civicplus.com/DocumentCenter/View/12484"
+          },
+          {
+            label: "Wright County Sheriff, 2025 year-end report",
+            url: "https://www.wrightcountymn.gov/DocumentCenter/View/37239/2025-year-end-report-"
+          }
+        ]
+      },
+      {
+        id: "courts-records",
+        heading: "Court and records",
+        paragraphs: [
+          "Court Administration is at 3700 Braddock Ave. NE, Suite 1100, Buffalo, and is open weekdays from 8 a.m. to 4:30 p.m. (763-760-6300, criminal extension 186201). The counter takes cash, money orders, cashier's checks, and Visa, Mastercard, Discover, or American Express. Fines cannot be paid by card over the phone at this office; call the state Court Processing Center at 651-281-3219 or 1-800-657-3611 instead. Minnesota Court Records Online shows cases and hearing dates.",
+          "Sheriff's records are requested with the county's information disclosure request form, emailed to Sheriff's Records (questions: 763-682-1162). Looking at records is free. Up to 100 black-and-white letter or legal pages cost 25 cents a page one-sided and 50 cents two-sided, and other copies cost what they actually cost. Victims can sign up for custody notices through VINE."
+        ],
+        sources: [
+          {
+            label: "Wright County, Court Administration",
+            url: "https://www.wrightcountymn.gov/155/Court-Administration"
+          },
+          {
+            label: "Wright County, Sheriff's Office Record Requests",
+            url: "https://www.wrightcountymn.gov/1124/Sheriffs-Office-Record-Requests"
+          },
+          {
+            label: "Wright County Sheriff, Public Data Policy",
+            url: "https://www.wrightcountymn.gov/DocumentCenter/View/11033/2022-WCSO-Public-Data-Policy"
+          },
+          { label: "Wright County, Jail", url: "https://www.wrightcountymn.gov/237/Jail" }
+        ]
+      }
+    ],
+    notPublished: [
+      "Remote visit prices, call rates, and message prices",
+      "Deposit fees and limits",
+      "Hours when bail is taken, and whether cards or cashier's checks are accepted",
+      "Release times and how to pick up property",
+      "Rules for dropping off medication",
+      "Rules for sending books"
+    ]
+  },
+
+  "kansas/leavenworth-county": {
+    facilityName: "Leavenworth County Jail",
+    reviewedAt: "December 16, 2026",
+    reviewedIso: "2026-12-16",
+    title:
+      "Leavenworth County Jail Guide: Video Visits, Calls, Mail, Bonding Room, and Records Fees",
+    description:
+      "Free lobby and paid remote video visits, call and message prices, deposits and money orders, the mail-scanning address and what it rejects, the bonding room and payment options, Sheriff's records fees, work release, and VINE for the Leavenworth County Jail in Kansas.",
+    intro: [
+      "The Leavenworth County Jail is in the Justice Center in Leavenworth and is run by the Detention Division of the Leavenworth County Sheriff's Office. It holds people awaiting trial, people arrested on warrants, people serving court sentences, people on parole and probation holds, people waiting for a state prison or community corrections bed, and people held for other agencies.",
+      "The Sheriff's Office is at 601 South 3rd Street, Suite 2007, and its office hours are weekdays from 8 a.m. to 5 p.m. The 24-hour non-emergency line is 913-682-5724. The Detention Division lieutenant can be reached at 913-684-0485."
+    ],
+    sections: [
+      {
+        id: "visiting",
+        heading: "Video visits",
+        paragraphs: [
+          "All visits are by video through HomeWAV, whose support line is 844-394-6639. Visits on the kiosks in the jail lobby are free on weekdays from 8 a.m. to 4:30 p.m., except holidays. They must be scheduled through HomeWAV and confirmed by the person in custody. Remote visits from home run every day from 8 a.m. to 9 p.m., and the visitor pays for them."
+        ],
+        sources: [
+          {
+            label: "Leavenworth County Sheriff, Detention FAQ",
+            url: "https://www.lvsheriff.org/faqs-detention"
+          }
+        ]
+      },
+      {
+        id: "phones",
+        heading: "Calls and messages",
+        paragraphs: [
+          "Voice calls cost 20 cents a minute, and video calls 25 cents a minute. Messages through HomeWAV cost 25 cents each. Calls are paid from the person's own account, or you can set up a communication account that pays only for calls to you."
+        ],
+        sources: [
+          {
+            label: "Leavenworth County Sheriff, Detention FAQ",
+            url: "https://www.lvsheriff.org/faqs-detention"
+          }
+        ]
+      },
+      {
+        id: "money",
+        heading: "Putting money on an account",
+        paragraphs: [
+          "Money can be deposited online through JailATM or at the kiosk at the front of the Justice Center. Money orders can be mailed to 601 S 3rd St., Attn: Jail Clerk, Leavenworth, KS 66048. Packages and commissary care packages are not accepted."
+        ],
+        sources: [
+          {
+            label: "Leavenworth County Sheriff, Detention FAQ",
+            url: "https://www.lvsheriff.org/faqs-detention"
+          }
+        ]
+      },
+      {
+        id: "mail",
+        heading: "Mail",
+        paragraphs: [
+          "Personal mail goes to TextBehind, which scans it. Use the person's first and last name and inmate ID number, because initials are not accepted. Mail without your full name and return address is thrown away unopened. After review, the person gets it about 24 hours later. Originals are kept for up to 30 days and then shredded.",
+          "TextBehind does not accept legal mail, money orders, checks, cards, IDs, books, magazines, catalogs, or junk mail, and returns them. Mail that arrives at the jail is returned unless it is legal mail or marked Attn: Jail Clerk."
+        ],
+        list: [
+          "The person's first and last name and inmate ID number, Leavenworth County Sheriff's Office, P.O. Box 247, Phoenix, MD 21131."
+        ],
+        sources: [
+          {
+            label: "Leavenworth County Sheriff, Detention FAQ",
+            url: "https://www.lvsheriff.org/faqs-detention"
+          }
+        ]
+      },
+      {
+        id: "bond",
+        heading: "Posting bond",
+        paragraphs: [
+          "Bonds are posted in the Bonding Room on the east side of the Justice Center, off Second Street, at the back of the sally port circle. Do not park in the circle drive. If you pay cash, bring the exact amount, because jail staff do not make change. You can also pay by credit card through GovPayNow at 877-392-2455. The Sheriff's FAQ lists the bonding companies approved for Leavenworth District Court and the Leavenworth, Lansing, Basehor, and Tonganoxie municipal courts."
+        ],
+        sources: [
+          {
+            label: "Leavenworth County Sheriff, Detention FAQ",
+            url: "https://www.lvsheriff.org/faqs-detention"
+          }
+        ]
+      },
+      {
+        id: "records",
+        heading: "Records, fees, and work release",
+        paragraphs: [
+          "Open records requests under the Kansas Open Records Act must be in writing. Bring or mail them to 601 S 3rd St., Suite 2007, or use the Sheriff's online request form. The office acts within three business days. Body camera and dash camera video can be viewed by appointment at 913-682-5724.",
+          "Card payments add $1.50 to each fee. Work release costs $15 a day."
+        ],
+        list: [
+          "Case report: $5.",
+          "Fingerprint card: $10.",
+          "Video recording: $30 for each hour of work."
+        ],
+        sources: [
+          {
+            label: "Leavenworth County Sheriff, Open Records FAQ",
+            url: "https://www.lvsheriff.org/faqs-kansas-open-records-act-kora"
+          },
+          {
+            label: "Leavenworth County Sheriff, Fees",
+            url: "https://www.lvsheriff.org/sheriff-fees"
+          }
+        ]
+      },
+      {
+        id: "vine",
+        heading: "Custody notices",
+        paragraphs: [
+          "The jail sends booking and release information to VINE, which can notify you by phone or email (1-866-277-7477, TTY 1-866-847-1298). Kansas courts do not take part in VINE, so court dates are not included."
+        ],
+        sources: [
+          {
+            label: "Leavenworth County Sheriff, VINE FAQ",
+            url: "https://www.lvsheriff.org/faqs-victim-notification-network-vine"
+          }
+        ]
+      }
+    ],
+    notPublished: [
+      "Visit length, ID rules, and dress code",
+      "Deposit fees and limits",
+      "Where to send books, and the legal mail address",
+      "Bonding room hours",
+      "Release times, property pickup, and medication drop-off",
+      "District Court clerk contact details (the county and state court sites could not be checked)"
+    ]
+  },
+
+  "arkansas/faulkner-county": {
+    facilityName: "Faulkner County Detention Center",
+    reviewedAt: "December 16, 2026",
+    reviewedIso: "2026-12-16",
+    title:
+      "Faulkner County Detention Center Guide (Conway): Units, Visits, Calls, Mail, Bonds, and Property",
+    description:
+      "The two jail units and their phones, video visits, phone accounts, deposits, the mail address and book and clothing rules, how bonds work in Arkansas, property pickup days, courts, and records fees for the Faulkner County Detention Center in Conway, Arkansas.",
+    intro: [
+      "The Faulkner County Sheriff's Office runs the Detention Center in two buildings in Conway. Unit One, at 801 Locust Street, is the maximum-security unit for up to 118 men (501-450-4995). Unit Two, at 500 S. German Lane, handles booking and holds up to 218 men and 88 women (501-328-4160, Unit2@fcso.ar.gov). A separate juvenile unit has room for 16.",
+      "The Sheriff's office at 801 Locust Street is open Monday through Thursday from 8 a.m. to 4:30 p.m. and Friday from 8 a.m. to 4 p.m. The 24-hour non-emergency line is 501-450-4914: press 2 for Unit Two, 3 for Unit One, and 4 for the juvenile unit."
+    ],
+    sections: [
+      {
+        id: "visiting",
+        heading: "Video visits",
+        paragraphs: [
+          "Visits are by video through JailATM, for people in both Unit One and Unit Two, once they have moved from booking into general population. Unit Two is video-only, except for attorney conferences and visits the jail administrator approves. Visits are recorded and monitored. Nudity and tight or provocative clothing are not allowed, and you may not record or take photos of a visit."
+        ],
+        sources: [
+          { label: "Faulkner County Sheriff, Jail", url: "https://www.fcso.ar.gov/jail" },
+          { label: "Faulkner County Sheriff, FAQ", url: "https://www.fcso.ar.gov/faq" }
+        ]
+      },
+      {
+        id: "phones",
+        heading: "Calls and messages",
+        paragraphs: [
+          "Phones in the dayrooms are available from 8 a.m. to 10 p.m. All calls are collect or paid from an approved account, and every call is recorded. Phone accounts are run by Correct Solutions Group under facility ID 24096, and you must register before you add money. A prepaid calling account pays for calls to your number; an inmate debit account lets the person call anyone. Add money at the lobby kiosks, online, through the app, or at 877-618-3516. Electronic messages go through JailATM."
+        ],
+        sources: [
+          { label: "Faulkner County Sheriff, Jail", url: "https://www.fcso.ar.gov/jail" },
+          { label: "Faulkner County Sheriff, FAQ", url: "https://www.fcso.ar.gov/faq" }
+        ]
+      },
+      {
+        id: "money",
+        heading: "Money for commissary",
+        paragraphs: [
+          "The FAQ says commissary money goes through Access Corrections, by app, online, at 866-345-1884 (24 hours, in English and Spanish), or at a lobby kiosk that takes cash. Online deposits have the lowest handling charge. Choose the right person carefully, because money sent to the wrong account may not be movable. The jail page also mentions adding money through Correct Solutions or at Unit Two, so ask the jail if you are unsure which to use."
+        ],
+        sources: [
+          { label: "Faulkner County Sheriff, FAQ", url: "https://www.fcso.ar.gov/faq" },
+          { label: "Faulkner County Sheriff, Jail", url: "https://www.fcso.ar.gov/jail" }
+        ]
+      },
+      {
+        id: "mail",
+        heading: "Mail, books, and clothing",
+        paragraphs: [
+          "Since April 1, 2020, the Detention Center has not accepted personal mail. Send it to the mail center address below. Legal mail goes to 801 Locust St., Conway, AR 72034.",
+          "Books and other reading material bought outside the jail are not accepted, including Amazon orders. Religious texts are available from the detention chaplain on request. People may keep plain white underclothing with no logos, and other clothing comes from commissary. Family members who bring white clothing to the jail are turned away."
+        ],
+        list: [
+          "Jail ATM.com - Faulkner County Jail, the person's inmate ID and full name, 500 Amity Rd, Ste 5B PMB 53, Conway, AR 72032."
+        ],
+        sources: [
+          { label: "Faulkner County Sheriff, Jail", url: "https://www.fcso.ar.gov/jail" },
+          { label: "Faulkner County Sheriff, FAQ", url: "https://www.fcso.ar.gov/faq" }
+        ]
+      },
+      {
+        id: "bonds",
+        heading: "How bonds work",
+        paragraphs: [
+          "A judge sets the bond amount, and the Sheriff decides whether a bond is enough, under Arkansas law. A cash bond is the full amount and is held until the case ends. A surety bond goes through a bondsman, whose fee is not refunded. Release on your own recognizance is rare except for very minor offenses. Release on a citation is rarely allowed, usually only when the jail is badly overcrowded or in an emergency, and felonies need a recommendation from the prosecuting attorney.",
+          "Booking staff can give out a person's name, charges, bond amount, arresting agency, court date, and the towing company. The Sheriff's pages do not say where or how to pay a bond, so call Unit Two at 501-328-4160."
+        ],
+        sources: [{ label: "Faulkner County Sheriff, Jail", url: "https://www.fcso.ar.gov/jail" }]
+      },
+      {
+        id: "property",
+        heading: "Release, property, and medical care",
+        paragraphs: [
+          "At release, staff return the person's property, and any money they have left is mailed to them. To pick up property while someone is held, the person fills out a property release form naming you. Then make an appointment before the morning of a pickup day. Pickups are Tuesdays and Thursdays from 8 a.m. to 8 p.m. at Unit Two, and clothing is not released until sentencing. Proof of incarceration costs $2, cash only, at Unit One.",
+          "A contract physician and two licensed practical nurses provide medical care. People in custody can ask to see the physician, at their own cost."
+        ],
+        sources: [{ label: "Faulkner County Sheriff, Jail", url: "https://www.fcso.ar.gov/jail" }]
+      },
+      {
+        id: "courts-records",
+        heading: "Courts and records",
+        paragraphs: [
+          "Felony cases go through the Faulkner County Circuit Clerk at 724 Locust Avenue, Conway, open weekdays from 8 a.m. to 4:30 p.m. (501-450-4911). Copies cost 50 cents a page, and certified copies $5. Misdemeanors in Conway are heard by Faulkner County District Court at 810 Parkway Street (501-450-6112). It is open weekdays from 8:15 a.m. to 4:15 p.m. and closes for lunch from noon to 1 p.m. on Monday, Wednesday, and Friday and from 11:30 a.m. to 12:30 p.m. on Tuesday and Thursday. Arkansas cases can be looked up on the state judiciary's CourtConnect site.",
+          "Freedom of information requests go through the county's online records portal. Booking sheets and incident reports cost $2 each, and accident reports $10 (front office 501-450-4914, option 7). Fingerprinting is done at Unit Two on Thursdays and Saturdays from 8 a.m. to 4 p.m. for $10, in cash or by money order. Victims can reach Faulkner County Victim Services at 501-450-3051."
+        ],
+        sources: [
+          {
+            label: "Faulkner County, Circuit Clerk",
+            url: "https://www.faulknercountyar.gov/government/departments/circuit-clerk/"
+          },
+          { label: "City of Conway, District Court", url: "https://conwayarkansas.gov/court/" },
+          {
+            label: "Faulkner County Sheriff, FOIA",
+            url: "https://www.fcso.ar.gov/freedom-of-information-act-foia"
+          },
+          { label: "Faulkner County Sheriff, FAQ", url: "https://www.fcso.ar.gov/faq" }
+        ]
+      }
+    ],
+    notPublished: [
+      "The video visit schedule, price, and ID rules",
+      "Call rates and deposit fees",
+      "Where and how to pay a bond",
+      "Rules for dropping off medication",
+      "Programs and work release"
+    ]
+  },
+
+  "missouri/cape-girardeau-county": {
+    facilityName: "Cape Girardeau County Jail",
+    reviewedAt: "December 16, 2026",
+    reviewedIso: "2026-12-16",
+    title:
+      "Cape Girardeau County Jail Guide (Jackson): Video Visits, Calls, Postcard Mail, and Courts",
+    description:
+      "The jail's visiting notice and Securus video accounts, collect calls and messages, deposits, the postcard-only mail rule and address, the circuit clerk's criminal and misdemeanor lines, and records for the Cape Girardeau County Jail in Jackson, Missouri.",
+    intro: [
+      "The Cape Girardeau County Jail is run by the Jail Division of the Cape Girardeau County Sheriff's Office, at 216 North Missouri in Jackson. It holds people awaiting trial, people serving sentences, and federal prisoners, and more than 30 corrections officers and deputies staff it in four squads working 12-hour shifts. Medical staff work inside the jail.",
+      "The Sheriff's Office answers around the clock at 573-243-3551; choose option 1 for the jail, or email contactjail@capecountysheriff.org. Administrative hours are weekdays from 8 a.m. to 4:30 p.m."
+    ],
+    sections: [
+      {
+        id: "visiting",
+        heading: "Visits",
+        paragraphs: [
+          "The jail's information page still carries a COVID-19 notice. It says lobby video visits are canceled until further notice, off-site video visits are allowed, and lawyers and probation and parole officers meet people by phone in the old visiting area. It also says clergy visits and worship services are suspended and asks the public not to visit the jail. Call 573-243-3551 to check whether this is still in effect.",
+          "Off-site video visits run through Securus (support 877-578-3658). To open an account, upload a clear photo of your driver's license, state ID, or passport and a selfie without filters, sunglasses, or hats. The account holder must stay on screen for the whole visit, and children may join if that adult stays. Nudity, sexually explicit clothing, drugs, alcohol, tobacco, and posting on social media are not allowed."
+        ],
+        sources: [
+          {
+            label: "Cape Girardeau County Sheriff, Inmate and Facility Information",
+            url: "https://www.capecountysheriff.org/inmate-facility-information"
+          }
+        ]
+      },
+      {
+        id: "phones",
+        heading: "Calls and messages",
+        paragraphs: [
+          "People in custody can make only collect calls, during set hours, through Securus (800-844-6591). Officers do not pass on messages. To block calls, contact the Sheriff's Office or Securus. Electronic messages also go through Securus."
+        ],
+        sources: [
+          {
+            label: "Cape Girardeau County Sheriff, Inmate and Facility Information",
+            url: "https://www.capecountysheriff.org/inmate-facility-information"
+          }
+        ]
+      },
+      {
+        id: "money",
+        heading: "Putting money on an account",
+        paragraphs: [
+          "Deposits go through Access Corrections, online, by phone at 636-888-7004, or at the kiosk in the Sheriff's Office main lobby. The COVID notice on the same page says no personal property of any kind is allowed into the jail."
+        ],
+        sources: [
+          {
+            label: "Cape Girardeau County Sheriff, Inmate and Facility Information",
+            url: "https://www.capecountysheriff.org/inmate-facility-information"
+          }
+        ]
+      },
+      {
+        id: "mail",
+        heading: "Postcard-only mail",
+        paragraphs: [
+          "Personal mail must be a plain white postcard no larger than 5 by 7 inches, sent to the Securus digital mail center. Index cards, photographs, stickers, labels, and stained cards are not accepted. The return address must include your full first and last name. Since March 1, 2023, personal mail sent straight to the Sheriff's Office has been returned to the sender."
+        ],
+        list: [
+          "The person's name and ID number, Cape Girardeau County Jail, C/O Securus Digital Mail Center, PO Box 25957, Tampa, FL 33622."
+        ],
+        sources: [
+          {
+            label: "Cape Girardeau County Sheriff, Inmate and Facility Information",
+            url: "https://www.capecountysheriff.org/inmate-facility-information"
+          }
+        ]
+      },
+      {
+        id: "courts",
+        heading: "Circuit Clerk",
+        paragraphs: [
+          "The Circuit Clerk is in the Cape Girardeau County Courthouse, 203 N. High, Suite 129, Jackson, MO 63755. The criminal divisions answer at 573-243-1755, and misdemeanors and traffic at 573-243-8446. County offices are open weekdays from 8 a.m. to 4:30 p.m. Missouri court cases can be looked up on the state courts' online case search."
+        ],
+        sources: [
+          {
+            label: "Cape Girardeau County, Circuit Clerk",
+            url: "https://www.capecounty.us/circuit-clerk"
+          }
+        ]
+      },
+      {
+        id: "records-programs",
+        heading: "Reports and programs",
+        paragraphs: [
+          "Sheriff's reports are usually available within five to seven business days, and some need approval from the prosecuting attorney under Missouri's Sunshine Law. Fingerprinting is offered at 216 N. Missouri St.",
+          "The jail uses a step-by-step classification system and runs trusty programs, out-of-cell activities when allowed, and community-focused rehabilitation programs."
+        ],
+        sources: [
+          {
+            label: "Cape Girardeau County Sheriff, FAQs",
+            url: "https://www.capecountysheriff.org/faqs"
+          },
+          {
+            label: "Cape Girardeau County Sheriff, Corrections",
+            url: "https://www.capecountysheriff.org/corrections"
+          }
+        ]
+      }
+    ],
+    notPublished: [
+      "Whether the COVID-era visiting limits are still in force, and video visit hours and prices",
+      "Call rates and deposit fees",
+      "Where to send legal mail and books",
+      "How and where to post bond",
+      "Release times, property pickup, and medication drop-off",
+      "Records and fingerprint fees, and work release"
+    ]
+  },
+
+  "oklahoma/muskogee-county": {
+    facilityName: "Muskogee County Jail",
+    reviewedAt: "December 16, 2026",
+    reviewedIso: "2026-12-16",
+    title:
+      "Muskogee County Jail Guide: Online Visits, Messages, Commissary, and the New Mail Rules",
+    description:
+      "Online-only visiting through NCIC, message and photo prices, commissary deadlines and deposits, the mail-scanning address and page limits, where legal mail and books go, and the Court Clerk for the Muskogee County Jail in Oklahoma.",
+    intro: [
+      "The Muskogee County Jail is at 122 South 3rd Street in Muskogee and is run by the Muskogee County Sheriff's Office. The jail's number is 918-682-7851.",
+      "The Sheriff's Office is at 220 State Street (918-687-0202). The Sheriff's website lists administration hours as weekdays from 8:30 a.m. to 4:30 p.m., while the county site lists 8 a.m. to 4 p.m. Dispatch works around the clock."
+    ],
+    sections: [
+      {
+        id: "visiting",
+        heading: "Online visits",
+        paragraphs: [
+          "Family and friends visit online only, through NCIC, and should not come to the jail to visit. In-person visits are only for lawyers and other approved professionals, who arrange them with the jail directly. Visiting can be limited or suspended for security or discipline."
+        ],
+        sources: [
+          {
+            label: "Muskogee County Sheriff, Visitation",
+            url: "https://www.muskogeeso.org/visitation"
+          }
+        ]
+      },
+      {
+        id: "messages",
+        heading: "Messages and photos",
+        paragraphs: [
+          "Messages through NCIC cost 25 cents each, and pictures and documents 35 cents each, with no limit on how many you send. People in custody read them on kiosks in the jail."
+        ],
+        sources: [
+          {
+            label: "Muskogee County Sheriff, Inmate Mail",
+            url: "https://www.muskogeeso.org/inmate-mail"
+          }
+        ]
+      },
+      {
+        id: "money",
+        heading: "Commissary and deposits",
+        paragraphs: [
+          "Commissary orders must be placed by lockdown on Wednesday night and are usually delivered on Friday, or the next business day after a holiday. Money can be added at the lobby kiosk with cash or a credit card, online through JailATM, or by mailing a money order with the person's name. Do not send money orders to the Longview mail center; they are returned. The Sheriff's pages do not give a separate money order address, so call the jail first."
+        ],
+        sources: [
+          {
+            label: "Muskogee County Sheriff, Commissary",
+            url: "https://www.muskogeeso.org/commissary"
+          },
+          {
+            label: "Muskogee County Sheriff, Inmate Mail",
+            url: "https://www.muskogeeso.org/inmate-mail"
+          }
+        ]
+      },
+      {
+        id: "mail",
+        heading: "Personal mail",
+        paragraphs: [
+          "Since September 24, 2026, mail sent straight to the jail has been returned. Personal letters go to a scanning center in Texas and must include a complete return address. Each letter can be up to five pages, no larger than 8½ by 11 inches, written on the front only, with one photo per mailing; anything else sends the whole letter back. Originals are destroyed after scanning."
+        ],
+        list: [
+          "The person's name and SO number, Muskogee County Jail, PO Box 591, Longview, Texas 75606."
+        ],
+        sources: [
+          {
+            label: "Muskogee County Sheriff, Inmate Mail",
+            url: "https://www.muskogeeso.org/inmate-mail"
+          }
+        ]
+      },
+      {
+        id: "legal-mail-books",
+        heading: "Legal mail, books, and magazines",
+        paragraphs: [
+          "Legal and medical mail must not go to Longview. Send it to the jail address below. Magazines, newspapers, bulk mail, and books are also sent straight to the jail."
+        ],
+        list: [
+          "Muskogee County Jail, the person's name and SO number, 122 S. 3rd St., Muskogee, OK 74401."
+        ],
+        sources: [
+          {
+            label: "Muskogee County Sheriff, Inmate Mail",
+            url: "https://www.muskogeeso.org/inmate-mail"
+          }
+        ]
+      },
+      {
+        id: "court",
+        heading: "Court Clerk",
+        paragraphs: [
+          "In Oklahoma, one Court Clerk handles all district court cases, felonies and misdemeanors alike. The Muskogee County Court Clerk's office is at 200 State Street, 2nd floor (918-682-7873) and lists its hours as 8 a.m. to 4:30 p.m. The county's page links a court records search for case lookups."
+        ],
+        sources: [
+          { label: "Muskogee County, Contact", url: "https://muskogee.okcounties.org/contact" }
+        ]
+      }
+    ],
+    notPublished: [
+      "Online visit hours and prices",
+      "The phone provider and call rates",
+      "Deposit fees, and where to mail money orders",
+      "How and where to post bond",
+      "Release times, property pickup, and medication drop-off",
+      "How to request records, and records fees"
+    ]
+  },
+
+  "georgia/houston-county": {
+    facilityName: "Houston County Detention Center",
+    reviewedAt: "December 16, 2026",
+    reviewedIso: "2026-12-16",
+    title:
+      "Houston County Detention Center Guide (Perry): Video Visits, Medical Care, Courts, and Records",
+    description:
+      "Video visit rules and prices, attorney visit hours, medical and mental health care, who serves time at the jail, the Superior, State, and Magistrate Court clerks, case search, and Sheriff's records and fingerprint fees for the Houston County Detention Center in Georgia.",
+    intro: [
+      "The Houston County Detention Center is a direct-supervision jail run by the Houston County Sheriff's Office. It opened in 2002, can hold 665 people, and houses men and women aged 17 and older. People with misdemeanor sentences of up to a year serve them here. People sentenced on felonies stay until the Georgia Department of Corrections picks them up.",
+      "The Detention Center's number is 478-218-4900. The Sheriff's Office in Perry is at 201 Perry Parkway (478-218-4790), and its Warner Robins office is at 202 Carl Vinson Parkway (478-542-2125). The county's pages do not give the Detention Center's own street address."
+    ],
+    sections: [
+      {
+        id: "visiting",
+        heading: "Video visits",
+        paragraphs: [
+          "Family and friends visit by video through Pay Tel. To sign up, you send a photo of yourself and a photo ID that staff can read. Remote visits last 20 minutes and currently cost 30 cents a minute. The lobby kiosks normally allow one free 30-minute visit a week, but the county says they are not in service right now.",
+          "All visits are monitored. Breaking a visiting rule means losing visits for at least 30 days, and posting photos or video of a visit leads to a permanent ban."
+        ],
+        sources: [
+          {
+            label: "Houston County, Detention Center",
+            url: "https://www.houstoncountyga.gov/government/detention-center.cms"
+          }
+        ]
+      },
+      {
+        id: "professional-visits",
+        heading: "Attorney and court visits",
+        paragraphs: [
+          "In-person visits are only for lawyers and court staff, on weekdays from 8 to 11:30 a.m. and 1 to 4:30 p.m. Visits at other times need approval in advance."
+        ],
+        sources: [
+          {
+            label: "Houston County, Detention Center",
+            url: "https://www.houstoncountyga.gov/government/detention-center.cms"
+          }
+        ]
+      },
+      {
+        id: "medical-programs",
+        heading: "Medical care and jail work",
+        paragraphs: [
+          "The jail has a 24-hour medical unit with full-time nurses, physician assistants, and dentists. Mental health care is provided by Correct Health.",
+          "People in custody work as inmate workers, doing cleaning, laundry, and maintenance. Ministry and AA services are being restarted. The county also posts the jail's quarterly reports required by state law."
+        ],
+        sources: [
+          {
+            label: "Houston County, Detention Center",
+            url: "https://www.houstoncountyga.gov/government/detention-center.cms"
+          }
+        ]
+      },
+      {
+        id: "courts",
+        heading: "Courts and case search",
+        paragraphs: [
+          "Felonies go through the Superior Court Clerk at 201 N. Perry Parkway in Perry, open from 8:30 a.m. to 5 p.m. (criminal 478-218-4730). Standard copies cost $1, and certified copies $2.50 for the first page and 50 cents for each page after that. Misdemeanors such as battery and criminal trespass are handled by the State Court Clerk at 201 Perry Parkway (478-218-4970). Superior and State Court cases can be searched on the county's online court records system.",
+          "Magistrate Court is at 89 Cohen Walker Drive in Warner Robins and is open from 8:30 a.m. to 4:30 p.m. (478-987-4695)."
+        ],
+        sources: [
+          {
+            label: "Houston County, Superior Court Clerk",
+            url: "https://www.houstoncountyga.gov/government/superior-court-clerk.cms"
+          },
+          {
+            label: "Houston County, State Court Clerk",
+            url: "https://www.houstoncountyga.gov/government/state-court-clerk.cms"
+          },
+          {
+            label: "Houston County, Misdemeanor State Court Clerk",
+            url: "https://www.houstoncountyga.gov/government/misdemeanor-state-court-clerk.cms"
+          },
+          {
+            label: "Houston County, Magistrate Court",
+            url: "https://www.houstoncountyga.gov/government/magistrate-court.cms"
+          }
+        ]
+      },
+      {
+        id: "records",
+        heading: "Sheriff's records and fingerprints",
+        paragraphs: [
+          "The Sheriff's Records Division is at 478-542-2130, and open records requests are handled by Sheriff's Office administration. The office is open weekdays from 8 a.m. to 5 p.m."
+        ],
+        list: [
+          "Criminal history check: $20, cash only with correct change, at the front desk at any hour (478-542-2080).",
+          "Record restriction: $25 to the Sheriff's Office plus $25 to the Georgia Crime Information Center.",
+          "Fingerprinting: $20, cash only, by appointment on weekdays from 8 a.m. to 4:30 p.m."
+        ],
+        sources: [
+          {
+            label: "Houston County, Warrants and Records",
+            url: "https://www.houstoncountyga.gov/government/warrants-and-records.cms"
+          }
+        ]
+      },
+      {
+        id: "what-to-ask",
+        heading: "What to ask the jail",
+        paragraphs: [
+          "The county's pages do not cover calls, money, mail, bonds, or release. Before you send money or mail, or come to post a bond, call the Detention Center at 478-218-4900 and ask how it is done now. A listing on the roster is a record of a booking, not a finding of guilt."
+        ],
+        sources: [
+          {
+            label: "Houston County, Detention Center",
+            url: "https://www.houstoncountyga.gov/government/detention-center.cms"
+          }
+        ]
+      }
+    ],
+    notPublished: [
+      "The Detention Center's street address",
+      "Phone provider, rates, and messaging",
+      "How to put money on an account",
+      "The mailing address and mail rules",
+      "How and where to post bond",
+      "Release times, property pickup, and medication drop-off",
+      "How victims sign up for release notices"
+    ]
+  },
+
+  "florida/walton-county": {
+    facilityName: "Walton County Jail",
+    reviewedAt: "December 16, 2026",
+    reviewedIso: "2026-12-16",
+    title:
+      "Walton County Jail Guide (DeFuniak Springs): Visits, Calls, Deposits, Mail, Medical Fees, and Property",
+    description:
+      "Video visiting hours and dress code, GettingOut calls and messages, deposits and commissary limits, the mail-scanning address and legal mail, approved bondsmen, property pickup, medical fees, programs, records, and VINE for the Walton County Jail in Florida.",
+    intro: [
+      "The Walton County Jail in DeFuniak Springs is run by the Walton County Sheriff's Office. It has 596 beds and holds about 500 people on an average day, and it has been accredited by the Florida Corrections Accreditation Commission since February 2010.",
+      "The jail's number is 850-892-8196, and the Sheriff's non-emergency line is 850-892-8111. Legal mail goes to the jail at 40 Sheriff Circle."
+    ],
+    sections: [
+      {
+        id: "visiting",
+        heading: "Video visits",
+        paragraphs: [
+          "All visits are by video, either at the jail or remotely. On-site visits run every day from 8 to 11:45 a.m. and 1 to 4:30 p.m. Central time, and visitors who come on site get one free 15-minute phone call a week. Contact visits are allowed only in very rare cases with approval in advance. Former inmates cannot visit until 60 days after their release.",
+          "Remote visits are paid by the visitor through a GettingOut account and are billed only for the time used, with no fee for late or missed visits (help: 866-516-0115, option 2). Visitors can also send one-minute video messages and texts of up to 1,000 characters."
+        ],
+        list: [
+          "Dress modestly, with a shirt and shoes.",
+          "No shorts above mid-thigh or skirts above the knee.",
+          "Nothing tight or see-through."
+        ],
+        sources: [
+          {
+            label: "Walton County Jail, Inmate Handbook",
+            url: "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf"
+          },
+          {
+            label: "Walton County Sheriff, Inmate Calling",
+            url: "https://waltonso.org/inmate-calling/"
+          }
+        ]
+      },
+      {
+        id: "phones",
+        heading: "Calls and voicemail",
+        paragraphs: [
+          "Phones run through GettingOut by Telmate, and you must verify your identity before you can talk. Only people in custody can start a call. Calls can be prepaid, which the provider says saves up to 50%, or paid by Quick Connect or collect. To leave a voicemail, call 866-516-0115 and choose option 4; to block calls, choose option 5. The housing units have tablets."
+        ],
+        sources: [
+          {
+            label: "Walton County Sheriff, Inmate Calling",
+            url: "https://waltonso.org/inmate-calling/"
+          }
+        ]
+      },
+      {
+        id: "money",
+        heading: "Deposits and commissary",
+        paragraphs: [
+          "Money can be added at the lobby kiosk, online through the commissary deposit service, or by phone at 800-673-7335, and there is a fee. Money orders can be mailed marked Attention Inmate Welfare or brought to the front desk during business hours. Cash and payroll checks are not accepted. Account money can also be used for court costs or bonds.",
+          "Commissary orders must be placed by 10 p.m. Monday for Wednesday delivery, with limits of $150 a week for food and $150 a week for hygiene items. If someone owes money from an earlier booking, half of each deposit goes to that debt. At release, the whole balance goes to the debt first, and anything left is paid on a debit card."
+        ],
+        sources: [
+          {
+            label: "Walton County Jail, Inmate Handbook",
+            url: "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf"
+          },
+          {
+            label: "Walton County Sheriff, Commissary Deposits",
+            url: "https://waltonso.org/deposit-inmate-commissary-funds/"
+          }
+        ]
+      },
+      {
+        id: "mail",
+        heading: "Mail",
+        paragraphs: [
+          "Personal mail is scanned and delivered to tablets, and the jail does not hand out paper personal mail. Photos with nudity, illegal activity, or filters of any kind are rejected, along with other items the handbook lists. Legal mail must be marked Legal Mail, and privileged mail without a return address is destroyed."
+        ],
+        list: [
+          "Personal mail: Walton County Jail, Florida, the person's name and booking number, PO Box 247, Phoenix, Maryland 21131.",
+          "Legal mail: Walton County Jail, c/o the person's full name as booked, 40 Sheriff Circle, DeFuniak Springs, FL 32433."
+        ],
+        sources: [
+          {
+            label: "Walton County Sheriff, Inmate Calling",
+            url: "https://waltonso.org/inmate-calling/"
+          },
+          {
+            label: "Walton County Jail, Inmate Handbook",
+            url: "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf"
+          }
+        ]
+      },
+      {
+        id: "bonds",
+        heading: "Bonds",
+        paragraphs: [
+          "The jail accepts bonds only from the bondsmen on the Sheriff's approved list. Any other bondsman must file a certified power of attorney with the Clerk and show a valid driver's license, a Florida bail bond license, and full business details. Cash bonds can also be paid through Cash Bonds Online at 888-726-6301; tell them it is for Walton County Jail, Florida."
+        ],
+        sources: [
+          { label: "Walton County Sheriff, Bail Bonds", url: "https://waltonso.org/bail-bonds/" }
+        ]
+      },
+      {
+        id: "property-medical",
+        heading: "Property and medical care",
+        paragraphs: [
+          "To pick up property, the person in custody fills out a property release form. You then call to schedule a pickup on weekdays from 8 a.m. to 4 p.m. and bring a valid ID. Property left for more than 60 days is disposed of.",
+          "Some prescription medicine can be brought in by family if the medical section approves it first. Over-the-counter medicine comes only from medical staff or the commissary. Care is given whether or not the person can pay."
+        ],
+        list: [
+          "Booking subsistence fee: $20, then $2 a day.",
+          "Sick call or nurse visit: $10. Staff doctor: $20. Each prescription: $5.",
+          "Emergency room visit: $125. Hospital stay: $250."
+        ],
+        sources: [
+          {
+            label: "Walton County Jail, Inmate Handbook",
+            url: "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf"
+          }
+        ]
+      },
+      {
+        id: "programs-records",
+        heading: "Programs, records, and victim notices",
+        paragraphs: [
+          "Programs include GED classes, heavy equipment, forklift, and construction trade training, ServSafe food safety, OSHA safety, CDL training, farming, parenting, Circle of Security, Living in Balance substance abuse treatment, and help getting an ID. People who work as inmate workers can earn up to five days of gain time a month.",
+          "Public records are requested through the Sheriff's online records portal, or in person on weekdays from 8 a.m. to 4:30 p.m. at 37 S. 10th Street or 10 Sheriff Circle in DeFuniak Springs. Payment is due before records are released. The Sheriff lists the Clerk of Court at 850-892-8115. Victims can sign up for custody notices through VINE at 1-877-846-3435."
+        ],
+        sources: [
+          { label: "Walton County Sheriff, Jail", url: "https://waltonso.org/jail/" },
+          {
+            label: "Walton County Sheriff, Public Records FAQs",
+            url: "https://waltonso.org/public-records-faqs/"
+          },
+          {
+            label: "Walton County Sheriff, Victims' Rights",
+            url: "https://waltonso.org/victims-rights/"
+          }
+        ]
+      }
+    ],
+    notPublished: [
+      "Which IDs visitors need, and remote visit prices",
+      "Call rates and the deposit fee amount",
+      "Rules for sending books and magazines",
+      "Where and when to post a cash bond at the jail",
+      "Release times",
+      "Records fees and Clerk of Court details (the Clerk's site could not be checked)"
+    ]
+  },
+
+  "alabama/st-clair-county": {
+    facilityName: "St. Clair County Jail",
+    reviewedAt: "December 16, 2026",
+    reviewedIso: "2026-12-16",
+    title:
+      "St. Clair County Jail Guide (Pell City): Video Visits, Deposits, Mail, Bonds, and Records",
+    description:
+      "Video visits and calls, deposits and commissary, the jail's mailing address, where bonds are made and property bond rules, the $35 transmittal fee, release funds, the Circuit Clerk, and Sheriff's records for the St. Clair County Jail in Pell City, Alabama.",
+    intro: [
+      "The St. Clair County Jail is at 100 18th Street North in Pell City and is run by the St. Clair County Sheriff's Office. It holds people awaiting sentencing and people serving sentences. The jail lobby is open to the public around the clock.",
+      "The jail's number is 205-814-3525. The Sheriff's offices are in Pell City at 1610 Cogswell Avenue, Suite 206 (205-884-6840), and in Ashville at 48 6th Street, Suite 300 (205-594-2140), both open weekdays from 8 a.m. to 5 p.m."
+    ],
+    sections: [
+      {
+        id: "visiting-phones",
+        heading: "Video visits and calls",
+        paragraphs: [
+          "Video visits are booked through Inmate Sales, run by Combined Public Communications (877-998-5678). Phone accounts are also funded through Inmate Sales. JailATM handles email, video calls, and gift packs."
+        ],
+        sources: [
+          {
+            label: "St. Clair County Sheriff, Corrections",
+            url: "https://www.stclairsheriff.org/corrections"
+          }
+        ]
+      },
+      {
+        id: "money",
+        heading: "Deposits and commissary",
+        paragraphs: [
+          "The jail does not take cash or money orders. Deposits are made at the lobby kiosk or online through JailATM, and money on an account can be applied to debts the person owes. Commissary is delivered on Fridays, though holidays can change that. For money questions, call 205-814-3508. At release, any money left on the account is paid by debit card or check."
+        ],
+        sources: [
+          {
+            label: "St. Clair County Sheriff, Corrections",
+            url: "https://www.stclairsheriff.org/corrections"
+          }
+        ]
+      },
+      {
+        id: "mail",
+        heading: "Mail",
+        paragraphs: [
+          "Mail goes to the jail, and everything except legal mail is searched. Release checks from other agencies go to the Sheriff's Office, attention of the money clerk, at 1610 Cogswell Ave, Ste 206, Pell City, AL 35125."
+        ],
+        list: [
+          "The person's name, St. Clair County Jail, 100 18th St. North, Pell City, AL 35125."
+        ],
+        sources: [
+          {
+            label: "St. Clair County Sheriff, Corrections",
+            url: "https://www.stclairsheriff.org/corrections"
+          }
+        ]
+      },
+      {
+        id: "bonds",
+        heading: "Making a bond",
+        paragraphs: [
+          "All bonds are made at a Sheriff's Office, either 48 6th Street in Ashville or 1610 Cogswell Avenue in Pell City, not at the jail. The Sheriff approves property bonds. Property in another county also needs that county sheriff's approval, and any property bond over $50,000 must also be approved by a captain or higher.",
+          "Under a 2012 state law, a $35 transmittal fee is paid to the Circuit Clerk for each bond. It must be paid in cash; checks are not accepted."
+        ],
+        sources: [
+          {
+            label: "St. Clair County Sheriff, Corrections",
+            url: "https://www.stclairsheriff.org/corrections"
+          },
+          {
+            label: "St. Clair County Sheriff, Contact",
+            url: "https://www.stclairsheriff.org/contact"
+          }
+        ]
+      },
+      {
+        id: "courts",
+        heading: "Circuit Clerk",
+        paragraphs: [
+          "The Circuit Clerk is in the St. Clair County Courthouse, 100 6th Avenue North, Suite 400, Ashville, AL 35953, and is open weekdays from 8 a.m. to 5 p.m. Call 205-594-2184 in Ashville or 205-338-2511 for the Pell City office. Alabama court records can be searched online through Alacourt, which charges a fee."
+        ],
+        sources: [{ label: "St. Clair County Circuit Clerk", url: "https://stclair.alacourt.gov/" }]
+      },
+      {
+        id: "records",
+        heading: "Records and property",
+        paragraphs: [
+          "Public records requests must be made on the Sheriff's official form, with proof of Alabama residency. The office has up to 10 days to acknowledge a request and 15 business days to fill or deny it. Do not pay until you are told the cost. An incident report copy costs $3 in cash, and fingerprint cards are made at the jail for free.",
+          "Property seized as evidence is released only with a court order; call 205-505-5161."
+        ],
+        sources: [
+          {
+            label: "St. Clair County Sheriff, Public Records Request",
+            url: "https://www.stclairsheriff.org/public-records-request"
+          },
+          { label: "St. Clair County Sheriff, FAQs", url: "https://www.stclairsheriff.org/faqs" }
+        ]
+      }
+    ],
+    notPublished: [
+      "Visiting hours, ID rules, and dress code",
+      "Call rates and deposit fees",
+      "Rules for photos, postcards, and books",
+      "Bond hours outside office hours",
+      "Picking up personal property and medication drop-off",
+      "Medical care, programs, and victim notification"
+    ]
   }
 };
 
