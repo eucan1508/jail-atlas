@@ -476,13 +476,15 @@ const INDIANA_CHARGE_TEXT =
 const INDIANA_COURT_ORDER_TEXT = new RegExp(
   INDIANA_CHARGE_TEXT.source.replace("^Charge: ", "^Court Order ?: ")
 );
-// Louisiana portals file entries under "Charge:", "ONSITE CHARGE:", "WARRANT:", or an agency
-// heading ("P & P : ..."). The code is a Revised Statute with a colon ("14:30.1", "40:966 A(1)",
-// "14:98A(1)", "15:571.11.1"), a local ordinance, article, or bare number ("City Ord 123", "123"), or a lone
-// period when none was entered; the offense can start with a digit ("2ND DEGREE BATTERY").
-const LOUISIANA_HEADING = String.raw`(Charge|ONSITE CHARGE|WARRANT|[A-Z][A-Za-z]{0,20} & [A-Z][A-Za-z]{0,20})`;
-const LOUISIANA_STATUTE = String.raw`\d{1,2}:\d{1,4}(?:[.-]\d{1,4}){0,3}(?: ?[A-Z]{1,2})?(?: ?\([0-9A-Za-z]{1,3}\))*`;
-const LOUISIANA_LOCAL_CODE = String.raw`(?:[A-Za-z]{1,12}(?: [A-Za-z]{1,12})? )?\d{1,5}[A-Za-z]?`;
+// Louisiana portals file entries under a heading that says why the person is held ("Charge:",
+// "ONSITE CHARGE:", "WARRANT:", "DISTRICT COURT:", "HOLDING OTHER AGENCY:", "P & P :"). The code
+// is a Revised Statute with a colon ("14:30.1", "40:966 A(1)", "14:98A(1)", "15:571.11.1",
+// "14:35.3L", "14:67/B"), a local ordinance, article, or bare number ("City Ord 123", "Art 899",
+// "LA RS 32-1(B)", "123"), or a lone period when none was entered; the offense can start with a
+// digit ("2ND DEGREE BATTERY").
+const LOUISIANA_HEADING = String.raw`([A-Z][A-Za-z]{0,20}(?: (?:&|[A-Za-z]{1,20})){0,4})`;
+const LOUISIANA_STATUTE = String.raw`\d{1,2}:\d{1,4}(?:[.-]\d{1,4}){0,3}[A-Z]{0,2}(?:\/[A-Z0-9]{1,3})?(?: ?[A-Z]{1,2})?(?: ?\([0-9A-Za-z]{1,3}\))*`;
+const LOUISIANA_LOCAL_CODE = String.raw`(?:[A-Za-z]{1,12}(?: [A-Za-z]{1,12}){0,2} )?\d{1,5}(?:-\d{1,4})?[A-Za-z]?(?:\([0-9A-Za-z]{1,3}\))*`;
 const LOUISIANA_CHARGE_TEXT = new RegExp(
   String.raw`^${LOUISIANA_HEADING} ?: (?:(${LOUISIANA_STATUTE}|${LOUISIANA_LOCAL_CODE})|\.) - (\S.{0,999})$`
 );
@@ -683,10 +685,11 @@ export function parseJailPortalHoldReason(
     const court = statute ? null : head.match(LOUISIANA_COURT_CHARGE_TEXT);
     const heading = statute?.[1] ?? court?.[1];
     if (heading !== undefined) {
+      // Headings printed in capitals ("DISTRICT COURT") are shown in title case.
       const label = /charge$/i.test(heading)
         ? "Charge"
-        : heading === "WARRANT"
-          ? "Warrant"
+        : heading === heading.toUpperCase()
+          ? heading.toLowerCase().replace(/\b[a-z]/g, (letter) => letter.toUpperCase())
           : heading;
       return statute
         ? { label, statuteCode: statute[2] ?? null, description: statute[3]!, bond }
