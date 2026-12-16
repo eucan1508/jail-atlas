@@ -4859,59 +4859,6 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
-  "louisiana/terrebonne-parish": {
-    facilityName: "Jerry J. Larpenter Criminal Justice Complex",
-    address: "3211 Grand Caillou Road, Houma, LA 70363",
-    phone: "985-857-0361",
-    operatedBy: "Terrebonne Parish Sheriff's Office",
-    reviewedAt: "December 16, 2026",
-    overview:
-      "The Terrebonne Parish Sheriff's Office runs the Jerry J. Larpenter Criminal Justice Complex at 3211 Grand Caillou Road in Houma; some Sheriff's pages still call it the Terrebonne Parish Criminal Justice Complex. The jail answers at 985-857-0361. The Sheriff's headquarters is in Gray, and dispatch is 985-876-2500.",
-    contactSourceLabel: "Official Contact Us page",
-    contactSourceUrl: "https://www.tpso.net/contact-us",
-    sections: [
-      {
-        title: "Visits, calls, and messages",
-        body: "Family video visits, messaging, and phone calls all go through City Tele Coin, by its website or app; to set up calls, phone 1-318-746-1114. The Sheriff's site gives no family visiting schedule and does not mention in-person family visits. Attorneys can visit in person, through glass, from 8 a.m. to 9 p.m. outside the meal breaks (10:30 a.m. to 12:30 p.m. and 3:30 to 5 p.m.), after emailing booking@tpso.net a day ahead.",
-        sourceLabel: "Official Inmate Services page",
-        sourceUrl: "https://www.tpso.net/inmateservices"
-      },
-      {
-        title: "Money and commissary",
-        body: "Commissary money goes through TouchPay: call 1-866-232-1899 or go online with facility number 270360. Kiosks are in the jail lobby and at the Courthouse Annex, 7856 Main Street, Houma, from 8 a.m. to 4 p.m. on weekdays. Phone deposits post at once and online deposits take 24 hours. Money orders, made out to the inmate, are mailed to JJLCJC, 3211 Grand Caillou Road, Houma, LA 70363.",
-        sourceLabel: "Official Inmate Services page",
-        sourceUrl: "https://www.tpso.net/inmateservices"
-      },
-      {
-        title: "Mail and property",
-        body: "Letters and legal mail are not sent to Houma. Address them to the inmate's name and BOI number, Terrebonne Parish Jail, 4506 Marlena St, Unit 22, Bossier City, LA 71111. Property can be picked up at the jail Monday through Friday from 1 to 3 p.m., by appointment only. A letter of incarceration costs $15 per incarceration.",
-        sourceLabel: "Official Inmate Services page",
-        sourceUrl: "https://www.tpso.net/inmateservices"
-      },
-      {
-        title: "Court records",
-        body: "The Terrebonne Parish Clerk of Court is at 7856 Main Street, Houma, open 8:30 a.m. to 4:30 p.m. on weekdays (985-868-5660). Its Criminal Records Department on the first floor keeps felony, misdemeanor, and traffic records. Online criminal dockets need a paid subscription. A listing is a record of a booking, not a finding of guilt.",
-        sourceLabel: "Official Clerk of Court criminal records page",
-        sourceUrl: "https://terrebonneclerk.org/criminal-records/"
-      }
-    ],
-    faq: [
-      {
-        question: "Where do I send mail to someone in the Terrebonne Parish jail?",
-        answer:
-          "Write the inmate's name and BOI number, then Terrebonne Parish Jail, 4506 Marlena St, Unit 22, Bossier City, LA 71111. Legal mail goes to the same address."
-      },
-      {
-        question: "How do I put money on a Terrebonne Parish inmate's account?",
-        answer:
-          "Use TouchPay at 1-866-232-1899 or online with facility number 270360, a lobby kiosk at the jail or the Courthouse Annex, or mail a money order made out to the inmate."
-      },
-      {
-        question: "How do I call or video visit someone in the Terrebonne Parish jail?",
-        answer: "Both go through City Tele Coin. For phone calls, start at 1-318-746-1114."
-      }
-    ]
-  },
   "louisiana/st-charles-parish": {
     facilityName: "Nelson Coleman Correctional Center",
     address: "5061 Highway 3127, Killona, LA 70057",
@@ -4962,6 +4909,60 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "How do I send money or mail to someone in the St. Charles Parish jail?",
         answer: "The Sheriff's site does not explain this. Call the jail at 985-783-1164 and ask."
+      }
+    ]
+  },
+  "louisiana/st-john-the-baptist-parish": {
+    facilityName: "Lt. Sherman Walker Correctional Facility",
+    address: "100 Deputy Barton Granier Dr., LaPlace, LA 70068",
+    phone: "985-359-8622",
+    operatedBy: "St. John the Baptist Parish Sheriff's Office",
+    reviewedAt: "December 16, 2026",
+    overview:
+      "The St. John the Baptist Parish Sheriff's Office runs the Lt. Sherman Walker Correctional Facility at 100 Deputy Barton Granier Drive in LaPlace. It opened in February 1997 as a 300-bed jail. The Corrections Division and booking desk answer at 985-359-8622. The Sheriff's site does not give visiting, phone, mail, or bond instructions, so call the jail for those.",
+    contactSourceLabel: "Official Parish Prison page",
+    contactSourceUrl: "https://stjohnsheriff.org/crime-arrests/parish-prison/",
+    sections: [
+      {
+        title: "Money and commissary",
+        body: "A kiosk in the intake and booking lobby takes cash only, at any hour, and the money posts at once; you need the person's CCN number. Card deposits can be made online through Forecomm Solutions and also post at once. Money orders can be mailed and take one to three business days. The Sheriff's site does not list fees.",
+        sourceLabel: "Official Inmate Money and Commissary page",
+        sourceUrl: "https://stjohnsheriff.org/inmate_money_and_commissary/"
+      },
+      {
+        title: "Jail contacts and booking",
+        body: "The Corrections Division and the booking desk share the number 985-359-8622 (booking also answers at 985-359-8623); the fax is 985-653-7418. The state Department of Corrections lists the jail as the Sherman Walker Correctional Center at 985-359-8716.",
+        sourceLabel: "Official Division Directory",
+        sourceUrl: "https://stjohnsheriff.org/about-us/division-directory/"
+      },
+      {
+        title: "Victim notification",
+        body: "The Sheriff points victims to Louisiana's victim notification program, LAVNS, at 1-866-528-6748 or through VINE. For help, call 985-652-9513, extension 8702. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Victim Notification page",
+        sourceUrl: "https://stjohnsheriff.org/louisiana-victims-notification-program/"
+      },
+      {
+        title: "Records requests",
+        body: "A record check costs $10 a person. Printed documents up to five pages cost $25, a CD costs $50, and mailing adds $10.",
+        sourceLabel: "Official Public Records page",
+        sourceUrl: "https://stjohnsheriff.org/public-records-request-cost-requirements/"
+      }
+    ],
+    faq: [
+      {
+        question: "How do I put money on a St. John the Baptist Parish inmate's account?",
+        answer:
+          "Use the cash-only kiosk in the booking lobby with the person's CCN number, deposit by card online through Forecomm Solutions, or mail a money order."
+      },
+      {
+        question: "How do I reach the St. John the Baptist Parish jail?",
+        answer: "Call the Corrections Division and booking desk at 985-359-8622."
+      },
+      {
+        question:
+          "How do I find out when someone is released from the St. John the Baptist Parish jail?",
+        answer:
+          "Register with Louisiana's victim notification line, LAVNS, at 1-866-528-6748, or through VINE."
       }
     ]
   },

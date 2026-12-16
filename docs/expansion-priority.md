@@ -458,15 +458,15 @@ roster linked from an official site).
 Checked at the source on 2026-12-16, after the Indiana list ran out. Louisiana's jails are run by
 parish sheriffs. Ranked by parish size; blank-charge rates are checked in the GitHub dry run.
 
-| #   | Parish               | Source                                                                  | Status                                                                    |
-| --- | -------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| 1   | Jefferson            | Sheriff's inmate list                                                   | Skipped 2026-12-16 (about 1% of charges cut off at 30 letters; shows DOB) |
-| 2   | Terrebonne           | Sheriff's jail portal (portal-la-terrebonne-911.centralsquarecloud.com) | Added 2026-12-16                                                          |
-| 3   | St. Charles          | Sheriff's jail portal (stcharles-so-la.zuercherportal.com)              | Added 2026-12-16                                                          |
-| 4   | St. John the Baptist | Sheriff's jail portal (stjohn-so-la.zuercherportal.com)                 | Next                                                                      |
-| 5   | Iberville            | Sheriff's jail portal (iberville-911-la.zuercherportal.com)             | Next                                                                      |
-| 6   | Assumption           | Sheriff's jail portal (portal.la-assumption-so.centralsquarecloud.com)  | Next                                                                      |
-| 7   | St. Mary, Evangeline | Paged rosters                                                           | Owner's call (paged lists)                                                |
+| #   | Parish               | Source                                                                  | Status                                                                                                              |
+| --- | -------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| 1   | Jefferson            | Sheriff's inmate list                                                   | Skipped 2026-12-16 (about 1% of charges cut off at 30 letters; shows DOB)                                           |
+| 2   | Terrebonne           | Sheriff's jail portal (portal-la-terrebonne-911.centralsquarecloud.com) | Skipped 2026-12-16 (charge codes are free text in many shapes, some with no heading; not readable without guessing) |
+| 3   | St. Charles          | Sheriff's jail portal (stcharles-so-la.zuercherportal.com)              | Added 2026-12-16                                                                                                    |
+| 4   | St. John the Baptist | Sheriff's jail portal (stjohn-so-la.zuercherportal.com)                 | Added 2026-12-16                                                                                                    |
+| 5   | Iberville            | Sheriff's jail portal (iberville-911-la.zuercherportal.com)             | Next                                                                                                                |
+| 6   | Assumption           | Sheriff's jail portal (portal.la-assumption-so.centralsquarecloud.com)  | Next                                                                                                                |
+| 7   | St. Mary, Evangeline | Paged rosters                                                           | Owner's call (paged lists)                                                                                          |
 
 Not usable: Lafourche (406 block), East Baton Rouge (its robots.txt disallows ClaudeBot), Calcasieu,
 Iberia, Concordia (5 a page), Ouachita, Ascension (paged, with release dates), Livingston,
@@ -507,7 +507,7 @@ method when it is reachable again.
 | 10  | Kentucky     | 29.8       | 21,090         | Started 2026-12-09; Grayson added, list ran out       |
 | 11  | Virginia     | 28.9       | 20,394         | Checked 2026-12-10; no jail passes                    |
 | 12  | Indiana      | 27.2       | 19,220         | Started 2026-12-10; Jefferson and Wayne added         |
-| 13  | Louisiana    | 26.9       | 18,991         | Started 2026-12-16; Terrebonne and St. Charles added  |
+| 13  | Louisiana    | 26.9       | 18,991         | Started 2026-12-16; St. Charles and St. John added    |
 | 14  | New York     | 23.0       | 16,223         | About a third is New York City (city-run jails)       |
 | 15  | Arizona      | 15.0       | 10,575         | Mostly Maricopa County                                |
 | 16  | Wisconsin    | 15.0       | 10,568         |                                                       |

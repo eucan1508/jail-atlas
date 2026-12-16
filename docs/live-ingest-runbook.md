@@ -277,10 +277,11 @@ with the adapter records disabled and publication approval off.
    pnpm --filter @jail-atlas/ingest-worker dev -- run --state=IN --dry-run
    ```
 
-   Louisiana runs Terrebonne and St. Charles parishes through the shared jail-portal adapter:
+   Louisiana runs St. Charles and St. John the Baptist parishes through the shared jail-portal
+   adapter:
 
    ```text
-   SOURCE_HOST_ALLOWLIST=portal-la-terrebonne-911.centralsquarecloud.com,stcharles-so-la.zuercherportal.com
+   SOURCE_HOST_ALLOWLIST=stcharles-so-la.zuercherportal.com,stjohn-so-la.zuercherportal.com
    pnpm --filter @jail-atlas/ingest-worker dev -- run --state=LA --dry-run
    ```
 

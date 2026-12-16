@@ -2777,23 +2777,7 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
     officialSourceLabel: "Wayne County Sheriff's jail portal",
     sourceStatus: "audit_pending"
   },
-  {
-    state: "louisiana",
-    stateName: "Louisiana",
-    county: "Terrebonne Parish",
-    slug: "terrebonne-parish",
-    publishedAt: "2026-12-16",
-    seatCity: "Houma",
-    h1: "Terrebonne Parish Jail Roster & Inmate Search",
-    title: "Terrebonne Parish, LA Jail Roster & Inmate Search - JailAtlas.com",
-    description:
-      "Search Terrebonne Parish, Louisiana current-inmate information for the Jerry J. Larpenter Criminal Justice Complex in Houma from the Sheriff's jail portal, with each charge or hold, its statute, bond, and capture time.",
-    article:
-      "The Terrebonne Parish Sheriff's Office links a jail portal from its Inmate Services page that shows who is held at the Jerry J. Larpenter Criminal Justice Complex in Houma. This page shows each person held there with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
-    officialSourceUrl: "https://portal-la-terrebonne-911.centralsquarecloud.com/inmates",
-    officialSourceLabel: "Terrebonne Parish Sheriff's jail portal",
-    sourceStatus: "audit_pending"
-  },
+
   {
     state: "louisiana",
     stateName: "Louisiana",
@@ -2809,6 +2793,23 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
       "The St. Charles Parish Sheriff's Office links a jail portal from its Jail Roster page that shows who is held at the Nelson Coleman Correctional Center in Killona. This page shows each person held there with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
     officialSourceUrl: "https://stcharles-so-la.zuercherportal.com/#/inmates",
     officialSourceLabel: "St. Charles Parish Sheriff's jail portal",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "louisiana",
+    stateName: "Louisiana",
+    county: "St. John the Baptist Parish",
+    slug: "st-john-the-baptist-parish",
+    publishedAt: "2026-12-16",
+    seatCity: "Edgard",
+    h1: "St. John the Baptist Parish Jail Roster & Inmate Search",
+    title: "St. John the Baptist Parish, LA Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search St. John the Baptist Parish, Louisiana current-inmate information for the Sherman Walker Correctional Facility in LaPlace from the Sheriff's jail portal, with each charge or hold, its statute, bond, and capture time.",
+    article:
+      "The St. John the Baptist Parish Sheriff's Office links a jail portal from its Parish Prison page that shows who is held at the Lt. Sherman Walker Correctional Facility in LaPlace. This page shows each person held there with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
+    officialSourceUrl: "https://stjohn-so-la.zuercherportal.com/#/inmates",
+    officialSourceLabel: "St. John the Baptist Parish Sheriff's jail portal",
     sourceStatus: "audit_pending"
   },
 
