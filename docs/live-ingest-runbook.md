@@ -277,6 +277,13 @@ with the adapter records disabled and publication approval off.
    pnpm --filter @jail-atlas/ingest-worker dev -- run --state=IN --dry-run
    ```
 
+   Louisiana runs Terrebonne and St. Charles parishes through the shared jail-portal adapter:
+
+   ```text
+   SOURCE_HOST_ALLOWLIST=portal-la-terrebonne-911.centralsquarecloud.com,stcharles-so-la.zuercherportal.com
+   pnpm --filter @jail-atlas/ingest-worker dev -- run --state=LA --dry-run
+   ```
+
 4. Review the dry-run output and the source evidence. Only then run the `Approve live source`
    workflow for that specific adapter. The workflow performs the approval transaction with the
    customer-owned `DATABASE_URL`; no one needs to open Neon or paste SQL:

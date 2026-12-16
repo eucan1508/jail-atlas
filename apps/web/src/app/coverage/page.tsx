@@ -51,6 +51,8 @@ export default async function CoveragePage() {
   const showKentucky = publishedKentucky.length > 0 || coveragePreviewAllowed();
   const publishedIndiana = published.filter(({ entry }) => entry.state === "indiana");
   const showIndiana = publishedIndiana.length > 0 || coveragePreviewAllowed();
+  const publishedLouisiana = published.filter(({ entry }) => entry.state === "louisiana");
+  const showLouisiana = publishedLouisiana.length > 0 || coveragePreviewAllowed();
   const stateCount =
     2 + (showTexas ? 1 : 0) + (showArkansas ? 1 : 0) + (showOklahoma ? 1 : 0) + (showMissouri ? 1 : 0) +
     (showKansas ? 1 : 0) +
@@ -63,7 +65,8 @@ export default async function CoveragePage() {
     (showNorthCarolina ? 1 : 0) +
     (showTennessee ? 1 : 0) +
     (showKentucky ? 1 : 0) +
-    (showIndiana ? 1 : 0);
+    (showIndiana ? 1 : 0) +
+    (showLouisiana ? 1 : 0);
   const iowaPublished = publishedIowa.length > 0;
 
   return (
@@ -406,6 +409,24 @@ export default async function CoveragePage() {
               </div>
               <Link className="coverage-state-row__link" href="/coverage/indiana/">
                 Explore Indiana <span aria-hidden="true">↗</span>
+              </Link>
+            </div>
+          ) : null}
+          {showLouisiana ? (
+            <div className="surface-card coverage-state-row">
+              <div>
+                <StatusPill tone={publishedLouisiana.length > 0 ? "current" : "neutral"}>
+                  {publishedLouisiana.length > 0 ? "Active coverage" : "Under review"}
+                </StatusPill>
+                <h3>Louisiana</h3>
+                <p>
+                  {publishedLouisiana.length > 0
+                    ? `${publishedLouisiana.length} public county page${publishedLouisiana.length === 1 ? " is" : "s are"} available.`
+                    : "County pages are prepared for source and publication review."}
+                </p>
+              </div>
+              <Link className="coverage-state-row__link" href="/coverage/louisiana/">
+                Explore Louisiana <span aria-hidden="true">↗</span>
               </Link>
             </div>
           ) : null}

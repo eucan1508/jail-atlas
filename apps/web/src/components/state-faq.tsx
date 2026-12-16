@@ -91,6 +91,11 @@ const stateDetails: Record<
     name: "Indiana",
     correctionsName: "Indiana Department of Correction",
     path: "/coverage/indiana/"
+  },
+  louisiana: {
+    name: "Louisiana",
+    correctionsName: "Louisiana Department of Public Safety and Corrections",
+    path: "/coverage/louisiana/"
   }
 };
 

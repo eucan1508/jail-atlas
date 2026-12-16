@@ -67,6 +67,13 @@ describe("parseLiveCliArguments", () => {
     });
   });
 
+  it("accepts the Louisiana state batch", () => {
+    expect(parseLiveCliArguments(["run", "--state=la", "--dry-run"])).toEqual({
+      dryRun: true,
+      state: "LA"
+    });
+  });
+
   it("accepts the Indiana state batch", () => {
     expect(parseLiveCliArguments(["run", "--state=in", "--dry-run"])).toEqual({
       dryRun: true,

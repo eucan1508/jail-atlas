@@ -283,6 +283,16 @@ shared jail-portal adapter.
 | Jefferson | [Jefferson County Sheriff jail portal](https://jefferson-911-in.zuercherportal.com/#/inmates) | Adapter tested; production approval pending |
 | Wayne     | [Wayne County Sheriff jail portal](https://wayne-so-in.zuercherportal.com/#/inmates)          | Adapter tested; production approval pending |
 
+## Louisiana
+
+Louisiana was added on 2026-12-16, after the Indiana list ran out. Both parishes use the shared
+jail-portal adapter.
+
+| Parish      | Official source                                                                                          | Status                                      |
+| ----------- | -------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| Terrebonne  | [Terrebonne Parish Sheriff jail portal](https://portal-la-terrebonne-911.centralsquarecloud.com/inmates) | Adapter tested; production approval pending |
+| St. Charles | [St. Charles Parish Sheriff jail portal](https://stcharles-so-la.zuercherportal.com/#/inmates)           | Adapter tested; production approval pending |
+
 ## What “API content” means here
 
 The public page will have a stable editorial article, H1, title, meta description, canonical URL,

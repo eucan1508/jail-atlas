@@ -185,6 +185,8 @@ const liveAdapterKeys: Record<string, string> = {
   "kentucky/grayson-county": "grayson-county-ky-current-roster",
   "indiana/jefferson-county": "jefferson-county-in-current-roster",
   "indiana/wayne-county": "wayne-county-in-current-roster",
+  "louisiana/terrebonne-parish": "terrebonne-parish-la-current-roster",
+  "louisiana/st-charles-parish": "st-charles-parish-la-current-roster",
   "oklahoma/mayes-county": "mayes-county-ok-current-roster"
 };
 
@@ -286,7 +288,7 @@ async function readSourceStatus(
       AND co.publication_status = 'published'
       AND st.publication_status = 'published'
       -- Keep in step with stateByCode below; a state missing here never shows any county page.
-      AND st.code IN ('IA', 'MN', 'TX', 'AR', 'OK', 'MO', 'KS', 'AL', 'FL', 'GA', 'SC', 'OH', 'IL', 'NC', 'TN', 'KY', 'IN')
+      AND st.code IN ('IA', 'MN', 'TX', 'AR', 'OK', 'MO', 'KS', 'AL', 'FL', 'GA', 'SC', 'OH', 'IL', 'NC', 'TN', 'KY', 'IN', 'LA')
       AND EXISTS (
         SELECT 1 FROM source_adapters sa
         WHERE sa.source_id = os.id AND sa.adapter_key = os.adapter_key
@@ -313,7 +315,8 @@ async function readSourceStatus(
     NC: "north-carolina",
     TN: "tennessee",
     KY: "kentucky",
-    IN: "indiana"
+    IN: "indiana",
+    LA: "louisiana"
   } as const;
   const expectedState = stateByCode[row.state_code as keyof typeof stateByCode];
   const entry = countyCoverageCatalog.find(

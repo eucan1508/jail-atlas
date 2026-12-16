@@ -290,6 +290,26 @@ export const JEFFERSON_COUNTY_IN_JAIL_PORTAL: JailPortalConfig = {
   chargesWithoutStatute: true
 };
 
+export const TERREBONNE_PARISH_LA_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "terrebonne-parish-la-current-roster",
+  countyName: "Terrebonne Parish",
+  diagnosticPrefix: "TERREBONNE_PARISH_LA",
+  origin: "https://portal-la-terrebonne-911.centralsquarecloud.com",
+  sourcePath: "/inmates",
+  sessionToken: true,
+  inCustodyFilter: "local_date"
+};
+
+export const ST_CHARLES_PARISH_LA_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "st-charles-parish-la-current-roster",
+  countyName: "St. Charles Parish",
+  diagnosticPrefix: "ST_CHARLES_PARISH_LA",
+  origin: "https://stcharles-so-la.zuercherportal.com",
+  sourcePath: "/#/inmates",
+  sessionToken: false,
+  inCustodyFilter: "timestamp_with_filters"
+};
+
 export const WAYNE_COUNTY_IN_JAIL_PORTAL: JailPortalConfig = {
   adapterKey: "wayne-county-in-current-roster",
   countyName: "Wayne County",
@@ -324,7 +344,9 @@ const JAIL_PORTALS = [
   WASHINGTON_COUNTY_TN_JAIL_PORTAL,
   FAYETTE_COUNTY_TN_JAIL_PORTAL,
   JEFFERSON_COUNTY_IN_JAIL_PORTAL,
-  WAYNE_COUNTY_IN_JAIL_PORTAL
+  WAYNE_COUNTY_IN_JAIL_PORTAL,
+  TERREBONNE_PARISH_LA_JAIL_PORTAL,
+  ST_CHARLES_PARISH_LA_JAIL_PORTAL
 ] as const;
 
 /** The portal configuration for an adapter key, or undefined when the key is not a jail portal. */

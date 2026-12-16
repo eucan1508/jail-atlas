@@ -51,5 +51,7 @@ export function guidanceQuestion(title: string, facility: string): string {
   if (topic.includes("bail") || topic.includes("bond") || topic.includes("court")) {
     return `How do bail and court records work for ${facility}?`;
   }
+  if (topic.includes("medical")) return `What medical care and programs does ${facility} offer?`;
+  if (topic.includes("records")) return `How do you request records about ${facility}?`;
   return title;
 }
