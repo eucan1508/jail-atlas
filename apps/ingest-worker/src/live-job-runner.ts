@@ -351,19 +351,21 @@ export function createLiveSourceAdapter(
     // The St. Louis County report is a ~50-page PDF of about 3 MB, the Cerro Gordo County
     // report grows by about 7 KB per person, the Otter Tail County and Freeborn County
     // lists carry a ~30 KB photo per person, and the Roseau County list runs about 200 KB per
-    // printed page; every other source stays at the 1 MB default. The Lake County, OH daily
+    // printed page, and a jail portal list carries a ~4 KB photo per person (Terrebonne Parish's
+    // list passed 3 MB); every other source stays at the 1 MB default. The Lake County, OH daily
     // report carries a photo of each person and runs about 20 MB for 360 people.
     ...(source.adapterKey === LAKE_COUNTY_OH_ADAPTER_KEY ? { maxResponseBytes: 40_000_000 } : {}),
     ...(source.adapterKey === ST_LOUIS_COUNTY_ADAPTER_KEY ||
     source.adapterKey === OTTER_TAIL_COUNTY_ADAPTER_KEY ||
     source.adapterKey === FREEBORN_COUNTY_ADAPTER_KEY ||
     source.adapterKey === ROSEAU_COUNTY_ADAPTER_KEY ||
-    source.adapterKey === JEFFERSON_COUNTY_TX_ADAPTER_KEY
+    source.adapterKey === JEFFERSON_COUNTY_TX_ADAPTER_KEY ||
+    portal !== undefined
       ? { maxResponseBytes: 6_000_000 }
       : {}),
     // The Polk County current list is a single page of about 1 MB, the Woodbury County "All"
     // search runs about 1.4 KB per person, the Cottonwood and Redwood County jail roster
-    // reports about 10-15 KB, a jail portal list carries a ~4 KB photo per person, and the
+    // reports about 10-15 KB, and the
     // Mobile County current-inmates report runs about 400 bytes per person; the Catawba County
     // list is a single page of about 2 MB.
     ...(source.adapterKey === CERRO_GORDO_COUNTY_ADAPTER_KEY ||
@@ -375,8 +377,7 @@ export function createLiveSourceAdapter(
     source.adapterKey === WOODBURY_COUNTY_ADAPTER_KEY ||
     source.adapterKey === TUSCARAWAS_COUNTY_OH_ADAPTER_KEY ||
     source.adapterKey === KNOX_COUNTY_OH_ADAPTER_KEY ||
-    source.adapterKey === CATAWBA_COUNTY_NC_ADAPTER_KEY ||
-    portal !== undefined
+    source.adapterKey === CATAWBA_COUNTY_NC_ADAPTER_KEY
       ? { maxResponseBytes: 3_000_000 }
       : {})
   });
