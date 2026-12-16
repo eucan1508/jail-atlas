@@ -161,8 +161,8 @@ const liveCountyKeys = [
   "kentucky/grayson-county",
   "indiana/jefferson-county",
   "indiana/wayne-county",
-  "louisiana/terrebonne-parish",
   "louisiana/st-charles-parish",
+  "louisiana/st-john-the-baptist-parish",
   "oklahoma/mayes-county"
 ] as const;
 

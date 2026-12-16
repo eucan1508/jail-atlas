@@ -858,14 +858,14 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
   ],
   LA: [
     {
-      countySlug: "terrebonne",
-      adapterKey: "terrebonne-parish-la-current-roster",
-      sourceHost: "portal-la-terrebonne-911.centralsquarecloud.com"
-    },
-    {
       countySlug: "st-charles",
       adapterKey: "st-charles-parish-la-current-roster",
       sourceHost: "stcharles-so-la.zuercherportal.com"
+    },
+    {
+      countySlug: "st-john-the-baptist",
+      adapterKey: "st-john-the-baptist-parish-la-current-roster",
+      sourceHost: "stjohn-so-la.zuercherportal.com"
     }
   ]
 };

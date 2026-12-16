@@ -53,5 +53,7 @@ export function guidanceQuestion(title: string, facility: string): string {
   }
   if (topic.includes("medical")) return `What medical care and programs does ${facility} offer?`;
   if (topic.includes("records")) return `How do you request records about ${facility}?`;
+  if (topic.includes("contact")) return `How do you reach ${facility}?`;
+  if (topic.includes("victim")) return `How do you get notified when someone leaves ${facility}?`;
   return title;
 }

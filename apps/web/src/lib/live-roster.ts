@@ -185,8 +185,8 @@ const liveAdapterKeys: Record<string, string> = {
   "kentucky/grayson-county": "grayson-county-ky-current-roster",
   "indiana/jefferson-county": "jefferson-county-in-current-roster",
   "indiana/wayne-county": "wayne-county-in-current-roster",
-  "louisiana/terrebonne-parish": "terrebonne-parish-la-current-roster",
   "louisiana/st-charles-parish": "st-charles-parish-la-current-roster",
+  "louisiana/st-john-the-baptist-parish": "st-john-the-baptist-parish-la-current-roster",
   "oklahoma/mayes-county": "mayes-county-ok-current-roster"
 };
 

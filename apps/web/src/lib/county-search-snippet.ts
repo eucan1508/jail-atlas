@@ -29,7 +29,11 @@ const stateCodes: Record<CoverageState, string> = {
 export function countySearchTitle(entry: CountyCoverageBrief): string {
   const base = `${entry.county} Jail Roster (${stateCodes[entry.state]}) – Current Inmates`;
   const withJailLog = `${base} & Jail Log`;
-  return entry.state === "texas" && withJailLog.length <= 60 ? withJailLog : base;
+  if (entry.state === "texas" && withJailLog.length <= 60) return withJailLog;
+  // Long names ("St. John the Baptist Parish") drop "Current" to stay within 60 characters.
+  return base.length <= 60
+    ? base
+    : `${entry.county} Jail Roster (${stateCodes[entry.state]}) – Inmates`;
 }
 
 // Search results cut descriptions at about 160 characters.
