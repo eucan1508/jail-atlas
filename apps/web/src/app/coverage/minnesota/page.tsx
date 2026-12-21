@@ -7,9 +7,9 @@ import { StateFaq } from "@/components/state-faq";
 import { absoluteUrl, createPageMetadata } from "@/lib/site";
 import { getPublishedCountyCoverage } from "@/lib/published-coverage";
 
-// Cached on the CDN for 10 minutes and purged right after each roster refresh (see
+// Cached until the purge right after each roster refresh, so visits never wake the database (see
 // app/api/revalidate/route.ts), so crawlers do not render the page on every request.
-export const revalidate = 600;
+export const revalidate = false;
 
 export async function generateMetadata() {
   const published = await getPublishedCountyCoverage("minnesota");

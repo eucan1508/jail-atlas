@@ -193,7 +193,7 @@ const liveAdapterKeys: Record<string, string> = {
 // Two refreshes a day per state. GitHub sometimes drops a scheduled run and starts the next one
 // hours late (31 hours between runs on 2026-12-01/02), so 40 hours keeps a page up through one
 // missed run without adding runs.
-const maximumSnapshotAgeMs = 40 * 60 * 60 * 1_000;
+export const maximumSnapshotAgeMs = 40 * 60 * 60 * 1_000;
 const SourceRowSchema = z.object({
   source_id: z.string().uuid(),
   state_code: z.string().length(2),
