@@ -905,8 +905,8 @@ export function liveStateSucceeded(
  */
 /**
  * A county whose run threw before it could report (a database or setup error) would otherwise
- * fail silently. Only the error's class, its SQLSTATE code, and a known reason are logged, never
- * its message, which can carry connection details.
+ * fail silently. The error's class, its SQLSTATE code, and a known reason are logged; the message
+ * is logged only for a database resource refusal (SQLSTATE class 5x), with URLs and hosts removed.
  */
 function logRejectedCounties(
   results: readonly CountyIngestResult<unknown>[],
@@ -941,7 +941,16 @@ function logRejectedCounties(
       countySlug: result.countySlug,
       errorClass: typeof error?.name === "string" ? error.name : "unknown",
       sqlState: typeof error?.code === "string" ? error.code.slice(0, 10) : null,
-      reason
+      reason,
+      // Database refusals (quota, limits) explain themselves; anything that looks like a
+      // connection string or host is removed first.
+      detail:
+        reason === "other" && typeof error?.code === "string" && /^5/.test(error.code)
+          ? message
+              .replace(/\S+:\/\/\S+/g, "[url]")
+              .replace(/\b[\w.-]+\.(?:neon\.tech|aws\.neon\.tech)\b/gi, "[host]")
+              .slice(0, 300)
+          : null
     });
   }
 }
