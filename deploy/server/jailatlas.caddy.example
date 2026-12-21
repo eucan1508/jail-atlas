@@ -1,0 +1,12 @@
+# Copy to the shared Caddy's sites folder as jailatlas.caddy and match the certificate lines to
+# the other sites there (Cloudflare origin certificate, SSL mode Full (strict)).
+jailatlas.com, www.jailatlas.com {
+	# tls <origin certificate> <origin key>   <- same form as the other site files
+	@www host www.jailatlas.com
+	redir @www https://jailatlas.com{uri} permanent
+
+	reverse_proxy jailatlas-web:3100 {
+		# Cloudflare sends the visitor's address here; the roster API rate limit reads it.
+		header_up X-Forwarded-For {http.request.header.CF-Connecting-IP}
+	}
+}
