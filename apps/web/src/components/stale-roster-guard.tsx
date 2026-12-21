@@ -1,7 +1,9 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
+import { useSyncExternalStore, type ReactNode } from "react";
 import { Alert } from "@jail-atlas/ui";
+
+const subscribeNever = (): (() => void) => () => {};
 
 /**
  * County pages stay cached until the next roster refresh purges them. If refreshes stop, the
@@ -23,11 +25,15 @@ export function StaleRosterGuard({
   phone: string | null;
   children: ReactNode;
 }) {
-  const [stale, setStale] = useState(false);
-  useEffect(() => {
-    const age = Date.now() - new Date(capturedAt).getTime();
-    setStale(!Number.isFinite(age) || age > maximumAgeMs);
-  }, [capturedAt, maximumAgeMs]);
+  // The server render (and the cached HTML) always shows the list; the browser checks its age.
+  const stale = useSyncExternalStore(
+    subscribeNever,
+    () => {
+      const age = Date.now() - new Date(capturedAt).getTime();
+      return !Number.isFinite(age) || age > maximumAgeMs;
+    },
+    () => false
+  );
 
   if (!stale) return <>{children}</>;
   return (
