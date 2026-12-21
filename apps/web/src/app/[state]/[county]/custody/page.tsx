@@ -6,6 +6,7 @@ import { Breadcrumbs } from "@/components/breadcrumbs";
 import { CountyGuide } from "@/components/county-guide";
 import { JsonLd } from "@/components/json-ld";
 import { RosterExplorer } from "@/components/roster-explorer";
+import { StaleRosterGuard } from "@/components/stale-roster-guard";
 import {
   findCountyCoverage,
   coveragePreviewAllowed,
@@ -18,16 +19,18 @@ import { findJailGuide, jailGuidePath } from "@/lib/jail-guides";
 import { countyAnswerSummary, reviewedDateIso } from "@/lib/county-summary";
 import { countySearchDescription, countySearchTitle } from "@/lib/county-search-snippet";
 import type { CountyCoverageBrief } from "@/lib/coverage-catalog";
-import { getCountyRosterStatus, getLiveRosterPage } from "@/lib/live-roster";
+import { getCountyRosterStatus, getLiveRosterPage, maximumSnapshotAgeMs } from "@/lib/live-roster";
 import { getPublishedCountyCoverage } from "@/lib/published-coverage";
 import { isIndexableRosterStatus } from "@/lib/roster-indexing";
 
 type CountyPageParams = { state: string; county: string };
 
-// Each county page is rendered on its first visit and cached on the CDN for 10 minutes. The
-// roster refresh workflow purges every cached page right after it writes new snapshots, and an
-// operator purge does the same after a record is removed, so no removed person stays cached.
-export const revalidate = 600;
+// Each county page is rendered on its first visit and cached until the roster refresh workflow
+// purges every cached page right after it writes new snapshots, so visitors and crawlers never
+// wake the database between refreshes (Neon's free plan limits monthly compute time). An operator
+// purge does the same after a record is removed, so no removed person stays cached. A cached list
+// that outlives its freshness window is hidden in the browser by StaleRosterGuard.
+export const revalidate = false;
 
 export function generateStaticParams(): CountyPageParams[] {
   return [];
@@ -257,14 +260,22 @@ export default async function CountyCustodyBriefPage({
               </p>
             </div>
           </div>
-          <RosterExplorer
-            official
-            initialCursor={initialPage.nextCursor}
-            initialRecords={initialPage.records}
-            sourceId={liveSource.sourceId}
-            snapshotId={liveSource.snapshotId}
-            total={initialPage.total}
-          />
+          <StaleRosterGuard
+            capturedAt={capturedAt.toISOString()}
+            maximumAgeMs={maximumSnapshotAgeMs}
+            county={entry.county}
+            facilityName={profile?.facilityName ?? `the ${entry.county} jail`}
+            phone={profile?.phone ?? null}
+          >
+            <RosterExplorer
+              official
+              initialCursor={initialPage.nextCursor}
+              initialRecords={initialPage.records}
+              sourceId={liveSource.sourceId}
+              snapshotId={liveSource.snapshotId}
+              total={initialPage.total}
+            />
+          </StaleRosterGuard>
         </section>
         <CountyGuide
           capturedAt={capturedAt}
