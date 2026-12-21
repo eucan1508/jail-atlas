@@ -1,0 +1,66 @@
+# Self-hosted JailAtlas: Postgres, the Next.js site, and the roster refresh jobs.
+# Run from the repository root:  docker compose -f compose.server.yaml ...
+# Secrets live in .env next to this file (never committed); see deploy/server/env.example.
+name: jailatlas
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: jailatlas
+      POSTGRES_USER: jailatlas
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    # Reachable only from this machine and the containers below, never from the internet.
+    ports:
+      - "127.0.0.1:5436:5432"
+    volumes:
+      - jailatlas-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U jailatlas -d jailatlas"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  web:
+    build:
+      context: .
+      dockerfile: deploy/server/Dockerfile
+    image: jailatlas-app
+    container_name: jailatlas-web
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://jailatlas:${POSTGRES_PASSWORD}@db:5432/jailatlas
+      APP_ENV: production
+      DATA_MODE: official
+    # The site is built when the container starts, so the build can read the database.
+    command: ["sh", "deploy/server/start-web.sh"]
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - default
+      - edge
+
+  # Runs only on demand: docker compose -f compose.server.yaml run --rm worker <command>
+  worker:
+    image: jailatlas-app
+    profiles: ["jobs"]
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://jailatlas:${POSTGRES_PASSWORD}@db:5432/jailatlas
+      SITE_INTERNAL_URL: http://jailatlas-web:3100
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - default
+      - edge
+
+volumes:
+  jailatlas-postgres:
+
+networks:
+  edge:
+    external: true
