@@ -903,6 +903,49 @@ export function liveStateSucceeded(
  * Runs the approved adapter set for one state in declaration order. Each state remains explicit so
  * an unapproved county cannot be reached through a generic live-ingest path.
  */
+/**
+ * A county whose run threw before it could report (a database or setup error) would otherwise
+ * fail silently. Only the error's class, its SQLSTATE code, and a known reason are logged, never
+ * its message, which can carry connection details.
+ */
+function logRejectedCounties(
+  results: readonly CountyIngestResult<unknown>[],
+  dependencies: LiveJobDependencies
+): void {
+  for (const result of results) {
+    if (result.ok) continue;
+    type ErrorShape = { name?: unknown; code?: unknown; message?: unknown; cause?: unknown };
+    const outer = result.error as ErrorShape | undefined;
+    // Query errors wrap the database driver's error as their cause.
+    const inner = (outer?.cause ?? undefined) as ErrorShape | undefined;
+    const error = inner?.code !== undefined ? inner : outer;
+    const message = [outer?.message, inner?.message]
+      .filter((part): part is string => typeof part === "string")
+      .join(" ");
+    const reason = /compute time quota/i.test(message)
+      ? "compute_quota"
+      : /data transfer quota/i.test(message)
+        ? "transfer_quota"
+        : /size limit|could not extend file/i.test(message)
+          ? "storage_limit"
+          : /too many connections|connection limit/i.test(message)
+            ? "connection_limit"
+            : /ECONNREFUSED|ENOTFOUND|ETIMEDOUT|timeout/i.test(message)
+              ? "connection_failed"
+              : /password authentication|authentication failed/i.test(message)
+                ? "authentication_failed"
+                : /No approved official source|No enabled adapter|No facility/i.test(message)
+                  ? "source_not_configured"
+                  : "other";
+    dependencies.logger.warn("ingest.live.county_rejected", {
+      countySlug: result.countySlug,
+      errorClass: typeof error?.name === "string" ? error.name : "unknown",
+      sqlState: typeof error?.code === "string" ? error.code.slice(0, 10) : null,
+      reason
+    });
+  }
+}
+
 export async function executeLiveState(
   config: WorkerConfig,
   state: LiveState,
@@ -928,6 +971,7 @@ export async function executeLiveState(
   });
 
   const firstPass = await runCountySequence(sources.map(task));
+  logRejectedCounties(firstPass, dependencies);
   const failedSources = sources.filter((_, index) => {
     const result = firstPass[index];
     return result === undefined || !countySucceeded(result);
@@ -938,6 +982,7 @@ export async function executeLiveState(
     retry.sleep ?? ((ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms)));
   await sleep(retry.retryDelayMs ?? COUNTY_RETRY_DELAY_MS);
   const retried = await runCountySequence(failedSources.map(task));
+  logRejectedCounties(retried, dependencies);
   const retriedBySlug = new Map(retried.map((result) => [result.countySlug, result]));
 
   return {
