@@ -946,7 +946,7 @@ function logRejectedCounties(
       // connection string or host is removed first.
       detail:
         reason === "other" && typeof error?.code === "string" && /^5/.test(error.code)
-          ? String(error.message ?? "")
+          ? (typeof error.message === "string" ? error.message : "")
               .replace(/\S+:\/\/\S+/g, "[url]")
               .replace(/\b[\w.-]+\.(?:neon\.tech|aws\.neon\.tech)\b/gi, "[host]")
               .slice(0, 300)
