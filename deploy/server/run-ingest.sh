@@ -1,7 +1,8 @@
 #!/bin/sh
-# Refreshes every approved state, then deletes superseded snapshots, purges the page cache, and
-# renders every listed page again. Mirrors .github/workflows/live-ingest.yml for the server.
-# Usage (from the repository root, by cron):
+# Manual fallback only: the scheduled refresh runs in GitHub Actions (live-ingest.yml), because
+# several county sources refuse the server's network. Refreshes every approved state, then deletes
+# superseded snapshots, purges the page cache, and renders every listed page again.
+# Usage (from the repository root):
 #   docker compose -f compose.server.yaml run --rm worker sh deploy/server/run-ingest.sh
 # Optional first argument: one state code, or "dry-run" as second argument for a dry run.
 set -u

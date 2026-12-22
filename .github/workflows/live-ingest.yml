@@ -2,10 +2,10 @@ name: Approved live ingest
 
 on:
   schedule:
-    # Every state refreshes twice a day in one batch, 12 hours apart, so the database is awake
-    # for two short windows instead of all day (Neon's free plan limits monthly compute time).
-    # One failed or delayed batch is still covered by the next one inside the 30-hour page
-    # freshness window.
+    # Every state refreshes twice a day in one batch, 12 hours apart. One failed or delayed batch
+    # is still covered by the next one inside the 30-hour page freshness window. Fetches run on
+    # GitHub's US runners (several county sources refuse the server's network) and write to the
+    # self-hosted database through an SSH tunnel (docs/server-deploy.md).
     - cron: "23 5,17 * * *"
   workflow_dispatch:
     inputs:
@@ -104,6 +104,15 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Open database tunnel
+        uses: ./.github/actions/db-tunnel
+        with:
+          ssh-key: ${{ secrets.DB_TUNNEL_SSH_KEY }}
+          host: ${{ secrets.DB_TUNNEL_HOST }}
+          known-hosts: ${{ secrets.DB_TUNNEL_KNOWN_HOSTS }}
+          user: ${{ secrets.DB_TUNNEL_USER }}
+          port: ${{ secrets.DB_TUNNEL_PORT }}
+
       - name: Enable pnpm
         uses: pnpm/action-setup@v4
 
@@ -141,7 +150,7 @@ jobs:
 
   finish:
     # Runs once after every state in the batch: deletes superseded snapshots, purges the page
-    # cache, and renders every listed page again while the database is still awake.
+    # cache, and renders every listed page again so the first visitors get cached pages.
     needs: [gate, iowa]
     name: Prune, purge, and warm the site
     runs-on: ubuntu-latest
@@ -154,6 +163,15 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+
+      - name: Open database tunnel
+        uses: ./.github/actions/db-tunnel
+        with:
+          ssh-key: ${{ secrets.DB_TUNNEL_SSH_KEY }}
+          host: ${{ secrets.DB_TUNNEL_HOST }}
+          known-hosts: ${{ secrets.DB_TUNNEL_KNOWN_HOSTS }}
+          user: ${{ secrets.DB_TUNNEL_USER }}
+          port: ${{ secrets.DB_TUNNEL_PORT }}
 
       - name: Enable pnpm
         uses: pnpm/action-setup@v4
@@ -191,7 +209,7 @@ jobs:
           echo "purged=yes" >> "$GITHUB_OUTPUT"
 
       - name: Render every listed page again
-        # Fills the cache while the database is awake, so crawlers do not wake it page by page.
+        # Fills the cache right after the purge, so crawlers do not render pages one by one.
         if: ${{ steps.purge.outputs.purged == 'yes' }}
         run: |
           urls=$(curl --fail --silent --show-error --max-time 60 https://jailatlas.com/sitemap.xml |
