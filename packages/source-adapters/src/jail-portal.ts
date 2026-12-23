@@ -331,6 +331,28 @@ export const WAYNE_COUNTY_IN_JAIL_PORTAL: JailPortalConfig = {
   chargesWithoutStatute: true
 };
 
+export const IBERVILLE_PARISH_LA_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "iberville-parish-la-current-roster",
+  countyName: "Iberville Parish",
+  diagnosticPrefix: "IBERVILLE_PARISH_LA",
+  origin: "https://iberville-911-la.zuercherportal.com",
+  sourcePath: "/#/inmates",
+  sessionToken: false,
+  inCustodyFilter: "timestamp_with_filters",
+  louisianaStatutes: true
+};
+
+export const ASSUMPTION_PARISH_LA_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "assumption-parish-la-current-roster",
+  countyName: "Assumption Parish",
+  diagnosticPrefix: "ASSUMPTION_PARISH_LA",
+  origin: "https://portal.la-assumption-so.centralsquarecloud.com",
+  sourcePath: "/inmates",
+  sessionToken: true,
+  inCustodyFilter: "local_date",
+  louisianaStatutes: true
+};
+
 const JAIL_PORTALS = [
   CLINTON_COUNTY_JAIL_PORTAL,
   MARSHALL_COUNTY_JAIL_PORTAL,
@@ -356,7 +378,9 @@ const JAIL_PORTALS = [
   JEFFERSON_COUNTY_IN_JAIL_PORTAL,
   WAYNE_COUNTY_IN_JAIL_PORTAL,
   ST_CHARLES_PARISH_LA_JAIL_PORTAL,
-  ST_JOHN_THE_BAPTIST_PARISH_LA_JAIL_PORTAL
+  ST_JOHN_THE_BAPTIST_PARISH_LA_JAIL_PORTAL,
+  IBERVILLE_PARISH_LA_JAIL_PORTAL,
+  ASSUMPTION_PARISH_LA_JAIL_PORTAL
 ] as const;
 
 /** The portal configuration for an adapter key, or undefined when the key is not a jail portal. */
@@ -426,6 +450,10 @@ const TEXAS_CHARGE_TEXT =
   /^(?:Reportable|Non-reportable) Charge: (?:([A-Z]{1,4} \d[0-9A-Za-z.]*(?:\([0-9A-Za-z,-]+\))*)|[A-Za-z]{1,10}|\d{8}) - (.+?)(?:[- ]\s?\d{8})?( \([A-Za-z ]+\))?$/;
 // "Detainer-Out of County Hold: 908.11 - Violation Of Probation - 1985".
 const DETAINER_TEXT = new RegExp(String.raw`^Detainer-Out of County Hold: (${STATUTE}) - (.+)$`);
+// A Louisiana Revised Statute, cited with a colon ("14:30.1", "40:966 A(1)", "14:98A(1)",
+// "15:571.11.1", "14:35.3L", "14:67/B"). Some parishes put the subsection after a period
+// ("40:966.A1", "14:95.1.E(1)(a)") or cite two statutes together ("14:67/14:67.1", "14:27-14:30").
+const LOUISIANA_STATUTE = String.raw`\d{1,2}:\d{1,4}(?:[.-]\d{1,4}){0,3}[A-Z]{0,2}(?:\.[A-Z]\d{0,2})?(?:[\/-]\d{1,2}:\d{1,4}(?:\.\d{1,4}){0,3})?(?:\/[A-Z0-9]{1,3})?(?: ?[A-Z]{1,2})?(?: ?\([0-9A-Za-z]{1,3}\))*`;
 // "Bench warrant W2600586 issued by Clinton, IA (908.11 - Violation Of Probation - 1985)"; the
 // warrant number, the issuing court, and the charge in parentheses are each sometimes left out,
 // and the charge can carry a short code ("Blue - Blue Warrant") instead of a statute, or no code
@@ -433,9 +461,10 @@ const DETAINER_TEXT = new RegExp(String.raw`^Detainer-Out of County Hold: (${STA
 // ("Felony - Criminal warrant W202600373 (PC 42.072(b) - STALKING)"), and some warrant numbers
 // end with a period ("Unspecified warrant 26-01-02-0123. (16-8-12 - THEFT)") or list several
 // numbers ("2026MP0000001/2026MP0000002", "WAR#12345"). Type words can carry parentheses, hyphens,
-// or periods ("Bench(FTA) warrant", "Probation Non-Comp. warrant").
+// periods, or a slash ("Bench(FTA) warrant", "Probation Non-Comp. warrant", "Bench/Fugitive
+// warrant").
 const WARRANT_TEXT = new RegExp(
-  String.raw`^Warrant: ((?:(?:[A-Za-z][A-Za-z().-]*|/)(?: -)? )*?warrant)(?: +[A-Za-z0-9.,/#:-]+)*?(?: +issued by [^()]+)?(?: \((?:(?:(${STATUTE})|[A-Za-z]{1,10}|\d{8}) - )?(.+)\))?$`
+  String.raw`^Warrant: ((?:(?:[A-Za-z][A-Za-z()./-]*|/)(?: -)? )*?warrant)(?: +[A-Za-z0-9.,/#:-]+)*?(?: +issued by [^()]+)?(?: \((?:(?:(${STATUTE}|${LOUISIANA_STATUTE})|[A-Za-z]{1,10}|\d{8}) - )?(.+)\))?$`
 );
 // The South Carolina offense code ("2101 - ") between a code section and the offense.
 const SC_OFFENSE_CODE = /^\d{3,4} - /;
@@ -483,10 +512,11 @@ const INDIANA_COURT_ORDER_TEXT = new RegExp(
 // "LA RS 32-1(B)", "123"), or a lone period when none was entered; the offense can start with a
 // digit ("2ND DEGREE BATTERY").
 const LOUISIANA_HEADING = String.raw`([A-Z][A-Za-z]{0,20}(?: (?:&|[A-Za-z]{1,20})){0,4})`;
-const LOUISIANA_STATUTE = String.raw`\d{1,2}:\d{1,4}(?:[.-]\d{1,4}){0,3}[A-Z]{0,2}(?:\/[A-Z0-9]{1,3})?(?: ?[A-Z]{1,2})?(?: ?\([0-9A-Za-z]{1,3}\))*`;
 const LOUISIANA_LOCAL_CODE = String.raw`(?:[A-Za-z]{1,12}(?: [A-Za-z]{1,12}){0,2} )?\d{1,5}(?:-\d{1,4})?[A-Za-z]?(?:\([0-9A-Za-z]{1,3}\))*`;
+// A code typed with periods only ("14.34.9.1"), kept as printed.
+const LOUISIANA_DOTTED_CODE = String.raw`\d{1,3}(?:\.\d{1,4}){2,3}`;
 const LOUISIANA_CHARGE_TEXT = new RegExp(
-  String.raw`^${LOUISIANA_HEADING} ?: (?:(${LOUISIANA_STATUTE}|${LOUISIANA_LOCAL_CODE})|\.) - (\S.{0,999})$`
+  String.raw`^${LOUISIANA_HEADING} ?: (?:(${LOUISIANA_STATUTE}|${LOUISIANA_LOCAL_CODE}|${LOUISIANA_DOTTED_CODE})|\.) - (\S.{0,999})$`
 );
 // "Probation & Parole Detainer for State of Louisiana", kept as printed.
 const LOUISIANA_DETAINER_TEXT =
@@ -511,7 +541,8 @@ const SC_SENTENCE_TEXT = /^([A-Z][A-Za-z ]{2,40}): (Serving \d{1,4} [A-Za-z]+ - 
 // "Hold-Out of County for Scott County Sheriff's Office", "Additional Hold for State of Iowa",
 // "Hold For Court for Marshall County Court", "Federal for Federal".
 // "Sheriff's Hold for Toombs County Superior Court".
-const HOLD_TEXT = /^([A-Z][A-Za-z' -]{0,40}) for (.+)$/;
+// "St. Probation for La. Probation & Parole": the agency can be abbreviated with a period.
+const HOLD_TEXT = /^([A-Z][A-Za-z'. -]{0,40}) for (.+)$/;
 const ARREST_DATE = /^Arrest Date \d{2}\/\d{2}\/\d{4}$/;
 // "Set By Riddle", "Set By PCT 2 JP", or a bond schedule ("Set By Pre-Set Bond").
 // South Carolina portals add the setter's role in parentheses ("Set By Jane Doe (Clerk of Court)").
@@ -745,7 +776,7 @@ export function parseJailPortalHoldReason(
   const warrant = head
     .replace(/^(?:Out of County|Warrant) Charge: /, "Warrant: ")
     .replace(
-      /^[A-Z][A-Za-z .()-]{0,60}: (?=(?:(?:[A-Za-z][A-Za-z().-]*|\/)(?: -)? )*?warrant\b)/,
+      /^[A-Z][A-Za-z .()-]{0,60}: (?=(?:(?:[A-Za-z][A-Za-z()./-]*|\/)(?: -)? )*?warrant\b)/,
       "Warrant: "
     )
     .match(WARRANT_TEXT);

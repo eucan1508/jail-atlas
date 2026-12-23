@@ -295,6 +295,62 @@ describe("jail portal source adapter", () => {
     ).toMatchObject({ label: "County Sentenced", description: "Serving 30 Days - Synthetic" });
   });
 
+  it("reads Iberville and Assumption parish code shapes", () => {
+    const read = (entry: string) => parseJailPortalHoldReason(entry, { louisianaStatutes: true });
+    expect(
+      read(
+        "Charge: 14:67/14:67.1 - SYNTHETIC THEFT / SYNTHETIC OF GOODS (FELONY) - 1 Count; Arrest Date 12/01/2026; Bond - Unspecified, $10000.00; Set By Judge Doe;"
+      )
+    ).toMatchObject({
+      label: "Charge",
+      statuteCode: "14:67/14:67.1",
+      description: "SYNTHETIC THEFT / SYNTHETIC OF GOODS (FELONY) - 1 Count",
+      bond: { type: "Unspecified", amountMinor: 1_000_000 }
+    });
+    expect(read("Charge: 14:27-14:30 - SYNTHETIC ATTEMPT - 1 Count;").statuteCode).toBe(
+      "14:27-14:30"
+    );
+    expect(read("Charge: 40:966.A1 - SYNTHETIC POSSESSION;").statuteCode).toBe("40:966.A1");
+    expect(
+      read(
+        "Charge: 14:95.1.E(1)(a) - SYNTHETIC FIREARM - FELONY - 10 Years; Arrest Date 12/01/2026; Bond - HOLD WITH OUT BOND; Set By Judge Doe;"
+      )
+    ).toMatchObject({
+      statuteCode: "14:95.1.E(1)(a)",
+      bond: { type: "HOLD WITH OUT BOND", amountMinor: null }
+    });
+    expect(read("Charge: 14.34.9.1 - SYNTHETIC BATTERY OF A PARTNER;")).toMatchObject({
+      label: "Charge",
+      statuteCode: "14.34.9.1",
+      description: "SYNTHETIC BATTERY OF A PARTNER"
+    });
+    expect(
+      read(
+        "Warrant: Bench/Fugitive warrant WAR-IBV123-26 (City Court 123 - SYNTHETIC FAILURE TO APPEAR); Arrest Date 12/01/2026; Bond - $0.00;"
+      )
+    ).toMatchObject({
+      label: "Bench/Fugitive warrant",
+      statuteCode: null,
+      description: "City Court 123 - SYNTHETIC FAILURE TO APPEAR"
+    });
+    expect(
+      read(
+        "Warrant: Bench/Fugitive warrant W2026-0001 issued by Synthetic, LA (15:574 - Fugitive Warrant Other Agency - SYNTHETIC); Arrest Date 12/01/2026; Bond - Unspecified;"
+      )
+    ).toMatchObject({
+      label: "Bench/Fugitive warrant",
+      statuteCode: "15:574",
+      description: "Fugitive Warrant Other Agency - SYNTHETIC"
+    });
+    expect(
+      read("St. Probation for La. Probation and & Parole; Arrest Date 12/01/2026;")
+    ).toMatchObject({
+      label: "Hold",
+      statuteCode: null,
+      description: "St. Probation for La. Probation and & Parole"
+    });
+  });
+
   it("reads Louisiana Revised Statutes, local codes, and headings", () => {
     const read = (entry: string) => parseJailPortalHoldReason(entry, { louisianaStatutes: true });
     expect(

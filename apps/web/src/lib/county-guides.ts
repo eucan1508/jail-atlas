@@ -4890,9 +4890,9 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Records requests",
-        body: "Public records requests must be in writing, mailed to the Sheriff's Office at P.O. Box 426, Hahnville, LA 70057, or brought to 260 Judge Edward Dufresne Parkway in Luling. Copies cost $1 a page, and audio or video $1 a minute plus $10 a disk. Inmates asking for their own medical records also need a HIPAA form.",
-        sourceLabel: "Official Public Records page",
-        sourceUrl: "https://www.stcharlessheriff.org/95/Public-Records-and-Legal-Affairs"
+        body: "The Sheriff's Office takes public records requests through an online form, which lists jail and booking records among the record types and sends the records by email; fees may apply. For an incident report, call the Criminal Records Division at 225-687-5100: only the first incident report is public, crash reports go only to the people involved, and reports about juveniles need a court order.",
+        sourceLabel: "Official Public Records Request page",
+        sourceUrl: "https://ibervillesheriff.com/public-records-request/"
       }
     ],
     faq: [
@@ -4963,6 +4963,112 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
           "How do I find out when someone is released from the St. John the Baptist Parish jail?",
         answer:
           "Register with Louisiana's victim notification line, LAVNS, at 1-866-528-6748, or through VINE."
+      }
+    ]
+  },
+  "louisiana/iberville-parish": {
+    facilityName: "Iberville Parish Jail",
+    address: "59605 Bayou Road, Plaquemine, LA 70765",
+    phone: "225-687-3553",
+    operatedBy: "Iberville Parish Sheriff's Office",
+    reviewedAt: "December 23, 2026",
+    overview:
+      "The Iberville Parish Sheriff's Office runs the Iberville Parish Jail on Bayou Road in south Plaquemine. It holds up to 120 men and women, books people arrested in the parish, and handles their bonds. Inmate records and the jail commissary answer at 225-687-3553. The Sheriff's site does not give visiting, phone, mail, or deposit instructions, so call the jail for those.",
+    contactSourceLabel: "Louisiana Department of Corrections parish page",
+    contactSourceUrl: "https://doc.la.gov/location/iberville-parish",
+    sections: [
+      {
+        title: "Jail contacts",
+        body: "Inmate records at the jail answer at 225-687-3553; the jail's fax is 225-687-5295. The Sheriff's main office is at 58050 Meriam Street in Plaquemine and answers at 225-687-5100 or 1-800-577-4873.",
+        sourceLabel: "Official Contact Us page",
+        sourceUrl: "https://ibervillesheriff.com/contact-us/"
+      },
+      {
+        title: "Booking and bonds",
+        body: "The jail processes everyone arrested in the parish and handles bonding. The Sheriff's site does not give bond hours, payment methods, or a bond desk number; ask the jail at 225-687-3553. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Corrections and Parish Jail page",
+        sourceUrl: "https://ibervillesheriff.com/department/corrections-parish-jail/"
+      },
+      {
+        title: "Records requests",
+        body: "The Sheriff's Office takes public records requests through an online form, which lists jail and booking records among the record types and sends the records by email; fees may apply. Video requests get a cost estimate first and are paid by business check or money order.",
+        sourceLabel: "Official Public Records Request page",
+        sourceUrl: "https://ibervillesheriff.com/public-records-request/"
+      },
+      {
+        title: "Money and commissary",
+        body: "The jail commissary answers at 225-687-3553. The Sheriff's site does not name a deposit company or kiosk or list fees, so call that number before you send money.",
+        sourceLabel: "Official Contact Us page",
+        sourceUrl: "https://ibervillesheriff.com/contact-us/"
+      }
+    ],
+    faq: [
+      {
+        question: "Where is the Iberville Parish jail?",
+        answer:
+          "The Iberville Parish Jail is at 59605 Bayou Road, Plaquemine, LA 70765. It answers at 225-687-3553."
+      },
+      {
+        question: "How do I ask for Iberville Parish jail or booking records?",
+        answer:
+          "Use the Sheriff's online public records request form and choose jail or booking records. Records are sent by email, and fees may apply."
+      },
+      {
+        question: "How do I visit, call, or send money to someone in the Iberville Parish jail?",
+        answer: "The Sheriff's site does not explain this. Call the jail at 225-687-3553 and ask."
+      }
+    ]
+  },
+  "louisiana/assumption-parish": {
+    facilityName: "Assumption Parish Detention Center",
+    address: "233 Highway 1008, Napoleonville, LA 70390",
+    phone: "985-369-7283",
+    operatedBy: "Assumption Parish Sheriff's Office",
+    reviewedAt: "December 23, 2026",
+    overview:
+      "The Assumption Parish Sheriff's Office runs the Assumption Parish Detention Center at 233 Highway 1008 in Napoleonville (985-369-7283). It is a medium-security jail for 128 people, and everyone arrested in the parish by state or local officers is booked there. Some inmates work on a trustee detail that maintains the jail and parish property. The Sheriff's site does not give visiting, phone, mail, deposit, or bond instructions, so call the jail for those.",
+    contactSourceLabel: "Official Contact Us page",
+    contactSourceUrl: "https://www.assumptionsheriff.com/contact-us/",
+    sections: [
+      {
+        title: "Visits, calls, and mail",
+        body: "The Sheriff's site does not give a visiting schedule or phone and mail rules; call the Detention Center at 985-369-7283 before you go. Women and juveniles who are arrested are housed in other parishes' facilities, so ask where the person is held.",
+        sourceLabel: "Official Divisions page",
+        sourceUrl: "https://www.assumptionsheriff.com/about-us/divisions/"
+      },
+      {
+        title: "Jail and Sheriff's Office contacts",
+        body: "The Detention Center answers at 985-369-7283; its fax is 985-369-9782. The Sheriff's administrative office is at 112 Franklin Street in Napoleonville and answers at 985-369-7281. Mail for the Sheriff's Office goes to P.O. Box 69, Napoleonville, LA 70390.",
+        sourceLabel: "Official Contact Us page",
+        sourceUrl: "https://www.assumptionsheriff.com/contact-us/"
+      },
+      {
+        title: "Victim notification and state prisoners",
+        body: "The Louisiana Automated Victim Notification System tells registered victims when a person's custody status changes; it answers at 866-528-6748. People serving state sentences are found through the Department of Corrections offender locator at 225-383-4580, which is updated every 24 hours and does not cover people awaiting trial or serving parish sentences.",
+        sourceLabel: "Official Locate a DOC Inmate page",
+        sourceUrl: "https://www.assumptionsheriff.com/services/locate-a-doc-inmate/"
+      },
+      {
+        title: "Fines and criminal records",
+        body: "The Sheriff's Civil and Administrative Division collects fines and keeps criminal records. The Sheriff's site gives no payment steps or request form for either; call the administrative office at 985-369-7281. A listing is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Divisions page",
+        sourceUrl: "https://www.assumptionsheriff.com/about-us/divisions/"
+      }
+    ],
+    faq: [
+      {
+        question: "Where is the Assumption Parish jail?",
+        answer:
+          "The Assumption Parish Detention Center is at 233 Highway 1008, Napoleonville, LA 70390. It answers at 985-369-7283."
+      },
+      {
+        question: "Are women held at the Assumption Parish Detention Center?",
+        answer:
+          "No. The Sheriff's Office says women and juveniles who are arrested are housed at facilities in surrounding parishes."
+      },
+      {
+        question: "How do I visit, call, or send money to someone in the Assumption Parish jail?",
+        answer: "The Sheriff's site does not explain this. Call the jail at 985-369-7283 and ask."
       }
     ]
   },

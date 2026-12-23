@@ -187,6 +187,8 @@ const liveAdapterKeys: Record<string, string> = {
   "indiana/wayne-county": "wayne-county-in-current-roster",
   "louisiana/st-charles-parish": "st-charles-parish-la-current-roster",
   "louisiana/st-john-the-baptist-parish": "st-john-the-baptist-parish-la-current-roster",
+  "louisiana/iberville-parish": "iberville-parish-la-current-roster",
+  "louisiana/assumption-parish": "assumption-parish-la-current-roster",
   "oklahoma/mayes-county": "mayes-county-ok-current-roster"
 };
 

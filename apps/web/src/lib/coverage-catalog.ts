@@ -2812,6 +2812,40 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
     officialSourceLabel: "St. John the Baptist Parish Sheriff's jail portal",
     sourceStatus: "audit_pending"
   },
+  {
+    state: "louisiana",
+    stateName: "Louisiana",
+    county: "Iberville Parish",
+    slug: "iberville-parish",
+    publishedAt: "2026-12-23",
+    seatCity: "Plaquemine",
+    h1: "Iberville Parish Jail Roster & Inmate Search",
+    title: "Iberville Parish, LA Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Iberville Parish, Louisiana current-inmate information for the Iberville Parish Jail in Plaquemine from the Sheriff's jail portal, with each charge or hold, its statute, bond, and capture time.",
+    article:
+      "The Iberville Parish Sheriff's Office links a jail portal from the Inmate Roster link on its home page that shows who is held at the Iberville Parish Jail in Plaquemine. This page shows each person held there with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
+    officialSourceUrl: "https://iberville-911-la.zuercherportal.com/#/inmates",
+    officialSourceLabel: "Iberville Parish Sheriff's jail portal",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "louisiana",
+    stateName: "Louisiana",
+    county: "Assumption Parish",
+    slug: "assumption-parish",
+    publishedAt: "2026-12-23",
+    seatCity: "Napoleonville",
+    h1: "Assumption Parish Jail Roster & Inmate Search",
+    title: "Assumption Parish, LA Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search Assumption Parish, Louisiana current-inmate information for the Assumption Parish Detention Center in Napoleonville from the Sheriff's jail portal, with each charge or hold, its statute, bond, and capture time.",
+    article:
+      "The Assumption Parish Sheriff's Office links a jail portal from its Public Portal page that shows who is held at the Assumption Parish Detention Center in Napoleonville. This page shows each person held there with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
+    officialSourceUrl: "https://portal.la-assumption-so.centralsquarecloud.com/inmates",
+    officialSourceLabel: "Assumption Parish Sheriff's jail portal",
+    sourceStatus: "audit_pending"
+  },
 
   {
     state: "missouri",
