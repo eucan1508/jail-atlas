@@ -464,8 +464,8 @@ parish sheriffs. Ranked by parish size; blank-charge rates are checked in the Gi
 | 2   | Terrebonne           | Sheriff's jail portal (portal-la-terrebonne-911.centralsquarecloud.com) | Skipped 2026-12-16 (charge codes are free text in many shapes, some with no heading; not readable without guessing) |
 | 3   | St. Charles          | Sheriff's jail portal (stcharles-so-la.zuercherportal.com)              | Added 2026-12-16                                                                                                    |
 | 4   | St. John the Baptist | Sheriff's jail portal (stjohn-so-la.zuercherportal.com)                 | Added 2026-12-16                                                                                                    |
-| 5   | Iberville            | Sheriff's jail portal (iberville-911-la.zuercherportal.com)             | Next                                                                                                                |
-| 6   | Assumption           | Sheriff's jail portal (portal.la-assumption-so.centralsquarecloud.com)  | Next                                                                                                                |
+| 5   | Iberville            | Sheriff's jail portal (iberville-911-la.zuercherportal.com)             | Added 2026-12-23                                                                                                    |
+| 6   | Assumption           | Sheriff's jail portal (portal.la-assumption-so.centralsquarecloud.com)  | Added 2026-12-23                                                                                                    |
 | 7   | St. Mary, Evangeline | Paged rosters                                                           | Owner's call (paged lists)                                                                                          |
 
 Not usable: Lafourche (406 block), East Baton Rouge (its robots.txt disallows ClaudeBot), Calcasieu,
@@ -507,7 +507,7 @@ method when it is reachable again.
 | 10  | Kentucky     | 29.8       | 21,090         | Started 2026-12-09; Grayson added, list ran out       |
 | 11  | Virginia     | 28.9       | 20,394         | Checked 2026-12-10; no jail passes                    |
 | 12  | Indiana      | 27.2       | 19,220         | Started 2026-12-10; Jefferson and Wayne added         |
-| 13  | Louisiana    | 26.9       | 18,991         | Started 2026-12-16; St. Charles and St. John added    |
+| 13  | Louisiana    | 26.9       | 18,991         | Started 2026-12-16; four parishes added, two left     |
 | 14  | New York     | 23.0       | 16,223         | About a third is New York City (city-run jails)       |
 | 15  | Arizona      | 15.0       | 10,575         | Mostly Maricopa County                                |
 | 16  | Wisconsin    | 15.0       | 10,568         |                                                       |

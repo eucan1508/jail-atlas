@@ -285,13 +285,15 @@ shared jail-portal adapter.
 
 ## Louisiana
 
-Louisiana was added on 2026-12-16, after the Indiana list ran out. Both parishes use the shared
-jail-portal adapter.
+Louisiana was added on 2026-12-16, after the Indiana list ran out; Iberville and Assumption followed
+on 2026-12-23. Every parish uses the shared jail-portal adapter.
 
-| Parish               | Official source                                                                                      | Status                                      |
-| -------------------- | ---------------------------------------------------------------------------------------------------- | ------------------------------------------- |
-| St. Charles          | [St. Charles Parish Sheriff jail portal](https://stcharles-so-la.zuercherportal.com/#/inmates)       | Adapter tested; production approval pending |
-| St. John the Baptist | [St. John the Baptist Parish Sheriff jail portal](https://stjohn-so-la.zuercherportal.com/#/inmates) | Adapter tested; production approval pending |
+| Parish               | Official source                                                                                         | Status                                      |
+| -------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| St. Charles          | [St. Charles Parish Sheriff jail portal](https://stcharles-so-la.zuercherportal.com/#/inmates)          | Adapter tested; production approval pending |
+| St. John the Baptist | [St. John the Baptist Parish Sheriff jail portal](https://stjohn-so-la.zuercherportal.com/#/inmates)    | Adapter tested; production approval pending |
+| Iberville            | [Iberville Parish Sheriff jail portal](https://iberville-911-la.zuercherportal.com/#/inmates)           | Adapter tested; production approval pending |
+| Assumption           | [Assumption Parish Sheriff jail portal](https://portal.la-assumption-so.centralsquarecloud.com/inmates) | Adapter tested; production approval pending |
 
 ## What “API content” means here
 

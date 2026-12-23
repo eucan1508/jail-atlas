@@ -277,8 +277,8 @@ with the adapter records disabled and publication approval off.
    pnpm --filter @jail-atlas/ingest-worker dev -- run --state=IN --dry-run
    ```
 
-   Louisiana runs St. Charles and St. John the Baptist parishes through the shared jail-portal
-   adapter:
+   Louisiana runs St. Charles, St. John the Baptist, Iberville, and Assumption parishes through the
+   shared jail-portal adapter:
 
    ```text
    SOURCE_HOST_ALLOWLIST=stcharles-so-la.zuercherportal.com,stjohn-so-la.zuercherportal.com,iberville-911-la.zuercherportal.com,portal.la-assumption-so.centralsquarecloud.com
