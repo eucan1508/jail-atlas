@@ -58,6 +58,15 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Open database tunnel
+        uses: ./.github/actions/db-tunnel
+        with:
+          ssh-key: ${{ secrets.DB_TUNNEL_SSH_KEY }}
+          host: ${{ secrets.DB_TUNNEL_HOST }}
+          known-hosts: ${{ secrets.DB_TUNNEL_KNOWN_HOSTS }}
+          user: ${{ secrets.DB_TUNNEL_USER }}
+          port: ${{ secrets.DB_TUNNEL_PORT }}
+
       - name: Enable pnpm
         uses: pnpm/action-setup@v4
 

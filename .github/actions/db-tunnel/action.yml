@@ -1,0 +1,69 @@
+name: Database tunnel
+description: >-
+  Opens an SSH tunnel from the runner to the self-hosted Postgres (127.0.0.1:5436 on the server), so
+  DATABASE_URL can point at 127.0.0.1:5436 on the runner. The tunnel account on the server can only
+  forward to that one port (see docs/server-deploy.md). The private key file is deleted as soon as
+  the tunnel is up; the tunnel itself ends with the job.
+
+inputs:
+  ssh-key:
+    description: Private key of the tunnel account (secrets.DB_TUNNEL_SSH_KEY)
+    required: true
+  host:
+    description: Server address (secrets.DB_TUNNEL_HOST)
+    required: true
+  known-hosts:
+    description: The server's known_hosts line(s) (secrets.DB_TUNNEL_KNOWN_HOSTS)
+    required: true
+  user:
+    description: Tunnel account name (secrets.DB_TUNNEL_USER)
+    required: false
+    default: jailatlas-tunnel
+  port:
+    description: Server SSH port (secrets.DB_TUNNEL_PORT)
+    required: false
+    default: "22"
+
+runs:
+  using: composite
+  steps:
+    - name: Open the database tunnel
+      shell: bash
+      env:
+        TUNNEL_KEY: ${{ inputs.ssh-key }}
+        TUNNEL_HOST: ${{ inputs.host }}
+        TUNNEL_KNOWN_HOSTS: ${{ inputs.known-hosts }}
+        TUNNEL_USER: ${{ inputs.user || 'jailatlas-tunnel' }}
+        TUNNEL_PORT: ${{ inputs.port || '22' }}
+      run: |
+        set -euo pipefail
+        for name in TUNNEL_KEY TUNNEL_HOST TUNNEL_KNOWN_HOSTS; do
+          if [[ -z "${!name}" ]]; then
+            echo "::error::The database tunnel secret for $name is not set (see docs/server-deploy.md)."
+            exit 1
+          fi
+        done
+        dir="$RUNNER_TEMP/db-tunnel"
+        mkdir -p "$dir" && chmod 700 "$dir"
+        printf '%s\n' "$TUNNEL_KEY" > "$dir/key" && chmod 600 "$dir/key"
+        printf '%s\n' "$TUNNEL_KNOWN_HOSTS" > "$dir/known_hosts"
+        # -N: no remote command (the account has no shell). ExitOnForwardFailure makes ssh fail
+        # here instead of starting without the port. Keepalives end a dead tunnel.
+        ssh -f -N -T \
+          -i "$dir/key" -p "$TUNNEL_PORT" \
+          -o IdentitiesOnly=yes -o BatchMode=yes \
+          -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$dir/known_hosts" \
+          -o ExitOnForwardFailure=yes -o ConnectTimeout=20 \
+          -o ServerAliveInterval=30 -o ServerAliveCountMax=4 \
+          -L 127.0.0.1:5436:127.0.0.1:5436 \
+          "$TUNNEL_USER@$TUNNEL_HOST"
+        rm -f "$dir/key"
+        for _ in $(seq 1 30); do
+          if (echo > /dev/tcp/127.0.0.1/5436) 2>/dev/null; then
+            echo "Database tunnel is open on 127.0.0.1:5436."
+            exit 0
+          fi
+          sleep 1
+        done
+        echo "::error::The database tunnel did not open."
+        exit 1
