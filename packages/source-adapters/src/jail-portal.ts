@@ -331,6 +331,28 @@ export const WAYNE_COUNTY_IN_JAIL_PORTAL: JailPortalConfig = {
   chargesWithoutStatute: true
 };
 
+export const IBERVILLE_PARISH_LA_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "iberville-parish-la-current-roster",
+  countyName: "Iberville Parish",
+  diagnosticPrefix: "IBERVILLE_PARISH_LA",
+  origin: "https://iberville-911-la.zuercherportal.com",
+  sourcePath: "/#/inmates",
+  sessionToken: false,
+  inCustodyFilter: "timestamp_with_filters",
+  louisianaStatutes: true
+};
+
+export const ASSUMPTION_PARISH_LA_JAIL_PORTAL: JailPortalConfig = {
+  adapterKey: "assumption-parish-la-current-roster",
+  countyName: "Assumption Parish",
+  diagnosticPrefix: "ASSUMPTION_PARISH_LA",
+  origin: "https://portal.la-assumption-so.centralsquarecloud.com",
+  sourcePath: "/inmates",
+  sessionToken: true,
+  inCustodyFilter: "local_date",
+  louisianaStatutes: true
+};
+
 const JAIL_PORTALS = [
   CLINTON_COUNTY_JAIL_PORTAL,
   MARSHALL_COUNTY_JAIL_PORTAL,
@@ -356,7 +378,9 @@ const JAIL_PORTALS = [
   JEFFERSON_COUNTY_IN_JAIL_PORTAL,
   WAYNE_COUNTY_IN_JAIL_PORTAL,
   ST_CHARLES_PARISH_LA_JAIL_PORTAL,
-  ST_JOHN_THE_BAPTIST_PARISH_LA_JAIL_PORTAL
+  ST_JOHN_THE_BAPTIST_PARISH_LA_JAIL_PORTAL,
+  IBERVILLE_PARISH_LA_JAIL_PORTAL,
+  ASSUMPTION_PARISH_LA_JAIL_PORTAL
 ] as const;
 
 /** The portal configuration for an adapter key, or undefined when the key is not a jail portal. */

@@ -163,6 +163,8 @@ const liveCountyKeys = [
   "indiana/wayne-county",
   "louisiana/st-charles-parish",
   "louisiana/st-john-the-baptist-parish",
+  "louisiana/iberville-parish",
+  "louisiana/assumption-parish",
   "oklahoma/mayes-county"
 ] as const;
 

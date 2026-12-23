@@ -281,7 +281,7 @@ with the adapter records disabled and publication approval off.
    adapter:
 
    ```text
-   SOURCE_HOST_ALLOWLIST=stcharles-so-la.zuercherportal.com,stjohn-so-la.zuercherportal.com
+   SOURCE_HOST_ALLOWLIST=stcharles-so-la.zuercherportal.com,stjohn-so-la.zuercherportal.com,iberville-911-la.zuercherportal.com,portal.la-assumption-so.centralsquarecloud.com
    pnpm --filter @jail-atlas/ingest-worker dev -- run --state=LA --dry-run
    ```
 

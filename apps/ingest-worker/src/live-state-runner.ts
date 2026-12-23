@@ -866,6 +866,16 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
       countySlug: "st-john-the-baptist",
       adapterKey: "st-john-the-baptist-parish-la-current-roster",
       sourceHost: "stjohn-so-la.zuercherportal.com"
+    },
+    {
+      countySlug: "iberville",
+      adapterKey: "iberville-parish-la-current-roster",
+      sourceHost: "iberville-911-la.zuercherportal.com"
+    },
+    {
+      countySlug: "assumption",
+      adapterKey: "assumption-parish-la-current-roster",
+      sourceHost: "portal.la-assumption-so.centralsquarecloud.com"
     }
   ]
 };
