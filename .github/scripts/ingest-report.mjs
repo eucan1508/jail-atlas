@@ -2,9 +2,10 @@
 //
 // Usage: node .github/scripts/ingest-report.mjs <worker-log-file>
 // Env: INGEST_STATE, RUN_URL, RECORD_FAILURES ("true" to write to the issue),
-//      GITHUB_STEP_SUMMARY (optional), GH_TOKEN (for the gh CLI).
+//      GITHUB_STEP_SUMMARY (optional), GH_TOKEN (for the gh CLI),
+//      NETWORK_FAILURES_FILE (optional): receives the adapter keys worth trying from another runner.
 import { execFileSync } from "node:child_process";
-import { appendFileSync, existsSync, readFileSync } from "node:fs";
+import { appendFileSync, existsSync, readFileSync, writeFileSync } from "node:fs";
 
 const ISSUE_TITLE = "Ingest health log";
 const ISSUE_LABEL = "ingest-log";
@@ -50,6 +51,21 @@ const retriedAdapters = new Set(
 );
 const events = [...lastByAdapter.values()];
 const failures = events.filter((event) => event.ok !== true);
+
+// Some sources refuse or ignore a runner's address now and then (time-outs, dropped connections,
+// 403, 429, 5xx). Those counties are tried once more from a different runner; a county that failed
+// while reading the page (a parser or policy failure) would fail the same way again.
+const NETWORK_FAILURE =
+  /timed_out|exceeded_its_total_time|connection_failed|NETWORK_FAILURE|_HTTP_(?:403|429|5\d\d)$/;
+if (process.env.NETWORK_FAILURES_FILE) {
+  const keys = failures
+    .filter((event) =>
+      NETWORK_FAILURE.test(String(event.resultFailureCode ?? event.healthFailureCode ?? ""))
+    )
+    .map((event) => event.adapterKey);
+  // No file when there is nothing to retry, so no empty artifact is uploaded.
+  if (keys.length > 0) writeFileSync(process.env.NETWORK_FAILURES_FILE, `${keys.join("\n")}\n`);
+}
 const timestamp = new Date().toISOString().replace("T", " ").slice(0, 16) + " UTC";
 
 const rows = events.map(
