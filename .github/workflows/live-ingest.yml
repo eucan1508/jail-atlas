@@ -152,9 +152,6 @@ jobs:
           NETWORK_FAILURES_FILE: ${{ runner.temp }}/network-failures.txt
         run: node .github/scripts/ingest-report.mjs "$RUNNER_TEMP/ingest.log"
 
-      - name: TEMPORARY test hook (removed before merge)
-        run: echo "franklin-county-al-current-roster" > "$RUNNER_TEMP/network-failures.txt"
-
       - name: Hand network failures to the retry job
         if: ${{ always() && inputs.mode != 'dry-run' }}
         uses: actions/upload-artifact@v4
