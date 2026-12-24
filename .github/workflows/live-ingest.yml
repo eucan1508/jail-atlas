@@ -46,6 +46,10 @@ on:
 permissions:
   contents: read
 
+env:
+  # One allowlist for every state and for the retry job; deploy/server/run-ingest.sh reads it too.
+  SOURCE_HOST_ALLOWLIST: inmates.dallascountyiowa.gov,cedarcounty.iowa.gov,www.bhcso.org,sofiles.cerrogordo.gov,ww1.johnsoncountyiowa.gov,polkinmates.polkcountyiowa.gov,injail.wcicc.com,marshall-so-ia.zuercherportal.com,wapello-so-ia.zuercherportal.com,www.idacountysheriff.us,opendata.ramseycountymn.gov,jailroster.stearnscountymn.gov,incustodysearch.co.anoka.mn.us,mower-sftp.co.mower.mn.us,www.wrightcountymn.gov,jailroster.co.carlton.mn.us,www.douglascountymn.gov,www.stlouiscountymn.gov,www.steelecountymn.gov,www3.crowwing.us,custody.renvillecountymn.gov,web1.co.ottertail.mn.us,inmatelocatorext.co.sherburne.mn.us,www2.kcmn.us,web1.washingtoncountymn.gov,dakotacountymn.gov,files.claycountymn.gov,www.winonaco.com,api.hennepincounty.gov,jailroster.hennepin.us,ftp.co.nobles.mn.us,api.correctionsrecordssearch.com,www.freeborncountymn.gov,cms5.revize.com,redwoodcounty-mn.gov,www.watonwancountymn.gov,map.co.clearwater.mn.us,s3.us-east-2.amazonaws.com,prophoenix.co.hubbard.mn.us,jail.kanabec.org,www.meekercountymn.gov,co.wilkin.mn.us,www.milamcountysherifftx.org,www.kendallcountysheriff.com,www.klebergcoso.org,www.burlesoncountysherifftx.org,www.tomgreencountysheriff.org,www.angelinacounty.net,www.robertsoncountysherifftx.org,upshur-so-tx.zuercherportal.com,jeffersoncountytx.gov,www.crawfordcountyso.org,www.camdencountymosheriff.org,www.polkcountymosheriff.org,www.bentoncountysheriffmo.org,www.stonecountymosheriff.com,www.lawrencecosheriff.com,www.lewiscosheriff.org,www.morgancountymoso.org,www.bourboncountysheriffks.org,www.coffeycountysheriff.org,www.atcosheriffks.org,www.lvsheriff.org,www.jeffersoncountykssheriff.com,www.woodsonsheriff.com,www.cherokeecountykssheriff.com,www.jasoks.org,www.brownso.org,nemahasoks.gov,www.franklinsheriff.org,www.chiltoncountyso.org,www.stclairsheriff.org,www.jacksoncountysheriffal.org,www.marshallso.org,www.marionsoal.com,www.dekalbcountysheriff.org,www.jeffcoso.org,www.loganso.com,www.greenesoar.gov,www.cleburnearso.gov,www.fcso.ar.gov,www.hotspringcountysoar.gov,www.baxtercountysheriff.com,www.stfranciscountysheriff.org,www.mississippicountysheriffar.org,www.randolphcountysheriff.org,www.hempsteadcountysheriff.org,www.izardcountysheriff.org,www.crosscountysheriff.org,www.carrollcountysheriffar.gov,www.poinsettsheriffar.gov,www.myr2m.com,www.wagonercountyso.org,lincolncountysheriffok.gov,www.pawneecountysook.gov,www.seminolecosheriff.com,www.cartercountysheriff.us,ccsheriff.net,scsok.org,www.muskogeeso.org,www.ottawacountysook.gov,www.lovecosheriff.com,www.greercountysheriff.org,www.majorcosheriff.com,www.jacksoncountyso.com,www.custercountysheriff.com,craigcountyso.com,www.noblecosook.gov,www.andrewcountysheriff.org,www.washingtoncosheriff.com,inmate.sebastiancountyar.gov,all.mobileso.com,p2c.galvestoncountytx.gov,public.pottercountysheriff.org,www.elmoreso.com,www.callawaysheriff.org,www.mayessheriff.org,www.cherokeecountyalsheriff.com,www.salinecountysheriff.com,www.labettecountykssheriff.org,nwscorrections.waltonso.org,nwwebcad.fcpsn.org,www.capecountysheriff.org,www.colbertsheriff.net,www.pcsoal.org,www.caldwellcosdmo.gov,washington-911-tx.zuercherportal.com,sheriff.cherokeecountyga.gov,douglas-so-ga.zuercherportal.com,enigma.accgov.com,houston-so-ga.zuercherportal.com,catoosa-so-ga.zuercherportal.com,toombs-so-ga.zuercherportal.com,anderson-so-sc.zuercherportal.com,pickens-so-sc.zuercherportal.com,oconee-so-sc.zuercherportal.com,laurens-911-sc.zuercherportal.com,union-so-sc.zuercherportal.com,colleton-so-sc.zuercherportal.com,clermontsheriff.org,apps.lickingcounty.gov,webapps.lakecountyohio.gov,cms3.revize.com,www.clerkofcourts.co.knox.oh.us,ashland-so-oh.zuercherportal.com,paulding-so-oh.zuercherportal.com,rockisland-911-il.zuercherportal.com,menard-911-il.zuercherportal.com,injail.catawbacountync.gov,washington-so-tn.zuercherportal.com,fayette-911-tn.zuercherportal.com,jms.combinedpublic.net,jefferson-911-in.zuercherportal.com,wayne-so-in.zuercherportal.com,stcharles-so-la.zuercherportal.com,stjohn-so-la.zuercherportal.com,iberville-911-la.zuercherportal.com,portal.la-assumption-so.centralsquarecloud.com
+
 concurrency:
   group: approved-live-ingest-state
   cancel-in-progress: false
@@ -97,7 +101,6 @@ jobs:
       INGEST_NETWORK_ACCESS: enabled
       INGEST_DATABASE_WRITES: ${{ inputs.mode == 'dry-run' && 'disabled' || 'enabled' }}
       ALLOW_LIVE_SOURCE_FETCHES: "true"
-      SOURCE_HOST_ALLOWLIST: inmates.dallascountyiowa.gov,cedarcounty.iowa.gov,www.bhcso.org,sofiles.cerrogordo.gov,ww1.johnsoncountyiowa.gov,polkinmates.polkcountyiowa.gov,injail.wcicc.com,marshall-so-ia.zuercherportal.com,wapello-so-ia.zuercherportal.com,www.idacountysheriff.us,opendata.ramseycountymn.gov,jailroster.stearnscountymn.gov,incustodysearch.co.anoka.mn.us,mower-sftp.co.mower.mn.us,www.wrightcountymn.gov,jailroster.co.carlton.mn.us,www.douglascountymn.gov,www.stlouiscountymn.gov,www.steelecountymn.gov,www3.crowwing.us,custody.renvillecountymn.gov,web1.co.ottertail.mn.us,inmatelocatorext.co.sherburne.mn.us,www2.kcmn.us,web1.washingtoncountymn.gov,dakotacountymn.gov,files.claycountymn.gov,www.winonaco.com,api.hennepincounty.gov,jailroster.hennepin.us,ftp.co.nobles.mn.us,api.correctionsrecordssearch.com,www.freeborncountymn.gov,cms5.revize.com,redwoodcounty-mn.gov,www.watonwancountymn.gov,map.co.clearwater.mn.us,s3.us-east-2.amazonaws.com,prophoenix.co.hubbard.mn.us,jail.kanabec.org,www.meekercountymn.gov,co.wilkin.mn.us,www.milamcountysherifftx.org,www.kendallcountysheriff.com,www.klebergcoso.org,www.burlesoncountysherifftx.org,www.tomgreencountysheriff.org,www.angelinacounty.net,www.robertsoncountysherifftx.org,upshur-so-tx.zuercherportal.com,jeffersoncountytx.gov,www.crawfordcountyso.org,www.camdencountymosheriff.org,www.polkcountymosheriff.org,www.bentoncountysheriffmo.org,www.stonecountymosheriff.com,www.lawrencecosheriff.com,www.lewiscosheriff.org,www.morgancountymoso.org,www.bourboncountysheriffks.org,www.coffeycountysheriff.org,www.atcosheriffks.org,www.lvsheriff.org,www.jeffersoncountykssheriff.com,www.woodsonsheriff.com,www.cherokeecountykssheriff.com,www.jasoks.org,www.brownso.org,nemahasoks.gov,www.franklinsheriff.org,www.chiltoncountyso.org,www.stclairsheriff.org,www.jacksoncountysheriffal.org,www.marshallso.org,www.marionsoal.com,www.dekalbcountysheriff.org,www.jeffcoso.org,www.loganso.com,www.greenesoar.gov,www.cleburnearso.gov,www.fcso.ar.gov,www.hotspringcountysoar.gov,www.baxtercountysheriff.com,www.stfranciscountysheriff.org,www.mississippicountysheriffar.org,www.randolphcountysheriff.org,www.hempsteadcountysheriff.org,www.izardcountysheriff.org,www.crosscountysheriff.org,www.carrollcountysheriffar.gov,www.poinsettsheriffar.gov,www.myr2m.com,www.wagonercountyso.org,lincolncountysheriffok.gov,www.pawneecountysook.gov,www.seminolecosheriff.com,www.cartercountysheriff.us,ccsheriff.net,scsok.org,www.muskogeeso.org,www.ottawacountysook.gov,www.lovecosheriff.com,www.greercountysheriff.org,www.majorcosheriff.com,www.jacksoncountyso.com,www.custercountysheriff.com,craigcountyso.com,www.noblecosook.gov,www.andrewcountysheriff.org,www.washingtoncosheriff.com,inmate.sebastiancountyar.gov,all.mobileso.com,p2c.galvestoncountytx.gov,public.pottercountysheriff.org,www.elmoreso.com,www.callawaysheriff.org,www.mayessheriff.org,www.cherokeecountyalsheriff.com,www.salinecountysheriff.com,www.labettecountykssheriff.org,nwscorrections.waltonso.org,nwwebcad.fcpsn.org,www.capecountysheriff.org,www.colbertsheriff.net,www.pcsoal.org,www.caldwellcosdmo.gov,washington-911-tx.zuercherportal.com,sheriff.cherokeecountyga.gov,douglas-so-ga.zuercherportal.com,enigma.accgov.com,houston-so-ga.zuercherportal.com,catoosa-so-ga.zuercherportal.com,toombs-so-ga.zuercherportal.com,anderson-so-sc.zuercherportal.com,pickens-so-sc.zuercherportal.com,oconee-so-sc.zuercherportal.com,laurens-911-sc.zuercherportal.com,union-so-sc.zuercherportal.com,colleton-so-sc.zuercherportal.com,clermontsheriff.org,apps.lickingcounty.gov,webapps.lakecountyohio.gov,cms3.revize.com,www.clerkofcourts.co.knox.oh.us,ashland-so-oh.zuercherportal.com,paulding-so-oh.zuercherportal.com,rockisland-911-il.zuercherportal.com,menard-911-il.zuercherportal.com,injail.catawbacountync.gov,washington-so-tn.zuercherportal.com,fayette-911-tn.zuercherportal.com,jms.combinedpublic.net,jefferson-911-in.zuercherportal.com,wayne-so-in.zuercherportal.com,stcharles-so-la.zuercherportal.com,stjohn-so-la.zuercherportal.com,iberville-911-la.zuercherportal.com,portal.la-assumption-so.centralsquarecloud.com
       DATABASE_URL: ${{ secrets.DATABASE_URL }}
       INGEST_STATE: ${{ matrix.state }}
     steps:
@@ -146,12 +149,114 @@ jobs:
             ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           # Dry runs only write the job summary; scheduled and write runs also log failures.
           RECORD_FAILURES: ${{ inputs.mode != 'dry-run' }}
+          NETWORK_FAILURES_FILE: ${{ runner.temp }}/network-failures.txt
+        run: node .github/scripts/ingest-report.mjs "$RUNNER_TEMP/ingest.log"
+
+      - name: Hand network failures to the retry job
+        if: ${{ always() && inputs.mode != 'dry-run' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: network-failures-${{ matrix.state }}
+          path: ${{ runner.temp }}/network-failures.txt
+          if-no-files-found: ignore
+          retention-days: 1
+
+  retry:
+    # Several sources refuse or ignore one runner's address and answer the next one. Counties that
+    # failed that way (time-out, dropped connection, 403, 429, 5xx) are read once more here, from a
+    # different runner, one by one. Parser and policy failures are not retried.
+    needs: [gate, iowa]
+    name: Retry network failures from another runner
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    if: ${{ always() && needs.gate.outputs.enabled == 'go' && inputs.mode != 'dry-run' }}
+    permissions:
+      contents: read
+    env:
+      CI: "true"
+      NODE_ENV: production
+      INGEST_MODE: live
+      INGEST_NETWORK_ACCESS: enabled
+      INGEST_DATABASE_WRITES: enabled
+      ALLOW_LIVE_SOURCE_FETCHES: "true"
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      INGEST_STATE: retry
+    steps:
+      - name: Collect the counties to retry
+        uses: actions/download-artifact@v4
+        with:
+          pattern: network-failures-*
+          path: ${{ runner.temp }}/network-failures
+
+      - id: list
+        name: List the counties to retry
+        run: |
+          list="$RUNNER_TEMP/retry-adapters.txt"
+          if [[ -d "$RUNNER_TEMP/network-failures" ]]; then
+            cat "$RUNNER_TEMP"/network-failures/*/network-failures.txt | grep -E '^[a-z0-9-]+$' | sort -u > "$list" || true
+          fi
+          count=$( [[ -s "$list" ]] && wc -l < "$list" || echo 0 )
+          echo "count=$((count))" >> "$GITHUB_OUTPUT"
+          echo "Counties to retry: $((count))"
+
+      - name: Check out repository
+        if: ${{ steps.list.outputs.count != '0' }}
+        uses: actions/checkout@v4
+
+      - name: Open database tunnel
+        if: ${{ steps.list.outputs.count != '0' }}
+        uses: ./.github/actions/db-tunnel
+        with:
+          ssh-key: ${{ secrets.DB_TUNNEL_SSH_KEY }}
+          host: ${{ secrets.DB_TUNNEL_HOST }}
+          known-hosts: ${{ secrets.DB_TUNNEL_KNOWN_HOSTS }}
+          user: ${{ secrets.DB_TUNNEL_USER }}
+          port: ${{ secrets.DB_TUNNEL_PORT }}
+
+      - name: Enable pnpm
+        if: ${{ steps.list.outputs.count != '0' }}
+        uses: pnpm/action-setup@v4
+
+      - name: Set up Node.js
+        if: ${{ steps.list.outputs.count != '0' }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install exact dependency graph
+        if: ${{ steps.list.outputs.count != '0' }}
+        run: pnpm install --frozen-lockfile
+
+      - name: Build workspace packages
+        if: ${{ steps.list.outputs.count != '0' }}
+        run: pnpm -r --filter "./packages/**" --if-present build
+
+      - name: Read each county once more
+        if: ${{ steps.list.outputs.count != '0' }}
+        run: |
+          failed=0
+          while read -r adapter; do
+            echo "::group::$adapter"
+            LIVE_SOURCE_ADAPTER_KEY="$adapter" pnpm --filter @jail-atlas/ingest-worker dev -- run 2>&1 |
+              tee -a "$RUNNER_TEMP/ingest.log"
+            [[ "${PIPESTATUS[0]}" -eq 0 ]] || failed=$((failed + 1))
+            echo "::endgroup::"
+          done < "$RUNNER_TEMP/retry-adapters.txt"
+          echo "Still failing after the retry: $failed"
+          [[ "$failed" -eq 0 ]]
+
+      - name: Record retry results
+        if: ${{ always() && steps.list.outputs.count != '0' }}
+        env:
+          # The first pass already logged these counties in the "Ingest health log" issue.
+          RECORD_FAILURES: "false"
         run: node .github/scripts/ingest-report.mjs "$RUNNER_TEMP/ingest.log"
 
   finish:
     # Runs once after every state in the batch: deletes superseded snapshots, purges the page
     # cache, and renders every listed page again so the first visitors get cached pages.
-    needs: [gate, iowa]
+    needs: [gate, iowa, retry]
     name: Prune, purge, and warm the site
     runs-on: ubuntu-latest
     timeout-minutes: 20
