@@ -166,12 +166,19 @@ jobs:
 
   retry:
     # Several sources refuse or ignore one runner's address and answer the next one. Counties that
-    # failed that way (time-out, dropped connection, 403, 429, 5xx) are read once more here, from a
-    # different runner, one by one. Parser and policy failures are not retried.
+    # failed that way (time-out, dropped connection, 403, 429, 5xx) are read again here, one by one,
+    # from up to three more runners in turn; each attempt reads only the counties still failing.
+    # Parser and policy failures are not retried. The first pass decides whether the run is marked
+    # failed; these attempts only report.
     needs: [gate, iowa]
     name: Retry network failures from another runner
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        attempt: [1, 2, 3]
     if: ${{ always() && needs.gate.outputs.enabled == 'go' && inputs.mode != 'dry-run' }}
     permissions:
       contents: read
@@ -191,12 +198,25 @@ jobs:
           pattern: network-failures-*
           path: ${{ runner.temp }}/network-failures
 
+      - name: Collect the counties an earlier attempt already read
+        uses: actions/download-artifact@v4
+        with:
+          pattern: retry-ok-*
+          path: ${{ runner.temp }}/retry-ok
+
       - id: list
         name: List the counties to retry
         run: |
           list="$RUNNER_TEMP/retry-adapters.txt"
+          done_list="$RUNNER_TEMP/retry-done.txt"
+          : > "$list"
+          : > "$done_list"
+          if [[ -d "$RUNNER_TEMP/retry-ok" ]]; then
+            cat "$RUNNER_TEMP"/retry-ok/*/retry-ok.txt | grep -E '^[a-z0-9-]+$' | sort -u > "$done_list" || true
+          fi
           if [[ -d "$RUNNER_TEMP/network-failures" ]]; then
-            cat "$RUNNER_TEMP"/network-failures/*/network-failures.txt | grep -E '^[a-z0-9-]+$' | sort -u > "$list" || true
+            cat "$RUNNER_TEMP"/network-failures/*/network-failures.txt | grep -E '^[a-z0-9-]+$' | sort -u |
+              grep -vxFf "$done_list" > "$list" || true
           fi
           count=$( [[ -s "$list" ]] && wc -l < "$list" || echo 0 )
           echo "count=$((count))" >> "$GITHUB_OUTPUT"
@@ -243,11 +263,23 @@ jobs:
             echo "::group::$adapter"
             LIVE_SOURCE_ADAPTER_KEY="$adapter" pnpm --filter @jail-atlas/ingest-worker dev -- run 2>&1 |
               tee -a "$RUNNER_TEMP/ingest.log"
-            [[ "${PIPESTATUS[0]}" -eq 0 ]] || failed=$((failed + 1))
+            if [[ "${PIPESTATUS[0]}" -eq 0 ]]; then
+              echo "$adapter" >> "$RUNNER_TEMP/retry-ok.txt"
+            else
+              failed=$((failed + 1))
+            fi
             echo "::endgroup::"
           done < "$RUNNER_TEMP/retry-adapters.txt"
-          echo "Still failing after the retry: $failed"
-          [[ "$failed" -eq 0 ]]
+          echo "Still failing after attempt ${{ matrix.attempt }}: $failed"
+
+      - name: Tell the next attempt which counties were read
+        if: ${{ steps.list.outputs.count != '0' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: retry-ok-${{ matrix.attempt }}
+          path: ${{ runner.temp }}/retry-ok.txt
+          if-no-files-found: ignore
+          retention-days: 1
 
       - name: Record retry results
         if: ${{ always() && steps.list.outputs.count != '0' }}

@@ -324,11 +324,12 @@ fails is tried once more, three minutes after the first pass, before the run is 
 
 Some sources refuse or ignore one runner's address and answer the next one (the shared roster.php
 host and some Cloudflare-fronted sheriff sites do this to whole states at a time). After every state
-has run, the `Retry network failures from another runner` job reads once more, one by one, each
-county whose last failure was a time-out, a dropped connection, or HTTP 403, 429, or 5xx. Parser and
-policy failures are not retried. The cache purge waits for this job. A run whose first pass failed
-still ends as failed, even when the retry fixed every county; the retry job's summary shows the
-final result for those counties.
+has run, the `Retry network failures from another runner` job reads again, one by one, each county
+whose last failure was a time-out, a dropped connection, or HTTP 403, 429, or 5xx. It makes up to
+three attempts, each from a new runner and only for the counties still failing. Parser and policy
+failures are not retried. The cache purge waits for this job. A run whose first pass failed still
+ends as failed, even when the retry fixed every county; the retry job's summary shows the final
+result for those counties.
 
 ## Failure log
 
