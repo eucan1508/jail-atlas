@@ -142,6 +142,14 @@ describe("Catawba County, NC jail list adapter", () => {
     }
   });
 
+  it("keeps a name the jail entered without a comma as printed", () => {
+    const roster = parseCatawbaRosterHtml(
+      page([{ ...alpha, name: "TESTER ALPHA Q" }, ...filler(120)]),
+      REQUESTED_AT
+    );
+    expect(roster.records[0]?.displayName).toBe("TESTER ALPHA Q");
+  });
+
   it("fails closed on a cut-off, stale, short, or reshaped list", () => {
     const good = page([alpha, ...filler(120)]);
     const cases: [string, string][] = [
@@ -150,7 +158,7 @@ describe("Catawba County, NC jail list adapter", () => {
       [page(filler(120)), "LIST_STALE"],
       [page([{ ...alpha, confined: "2/1/2000" }, ...filler(120)]), "DATE_CONFINED_IN_FUTURE"],
       [page([alpha, alpha, ...filler(120)]), "DUPLICATE_PERSON"],
-      [page([{ ...alpha, name: "TESTER ALPHA" }, ...filler(120)]), "NAME_UNREADABLE"],
+      [page([{ ...alpha, name: "TESTER" }, ...filler(120)]), "NAME_UNREADABLE"],
       [page([{ ...alpha, age: "16" }, ...filler(120)]), "AGE_UNREADABLE"],
       [page([{ ...alpha, charges: [""] }, ...filler(120)]), "CHARGE_MISSING"],
       [good.replace("<th>WRIT</th>", "<th>Release Date</th>"), "COLUMNS_CHANGED"],

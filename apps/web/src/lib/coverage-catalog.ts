@@ -1142,7 +1142,7 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
     article:
       "The Custer County Sheriff's Office runs the county jail in Arapaho and posts an inmate search of the people it holds. This page lists everyone that search shows as in custody, with each booking number and the charges as the sheriff lists them, and leaves out photos, birth dates, home addresses, and classification.",
     // The inmate search page loads its list from this official endpoint, which is what is read.
-    officialSourceUrl: "https://www.custercountysheriff.com/dmxConnect/api/Booking/Read.php",
+    officialSourceUrl: "https://custercountysheriffok.gov/dmxConnect/api/Booking/Read.php",
     officialSourceLabel: "Custer County Sheriff's Office inmate search",
     sourceStatus: "audit_pending"
   },

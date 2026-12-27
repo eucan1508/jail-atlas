@@ -28,6 +28,11 @@ const MAX_RESPONSE_BYTES = 6_000_000;
 // "ACUFF, CODY SHANE (W /M/42)": the parenthetical (race, sex, age) is not kept.
 const DISPLAY_NAME = /^(.+?) \([A-Z ]*\/[A-Z ]*\/\d*\)$/;
 
+// The jail's list now and then carries a row with no name at all ("&nbsp;"). Such a row names
+// nobody, so it is left out; more than a few of them means the export is broken.
+const BLANK_NAME = /^(?:&nbsp;|\s|\u00a0)*$/;
+const MAX_BLANK_NAMES = 5;
+
 const ListRowSchema = z.object({
   book_id: z.string().regex(/^\d{1,12}$/),
   disp_name: z.string().regex(DISPLAY_NAME),
@@ -99,7 +104,12 @@ export function parseGalvestonList(body: unknown): GalvestonRoster {
     throw new Error("LIST_INCOMPLETE");
   }
   const seen = new Set<string>();
-  const records = list.rows.map((raw) => {
+  const named = list.rows.filter((raw) => {
+    const name = (raw as { disp_name?: unknown } | null)?.disp_name;
+    return !(typeof name === "string" && BLANK_NAME.test(name));
+  });
+  if (list.rows.length - named.length > MAX_BLANK_NAMES) throw new Error("NAME_MISSING");
+  const records = named.map((raw) => {
     const row = ListRowSchema.parse(raw);
     if (seen.has(row.book_id)) throw new Error("DUPLICATE_BOOKING_NUMBER");
     seen.add(row.book_id);
@@ -109,6 +119,30 @@ export function parseGalvestonList(body: unknown): GalvestonRoster {
     return GalvestonRecordSchema.parse({ displayName, bookingNumber: row.book_id, primaryCharge });
   });
   return GalvestonRosterSchema.parse({ records });
+}
+
+/**
+ * The forms of the names the parser cannot read, with every letter and digit masked, so a change in
+ * the jail's format can be seen in the log without printing anyone's name.
+ */
+export function unreadableGalvestonNameShapes(body: unknown): string[] {
+  const list = ListSchema.safeParse(body);
+  if (!list.success) return [];
+  const shapes = new Set<string>();
+  for (const raw of list.data.rows) {
+    const name = (raw as { disp_name?: unknown } | null)?.disp_name;
+    if (typeof name === "string" && (DISPLAY_NAME.test(name) || BLANK_NAME.test(name))) continue;
+    shapes.add(
+      typeof name === "string"
+        ? name
+            .replace(/[A-Za-z]/g, "x")
+            .replace(/\d/g, "9")
+            .slice(0, 80)
+        : `(${typeof name})`
+    );
+    if (shapes.size >= 10) break;
+  }
+  return [...shapes];
 }
 
 async function requestRoster(
@@ -141,7 +175,13 @@ async function requestRoster(
   } catch {
     throw new Error("INVALID_JSON");
   }
-  return parseGalvestonList(body);
+  try {
+    return parseGalvestonList(body);
+  } catch (error) {
+    const shapes = unreadableGalvestonNameShapes(body);
+    if (shapes.length > 0) context.logger.warn("galveston.name_unreadable", { shapes });
+    throw error;
+  }
 }
 
 export function createGalvestonCountyTxSourceAdapter(

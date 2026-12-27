@@ -53,10 +53,10 @@ const events = [...lastByAdapter.values()];
 const failures = events.filter((event) => event.ok !== true);
 
 // Some sources refuse or ignore a runner's address now and then (time-outs, dropped connections,
-// 403, 429, 5xx). Those counties are tried once more from a different runner; a county that failed
-// while reading the page (a parser or policy failure) would fail the same way again.
+// 403, 415, 429, 5xx). Those counties are tried again from a different runner; a county that
+// failed while reading the page (a parser or policy failure) would fail the same way again.
 const NETWORK_FAILURE =
-  /timed_out|exceeded_its_total_time|connection_failed|NETWORK_FAILURE|_HTTP_(?:403|429|5\d\d)$/;
+  /timed_out|exceeded_its_total_time|connection_failed|NETWORK_FAILURE|_HTTP_(?:403|415|429|5\d\d)$/;
 if (process.env.NETWORK_FAILURES_FILE) {
   const keys = failures
     .filter((event) =>

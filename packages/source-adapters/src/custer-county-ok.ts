@@ -17,10 +17,10 @@ import type {
 
 export const CUSTER_COUNTY_ADAPTER_KEY = "custer-county-ok-current-roster" as const;
 export const CUSTER_COUNTY_CURRENT_SOURCE_URL =
-  "https://www.custercountysheriff.com/dmxConnect/api/Booking/Read.php" as const;
+  "https://custercountysheriffok.gov/dmxConnect/api/Booking/Read.php" as const;
 export const CUSTER_COUNTY_PARSER_VERSION = "1.0.0" as const;
 
-const API_BASE = "https://www.custercountysheriff.com/dmxConnect/api/Booking/";
+const API_BASE = "https://custercountysheriffok.gov/dmxConnect/api/Booking/";
 const MAX_RECORDS = 1_000;
 const PAGE_LIMIT = 200;
 const MAX_CRAWL_ATTEMPTS = 3;
