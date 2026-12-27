@@ -87,6 +87,14 @@ describe("Galveston County inmate inquiry adapter", () => {
     expect(JSON.stringify(result.snapshot)).not.toContain("1/1/2000");
   });
 
+  it("leaves out a row with no name, and fails when there are many", () => {
+    const blank = (index: number) => row(1_000 + index, { disp_name: "&nbsp;" });
+    expect(parseGalvestonList(list([...rows, blank(0)])).records).toHaveLength(200);
+    expect(() =>
+      parseGalvestonList(list([...rows, ...Array.from({ length: 6 }, (_, i) => blank(i))]))
+    ).toThrow("NAME_MISSING");
+  });
+
   it("fails closed on a partial, duplicated, or near-empty list", () => {
     expect(() => parseGalvestonList(list(rows, 201))).toThrow("LIST_INCOMPLETE");
     expect(() => parseGalvestonList(list([...rows, row(0)]))).toThrow("DUPLICATE_BOOKING_NUMBER");
