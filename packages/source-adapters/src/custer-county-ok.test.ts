@@ -37,8 +37,8 @@ function context(sourceUrl = CUSTER_COUNTY_CURRENT_SOURCE_URL): AdapterContext {
       officialInstitutionId: "00000000-0000-4000-8000-000000000403",
       sourceUrl,
       sourceType: "official_county",
-      officialInstitutionUrl: "https://www.custercountysheriff.com/",
-      relationshipEvidenceUrl: "https://www.custercountysheriff.com/inmate-search",
+      officialInstitutionUrl: "https://custercountysheriffok.gov/",
+      relationshipEvidenceUrl: "https://custercountysheriffok.gov/inmate-search",
       evidenceDescription: "Synthetic Custer County adapter test evidence.",
       verifiedAt: "2000-01-01T12:00:00.000Z",
       lastCheckedAt: null,
@@ -211,7 +211,7 @@ describe("Custer County, Oklahoma source adapter", () => {
   it("refuses a source URL other than the approved inmate search", async () => {
     const result = await runSourceAdapter(
       adapter(bookings).source,
-      context("https://www.custercountysheriff.com/dmxConnect/api/Booking/Other.php")
+      context("https://custercountysheriffok.gov/dmxConnect/api/Booking/Other.php")
     );
     expect(result.ok).toBe(false);
     if (result.ok) return;

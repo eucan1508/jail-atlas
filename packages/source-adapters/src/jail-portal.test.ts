@@ -1174,4 +1174,15 @@ describe("jail portal source adapter", () => {
       expect(result.failure.diagnosticCode).toBe("CLINTON_COUNTY_SOURCE_URL_MISMATCH");
     }
   });
+
+  it("reads an entry whose bond was set by two people", () => {
+    expect(
+      parseJailPortalHoldReason(
+        "Original Arrest Warrant: Failure to Appear warrant WN26-00001 issued by Menard, IL (720 ILCS 5/32-10 (a) - Viol/Bail Bond Synthetic); Arrest Date 12/01/2026; Bond - Warrant Hold , $0.00; Set By Doe/Roe"
+      )
+    ).toMatchObject({
+      label: "Failure to Appear warrant",
+      description: "720 ILCS 5/32-10 (a) - Viol/Bail Bond Synthetic"
+    });
+  });
 });

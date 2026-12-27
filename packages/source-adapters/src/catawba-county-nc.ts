@@ -181,6 +181,31 @@ export function parseCatawbaRosterHtml(html: string, requestedAt: string): Cataw
   return CatawbaRosterSchema.parse({ records });
 }
 
+/**
+ * The forms of the name and age cells the parser cannot read, with every letter and digit masked,
+ * so a change in the jail's format can be seen in the log without printing anyone's name.
+ */
+export function unreadableCatawbaRowShapes(html: string): string[] {
+  const shapes = new Set<string>();
+  for (const row of html.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/gi)) {
+    const cells = [...row[1]!.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/gi)].map((cell) =>
+      cellText(cell[1]!)
+    );
+    const name = cells[NAME];
+    if (cells.length !== HEADER.length || !name) continue;
+    const age = cells[AGE]!;
+    if (/^[^,]+, ?\S/.test(name) && /^\d{2,3}$/.test(age) && Number(age) >= 18) continue;
+    const mask = (value: string): string =>
+      value
+        .replace(/[A-Za-z]/g, "x")
+        .replace(/\d/g, "9")
+        .slice(0, 60);
+    shapes.add(`${mask(name)} | age ${mask(age)}`);
+    if (shapes.size >= 10) break;
+  }
+  return [...shapes];
+}
+
 async function requestRoster(
   options: CatawbaRosterAdapterOptions,
   context: AdapterContext
@@ -197,7 +222,13 @@ async function requestRoster(
   if (!response.ok) throw new Error(`HTTP_${response.status}`);
   const html = await response.text();
   if (!html || html.length > MAX_PAGE_BYTES) throw new Error("RESPONSE_SIZE");
-  return parseCatawbaRosterHtml(html, context.requestedAt);
+  try {
+    return parseCatawbaRosterHtml(html, context.requestedAt);
+  } catch (error) {
+    const shapes = unreadableCatawbaRowShapes(html);
+    if (shapes.length > 0) context.logger.warn("catawba.row_unreadable", { shapes });
+    throw error;
+  }
 }
 
 export function createCatawbaCountyNcSourceAdapter(

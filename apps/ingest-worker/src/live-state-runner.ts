@@ -494,7 +494,7 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
     {
       countySlug: "custer",
       adapterKey: "custer-county-ok-current-roster",
-      sourceHost: "www.custercountysheriff.com"
+      sourceHost: "custercountysheriffok.gov"
     },
     {
       countySlug: "craig",

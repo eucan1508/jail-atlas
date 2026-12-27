@@ -111,6 +111,30 @@ export function parseGalvestonList(body: unknown): GalvestonRoster {
   return GalvestonRosterSchema.parse({ records });
 }
 
+/**
+ * The forms of the names the parser cannot read, with every letter and digit masked, so a change in
+ * the jail's format can be seen in the log without printing anyone's name.
+ */
+export function unreadableGalvestonNameShapes(body: unknown): string[] {
+  const list = ListSchema.safeParse(body);
+  if (!list.success) return [];
+  const shapes = new Set<string>();
+  for (const raw of list.data.rows) {
+    const name = (raw as { disp_name?: unknown } | null)?.disp_name;
+    if (typeof name === "string" && DISPLAY_NAME.test(name)) continue;
+    shapes.add(
+      typeof name === "string"
+        ? name
+            .replace(/[A-Za-z]/g, "x")
+            .replace(/\d/g, "9")
+            .slice(0, 80)
+        : `(${typeof name})`
+    );
+    if (shapes.size >= 10) break;
+  }
+  return [...shapes];
+}
+
 async function requestRoster(
   options: GalvestonRosterAdapterOptions,
   context: AdapterContext
@@ -141,7 +165,13 @@ async function requestRoster(
   } catch {
     throw new Error("INVALID_JSON");
   }
-  return parseGalvestonList(body);
+  try {
+    return parseGalvestonList(body);
+  } catch (error) {
+    const shapes = unreadableGalvestonNameShapes(body);
+    if (shapes.length > 0) context.logger.warn("galveston.name_unreadable", { shapes });
+    throw error;
+  }
 }
 
 export function createGalvestonCountyTxSourceAdapter(
