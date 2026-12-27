@@ -163,7 +163,7 @@ jobs:
 
   retry:
     # Several sources refuse or ignore one runner's address and answer the next one. Counties that
-    # failed that way (time-out, dropped connection, 403, 429, 5xx) are read again here, one by one,
+    # failed that way (time-out, dropped connection, 403, 415, 429, 5xx) are read again here, one by one,
     # from up to three more runners in turn; each attempt reads only the counties still failing.
     # Parser and policy failures are not retried. The first pass decides whether the run is marked
     # failed; these attempts only report.
