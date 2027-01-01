@@ -298,6 +298,21 @@ export function headingShapes(html: string): string[] {
     if (shape) shapes.add(`${element.tagName}: ${shape}`);
     if (shapes.size >= 12) break;
   }
+  const mask = (value: string): string =>
+    value
+      .replace(/[A-Za-z]+/g, (word) =>
+        /^(?:inmates?|roster|page|no|not|found|current|results?|records?|error|total|booking|date|of|to|showing|unavailable|maintenance|temporarily)$/i.test(
+          word
+        )
+          ? word
+          : "x"
+      )
+      .replace(/\d/g, "9");
+  const around = normalizeText($("body").text()).match(/.{0,120}Inmate Roster.{0,200}/i)?.[0];
+  if (around) shapes.add(`body: ${mask(around)}`);
+  shapes.add(
+    `counts: profile links ${$('a[href*="roster_view.php"]').length}, tables ${$("table").length}, divs ${$("div").length}, bytes ${html.length}`
+  );
   return [...shapes];
 }
 
