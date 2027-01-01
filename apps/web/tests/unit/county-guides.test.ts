@@ -165,7 +165,7 @@ const liveCountyKeys = [
   "louisiana/st-john-the-baptist-parish",
   "louisiana/iberville-parish",
   "louisiana/assumption-parish",
-  "wisconsin/st-croix-county",
+  "wisconsin/dunn-county",
   "oklahoma/mayes-county"
 ] as const;
 

@@ -2850,18 +2850,19 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
   {
     state: "wisconsin",
     stateName: "Wisconsin",
-    county: "St. Croix County",
-    slug: "st-croix-county",
+    county: "Dunn County",
+    slug: "dunn-county",
     publishedAt: "2027-01-01",
-    seatCity: "Hudson",
-    h1: "St. Croix County Jail Roster & Inmate Search",
-    title: "St. Croix County, WI Jail Roster & Inmate Search - JailAtlas.com",
+    seatCity: "Menomonie",
+    h1: "Dunn County Jail Roster & Inmate Search",
+    title: "Dunn County, WI Jail Roster & Inmate Search - JailAtlas.com",
     description:
-      "Search St. Croix County, Wisconsin current-inmate information for the St. Croix County Jail in Hudson from the Sheriff's jail portal, with each charge or hold, its statute, bond, and capture time.",
+      "Search Dunn County, Wisconsin current-inmate information for the Dunn County Jail in Menomonie from the county's daily Current Inmate List, with each charge, warrant, sentence, or hold and capture time.",
     article:
-      "St. Croix County links a jail portal from its Jail page, as Inmate Roster and Public Safety Portal, that shows who is held at the St. Croix County Jail in Hudson. This page shows each person held there with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
-    officialSourceUrl: "https://stcroix-so-wi.zuercherportal.com/#/",
-    officialSourceLabel: "St. Croix County Sheriff's jail portal",
+      "Dunn County posts a Current Inmate List on its Jail page each morning, between 5 and 7 a.m., showing who is held at the Dunn County Jail in Menomonie. This page shows each person on that list with every charge, warrant, sentence, or hold as the county prints it, and leaves out photos, ages, booking dates, and release dates. The list prints no bond amounts, and anyone booked or released after the morning update appears the next day.",
+    officialSourceUrl:
+      "https://dunncountywi.gov/index.asp?SEC=%7BEEB87EC6-720F-4C6F-BFDF-8994E563B26C%7D",
+    officialSourceLabel: "Dunn County Current Inmate Listing",
     sourceStatus: "audit_pending"
   },
 

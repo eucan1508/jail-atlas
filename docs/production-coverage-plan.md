@@ -295,6 +295,15 @@ on 2026-12-23. Every parish uses the shared jail-portal adapter.
 | Iberville            | [Iberville Parish Sheriff jail portal](https://iberville-911-la.zuercherportal.com/#/inmates)           | Adapter tested; production approval pending |
 | Assumption           | [Assumption Parish Sheriff jail portal](https://portal.la-assumption-so.centralsquarecloud.com/inmates) | Adapter tested; production approval pending |
 
+## Wisconsin
+
+Wisconsin was added on 2027-01-01, after New York and Arizona had no county that passes. Dunn County
+has its own adapter, which reads the PDF the county posts each morning.
+
+| County | Official source                                                                                                         | Status                                      |
+| ------ | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| Dunn   | [Dunn County Current Inmate Listing](https://dunncountywi.gov/index.asp?SEC=%7BEEB87EC6-720F-4C6F-BFDF-8994E563B26C%7D) | Adapter tested; production approval pending |
+
 ## What “API content” means here
 
 The public page will have a stable editorial article, H1, title, meta description, canonical URL,

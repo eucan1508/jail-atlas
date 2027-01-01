@@ -881,9 +881,9 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
   ],
   WI: [
     {
-      countySlug: "st-croix",
-      adapterKey: "st-croix-county-wi-current-roster",
-      sourceHost: "stcroix-so-wi.zuercherportal.com"
+      countySlug: "dunn",
+      adapterKey: "dunn-county-wi-current-roster",
+      sourceHost: "dunncountywi.gov"
     }
   ]
 };

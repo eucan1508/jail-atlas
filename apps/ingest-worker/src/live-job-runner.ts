@@ -66,6 +66,7 @@ import {
   CHEROKEE_COUNTY_GA_ADAPTER_KEY,
   CATAWBA_COUNTY_NC_ADAPTER_KEY,
   GRAYSON_COUNTY_KY_ADAPTER_KEY,
+  DUNN_COUNTY_WI_ADAPTER_KEY,
   CLERMONT_COUNTY_OH_ADAPTER_KEY,
   LICKING_COUNTY_OH_ADAPTER_KEY,
   LAKE_COUNTY_OH_ADAPTER_KEY,
@@ -145,6 +146,7 @@ import {
   createCherokeeCountyGaSourceAdapter,
   createCatawbaCountyNcSourceAdapter,
   createGraysonCountyKySourceAdapter,
+  createDunnCountyWiSourceAdapter,
   createClermontCountyOhSourceAdapter,
   createLickingCountyOhSourceAdapter,
   createLakeCountyOhSourceAdapter,
@@ -295,18 +297,24 @@ export function createLiveSourceAdapter(
                             source.adapterKey === NOBLE_COUNTY_ADAPTER_KEY ||
                             source.adapterKey === WASHINGTON_COUNTY_OK_ADAPTER_KEY
                           ? ["/dmxConnect/api/Booking"]
-                          : source.adapterKey === GRAYSON_COUNTY_KY_ADAPTER_KEY
-                            ? // The listing app's two data files.
-                              ["/graysonky/data"]
-                            : portal
-                              ? // The portal is opened (its session token or setup), then takes the
-                                // custody list query as a JSON post.
-                                jailPortalPaths(portal)
-                              : rosterSite?.layout === "inmate-roster-path"
-                                ? // Roster pages, plus the profile pages that list every charge when a
-                                  // card cuts its list short ("+ 2 more charges").
-                                  ["/inmate-roster"]
-                                : [sourceUrl.pathname];
+                          : source.adapterKey === DUNN_COUNTY_WI_ADAPTER_KEY
+                            ? // The county's listing page and the day's PDF in its uploads folder.
+                              [
+                                "/index.asp",
+                                "/vertical/sites/%7B97C2FC1A-69D7-4F5C-BA23-79B5C833BED5%7D/uploads"
+                              ]
+                            : source.adapterKey === GRAYSON_COUNTY_KY_ADAPTER_KEY
+                              ? // The listing app's two data files.
+                                ["/graysonky/data"]
+                              : portal
+                                ? // The portal is opened (its session token or setup), then takes the
+                                  // custody list query as a JSON post.
+                                  jailPortalPaths(portal)
+                                : rosterSite?.layout === "inmate-roster-path"
+                                  ? // Roster pages, plus the profile pages that list every charge when a
+                                    // card cuts its list short ("+ 2 more charges").
+                                    ["/inmate-roster"]
+                                  : [sourceUrl.pathname];
   // Adapter ID factories receive record kind/key arguments; randomUUID accepts
   // an options object instead. Do not forward adapter arguments to this factory.
   const createAdapterId = () => createId();
@@ -360,6 +368,8 @@ export function createLiveSourceAdapter(
     source.adapterKey === FREEBORN_COUNTY_ADAPTER_KEY ||
     source.adapterKey === ROSEAU_COUNTY_ADAPTER_KEY ||
     source.adapterKey === JEFFERSON_COUNTY_TX_ADAPTER_KEY ||
+    // The Dunn County list carries a photo of each person: about 8 KB a person.
+    source.adapterKey === DUNN_COUNTY_WI_ADAPTER_KEY ||
     portal !== undefined
       ? { maxResponseBytes: 6_000_000 }
       : {}),
@@ -539,6 +549,13 @@ export function createLiveSourceAdapter(
   }
   if (source.adapterKey === CATAWBA_COUNTY_NC_ADAPTER_KEY) {
     return createCatawbaCountyNcSourceAdapter({
+      fetch,
+      facilityId,
+      createId: createAdapterId
+    });
+  }
+  if (source.adapterKey === DUNN_COUNTY_WI_ADAPTER_KEY) {
+    return createDunnCountyWiSourceAdapter({
       fetch,
       facilityId,
       createId: createAdapterId
