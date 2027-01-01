@@ -30,6 +30,7 @@ on:
           - KY
           - IN
           - LA
+          - WI
       county_slug:
         description: "County slug"
         required: true

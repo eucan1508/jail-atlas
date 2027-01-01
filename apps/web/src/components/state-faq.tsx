@@ -96,6 +96,11 @@ const stateDetails: Record<
     name: "Louisiana",
     correctionsName: "Louisiana Department of Public Safety and Corrections",
     path: "/coverage/louisiana/"
+  },
+  wisconsin: {
+    name: "Wisconsin",
+    correctionsName: "Wisconsin Department of Corrections",
+    path: "/coverage/wisconsin/"
   }
 };
 

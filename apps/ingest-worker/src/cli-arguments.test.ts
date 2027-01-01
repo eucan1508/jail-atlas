@@ -67,6 +67,13 @@ describe("parseLiveCliArguments", () => {
     });
   });
 
+  it("accepts the Wisconsin state batch", () => {
+    expect(parseLiveCliArguments(["run", "--state=wi", "--dry-run"])).toEqual({
+      dryRun: true,
+      state: "WI"
+    });
+  });
+
   it("accepts the Louisiana state batch", () => {
     expect(parseLiveCliArguments(["run", "--state=la", "--dry-run"])).toEqual({
       dryRun: true,
@@ -159,7 +166,7 @@ describe("parseLiveCliArguments", () => {
   });
 
   it("rejects an unsupported state", () => {
-    expect(() => parseLiveCliArguments(["run", "--state=WI", "--dry-run"])).toThrow(
+    expect(() => parseLiveCliArguments(["run", "--state=WY", "--dry-run"])).toThrow(
       CliArgumentError
     );
   });
