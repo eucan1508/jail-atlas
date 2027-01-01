@@ -18,7 +18,8 @@ export type CoverageState =
   | "tennessee"
   | "kentucky"
   | "indiana"
-  | "louisiana";
+  | "louisiana"
+  | "wisconsin";
 
 export type CountyCoverageBrief = Readonly<{
   state: CoverageState;
@@ -2844,6 +2845,23 @@ export const countyCoverageCatalog: readonly CountyCoverageBrief[] = [
       "The Assumption Parish Sheriff's Office links a jail portal from its Public Portal page that shows who is held at the Assumption Parish Detention Center in Napoleonville. This page shows each person held there with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
     officialSourceUrl: "https://portal.la-assumption-so.centralsquarecloud.com/inmates",
     officialSourceLabel: "Assumption Parish Sheriff's jail portal",
+    sourceStatus: "audit_pending"
+  },
+  {
+    state: "wisconsin",
+    stateName: "Wisconsin",
+    county: "St. Croix County",
+    slug: "st-croix-county",
+    publishedAt: "2027-01-01",
+    seatCity: "Hudson",
+    h1: "St. Croix County Jail Roster & Inmate Search",
+    title: "St. Croix County, WI Jail Roster & Inmate Search - JailAtlas.com",
+    description:
+      "Search St. Croix County, Wisconsin current-inmate information for the St. Croix County Jail in Hudson from the Sheriff's jail portal, with each charge or hold, its statute, bond, and capture time.",
+    article:
+      "St. Croix County links a jail portal from its Jail page, as Inmate Roster and Public Safety Portal, that shows who is held at the St. Croix County Jail in Hudson. This page shows each person held there with every charge, warrant, or hold and its bond as the portal lists them, and leaves out photos, birth dates, race, sex, and arrest dates.",
+    officialSourceUrl: "https://stcroix-so-wi.zuercherportal.com/#/",
+    officialSourceLabel: "St. Croix County Sheriff's jail portal",
     sourceStatus: "audit_pending"
   },
 

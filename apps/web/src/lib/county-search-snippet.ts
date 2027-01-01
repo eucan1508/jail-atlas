@@ -19,7 +19,8 @@ const stateCodes: Record<CoverageState, string> = {
   tennessee: "TN",
   kentucky: "KY",
   indiana: "IN",
-  louisiana: "LA"
+  louisiana: "LA",
+  wisconsin: "WI"
 };
 
 /**

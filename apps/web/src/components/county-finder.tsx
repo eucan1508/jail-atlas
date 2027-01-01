@@ -73,7 +73,8 @@ export function CountyFinder({
                     tennessee: "TN",
                     kentucky: "KY",
                     indiana: "IN",
-                    louisiana: "LA"
+                    louisiana: "LA",
+                    wisconsin: "WI"
                   }[county.state]
                 }
               </span>

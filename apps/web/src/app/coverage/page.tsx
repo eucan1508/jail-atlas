@@ -53,6 +53,8 @@ export default async function CoveragePage() {
   const showIndiana = publishedIndiana.length > 0 || coveragePreviewAllowed();
   const publishedLouisiana = published.filter(({ entry }) => entry.state === "louisiana");
   const showLouisiana = publishedLouisiana.length > 0 || coveragePreviewAllowed();
+  const publishedWisconsin = published.filter(({ entry }) => entry.state === "wisconsin");
+  const showWisconsin = publishedWisconsin.length > 0 || coveragePreviewAllowed();
   const stateCount =
     2 + (showTexas ? 1 : 0) + (showArkansas ? 1 : 0) + (showOklahoma ? 1 : 0) + (showMissouri ? 1 : 0) +
     (showKansas ? 1 : 0) +
@@ -66,7 +68,8 @@ export default async function CoveragePage() {
     (showTennessee ? 1 : 0) +
     (showKentucky ? 1 : 0) +
     (showIndiana ? 1 : 0) +
-    (showLouisiana ? 1 : 0);
+    (showLouisiana ? 1 : 0) +
+    (showWisconsin ? 1 : 0);
   const iowaPublished = publishedIowa.length > 0;
 
   return (
@@ -427,6 +430,24 @@ export default async function CoveragePage() {
               </div>
               <Link className="coverage-state-row__link" href="/coverage/louisiana/">
                 Explore Louisiana <span aria-hidden="true">↗</span>
+              </Link>
+            </div>
+          ) : null}
+          {showWisconsin ? (
+            <div className="surface-card coverage-state-row">
+              <div>
+                <StatusPill tone={publishedWisconsin.length > 0 ? "current" : "neutral"}>
+                  {publishedWisconsin.length > 0 ? "Active coverage" : "Under review"}
+                </StatusPill>
+                <h3>Wisconsin</h3>
+                <p>
+                  {publishedWisconsin.length > 0
+                    ? `${publishedWisconsin.length} public county page${publishedWisconsin.length === 1 ? " is" : "s are"} available.`
+                    : "County pages are prepared for source and publication review."}
+                </p>
+              </div>
+              <Link className="coverage-state-row__link" href="/coverage/wisconsin/">
+                Explore Wisconsin <span aria-hidden="true">↗</span>
               </Link>
             </div>
           ) : null}

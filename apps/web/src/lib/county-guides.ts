@@ -5072,6 +5072,60 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
+  "wisconsin/st-croix-county": {
+    facilityName: "St. Croix County Jail",
+    address: "1101 Carmichael Road, Suite G200, Hudson, WI 54016",
+    phone: "715-386-4752",
+    operatedBy: "St. Croix County Sheriff's Office",
+    reviewedAt: "January 1, 2027",
+    overview:
+      "The St. Croix County Sheriff's Office runs the St. Croix County Jail in the county Government Center on Carmichael Road in Hudson. The jail is staffed 24 hours a day, every day, and answers at 715-386-4752. The county's Jail page links the portal this roster comes from.",
+    contactSourceLabel: "Official Jail page",
+    contactSourceUrl: "https://sccwi.gov/214/Jail",
+    sections: [
+      {
+        title: "Visits",
+        body: "There are no in-person visits. Remote video visits run from 6:30 a.m. to 9:30 p.m. every day, with the last visit starting at 9 p.m., and cost $0.25 a minute; visitors must register online first with the jail's video provider, HomeWAV. The lobby kiosk gives each inmate one free 20-minute visit a week: Monday and Thursday 9 a.m. to noon, Tuesday 9 a.m. to 1 p.m. for visitors 55 and older, and Wednesday and Friday 2:30 to 5 p.m. Other kiosk hours are charged at $0.25 a minute. Call the jail before you come to confirm the current schedule.",
+        sourceLabel: "Official Contacting and Visiting page",
+        sourceUrl: "https://sccwi.gov/228/Contacting-and-Visiting"
+      },
+      {
+        title: "Phone calls and mail",
+        body: "Inmates can make collect calls or buy phone time; they cannot receive calls or messages unless it is a life-or-death emergency, which a deputy verifies first. Family can add phone time through HomeWAV. Address mail to the inmate's name, St. Croix County Jail, 1101 Carmichael Road, Hudson, WI 54016, with the sender's full name and return address; mail without one goes back to the post office. Do not send Polaroid photos, personal checks, stamps, envelopes, or property.",
+        sourceLabel: "Official Contacting and Visiting page",
+        sourceUrl: "https://sccwi.gov/228/Contacting-and-Visiting"
+      },
+      {
+        title: "Paying bonds",
+        body: "Bond can be posted online through the county's government payment site: call the jail at 715-386-4753 first so the bond can be loaded, then register and pay by card. A kiosk in the jail lobby takes cash or cards at any hour, with a $3 fee for cash and a 10% fee for cards. A bond over $10,000, or one paid by cashier's check, is paid at the Clerk of Courts office during business hours. If the person breaks any bond condition the bond can be forfeited, and on a guilty finding the money is applied to restitution, fines, or costs.",
+        sourceLabel: "Official Paying Bonds page",
+        sourceUrl: "https://sccwi.gov/230/Paying-Bonds"
+      },
+      {
+        title: "Jail contacts",
+        body: "The jail is at 1101 Carmichael Road, Suite G200, in Hudson and answers at 715-386-4752 around the clock. The county Government Center's main number is 715-386-4600. A listing on the roster is a record of a booking, not a finding of guilt.",
+        sourceLabel: "Official Jail page",
+        sourceUrl: "https://sccwi.gov/214/Jail"
+      }
+    ],
+    faq: [
+      {
+        question: "Where is the St. Croix County jail?",
+        answer:
+          "The St. Croix County Jail is at 1101 Carmichael Road, Suite G200, Hudson, WI 54016. It answers at 715-386-4752, 24 hours a day."
+      },
+      {
+        question: "Can I visit someone in the St. Croix County jail in person?",
+        answer:
+          "No. Visits are by video: remotely from your own device between 6:30 a.m. and 9:30 p.m. for $0.25 a minute, or at the lobby kiosk, where each inmate gets one free 20-minute visit a week at set hours."
+      },
+      {
+        question: "How do I post bond at the St. Croix County jail?",
+        answer:
+          "Call the jail at 715-386-4753, then pay online through the county's payment site, or use the lobby kiosk at any hour. A bond over $10,000 is paid at the Clerk of Courts office during business hours."
+      }
+    ]
+  },
   "florida/flagler-county": {
     facilityName: "Sheriff Perry Hall Inmate Detention Facility",
     address: "1002 Justice Lane, Bunnell, FL 32110",

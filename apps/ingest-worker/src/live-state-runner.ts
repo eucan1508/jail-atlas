@@ -24,7 +24,8 @@ export type LiveState =
   | "TN"
   | "KY"
   | "IN"
-  | "LA";
+  | "LA"
+  | "WI";
 
 export type LiveStateSource = Readonly<{
   countySlug: string;
@@ -876,6 +877,13 @@ const LIVE_STATE_SOURCES: Readonly<Record<LiveState, readonly LiveStateSource[]>
       countySlug: "assumption",
       adapterKey: "assumption-parish-la-current-roster",
       sourceHost: "portal.la-assumption-so.centralsquarecloud.com"
+    }
+  ],
+  WI: [
+    {
+      countySlug: "st-croix",
+      adapterKey: "st-croix-county-wi-current-roster",
+      sourceHost: "stcroix-so-wi.zuercherportal.com"
     }
   ]
 };
