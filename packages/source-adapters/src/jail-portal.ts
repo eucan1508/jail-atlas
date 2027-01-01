@@ -1030,6 +1030,26 @@ async function requestRoster(
         })
       });
     }
+    if (error instanceof Error && error.message === "HOLD_REASONS_MISSING") {
+      // Counts and field names only: how many people have no hold reasons, and which fields the
+      // portal sends, so a portal that publishes its charges elsewhere can be told from a fault.
+      const rows = PortalListSchema.safeParse(answer);
+      const list = rows.success ? rows.data.records : [];
+      const blank = list.filter((raw) => {
+        const value = (raw as { hold_reasons?: unknown } | null)?.hold_reasons;
+        return typeof value !== "string" || value.trim() === "";
+      }).length;
+      const fields = new Set<string>();
+      for (const raw of list.slice(0, 50)) {
+        if (raw && typeof raw === "object") for (const key of Object.keys(raw)) fields.add(key);
+      }
+      context.logger.warn("jail_portal.hold_reasons_missing", {
+        adapterKey: config.adapterKey,
+        people: list.length,
+        withoutHoldReasons: blank,
+        fields: [...fields].sort()
+      });
+    }
     throw error;
   }
 }
