@@ -353,17 +353,6 @@ export const ASSUMPTION_PARISH_LA_JAIL_PORTAL: JailPortalConfig = {
   louisianaStatutes: true
 };
 
-export const ST_CROIX_COUNTY_WI_JAIL_PORTAL: JailPortalConfig = {
-  adapterKey: "st-croix-county-wi-current-roster",
-  countyName: "St. Croix County",
-  diagnosticPrefix: "ST_CROIX_COUNTY_WI",
-  origin: "https://stcroix-so-wi.zuercherportal.com",
-  // The county's Jail page links the portal's home page, which says it shows the current roster.
-  sourcePath: "/#/",
-  sessionToken: false,
-  inCustodyFilter: "timestamp_with_filters"
-};
-
 const JAIL_PORTALS = [
   CLINTON_COUNTY_JAIL_PORTAL,
   MARSHALL_COUNTY_JAIL_PORTAL,
@@ -391,8 +380,7 @@ const JAIL_PORTALS = [
   ST_CHARLES_PARISH_LA_JAIL_PORTAL,
   ST_JOHN_THE_BAPTIST_PARISH_LA_JAIL_PORTAL,
   IBERVILLE_PARISH_LA_JAIL_PORTAL,
-  ASSUMPTION_PARISH_LA_JAIL_PORTAL,
-  ST_CROIX_COUNTY_WI_JAIL_PORTAL
+  ASSUMPTION_PARISH_LA_JAIL_PORTAL
 ] as const;
 
 /** The portal configuration for an adapter key, or undefined when the key is not a jail portal. */

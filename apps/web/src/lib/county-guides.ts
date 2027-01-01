@@ -5072,57 +5072,59 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
-  "wisconsin/st-croix-county": {
-    facilityName: "St. Croix County Jail",
-    address: "1101 Carmichael Road, Suite G200, Hudson, WI 54016",
-    phone: "715-386-4752",
-    operatedBy: "St. Croix County Sheriff's Office",
+  "wisconsin/dunn-county": {
+    facilityName: "Dunn County Jail",
+    address: "615 Stokke Parkway, Menomonie, WI 54751",
+    phone: "715-232-2220",
+    operatedBy: "Dunn County Sheriff's Office",
     reviewedAt: "January 1, 2027",
     overview:
-      "The St. Croix County Sheriff's Office runs the St. Croix County Jail in the county Government Center on Carmichael Road in Hudson. The jail is staffed 24 hours a day, every day, and answers at 715-386-4752. The county's Jail page links the portal this roster comes from.",
+      "The Dunn County Jail is at 615 Stokke Parkway in Menomonie and holds sentenced and unsentenced men and women. It answers at 715-232-2220. The county's Jail page links the Current Inmate List this roster comes from, which is updated each morning between 5 and 7 a.m.",
     contactSourceLabel: "Official Jail page",
-    contactSourceUrl: "https://sccwi.gov/214/Jail",
+    contactSourceUrl: "https://dunncountywi.gov/jail",
     sections: [
       {
         title: "Visits",
-        body: "There are no in-person visits. Remote video visits run from 6:30 a.m. to 9:30 p.m. every day, with the last visit starting at 9 p.m., and cost $0.25 a minute; visitors must register online first with the jail's video provider, HomeWAV. The lobby kiosk gives each inmate one free 20-minute visit a week: Monday and Thursday 9 a.m. to noon, Tuesday 9 a.m. to 1 p.m. for visitors 55 and older, and Wednesday and Friday 2:30 to 5 p.m. Other kiosk hours are charged at $0.25 a minute. Call the jail before you come to confirm the current schedule.",
-        sourceLabel: "Official Contacting and Visiting page",
-        sourceUrl: "https://sccwi.gov/228/Contacting-and-Visiting"
+        body: "Public visits are by video. Every visitor registers first with the jail's video provider, NCIC, and submits the documents it asks for; once approved, visits can be scheduled right away, for up to 30 minutes each. Visiting hours are 5 a.m. to 10:15 p.m., except 11 a.m. to noon and 4 to 5 p.m. On-site visits are limited to three a week; off-site visits have no limit. NCIC customer service is 1-800-943-2189. Attorneys, ministers, counselors, and other recognized professionals can visit daily from 8:30 a.m. to 10 p.m., outside meal times.",
+        sourceLabel: "Official Jail page",
+        sourceUrl: "https://dunncountywi.gov/jail"
       },
       {
-        title: "Phone calls and mail",
-        body: "Inmates can make collect calls or buy phone time; they cannot receive calls or messages unless it is a life-or-death emergency, which a deputy verifies first. Family can add phone time through HomeWAV. Address mail to the inmate's name, St. Croix County Jail, 1101 Carmichael Road, Hudson, WI 54016, with the sender's full name and return address; mail without one goes back to the post office. Do not send Polaroid photos, personal checks, stamps, envelopes, or property.",
-        sourceLabel: "Official Contacting and Visiting page",
-        sourceUrl: "https://sccwi.gov/228/Contacting-and-Visiting"
+        title: "Phone calls and messages",
+        body: "Inmates cannot receive calls, though approved inmates can get voicemail messages. They call out from phones in each housing area or from tablets, through NCIC prepaid calling: $0.16 a minute within the United States, $0.25 to Mexico and Canada, and $0.35 elsewhere, with no connection fee. Three-way calls are prohibited. The same NCIC account pays for video visits at $0.30 a minute, messages at $0.25 each, and picture or video messages at $0.35 each. Accounts are set up online with NCIC or at 1-800-943-2189.",
+        sourceLabel: "Official Prepaid Phone Services page",
+        sourceUrl:
+          "https://dunncountywi.gov/index.asp?SEC=%7BDE58ACC8-BF74-40B9-AEB1-0AF600BE29D9%7D"
       },
       {
-        title: "Paying bonds",
-        body: "Bond can be posted online through the county's government payment site: call the jail at 715-386-4753 first so the bond can be loaded, then register and pay by card. A kiosk in the jail lobby takes cash or cards at any hour, with a $3 fee for cash and a 10% fee for cards. A bond over $10,000, or one paid by cashier's check, is paid at the Clerk of Courts office during business hours. If the person breaks any bond condition the bond can be forfeited, and on a guilty finding the money is applied to restitution, fines, or costs.",
-        sourceLabel: "Official Paying Bonds page",
-        sourceUrl: "https://sccwi.gov/230/Paying-Bonds"
+        title: "Adding money and posting bond",
+        body: "Money can be added at the kiosk in the jail lobby, with a $2 fee per transaction and a 10% surcharge on credit cards; by money order mailed to the inmate at 615 Stokke Pkwy., Suite D100, Menomonie, WI 54751; or online through JailATM, where fees may apply. Bond can be posted at the kiosk or through JailATM: apply the funds to the inmate's bond so they go straight to it and are not taken for debts. Emails and images can be sent to inmates through a JailFunds account, where fees may apply.",
+        sourceLabel: "Official Inmate Funds and Email page",
+        sourceUrl:
+          "https://dunncountywi.gov/index.asp?SEC=%7B8700FD54-9456-4E35-AB6F-E608DBA80786%7D"
       },
       {
         title: "Jail contacts",
-        body: "The jail is at 1101 Carmichael Road, Suite G200, in Hudson and answers at 715-386-4752 around the clock. The county Government Center's main number is 715-386-4600. A listing on the roster is a record of a booking, not a finding of guilt.",
+        body: "The jail is at 615 Stokke Parkway, Menomonie, WI 54751. Its phone and auto attendant are at 715-232-2220 and its fax is 715-232-1845; the jail nurse is at 715-231-2943. A listing on the roster is a record of a booking, not a finding of guilt.",
         sourceLabel: "Official Jail page",
-        sourceUrl: "https://sccwi.gov/214/Jail"
+        sourceUrl: "https://dunncountywi.gov/jail"
       }
     ],
     faq: [
       {
-        question: "Where is the St. Croix County jail?",
+        question: "Where is the Dunn County jail?",
         answer:
-          "The St. Croix County Jail is at 1101 Carmichael Road, Suite G200, Hudson, WI 54016. It answers at 715-386-4752, 24 hours a day."
+          "The Dunn County Jail is at 615 Stokke Parkway, Menomonie, WI 54751. It answers at 715-232-2220."
       },
       {
-        question: "Can I visit someone in the St. Croix County jail in person?",
+        question: "How do I visit someone in the Dunn County jail?",
         answer:
-          "No. Visits are by video: remotely from your own device between 6:30 a.m. and 9:30 p.m. for $0.25 a minute, or at the lobby kiosk, where each inmate gets one free 20-minute visit a week at set hours."
+          "Visits are by video. Register with the jail's video provider, NCIC, and once approved schedule visits of up to 30 minutes between 5 a.m. and 10:15 p.m., except 11 a.m. to noon and 4 to 5 p.m. On-site visits are limited to three a week."
       },
       {
-        question: "How do I post bond at the St. Croix County jail?",
+        question: "How do I post bond at the Dunn County jail?",
         answer:
-          "Call the jail at 715-386-4753, then pay online through the county's payment site, or use the lobby kiosk at any hour. A bond over $10,000 is paid at the Clerk of Courts office during business hours."
+          "Use the kiosk in the jail lobby or pay online through JailATM, and apply the funds to the inmate's bond so they go straight to it."
       }
     ]
   },

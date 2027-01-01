@@ -285,6 +285,14 @@ with the adapter records disabled and publication approval off.
    pnpm --filter @jail-atlas/ingest-worker dev -- run --state=LA --dry-run
    ```
 
+   Wisconsin runs Dunn County through its own adapter, which reads the county's listing page and,
+   ten seconds later, the day's PDF:
+
+   ```text
+   SOURCE_HOST_ALLOWLIST=dunncountywi.gov
+   pnpm --filter @jail-atlas/ingest-worker dev -- run --state=WI --dry-run
+   ```
+
 4. Review the dry-run output and the source evidence. Only then run the `Approve live source`
    workflow for that specific adapter. The workflow performs the approval transaction with the
    customer-owned `DATABASE_URL`; no one needs to open Neon or paste SQL:

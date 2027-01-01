@@ -476,6 +476,64 @@ ban), Bossier, Lincoln (vendor app), Vermilion (search only), Washington (app on
 St. James, Jackson (portal not linked from an official site), and Natchitoches, Sabine, Morehouse
 (no roster linked).
 
+## New York list (checked 2027-01-01)
+
+Checked at the source on 2027-01-01, after the Louisiana list was left with the owner's two paged
+parishes. No county passes the source rules today.
+
+| #   | County                           | Source                                           | Status                                                                       |
+| --- | -------------------------------- | ------------------------------------------------ | ---------------------------------------------------------------------------- |
+| 1   | Oneida                           | Sheriff's inmate list (HTML table, full charges) | Skipped 2027-01-01 (site terms forbid republishing and automated collection) |
+| 2   | Chautauqua                       | Sheriff's inmate list                            | Skipped 2027-01-01 (site terms)                                              |
+| 3   | Erie, Monroe                     | Daily PDF                                        | Skipped 2027-01-01 (no charges printed)                                      |
+| 4   | Onondaga                         | Search form                                      | Skipped 2027-01-01 (search only)                                             |
+| 5   | Delaware, Wayne, Steuben, Ulster | Sheriff's site                                   | Skipped 2027-01-01 (the sheriff's own robots.txt disallows everything)       |
+
+Not usable: every other county checked is VINELink only, links no roster, answers 403, or could not
+be reached. New York City's jails are run by the city.
+
+## Arizona list (checked 2027-01-01)
+
+Checked at the source on 2027-01-01 after New York. No county passes the source rules today.
+
+| #   | County          | Source                          | Status                                                                                                                                    |
+| --- | --------------- | ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | Apache          | CitizenRIMS list (full charges) | Skipped 2027-01-01 (the county site sits behind a Cloudflare challenge, so the official link could not be confirmed; needs a new adapter) |
+| 2   | Yuma            | Search page                     | Skipped 2027-01-01 (Turnstile challenge)                                                                                                  |
+| 3   | Maricopa        | Search page                     | Skipped 2027-01-01 (search only, CAPTCHA)                                                                                                 |
+| 4   | Cochise, Mohave | None                            | Skipped 2027-01-01 (rosters discontinued)                                                                                                 |
+
+Not usable: La Paz, Greenlee, Pima, Yavapai, Navajo, Pinal, Coconino, Gila, Graham, Santa Cruz (no
+roster linked, search only, or blocked).
+
+## Wisconsin list (built 2027-01-01)
+
+Checked at the source on 2027-01-01 after Arizona. Ranked by what could be confirmed from the
+official site; blank-charge rates are checked in the GitHub dry run.
+
+| #   | County    | Source                                                    | Status                                                                                                                    |
+| --- | --------- | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| 1   | St. Croix | Sheriff's jail portal (stcroix-so-wi.zuercherportal.com)  | Skipped 2027-01-01 (the dry run found no hold reasons for any of 109 people; its source row stays unapproved)             |
+| 2   | Dunn      | County's daily Current Inmate List PDF (dunncountywi.gov) | Added 2027-01-01 (new PDF reader; the county's robots.txt asks for ten seconds between requests, which the adapter keeps) |
+| 3   | Lincoln   | Sheriff's jail portal (lincoln-so-wi.zuercherportal.com)  | Check (the county site did not answer, so the official link is unconfirmed)                                               |
+
+Not usable: Iowa County (its own robots.txt disallows the folder the list is in), Sauk (no roster
+linked from an official site), Menominee (portal has no inmate list), Washburn (list on a private
+address), and La Crosse, Outagamie, Waukesha, Kenosha (blocked or unconfirmed).
+
+## Colorado list (built 2027-01-01)
+
+Researched on 2027-01-01 while checking Wisconsin; no county added yet.
+
+| #   | County   | Source                                                  | Status                                                                                                             |
+| --- | -------- | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| 1   | Garfield | Sheriff's current-inmates PDF (garcosheriff.com)        | Next (about 53 people, all with charges; needs a new PDF reader; robots.txt asks for ten seconds between requests) |
+| 2   | Pitkin   | Sheriff's PDF                                           | Check (about 9 people, one offense each)                                                                           |
+| 3   | Gilpin   | Sheriff's jail portal (gilpin-so-co.zuercherportal.com) | Check (official link unconfirmed)                                                                                  |
+| 4   | Montrose | Sheriff's inmate list                                   | Skipped 2027-01-01 (7% of charges cut off at 30 letters)                                                           |
+
+Not usable: Morgan, Kit Carson (official link unconfirmed); the large counties are search only.
+
 ## New states, in order
 
 1. **Florida** (demand 76): approved and started 2026-11-16; see the Florida list above.
@@ -508,10 +566,10 @@ method when it is reachable again.
 | 11  | Virginia     | 28.9       | 20,394         | Checked 2026-12-10; no jail passes                    |
 | 12  | Indiana      | 27.2       | 19,220         | Started 2026-12-10; Jefferson and Wayne added         |
 | 13  | Louisiana    | 26.9       | 18,991         | Started 2026-12-16; four parishes added, two left     |
-| 14  | New York     | 23.0       | 16,223         | About a third is New York City (city-run jails)       |
-| 15  | Arizona      | 15.0       | 10,575         | Mostly Maricopa County                                |
-| 16  | Wisconsin    | 15.0       | 10,568         |                                                       |
-| 17  | Colorado     | 13.9       | 9,844          |                                                       |
+| 14  | New York     | 23.0       | 16,223         | Checked 2027-01-01; no county passes                  |
+| 15  | Arizona      | 15.0       | 10,575         | Checked 2027-01-01; no county passes                  |
+| 16  | Wisconsin    | 15.0       | 10,568         | Started 2027-01-01; Dunn added                        |
+| 17  | Colorado     | 13.9       | 9,844          | Researched 2027-01-01; Garfield is next               |
 | 18  | Maryland     | 11.9       | 8,408          | Baltimore City's jail is run by the state             |
 | 19  | Michigan     | 11.4       | 8,045          | 2023 figure looks low (half of 2019); may rank higher |
 
