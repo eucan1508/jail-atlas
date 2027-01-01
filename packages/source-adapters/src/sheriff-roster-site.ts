@@ -283,6 +283,39 @@ interface TruncatedCharges {
   readonly expectedCount: number | null;
 }
 
+/**
+ * The page's headings with every word but "Inmate", "Roster", and "Page" masked, so a changed
+ * heading can be seen in the log without printing anyone's name.
+ */
+export function headingShapes(html: string): string[] {
+  const $ = load(html);
+  const shapes = new Set<string>();
+  for (const element of $("h1, h2, h3, h4, h5, h6, title").toArray()) {
+    const shape = normalizeText($(element).text())
+      .replace(/[A-Za-z]+/g, (word) => (/^(?:inmates?|roster|page)$/i.test(word) ? word : "x"))
+      .replace(/\d/g, "9")
+      .slice(0, 80);
+    if (shape) shapes.add(`${element.tagName}: ${shape}`);
+    if (shapes.size >= 12) break;
+  }
+  const mask = (value: string): string =>
+    value
+      .replace(/[A-Za-z]+/g, (word) =>
+        /^(?:inmates?|roster|page|no|not|found|current|results?|records?|error|total|booking|date|of|to|showing|unavailable|maintenance|temporarily)$/i.test(
+          word
+        )
+          ? word
+          : "x"
+      )
+      .replace(/\d/g, "9");
+  const around = normalizeText($("body").text()).match(/.{0,120}Inmate Roster.{0,200}/i)?.[0];
+  if (around) shapes.add(`body: ${mask(around)}`);
+  shapes.add(
+    `counts: profile links ${$('a[href*="roster_view.php"]').length}, tables ${$("table").length}, divs ${$("div").length}, bytes ${html.length}`
+  );
+  return [...shapes];
+}
+
 function parsePage(
   html: string,
   pageUrl: string,
@@ -502,7 +535,19 @@ async function crawlRoster(
     if (!response.ok) throw new Error(`HTTP_${response.status}`);
     const html = await response.text();
     if (!html || html.length > MAX_PAGE_BYTES) throw new Error("RESPONSE_SIZE");
-    const parsed = parsePage(html, currentUrl, config, site);
+    let parsed: ReturnType<typeof parsePage>;
+    try {
+      parsed = parsePage(html, currentUrl, config, site);
+    } catch (error) {
+      if (error instanceof Error && error.message === "ROSTER_HEADING_MISSING") {
+        context.logger.warn("sheriff_roster.heading_missing", {
+          adapterKey: config.adapterKey,
+          page: visited.size,
+          shapes: headingShapes(html)
+        });
+      }
+      throw error;
+    }
     declaredTotal ??= parsed.declaredCount;
     // A booking or release while we page through shifts entries between pages.
     if (parsed.declaredCount !== declaredTotal) throw new Error(ROSTER_CHANGED);
