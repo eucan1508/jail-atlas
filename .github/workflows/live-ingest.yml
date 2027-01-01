@@ -86,7 +86,7 @@ jobs:
       matrix:
         state:
           ${{ fromJSON((!inputs.state || inputs.state == 'ALL') &&
-          '["IA","MN","TX","AR","OK","MO","KS","AL","FL","GA","SC","OH","IL","NC","TN","KY","IN","LA","WI"]'
+          '["IA","MN","TX","AR","OK","MO","KS","AL","FL","GA","SC","OH","IL","NC","TN","KY","IN","LA"]'
           || format('["{0}"]', inputs.state)) }}
     # The explicit repository secret is the final operator-controlled enable switch. Keeping it
     # absent or false makes this scheduled workflow a no-op until the customer approves live writes.
