@@ -7181,7 +7181,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "581 Highway 23, Foley, MN 56329",
     phone: "320-968-8180",
     operatedBy: "Benton County Sheriff's Office",
-    reviewedAt: "October 20, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Benton County Sheriff's Office Jail Division holds up to 102 inmates in Foley, and its staff also provide court security and transport prisoners. The Sheriff's Office is at 581 Highway 23 in Foley. Jail administration can be reached at 320-968-8180, Monday through Friday from 8 a.m. to 4 p.m.",
     contactSourceLabel: "Official Jail Division page",
@@ -7189,7 +7189,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Visiting is Tuesday from 8 to 10 p.m., Thursday from 1 to 4 p.m., and Saturday from 8:30 to 11:30 a.m., by appointment only. Call 320-968-8180 on a weekday between 8 a.m. and 4 p.m., at least 24 hours ahead. You must already be on the inmate's approved visitor list, which the inmate requests with your full name, date of birth, address, and phone number. Visits last 20 minutes, and no visits start in the last 15 minutes of a period. Adults need government ID; anyone under 18 must come with a parent or legal guardian, who brings a birth certificate.",
+        body: "Visiting is Tuesday from 8 to 10 p.m., Thursday from 1 to 4 p.m., and Saturday from 8:30 to 11:30 a.m., by appointment only. Call 320-968-8180 on a weekday between 8 a.m. and 4 p.m., at least 24 hours ahead. You must already be on the inmate's approved visitor list, which the inmate requests with your full name, date of birth, address, and phone number. Visits last 20 minutes, and no visits start in the last 15 minutes of a period. Adults need government ID; anyone under 18 must come with a parent or legal guardian, who brings a birth certificate. The adult who brings a minor must be on the inmate's visitor list too, and the birth certificate is required at every visit. Cut-off shorts, tube tops, half shirts, see-through clothing and mesh shirts are not allowed; clothes must be loose fitting and footwear is mandatory.",
         sourceLabel: "Official Jail Division page",
         sourceUrl: "https://www.bentoncountymn.gov/220/Jail-Division"
       },
@@ -7210,6 +7210,12 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The roster shows the bonds set for each person, including when none is allowed. The county does not post how bonds are paid, so call jail administration at 320-968-8180 to ask.",
         sourceLabel: "Official Jail Division page",
         sourceUrl: "https://www.bentoncountymn.gov/220/Jail-Division"
+      },
+      {
+        title: "Court fines",
+        body: 'Fines are paid at the counter in the Courts Facility Building, 615 Highway 23 E in Foley, open 8 a.m. to 4:30 p.m. Monday through Friday, excluding holidays. To pay by mail, make a check or money order payable to "Minnesota Court Payment Center" and send it to P.O. Box 898, Willmar, MN 56201.',
+        sourceLabel: "Benton County: Paying Fines",
+        sourceUrl: "https://www.bentoncountymn.gov/197/Paying-Fines"
       }
     ],
     faq: [
@@ -7240,7 +7246,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "411 Broadway S, Albert Lea, MN 56007",
     phone: "507-377-4683",
     operatedBy: "Freeborn County Sheriff's Office",
-    reviewedAt: "October 21, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Freeborn County Adult Detention Center is a 138-bed direct supervision jail in the Freeborn County Government Center at 411 Broadway S in Albert Lea. It is run by the Sheriff's Office and also holds federal ICE detainees. Master Control answers at 507-377-4683 and the Intake Unit at 507-377-4681.",
     contactSourceLabel: "Official Adult Detention Center page",
@@ -7248,15 +7254,15 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "All visits are by video. Visiting is free from the stations in the Law Enforcement Center lobby of the Government Center, open Monday through Friday until 4:30 p.m. You can also visit from home through Inmate Canteen (inmatecanteen.com) for a fee. To see someone in the Intake/Release or Segregation units, use the lobby phone to reach Master Control, or call the Intake Unit at 507-377-4681 to set up a remote visit. People in the Intake Unit can't have visits until they have made a first appearance before a Freeborn County judge. Minors must be supervised the whole time, cell phones are not allowed in the visiting rooms, and there is a dress code: no sleeveless or tank tops, hats, shorts, miniskirts, see-through clothing, or camouflage.",
+        body: "All visits are by video. Visiting is free from the stations in the Law Enforcement Center lobby of the Government Center, open Monday through Friday until 4:30 p.m. You can also visit from home through Inmate Canteen (inmatecanteen.com) for a fee. To see someone in the Intake/Release or Segregation units, use the lobby phone to reach Master Control, or call the Intake Unit at 507-377-4681 to set up a remote visit. People in the Intake Unit can't have visits until they have made a first appearance before a Freeborn County judge. Minors must be supervised the whole time, cell phones are not allowed in the visiting rooms, and there is a dress code: no sleeveless or tank tops, hats, shorts, miniskirts, see-through clothing, or camouflage. A Riverside hearing does not count as a first appearance for this rule. Problems setting up an online visiting account go to Turnkey Corrections.",
         sourceLabel: "Official Detainee Visitation sheet",
         sourceUrl: "https://www.freeborncountymn.gov/DocumentCenter/View/9666/Detainee-Visitation"
       },
       {
         title: "Money and commissary",
-        body: "The TurnKey kiosk in the Law Enforcement Center lobby takes cash and credit cards; it does not take personal checks or coins. Money orders made out to the detainee can be mailed in. Card deposits can also be made online through Inmate Canteen (secure.inmatecanteen.com), which charges a processing fee.",
+        body: "The TurnKey kiosk in the Law Enforcement Center lobby takes cash and credit cards; it does not take personal checks or coins. Money orders made out to the detainee can be mailed in. Credit card deposits can also be made online through Turnkey Corrections at team3.inmatecanteen.com.",
         sourceLabel: "Official Detainee Money sheet",
-        sourceUrl: "https://www.freeborncountymn.gov/DocumentCenter/View/7335/Detainee-Money"
+        sourceUrl: "https://www.freeborncountymn.gov/DocumentCenter/View/10814/Detainee-Money"
       },
       {
         title: "Phone and mail",
@@ -7269,6 +7275,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "New arrests go to court Monday through Friday at 11 a.m., usually the day after the arrest and sometimes the second day. There is no court on weekends, holidays, or evenings. People released after their first appearance usually leave between 2 and 3 p.m. The county does not post how bail is paid, so call Master Control at 507-377-4683 to ask.",
         sourceLabel: "Official Adult Detention Center page",
         sourceUrl: "https://www.freeborncountymn.gov/296/Adult-Detention-Center"
+      },
+      {
+        title: "Booking and release",
+        body: "At booking a person is fingerprinted and photographed and is allowed an initial phone call afterward. Property is inventoried and stored, and any money goes into the person's account. A detainee leaves after posting bail, finishing a sentence or being released by the court, and the arresting officer may release someone before the first appearance with a future court date. People who have completed a sentence are released during the morning of their last day.",
+        sourceLabel: "Freeborn County Sheriff's Office: Arrest and Release Process",
+        sourceUrl:
+          "https://www.freeborncountymn.gov/DocumentCenter/View/7328/Arrest-Release-Process"
       }
     ],
     faq: [
@@ -7356,19 +7369,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
   },
   "minnesota/hubbard-county": {
     facilityName: "Hubbard County Detention Center",
-    address: "203 Court Avenue, Park Rapids, MN 56470",
+    address: "301 Court Ave, Park Rapids, MN 56470",
     phone: "218-732-2512",
     operatedBy: "Hubbard County Sheriff's Office",
-    reviewedAt: "November 11, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
-      "The Hubbard County Sheriff's Office runs the Detention Center in the Law Enforcement Center at 203 Court Avenue in Park Rapids, north of the Government Center. Opened in 2006, it has 116 beds and is staffed for up to 60 inmates. The jail answers at 218-732-2512; the Sheriff's Office and dispatch answer at 218-732-3331.",
+      "The Hubbard County Sheriff's Office runs the Detention Center in Park Rapids; the county gives its address as 301 Court Ave. Opened in 2006, it has 116 beds and is staffed for up to 60 inmates. The jail answers at 218-732-2512; the Sheriff's Office and dispatch answer at 218-732-3331.",
     contactSourceLabel: "Official Corrections page",
     contactSourceUrl:
       "https://www.hubbardcounty.gov/index.asp?SEC={52FD1C53-B8D1-4691-B7AF-47DE85E0125D}",
     sections: [
       {
         title: "Visitation",
-        body: "Visits are by video only, 20 minutes each: Sunday and Tuesday from 1 to 3:30 p.m. and Thursday from 7 to 10 p.m. Check in at the Control window in the outer lobby with a photo ID; visitors must be on the inmate's visitor list, and anyone under 18 needs a parent or guardian. Family can also visit from home through inmatecanteen.com. Anyone released from this jail in the last 30 days cannot visit.",
+        body: "Visits are by video only, 20 minutes each: Sunday and Tuesday from 1 to 3:30 p.m. and Thursday from 7 to 10 p.m. Check in at the Control window in the outer lobby with a photo ID; visitors must be on the inmate's visitor list, and anyone under 18 needs a parent or guardian. Family can also visit from home through inmatecanteen.com. Anyone released from this jail in the last 30 days cannot visit. Visitors may be searched, and refusing a search means the visit is denied. The dress code calls for a sleeved shirt that covers the whole torso, shoes, and pants or shorts or a skirt no more than 6 inches above the knee. Minors must be on the visitor list and can be listed on the same line as the parent or legal guardian.",
         sourceLabel: "Official visitor information page",
         sourceUrl:
           "https://www.hubbardcounty.gov/index.asp?SEC={1C2B4DEC-A734-443D-AA00-469BFD79D542}"
@@ -7382,17 +7395,24 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Address letters to the inmate's name, Hubbard County Detention Center, 301 Court Ave, Park Rapids, MN 56470. Mail is scanned and delivered electronically, so send only letters that fit a regular scanner; cards go into the inmate's property. Packages, magazines, stamps, envelopes, and Polaroids are not accepted. New softcover books may be sent directly from Amazon.com.",
+        body: "Address letters to the inmate's name, Hubbard County Detention Center, 301 Court Ave, Park Rapids, MN 56470. Mail is scanned and delivered electronically, so send only letters that fit a regular scanner; cards go into the inmate's property. Packages, magazines, stamps, envelopes, and Polaroids are not accepted. New softcover books may be sent directly from Amazon.com. Mailed money orders, certified cashier's checks and cash are added to the inmate's account or property; personal and third-party checks are not accepted. Envelopes with drawings or symbols on the outside are not delivered, and books from Amazon.com partners or affiliates are refused. To leave a message for an inmate, call the Inmate Message Line at 218-366-0199. To get calls from an inmate, your phone must accept collect calls, which most cell phones do not; a prepaid collect account can be set up with Reliance Telephone at 800-896-3201. If you buy a phone card, getting the PIN to the inmate is up to you, because staff will not relay it. All calls to and from the Detention Center are recorded and monitored.",
         sourceLabel: "Official correspondence page",
         sourceUrl:
           "https://www.hubbardcounty.gov/index.asp?SEC={D5D3F883-3B75-4025-BC5F-91BFF9F87B77}"
       },
       {
         title: "Bail and court records",
-        body: "On weekdays from 8:30 a.m. to 4:30 p.m., post bail for a Hubbard County charge at the Clerk of Court on the first floor of the Court House. After hours, or for another county's charge, post it in cash at the Detention Center, which cannot make change. A court-approved bondsman can also help.",
+        body: "On weekdays from 8:30 a.m. to 4:30 p.m., post bail for a Hubbard County charge at the Clerk of Court on the first floor of the Court House. After hours, or for another county's charge, post it in cash at the Detention Center, which cannot make change. A court-approved bondsman can also help. Bondsmen must be approved by the 9th Judicial District; make arrangements with one before arriving at the Detention Center. Bail for someone held in another county on a Hubbard County charge also has to be posted in person at the Detention Center.",
         sourceLabel: "Official bail page",
         sourceUrl:
           "https://www.hubbardcounty.gov/index.asp?SEC={E17333A0-C576-4828-9075-8A04AD64DE56}"
+      },
+      {
+        title: "Jail fees, Huber and reporting",
+        body: "Convicted inmates are charged $15 per day, including days of jail credit. Huber (work release) inmates pay $25 per day in place of that fee, and Huber fees must be paid 2 weeks in advance or Huber release is denied. Huber also requires a clean urine test at the person's own expense and payment in full of any past fees owed to the jail; GPS monitoring may be required and is paid directly to the vendor. The jail bills medical and dental expenses but does not deny care for inability to pay. Any balance unpaid at release is invoiced and goes to collection after 30 days. A person sentenced to serve time must contact the jail before the court's report date; report times are 10:00 AM and 2:00 PM Tuesday through Sunday, and the jail decides the day and time.",
+        sourceLabel: "Hubbard County: Detention Center sentencing and fees",
+        sourceUrl:
+          "https://www.hubbardcounty.gov/index.asp?SEC={12BB8B49-8F69-4BEF-955A-CDD1E185801B}"
       }
     ],
     faq: [
@@ -7413,7 +7433,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "What is the jail's phone number?",
         answer:
-          "For the jail, call 218-732-2512. The Sheriff's Office and dispatch use a different number, 218-732-3331. The jail is in the Law Enforcement Center at 203 Court Avenue in Park Rapids, north of the Government Center."
+          "For the jail, call 218-732-2512. The Sheriff's Office and dispatch use a different number, 218-732-3331. The county's address for the Detention Center is 301 Court Ave in Park Rapids."
       }
     ]
   },
@@ -7422,9 +7442,9 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "100 S. Vine, Mora, MN 55051",
     phone: "320-679-8402",
     operatedBy: "Kanabec County Sheriff's Office",
-    reviewedAt: "November 11, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
-      "The Kanabec County Sheriff's Office runs the county jail at 100 S. Vine in Mora, licensed and inspected every year by the Minnesota Department of Corrections. The jail answers at 320-679-8402 around the clock, and messages for an inmate can be left at 320-515-2209.",
+      "The Kanabec County Sheriff's Office runs the county jail at 100 S. Vine in Mora, licensed by the Minnesota Department of Corrections. The jail answers at 320-679-8402 around the clock, and messages for an inmate can be left at 320-515-2209.",
     contactSourceLabel: "Official jail page",
     contactSourceUrl: "https://www.kanabeccountymn.gov/departments/jail.php",
     sections: [
@@ -7475,7 +7495,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "325 N Sibley Avenue, Litchfield, MN 55355",
     phone: "320-693-5415",
     operatedBy: "Meeker County Sheriff's Office",
-    reviewedAt: "November 12, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Meeker County Sheriff's Office runs the county jail on the main floor of the Justice Center at 325 N Sibley Avenue in Litchfield. The jail answers at 320-693-5415.",
     contactSourceLabel: "Official Jail page",
@@ -7489,13 +7509,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Money and commissary",
-        body: "Phone calls, texts, and video visits are provided by Reliance Telephone Services and are fee based. Add funds to an inmate's account at reliancetelephone.com, or call Reliance at 800-896-3201, Monday through Friday from 9 a.m. to 6 p.m.",
+        body: "Phone calls, texts, and video visits are provided by Reliance Telephone Services and are fee based. Add funds to an inmate's account at reliancetelephone.com, or call Reliance at 800-896-3201, Monday through Friday from 9 a.m. to 6 p.m. Inmates may not receive incoming calls, but a voicemail can be left for an inmate at 320-434-1240. Inmates can send up to 5 free messages in each 24-hour period to ask for funds, and they can make collect calls. All calls, texts and video messages are recorded and subject to review by jail staff and law enforcement.",
         sourceLabel: "Official visitation page",
         sourceUrl: "https://www.meekercountymn.gov/311/Visitation"
       },
       {
         title: "Phone and mail",
-        body: "Address letters to the inmate's name, c/o Meeker County Jail, 326 N Ramsey, Litchfield, MN 55355; all mail except legal mail is screened. Inmates cannot receive calls, but you can leave a short voicemail at 320-434-1240. Calls, texts, and video messages are recorded.",
+        body: "Address letters to the inmate's name, c/o Meeker County Jail, 326 N Ramsey, Litchfield, MN 55355; all mail except legal mail is screened.",
         sourceLabel: "Official writing to inmates page",
         sourceUrl: "https://www.meekercountymn.gov/315/Writing-to-Inmates"
       },
@@ -7504,6 +7524,24 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's site does not explain how to post bail; call the jail at 320-693-5415. Sentenced inmates are released after 8 a.m. on their release date and can be picked up at the jail entrance.",
         sourceLabel: "Official inmate release times page",
         sourceUrl: "https://www.meekercountymn.gov/305/Inmate-Release-Times"
+      },
+      {
+        title: "Reporting in to serve time",
+        body: "Bring $25 for the booking fee; you can also bring cash for canteen and for phone, texting or video calling cards. Prescription medications must be in their valid, current prescription bottle. Personal belongings are not allowed in the jail, and products containing CBD or THC, medical or recreational, are prohibited.",
+        sourceLabel: "Meeker County: What to Bring When Reporting In",
+        sourceUrl: "https://www.meekercountymn.gov/314/What-to-Bring-When-Reporting-In"
+      },
+      {
+        title: "Pay for Stay",
+        body: "The Meeker County Board has authorized a Pay for Stay fee of $25 per day for inmates held in the jail after conviction. Payment arrangements are made before the inmate is released.",
+        sourceLabel: "Meeker County: Pay for Stay",
+        sourceUrl: "https://www.meekercountymn.gov/309/Pay-for-Stay"
+      },
+      {
+        title: "Huber work release",
+        body: "Anyone given Huber work release must meet with the Program Director at least 5 days before starting jail time. A person who skips that meeting is held until employment and paperwork are verified. The Program Director is at 320-693-1742, Monday through Friday from 9 a.m. to 5 p.m.",
+        sourceLabel: "Meeker County: Huber-Work Release",
+        sourceUrl: "https://www.meekercountymn.gov/304/Huber-Work-Release"
       }
     ],
     faq: [
@@ -7519,7 +7557,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "How do I leave a message for a Meeker County inmate?",
         answer:
-          "Inmates cannot take incoming calls, but you can leave a short voicemail at 320-434-1240. Keep in mind that calls, texts, and video messages at this jail are recorded."
+          "Inmates cannot take incoming calls, but you can leave a voicemail at 320-434-1240. Keep in mind that calls, texts, and video messages at this jail are recorded."
       },
       {
         question: "When are sentenced inmates released?",
@@ -7533,7 +7571,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "515 Dacotah Ave, Breckenridge, MN 56520",
     phone: "218-643-1205",
     operatedBy: "Wilkin County Sheriff's Office",
-    reviewedAt: "November 12, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Wilkin County Jail, a behavior-based facility with a positive behavior reward system, is at 515 Dacotah Ave in Breckenridge. The correctional facility answers at 218-643-1205.",
     contactSourceLabel: "Official Jail page",
@@ -7547,21 +7585,39 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Money and commissary",
-        body: "The jail page links Inmate Canteen, the same service used for visits. Call the jail at 218-643-1205 with questions about an inmate's account.",
-        sourceLabel: "Official Jail page",
-        sourceUrl: "https://wilkincounty.gov/countyjail"
+        body: "Add money online at inmatecanteen.com or at the Turnkey kiosk in the public hallway of the jail. Turnkey charges $2.00 on a cash transaction and 10% on a credit card transaction. The jail does not accept checks. Money orders may be mailed in, and the jail is not responsible for cash sent by mail. Deposits go first toward any fees the inmate owes.",
+        sourceLabel: "Wilkin County Jail: Inmate Contact, Funds, Visiting, and Property Info",
+        sourceUrl: "https://wilkincounty.gov/index.asp?SEC=C191A376-6F7C-4F43-B862-2E9E73F48ABC"
       },
       {
         title: "Phone and mail",
-        body: "The jail page does not post mail rules. Call 218-643-1205 before sending anything to an inmate at 515 Dacotah Ave, Breckenridge, MN 56520.",
-        sourceLabel: "Official Jail page",
-        sourceUrl: "https://wilkincounty.gov/countyjail"
+        body: "Address mail to the inmate's full name, C/O Wilkin County Jail, 515 Dacotah Ave, Breckenridge, MN 56520, and send it through the U.S. mail with a return address. All mail is searched. Soft-cover books must come directly from a known retailer, and jail staff must approve the content. Newspaper and magazine clippings and Polaroid pictures are not allowed; scented mail and envelopes with stickers or markings are held in the inmate's property until release. Phone time is bought from Turnkey at 667-265-8182. Each inmate gets one free call at booking and is given a tablet, and calls can generally be placed between 7:00 a.m. and 10:30 p.m. daily. Phone calls, mail, texts and video visits are subject to recording.",
+        sourceLabel: "Wilkin County Jail: Inmate Contact, Funds, Visiting, and Property Info",
+        sourceUrl: "https://wilkincounty.gov/index.asp?SEC=C191A376-6F7C-4F43-B862-2E9E73F48ABC"
       },
       {
         title: "Bail and court records",
         body: "The jail page does not explain how to post bail; call 218-643-1205. Charge descriptions on this page are shown as the county's report prints them, which can cut long descriptions short; the statute number is complete.",
         sourceLabel: "Official Jail page",
         sourceUrl: "https://wilkincounty.gov/countyjail"
+      },
+      {
+        title: "Jail fees",
+        body: "The county's fee list sets a $25.00 booking fee. Pay for stay is $45 per day for in-county inmates and $100 per day for out-of-county inmates, and work release is charged at the same two rates. A work release UA costs $15. Inmate medical fees are billed under state statute.",
+        sourceLabel: "Wilkin County Jail: Fees",
+        sourceUrl: "https://wilkincounty.gov/index.asp?SEC=7595339F-951E-4553-A234-ADF4FB7E6A0A"
+      },
+      {
+        title: "Property drop-off",
+        body: "The jail accepts prescription eyeglasses (no sunglasses), prescription medication in the original pharmacy bottle with the label, work release clothing (three sets at most), jury trial clothing (two sets at most), a photo ID, and medical equipment such as wheelchairs, prosthetics, dentures, nebulizers and CPAP machines. Property left behind after release is held for 90 days and destroyed if it is not claimed.",
+        sourceLabel: "Wilkin County Jail: Inmate Contact, Funds, Visiting, and Property Info",
+        sourceUrl: "https://wilkincounty.gov/index.asp?SEC=C191A376-6F7C-4F43-B862-2E9E73F48ABC"
+      },
+      {
+        title: "Work release and Sentence to Service",
+        body: "A person sentenced with work release should report to the jail directly after court or call the jail for the paperwork. Release privileges may be delayed if this is not set up at least 48 hours in advance. The Sentence to Service/Community Service program lets people sentenced to jail work off pay-for-stay charges and community service hours; it requires an application and a UA drug screen. The contact for both is the jail at 218-643-1205.",
+        sourceLabel: "Wilkin County Jail: Programs",
+        sourceUrl: "https://wilkincounty.gov/index.asp?SEC=327CD54F-6050-413D-AA5B-BAB59F1BD2B8"
       }
     ],
     faq: [
@@ -7576,7 +7632,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "Where is the Wilkin County Jail?",
         answer:
-          "The jail is at 515 Dacotah Ave, Breckenridge, MN 56520, and answers at 218-643-1205. Visits have to be scheduled online through Inmate Canteen before you come; staff do not schedule them by phone. Call before mailing anything to that address."
+          "The jail is at 515 Dacotah Ave, Breckenridge, MN 56520, and answers at 218-643-1205. Visits have to be scheduled online through Inmate Canteen before you come; staff do not schedule them by phone."
       },
       {
         question: "Why do some charge descriptions look cut off?",
@@ -7649,7 +7705,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "213 Main Ave. N., Bagley, MN 56621",
     phone: "218-694-6226",
     operatedBy: "Clearwater County Sheriff's Office",
-    reviewedAt: "October 31, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Clearwater County Sheriff's Office runs the county jail in Bagley, which holds adult men and women, both awaiting trial and sentenced. The Sheriff's Office is at 213 Main Avenue North and answers at 218-694-6226.",
     contactSourceLabel: "Official Sheriff's Office page",
@@ -7657,7 +7713,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Visits are non-contact and last 15 to 20 minutes. Visiting hours are Tuesday 6:30 to 8:30 p.m., Friday 8 to 10 a.m., and Saturday 12:30 to 4:30 p.m. Call to book a visit by noon the day before. Bring a photo ID; visitors get a warrant check, a dress code applies, and minors must come with a parent or guardian. Each inmate can have up to four visits a week. People on felony probation or felony release conditions, and anyone held at this jail in the last six months, cannot visit.",
+        body: "Visits are non-contact and last 15 to 20 minutes. Visiting hours are Tuesday 6:30 to 8:30 p.m., Friday 8 to 10 a.m., and Saturday 12:30 to 4:30 p.m. Call to book a visit by noon the day before. Bring a photo ID; visitors get a warrant check, a dress code applies, and minors must come with a parent or guardian. Each inmate can have up to four visits a week. People on felony probation or felony release conditions, and anyone held at this jail in the last six months, cannot visit. A visitor cannot see two or more inmates on the same day unless they are immediate family members. Food, beverages and pets are not allowed.",
         sourceLabel: "Official jail page",
         sourceUrl:
           "https://clearwatercountymn.gov/index.asp?SEC=4EDE8BC4-9827-4EA4-A98B-0F31978FDB51"
@@ -7671,7 +7727,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Leave a voicemail for an inmate at 218-214-7070 with your name, call-back number, and the inmate's name; inmates hear messages during their phone time. Phone cards of $20, $50, or $100 can be bought through Reliance Telephone. Address letters to Clearwater County Jail, the inmate's full name, 213 Main Ave. N., Dept. 101, Bagley, MN 56621.",
+        body: "Leave a voicemail for an inmate at 218-214-7070 with your name, call-back number, and the inmate's name; inmates hear messages during their phone time. Phone cards of $20, $50, or $100 can be bought through Reliance Telephone. Address letters to Clearwater County Jail, the inmate's full name, 213 Main Ave. N., Dept. 101, Bagley, MN 56621. A copy of a purchased phone card is delivered directly to the inmate, and Visa, MasterCard, Discover and American Express are accepted.",
         sourceLabel: "Official jail page",
         sourceUrl:
           "https://clearwatercountymn.gov/index.asp?SEC=4EDE8BC4-9827-4EA4-A98B-0F31978FDB51"
@@ -7681,6 +7737,25 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The inmate list does not show bail amounts, and the county site does not explain how to post bail. Call the Sheriff's Office at 218-694-6226 to ask about bail.",
         sourceLabel: "Official Sheriff's Office page",
         sourceUrl: "https://clearwatercountymn.gov/sheriff"
+      },
+      {
+        title: "Court and probation contacts",
+        body: "The county's phone list gives Court Administration at 218-694-6177, the County Attorney at 218-694-6566 and Probation at 218-694-2200. County offices are at 213 Main Ave North in Bagley, with business hours Monday through Friday from 8 a.m. to 4:30 p.m.",
+        sourceLabel: "Clearwater County: Contact",
+        sourceUrl: "https://www.clearwatercountymn.gov/contact"
+      },
+      {
+        title: "Victim notification",
+        body: "The County Attorney's Office, on the third floor of the courthouse at 213 Main Avenue North, Dept. 301, has a victims advocate on staff. Its page tells victims to call the jail directly at 218-694-6226 for release notification. It also lists the Minnesota Crime Victims Support Line at 866-385-2699 and the Department of Corrections Victim Assistance Program at 800-657-3830.",
+        sourceLabel: "Clearwater County: County Attorney",
+        sourceUrl: "https://clearwatercountymn.gov/attorney"
+      },
+      {
+        title: "Sentence to Serve",
+        body: "Sentence to Serve and community service work are arranged through the probation office. Report before 8:00 a.m. on a scheduled day; anyone late is left behind and the absence counts as unexcused. If you cannot come, call the STS Crew Leader at 218-358-0294 by 7:30 a.m. that day with an explanation. If the Crew Leader has not arrived by 7:15 a.m., the crew is canceled for the day, and you get 2 hours of credit for showing up if you call 218-358-0294 by 9:00 a.m. and leave a voicemail saying you were there.",
+        sourceLabel: "Clearwater County: Sentence To Serve",
+        sourceUrl:
+          "https://clearwatercountymn.gov/index.asp?SEC=0AB98DEC-468C-4AD9-BB4B-9F4694C64A93"
       }
     ],
     faq: [
@@ -7707,18 +7782,18 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
   },
   "minnesota/watonwan-county": {
     facilityName: "Watonwan County Jail",
-    address: "710 2nd Avenue S, St. James, MN 56081",
+    address: "715 Third Avenue S, St. James, MN 56081",
     phone: "507-375-1206",
     operatedBy: "Watonwan County Sheriff's Office",
-    reviewedAt: "November 6, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
-      "The Watonwan County Sheriff's Office runs the county jail in the Law Enforcement Annex of the Watonwan County Courthouse in St. James. The jail is staffed around the clock and answers at 507-375-1206; the Sheriff's Office is at 507-375-3121.",
+      "The Watonwan County Sheriff's Office runs the county jail in the Law Enforcement Annex of the Watonwan County Courthouse in St. James. The Minnesota Department of Corrections classifies it as a 90 Day Lockup. The jail is staffed around the clock and answers at 507-375-1206; the Sheriff's Office is at 507-375-3121. The jail's administrative office is open Monday through Friday from 7:00 a.m. to 3:00 p.m.",
     contactSourceLabel: "Official county jail page",
     contactSourceUrl: "https://www.watonwancountymn.gov/204/The-County-Jail",
     sections: [
       {
         title: "Visitation",
-        body: "Visiting hours are Tuesday and Thursday from 6:30 to 8:30 p.m. Only visitors on the inmate's approved list may visit, and everyone must show a valid government photo ID. Visitors must be 18 or older except the inmate's children and siblings, and children must stay with a parent or guardian. Visits last 20 minutes, one per day with the same inmate, and are recorded. Anyone released from the jail cannot visit for 30 days.",
+        body: "Visiting hours are Tuesday and Thursday from 6:30 to 8:30 p.m., Saturday from 2 to 4 p.m. and 6:30 to 8 p.m., and Sunday from 2 to 4 p.m. Only visitors on the inmate's approved list may visit, and everyone must show a valid government photo ID. Visitors must be 18 or older except the inmate's children and siblings, and children must stay with a parent or guardian. Visits last 20 minutes, one per day with the same inmate, and are recorded. Anyone released from the jail cannot visit for 30 days. Inmates are allowed 2 visits per visiting session and may change the visitor list only on the 1st and 3rd Monday of each month. An inmate in disciplinary lockdown loses visits except with an attorney.",
         sourceLabel: "Official inmate visitation page",
         sourceUrl: "https://www.watonwancountymn.gov/342/Inmate-Visitation"
       },
@@ -7730,22 +7805,28 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Officers do not take messages; leave one on the Inmate Message System at 507-229-0122. The jail phones take only phone cards, which family can buy at jailatm.com or reliancetelephone.com; Reliance also handles texting to inmate iPods. Mail goes to the inmate's name, PO Box 168, St. James, MN 56081, by U.S. mail only, and all mail is inspected.",
+        body: "Officers do not take messages; leave one on the Inmate Message System at 507-229-0122. The jail phones take only phone cards, which family can buy at jailatm.com or reliancetelephone.com; Reliance also handles texting to inmate iPods. Mail goes to the inmate's name, PO Box 168, St. James, MN 56081, by U.S. mail only, and all mail is inspected. An inmate can be given an iPod after booking once a user agreement is signed; texts sent to it are not confidential. Inmates buy stamps and envelopes through the jail commissary.",
         sourceLabel: "Official inmate funds sheet",
         sourceUrl: "https://www.watonwancountymn.gov/DocumentCenter/View/6439"
       },
       {
         title: "Bail and court records",
-        body: "The roster lists each person's bail as the jail records it, such as a surety bond with or without conditions. The site does not explain how to post it; call the jail at 507-375-1206.",
+        body: "The roster lists each person's bail as the jail records it, such as a surety bond with or without conditions. The court's FAQ says a person with a warrant may post bail at a local law enforcement agency or at the Watonwan County Sheriff's department. The site does not list accepted forms of payment; call the jail at 507-375-1206.",
         sourceLabel: "Official county jail page",
         sourceUrl: "https://www.watonwancountymn.gov/204/The-County-Jail"
+      },
+      {
+        title: "Changing a court date",
+        body: "Court Administration can continue an arraignment, Rule 5 hearing or Rule 8 hearing one time only, for one week. Any further change has to be agreed to by the prosecuting attorney and approved by the court, and the request must be made in writing. The office tells only the defendant by phone whether there is a warrant; a public terminal can be used to check.",
+        sourceLabel: "Watonwan County: Court Administration FAQs",
+        sourceUrl: "https://www.watonwancountymn.gov/Faq.aspx?TID=17"
       }
     ],
     faq: [
       {
         question: "When can I visit someone at the Watonwan County Jail?",
         answer:
-          "Tuesday and Thursday from 6:30 to 8:30 p.m., if you are on the inmate's approved visitor list."
+          "Tuesday and Thursday from 6:30 to 8:30 p.m., Saturday from 2 to 4 p.m. and 6:30 to 8 p.m., and Sunday from 2 to 4 p.m., if you are on the inmate's approved visitor list."
       },
       {
         question: "How do I put money on a Watonwan County inmate's account?",
@@ -7758,7 +7839,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I post bail in Watonwan County?",
-        answer: "Call the jail at 507-375-1206; the site does not post bail steps."
+        answer:
+          "The court's FAQ says a person with a warrant may post bail at a local law enforcement agency or at the Watonwan County Sheriff's department. The site gives no other bail steps; the jail answers at 507-375-1206."
       }
     ]
   },
@@ -7826,7 +7908,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "1530 Airport Ste 200, Worthington, MN 56187",
     phone: "507-295-5290",
     operatedBy: "Nobles County Sheriff's Office",
-    reviewedAt: "October 20, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Nobles County Jail is in the Prairie Justice Center in Worthington. The jail's phone number is 507-295-5290, and other questions go to the Sheriff's Office at 507-295-5400. Jail staff will not share anything about an inmate's account with anyone but the inmate, and the jail does not take messages for inmates.",
     contactSourceLabel: "Official jail information guide",
@@ -7846,7 +7928,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Leave a message for an inmate at 507-407-2017; these messages are not confidential. Inmates call out with Reliance phone cards of $10 or $20, sold at the jail or at reliancetelephone.com, and collect calls can be set up at 800-896-3201. Mail must come through the U.S. Postal Service to the inmate's name, Nobles County Jail, 1530 Airport Ste 200, Worthington, MN 56187. Personal mail is copied for the inmate and the original destroyed. Photos, books, and magazines are not allowed.",
+        body: 'Leave a message for an inmate at 507-407-2017; these messages are not confidential. Inmates call out with Reliance phone cards of $10 or $20, sold at the jail or at reliancetelephone.com, and collect calls can be set up at 800-896-3201. Mail must come through the U.S. Postal Service to the inmate\'s name, Nobles County Jail, 1530 Airport Ste 200, Worthington, MN 56187. Personal mail is copied for the inmate and the original destroyed. Photos, books, and magazines are not allowed. Video calls are paid for the same way as texting: choose "Fund Inmate Texting Account" at reliancetelephone.com. Reliance customer service answers Monday through Friday from 8:00 a.m. to 5:00 p.m. Central at 800-896-3201. Inmates buy stamps and envelopes through the jail canteen, and the jail does not accept stamps, envelopes or mail left by visitors.',
         sourceLabel: "Official jail information guide",
         sourceUrl: "https://www.co.nobles.mn.us/departments/sheriff/nobles-county-jail/"
       },
@@ -7944,9 +8026,9 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "203 W. 3rd St., Winona, MN 55987",
     phone: "507-457-6503",
     operatedBy: "Winona County Sheriff's Office",
-    reviewedAt: "October 18, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
-      "The Winona County Detention Center is the county's new jail at 203 W. 3rd St. in Winona, next to the Sheriff's Office at 201 W. 3rd St. It has 53 cells with 80 beds and runs a Sentence-to-Serve program, with Huber work release still being set up. The detention center's phone number is 507-457-6503.",
+      "The Winona County Detention Center is the county's new jail at 203 W. 3rd St. in Winona, next to the Sheriff's Office at 201 W. 3rd St. It has 53 cells with 80 beds and runs a Sentence-to-Serve program. The county's Work Release page now describes Huber work release for eligible inmates, while the main jail page still says it is in the working stages. The detention center's phone number is 507-457-6503.",
     contactSourceLabel: "Official jail page",
     contactSourceUrl: "https://www.winonacounty.gov/314/Jail",
     sections: [
@@ -7973,6 +8055,24 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Bail is posted at the courthouse reception desk, 171 West 3rd Street, Monday through Friday from 8 a.m. to 4 p.m., or at the jail's North Lobby, 203 West 3rd Street, on nights and weekends. Questions about court dates and fines go to Winona County Court Administration at 507-615-5183.",
         sourceLabel: "Official Sheriff's Office FAQ",
         sourceUrl: "https://www.winonacounty.gov/Faq.aspx?QID=152"
+      },
+      {
+        title: "Work release (Huber)",
+        body: "The court must order Work Release (Huber Law) privileges before an inmate can take part. The inmate must also be in good standing with the jail, pass a drug screen (UA) and wear a GPS monitor at their own expense. Questions go to the Program Coordinator at 507-457-6592.",
+        sourceLabel: "Winona County: Work Release",
+        sourceUrl: "https://www.winonacounty.gov/319/Work-Release"
+      },
+      {
+        title: "Huber release checklist",
+        body: "Before a Huber sentence starts, the jail's checklist asks for the court paperwork authorizing release and a letter from the employer on letterhead showing the work schedule, start date, hourly pay, and the workers' compensation insurer and policy number. A clean UA must be given in custody before release for work, at $10 per UA. Anyone driving to work must show a valid driver's license and insurance for the vehicle.",
+        sourceLabel: "Winona County Detention Center: Huber Release Checklist (PDF)",
+        sourceUrl: "https://www.winonacounty.gov/DocumentCenter/View/3331"
+      },
+      {
+        title: "Court-ordered bookings",
+        body: "A person charged with a crime who was never booked has to schedule a time online to be booked, fingerprinted and photographed at the Detention Center. Appointments are offered Tuesdays from 10 a.m. to noon, Saturdays from noon to 2 p.m. and Sundays from 4 to 6 p.m. Bring all court or legal paperwork about the case; without it staff may not be able to process you. There is no fee.",
+        sourceLabel: "Winona County: Court Ordered Bookings & Suspense Files",
+        sourceUrl: "https://www.winonacounty.gov/617/Court-Ordered-Bookings-Suspense-Files"
       }
     ],
     faq: [
@@ -8003,7 +8103,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "800 9th St. N., Moorhead, MN 56560",
     phone: "218-299-5163",
     operatedBy: "Clay County Sheriff's Office",
-    reviewedAt: "October 18, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Clay County Correctional Facility in Moorhead is a 220-bed jail that holds men and women at minimum, medium, and maximum custody levels, with an 18-bed behavioral and mental health unit. It is licensed by the Minnesota Department of Corrections. The public lobby is Door 1, open 8 a.m. to 4:30 p.m., and the facility's phone number is 218-299-5163.",
     contactSourceLabel: "Official Correctional Facility page",
@@ -8011,7 +8111,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Public visits are by video only, on Reliance kiosks, and must be booked with Reliance Telephone at least 20 hours ahead and by 10 p.m. the night before. Visiting runs Monday through Thursday from 9 a.m. to 7:30 p.m. and Friday from 9 a.m. to 4:30 p.m., with time slots set by floor and by odd or even day. Each visit lasts about 20 minutes, and most inmates get two a week. Check in at the public lobby at least 10 minutes early with a photo ID if you are 18 or older. Two adults, or one adult with a child in their care, can visit together.",
+        body: "Public visits are by video only, on Reliance kiosks, and must be booked with Reliance Telephone at least 20 hours ahead and by 10 p.m. the night before. Visiting runs Monday through Thursday from 9 a.m. to 7:30 p.m. and Friday from 9 a.m. to 4:30 p.m., with time slots set by floor and by odd or even day. The county's Correctional Facility FAQ gives wider hours: Monday through Friday starting at 8 a.m., with the last visit beginning at 8:30 p.m. Each visit lasts about 20 minutes, and most inmates get two a week. Check in at the public lobby at least 10 minutes early with a photo ID if you are 18 or older. Two adults, or one adult with a child in their care, can visit together. Inmate workers and trustees get three visits a week. A visitor may see only one inmate per day, and the adult who brings a child must be the child's legal guardian.",
         sourceLabel: "Official visitation page",
         sourceUrl: "https://claycountymn.gov/1501/Schedule-an-Inmate-Visit-or-Video-Visita"
       },
@@ -8023,15 +8123,33 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Mail goes through the U.S. Postal Service to the inmate's full name, C/O Clay County Correctional Facility, 800 9th St. N., Moorhead, MN 56560, with a return address. Soft-cover books have to come straight from a retailer, and Polaroids, clippings, and scented mail are not allowed. Calls run through Reliance Telephone, which sells phone time at 800-896-3201. Inmates can call out from 7:30 a.m. to 10:15 p.m. and can check a free voicemail line at 218-303-1674.",
+        body: "Mail goes through the U.S. Postal Service to the inmate's full name, C/O Clay County Correctional Facility, 800 9th St. N., Moorhead, MN 56560, with a return address. Soft-cover books have to come straight from a retailer, and Polaroids, clippings, and scented mail are not allowed. Calls run through Reliance Telephone, which sells phone time at 800-896-3201. Inmates can call out from 7:30 a.m. to 10:15 p.m. and can check a free voicemail line at 218-303-1674. Each inmate gets one free call when booked. An inmate can also ask to rent a texting device.",
         sourceLabel: "Official inmate information page",
         sourceUrl: "https://claycountymn.gov/1498/Find-Inmate-Contact-Funds-Visiting-and-P"
       },
       {
         title: "Bail and court records",
-        body: "Bail is posted in the public lobby. Press the intercom, say who you are bailing out and how much, and wait for staff before you put money into the Turnkey kiosk. If the court order allows it, a bail bondsman can post the bond instead. Release takes several steps after bail is paid, so the person may not walk out right away.",
+        body: "Bail is posted in the public lobby. Press the intercom, say who you are bailing out and how much, and wait for staff before you put money into the Turnkey kiosk. If the court order allows it, a bail bondsman can post the bond instead. Release takes several steps after bail is paid, so the person may not walk out right away. For bail paid at the kiosk, Turnkey charges $2.00 on a cash transaction and $8.95 on a credit card transaction.",
         sourceLabel: "Official bail page",
         sourceUrl: "https://claycountymn.gov/1493/How-to-Post-Bail-at-the-Correctional-Fac"
+      },
+      {
+        title: "Property drop-off",
+        body: "Six kinds of items can be dropped off for an inmate: prescription eyeglasses (no sunglasses), prescription medication in the original pharmacy bottle with its label (no pill boxes or liquids), work release clothing (3 sets maximum), jury trial clothing (2 sets maximum), a photo ID, and medical equipment such as wheelchairs, prosthetic limbs, dentures, nebulizers and CPAP machines. Property left behind after release is held for 90 days and destroyed if nobody claims it.",
+        sourceLabel: "Clay County: Find Inmate Contact, Funds, Visiting, and Property Info",
+        sourceUrl: "https://claycountymn.gov/1498/Find-Inmate-Contact-Funds-Visiting-and-P"
+      },
+      {
+        title: "Reporting to serve a sentence",
+        body: "Report to the front lobby at Door 1 and use the phone there to tell staff you are reporting to serve. The court sets the report date and time at sentencing, and jail staff cannot change it. Everyone serving a sentence is charged a $20.00 booking fee. Work Release inmates are charged a $20.00 Huber fee for each day out to work, and anyone serving 10 days or less pays it at booking. Program Release carries a $15.00 drug screen, paid up front and again each time a test is requested. Bring prescription medication in its original bottle with your name printed on the label.",
+        sourceLabel: "Clay County: Reporting to the Correctional Facility",
+        sourceUrl: "https://claycountymn.gov/1495/Reporting-to-the-Correctional-Facility"
+      },
+      {
+        title: "Medical fee and work programs",
+        body: "The facility assesses a $5.00 fee for each nurse, doctor or dentist visit request. Sentence to Service, run by the Minnesota Department of Corrections, lets an inmate with court authorization work off fines at $10.00 per hour after a negative drug screen. A person sentenced with work, school or treatment release should report to the facility directly after court or call the Program Director for the paperwork; release privileges may be delayed if this is not set up in advance.",
+        sourceLabel: "Clay County: Correctional Facility Programs",
+        sourceUrl: "https://claycountymn.gov/1448/Programs"
       }
     ],
     faq: [
