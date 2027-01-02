@@ -162,7 +162,7 @@ export const chargeGuides: Record<CoverageState, ChargeGuide> = {
     ],
     statuteSource: {
       label: "Florida Statutes, Online Sunshine",
-      href: "http://www.leg.state.fl.us/statutes/"
+      href: "https://www.leg.state.fl.us/statutes/"
     }
   },
   georgia: {
@@ -191,7 +191,7 @@ export const chargeGuides: Record<CoverageState, ChargeGuide> = {
     ],
     statuteSource: {
       label: "South Carolina Code of Laws",
-      href: "https://www.scstatehouse.gov/code/statmast.php"
+      href: "https://www.scstatehouse.gov/code/statmast"
     }
   },
   ohio: {

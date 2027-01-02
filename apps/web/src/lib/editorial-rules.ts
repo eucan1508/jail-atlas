@@ -89,6 +89,7 @@ const officialHosts = new Set([
   "www.sccourts.org",
   // Arkansas runs its online services, including the inmate search, on its ark.org portal.
   "apps.ark.org",
+  "inmate.ark.org",
   "www.oscn.net",
   "pa.alacourt.com",
   "wcca.wicourts.gov",

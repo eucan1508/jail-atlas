@@ -279,7 +279,7 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       {
         kind: "prison",
         name: "Arkansas Division of Correction Inmate Search",
-        href: "https://apps.ark.org/inmate_info/index.php",
+        href: "https://inmate.ark.org/",
         note: "People in Division of Correction custody. Anyone still on the waiting list in a county jail is left out until transferred."
       },
       {
@@ -637,11 +637,11 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       },
       {
         label: "F.S. 951.061 (chief correctional officer)",
-        href: "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0951/Sections/0951.061.html"
+        href: "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0951/Sections/0951.061.html"
       },
       {
         label: "F.S. 775.08 (felony and misdemeanor defined)",
-        href: "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0775/Sections/0775.08.html"
+        href: "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0775/Sections/0775.08.html"
       },
       {
         label: "Florida Department of Corrections: offender search",
@@ -761,15 +761,15 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     sources: [
       {
         label: "S.C. Code Title 24, ch. 5 (jails)",
-        href: "https://www.scstatehouse.gov/code/t24c005.php"
+        href: "https://www.scstatehouse.gov/code/t24c005"
       },
       {
         label: "S.C. Code Title 24, ch. 3 (state custody)",
-        href: "https://www.scstatehouse.gov/code/t24c003.php"
+        href: "https://www.scstatehouse.gov/code/t24c003"
       },
       {
         label: "S.C. Code Title 24, ch. 9 (inspections)",
-        href: "https://www.scstatehouse.gov/code/t24c009.php"
+        href: "https://www.scstatehouse.gov/code/t24c009"
       },
       { label: "South Carolina Judicial Branch", href: "https://www.sccourts.org/" }
     ],
@@ -833,10 +833,6 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       {
         label: "ODRC Division of Parole and Community Services",
         href: "https://drc.ohio.gov/about/about-the-odrc/division-of-parole-and-community-services/division-of-parole-and-community-services"
-      },
-      {
-        label: "ODRC: community sanctions",
-        href: "https://drc.ohio.gov/systems-and-services/1-parole/community-sanctions"
       }
     ],
     reviewedOn: REVIEWED
