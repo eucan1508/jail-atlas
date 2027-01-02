@@ -2,11 +2,6 @@ import type { Guide } from "./guides";
 
 const READ = "2027-01-02";
 
-const kingBase =
-  "https://kingcounty.gov/en/dept/dajd/courts-jails-legal-system/information-services-jail-detention";
-const tarrantBase = "https://www.tarrantcountytx.gov/en/sheriff/detention-bureau";
-const columbiaBase = "https://sheriff.columbiacountyor.gov/departments/Corrections";
-
 const glossary = {
   label: "U.S. Courts: glossary of legal terms",
   href: "https://www.uscourts.gov/glossary"
@@ -37,15 +32,15 @@ const justice101 = {
 };
 const kingBail = {
   label: "King County, Washington: pay bail",
-  href: `${kingBase}/pay-bail`
+  href: "https://kingcounty.gov/en/dept/dajd/courts-jails-legal-system/information-services-jail-detention/pay-bail"
 };
 const tarrantBond = {
   label: "Tarrant County, Texas, Sheriff: bond information",
-  href: `${tarrantBase}/bond-information.html`
+  href: "https://www.tarrantcountytx.gov/en/sheriff/detention-bureau/bond-information.html"
 };
 const kingMoney = {
   label: "King County, Washington: send money",
-  href: `${kingBase}/send-money`
+  href: "https://kingcounty.gov/en/dept/dajd/courts-jails-legal-system/information-services-jail-detention/send-money"
 };
 const jeffcoMoney = {
   label: "Jefferson County, Colorado, Sheriff: send money",
@@ -57,7 +52,7 @@ const multnomahJails = {
 };
 const columbiaServices = {
   label: "Columbia County, Oregon, Sheriff: inmate services",
-  href: `${columbiaBase}/inmateservices`
+  href: "https://sheriff.columbiacountyor.gov/departments/Corrections/inmateservices"
 };
 const clarkMoney = {
   label: "Clark County, Washington: inmate money",
@@ -110,7 +105,7 @@ const fccGuide = {
 };
 const kingPhone = {
   label: "King County, Washington: phone calls",
-  href: `${kingBase}/contact-visit-adult/phone`
+  href: "https://kingcounty.gov/en/dept/dajd/courts-jails-legal-system/information-services-jail-detention/contact-visit-adult/phone"
 };
 const jeffcoMailPhone = {
   label: "Jefferson County, Colorado, Sheriff: mail and phone",
@@ -118,7 +113,7 @@ const jeffcoMailPhone = {
 };
 const columbiaAttorneyCalls = {
   label: "Columbia County, Oregon, Sheriff: attorney phone calls",
-  href: `${columbiaBase}/attorney-phone-calls`
+  href: "https://sheriff.columbiacountyor.gov/departments/Corrections/attorney-phone-calls"
 };
 const clarkVisitors = {
   label: "Clark County, Washington: personal visitors",
@@ -126,11 +121,11 @@ const clarkVisitors = {
 };
 const tarrantPhone = {
   label: "Tarrant County, Texas, Sheriff: inmate phone service",
-  href: `${tarrantBase}/inmate-phone-service.html`
+  href: "https://www.tarrantcountytx.gov/en/sheriff/detention-bureau/inmate-phone-service.html"
 };
 const kingVideo = {
   label: "King County, Washington: video visits",
-  href: `${kingBase}/contact-visit-adult/video-visit`
+  href: "https://kingcounty.gov/en/dept/dajd/courts-jails-legal-system/information-services-jail-detention/contact-visit-adult/video-visit"
 };
 const fairfaxVideo = {
   label: "Fairfax County, Virginia, Sheriff: scheduling an inmate video visit",
@@ -138,11 +133,11 @@ const fairfaxVideo = {
 };
 const kingVisit = {
   label: "King County, Washington: visiting",
-  href: `${kingBase}/contact-visit-adult/visit`
+  href: "https://kingcounty.gov/en/dept/dajd/courts-jails-legal-system/information-services-jail-detention/contact-visit-adult/visit"
 };
 const tarrantVisit = {
   label: "Tarrant County, Texas, Sheriff: visitation",
-  href: `${tarrantBase}/visitation.html`
+  href: "https://www.tarrantcountytx.gov/en/sheriff/detention-bureau/visitation.html"
 };
 const jeffcoVisit = {
   label: "Jefferson County, Colorado, Sheriff: visitation",
@@ -150,11 +145,11 @@ const jeffcoVisit = {
 };
 const columbiaVisit = {
   label: "Columbia County, Oregon, Sheriff: inmate visitation",
-  href: `${columbiaBase}/inmatevisitation`
+  href: "https://sheriff.columbiacountyor.gov/departments/Corrections/inmatevisitation"
 };
 const columbiaVisitRules = {
   label: "Columbia County, Oregon, Sheriff: rules for all jail visitors",
-  href: `${columbiaBase}/RulesForAllJailVisitors`
+  href: "https://sheriff.columbiacountyor.gov/departments/Corrections/RulesForAllJailVisitors"
 };
 const uspsDmm = {
   label: "U.S. Postal Service: Domestic Mail Manual 508, recipient services",
@@ -170,7 +165,7 @@ const maricopaMail = {
 };
 const kingMail = {
   label: "King County, Washington: mail",
-  href: `${kingBase}/contact-visit-adult/mail`
+  href: "https://kingcounty.gov/en/dept/dajd/courts-jails-legal-system/information-services-jail-detention/contact-visit-adult/mail"
 };
 const clarkMail = {
   label: "Clark County, Washington: mail",
@@ -178,11 +173,11 @@ const clarkMail = {
 };
 const tarrantMail = {
   label: "Tarrant County, Texas, Sheriff: inmate correspondence",
-  href: `${tarrantBase}/inmate-correspondence.html`
+  href: "https://www.tarrantcountytx.gov/en/sheriff/detention-bureau/inmate-correspondence.html"
 };
 const columbiaMail = {
   label: "Columbia County, Oregon, Sheriff: inmate mail",
-  href: `${columbiaBase}/InmateMail`
+  href: "https://sheriff.columbiacountyor.gov/departments/Corrections/InmateMail"
 };
 const tcjsMemo = {
   label: "Texas Commission on Jail Standards: memo 23-11, inmate correspondence",
@@ -218,7 +213,7 @@ const hawaiiRecords = {
 };
 const kingCourt = {
   label: "King County, Washington: court information for people in jail",
-  href: `${kingBase}/court`
+  href: "https://kingcounty.gov/en/dept/dajd/courts-jails-legal-system/information-services-jail-detention/court"
 };
 const clarkRelease = {
   label: "Clark County, Washington: inmate release information",
@@ -230,7 +225,7 @@ const clarkProperty = {
 };
 const tarrantProperty = {
   label: "Tarrant County, Texas, Sheriff: property and money release",
-  href: `${tarrantBase}/property-and-money-release.html`
+  href: "https://www.tarrantcountytx.gov/en/sheriff/detention-bureau/property-and-money-release.html"
 };
 const marshalsPrisoners = {
   label: "U.S. Marshals Service: prisoner operations fact sheet",
