@@ -5,11 +5,14 @@ export function CountyCoverageCard({
   entry,
   href,
   published = true,
+  paused = false,
   actionLabel = "View county page"
 }: {
   entry: CountyCoverageBrief;
   href?: string;
   published?: boolean;
+  /** The county stays listed while its roster waits for a fresh copy. */
+  paused?: boolean;
   actionLabel?: string;
 }) {
   const stateCode = {
@@ -40,7 +43,9 @@ export function CountyCoverageCard({
         <span className="coverage-card__state" aria-hidden="true">
           {stateCode}
         </span>
-        <span className="coverage-card__status">{published ? "Live roster" : "Audit pending"}</span>
+        <span className="coverage-card__status">
+          {paused ? "Roster paused" : published ? "Live roster" : "Audit pending"}
+        </span>
       </div>
       <div className="coverage-card__body">
         <p className="eyebrow">

@@ -34,8 +34,8 @@ answers, metadata problems, broken links, and orphans. Results are kept in `audi
 
 | #   | Phase                                       | Status      | Pull request |
 | --- | ------------------------------------------- | ----------- | ------------ |
-| 1   | 404s and stale-data handling                | In progress |              |
-| 2   | State page duplication                      | Not started |              |
+| 1   | 404s and stale-data handling                | Merged      | #320         |
+| 2   | State page duplication                      | In review   |              |
 | 3   | Charge-terms glossaries                     | Not started |              |
 | 4   | Repeated FAQ content                        | Not started |              |
 | 5   | Editorial quality system and flexible tests | Not started |              |
@@ -59,6 +59,36 @@ Changes:
   roster is still never shown. After 14 days it drops out of the index until it refreshes.
 - `/{state}/{county}/` redirects permanently to its custody page and `/{state}/` to
   `/coverage/{state}/`, for known states only.
+
+Measured on a local production build (`audit/phase1-local.json`): 243 pages, all 200 and indexable,
+243 in the sitemap, no broken links, no orphans.
+
+## Phase 2 notes
+
+Before: 19 state pages, 15 of them identical apart from the state name (median 58% shared template,
+164 unique words), each ending in the same four FAQ answers.
+
+Changes:
+
+- One shared page component (`components/state-coverage.tsx`) and a data file
+  (`lib/state-guides.ts`) with state-specific notes: who runs the jails, where a sentence is served,
+  the official prison search, court records, custody notifications, jail oversight, what to try for
+  a county that is not listed, two or three state-specific questions, sources, and the date the
+  sources were read.
+- The generic four-answer state FAQ is gone.
+- County cards show "Roster paused" for a paused county.
+- The paused version of a county page links to its jail guide (it was the one orphan the audit
+  found).
+- `lib/editorial-rules.ts` holds the shared checks (stock phrases, sentences reused across pages
+  with the place name swapped, official-host test). `tests/unit/state-guides.test.ts` applies them
+  to the state guides.
+
+Research notes with the verification level of every fact: `research/state-systems-*.md`. Facts
+marked [S] there were read through a search tool because the official site refused connections from
+the working network; phone numbers are published only from pages that were opened directly.
+
+After (`audit/phase2-local.json`): state pages median 625 words, 11% shared template, 563 unique
+words. Repeated FAQ answers across the site: 38 texts, 241 instances (was 42 and 317).
 
 ## Open items for the owner
 
