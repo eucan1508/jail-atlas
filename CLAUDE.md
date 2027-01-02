@@ -18,3 +18,7 @@
   birth dates, and addresses are still left out. A robots.txt the sheriff or county itself sets on
   its own site that covers the list (as at Will County) is still respected, and any 403, CAPTCHA, or
   other block still stops the source; it is never worked around.
+- Content quality (from the owner's content brief of 2027-01-02): every new or changed page follows
+  `docs/content-quality/CHECKLIST.md`. A new county gets a guide built from what the official site
+  actually documents (no fixed number of sections, nothing guessed) and must not raise the ceilings
+  in `apps/web/tests/unit/content-baseline.json`.
