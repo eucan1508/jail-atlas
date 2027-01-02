@@ -1702,9 +1702,9 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "307 E. Cherokee St., Wagoner, OK 74467",
     phone: "918-485-7730",
     operatedBy: "Wagoner County Sheriff's Office",
-    reviewedAt: "October 9, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
-      "The Wagoner County Sheriff's Office runs the county jail at 307 E. Cherokee St. in Wagoner, in the same building as the Sheriff's Office. The jail line is 918-485-7730, and the Sheriff's Office main line, 918-485-3124, is answered 24 hours a day. The jail passed its 2024 Health Department inspection with no infractions.",
+      "The Wagoner County Sheriff's Office runs the county jail at 307 E. Cherokee St. in Wagoner, in the same building as the Sheriff's Office. The jail line is 918-485-7730, and the Sheriff's Office main line, 918-485-3124, is answered 24 hours a day.",
     contactSourceLabel: "Official jail page",
     contactSourceUrl: "https://www.wagonercountyso.org/jail",
     sections: [
@@ -1731,6 +1731,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's Office keeps a list of registered bail bondsmen in the Wagoner County area. A bond must be filled in and notarized correctly and carry the case number once a case is filed; the court clerk will not accept one that is not, and the person can be re-arrested. Call the jail at 918-485-7730 for the bond amount on a specific booking.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://www.wagonercountyso.org/bondsmen"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "Court-appointed defense in Wagoner County criminal cases comes from the Oklahoma Indigent Defense System (OIDS), which contracts with a Tulsa attorney for the county; the OIDS Wagoner page names the current contractor with a phone number and address. To ask for appointment, the defendant fills out an application for court-appointed counsel and files it with the Court Clerk at the Wagoner County courthouse. The application fee is $40.00, and the applicant can ask that it be deferred until the case ends. Someone held in the jail who has not been given the form by a judge can ask jail staff for one and ask them to deliver it to the Court Clerk.",
+        sourceLabel:
+          "Oklahoma Indigent Defense System: Wagoner County coverage page and How Do I page",
+        sourceUrl: "https://oklahoma.gov/oids/about/nct-coverage-map/wagoner.html"
+      },
+      {
+        title: "Medical care and fees",
+        body: "Medical staff are on site at the jail around the clock, and medical staff can be contacted at 918-485-7734. Fees come out of the inmate's commissary account: $8.00 for an office visit with the physician, $12.00 for a medical procedure, $4.00 a week for a prescription, $4.00 a week for over-the-counter medication, $10.00 a month for daily care, and $12.00 for the detox protocol. Seeing the medical assistant or nurse is free. For an inmate the jail deems indigent, the fees are added to court costs and fines. Medication from outside is given only after medical staff approve it, and it must be in the original prescription bottle with the inmate's name on the label. Jail staff will not share an inmate's medical condition without the inmate's written consent.",
+        sourceLabel: "Wagoner County Sheriff's Office: Inmate Medical Services",
+        sourceUrl: "https://www.wagonercountyso.org/medical-services"
       }
     ],
     faq: [
@@ -1761,7 +1774,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "811 Manvel Ave., Chandler, OK 74834",
     phone: "405-258-1191",
     operatedBy: "Lincoln County Sheriff's Office",
-    reviewedAt: "October 9, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Lincoln County Sheriff's Office runs the county detention center in Chandler; its office is at 811 Manvel Ave., Suite 14, and the jail's lobby kiosk is where deposits are made in person. The main line, 405-258-1191, handles jail questions, visit scheduling problems, and records requests.",
     contactSourceLabel: "Official contact page",
@@ -1769,7 +1782,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Visits run through Prodigy. Remote video visits are available from 6 a.m. to 10 p.m. On-site visits must be scheduled 24 hours ahead and last 20 minutes, up to two a day per inmate, any day of the week; limited Saturday kiosk visits in the detention center lobby are kept for families without internet access. Up to three visitors, counting children, with a government photo ID; visitors under 18 must come with a parent. Visits are recorded.",
+        body: "Visits run through Prodigy. The Sheriff's page gives two sets of remote visit hours that disagree: one line says remote visits are available from 6:00 AM to 10:00 PM, and another says they are not allowed from 12:00 a.m. to 7:00 a.m., 11:00 a.m. to 1:00 p.m., or 5:00 p.m. to 7:00 p.m. On-site visits must be scheduled 24 hours ahead and last 20 minutes, up to two a day per inmate, any day of the week; limited Saturday kiosk visits in the detention center lobby are kept for families without internet access. Up to three visitors, counting children, with a government photo ID; visitors under 18 must come with a parent. Visits are recorded. Each inmate's two daily on-site visits come with a 10-minute cool-down period, and visitors must arrive 5 minutes before the scheduled time. The dress code bars hats other than religious headgear, sheer or mesh clothing, spandex, leggings, and tank tops, and skirts or shorts more than six inches above the kneecap when seated. The page warns that a person with a current protection or no-contact order involving the inmate is subject to arrest for visiting.",
         sourceLabel: "Official visitation page",
         sourceUrl: "https://lincolncountysheriffok.gov/visitation"
       },
@@ -1781,7 +1794,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Inmates call out from phones inside the jail, either collect to a prepaid account in your name or from their own PIN debit account. Set up an account through Prodigy at 866-797-5578 (8 a.m. to 8 p.m. weekdays, 2 to 6 p.m. Saturdays) or with cash or a card at the lobby kiosk. The Sheriff's Office does not post letter rules online, so call 405-258-1191 before mailing anything to an inmate.",
+        body: "Inmates call out from phones inside the jail, either collect to a prepaid account in your name or from their own PIN debit account. Set up an account through Prodigy at 866-797-5578 (8 a.m. to 8 p.m. weekdays, 2 to 6 p.m. Saturdays) or with cash or a card at the lobby kiosk. The Sheriff's Office does not post letter rules online, so call 405-258-1191 before mailing anything to an inmate. Deposits made through the Prodigy call center's live operator carry a $5.95 deposit fee. Prepaid collect funds expire six months after the account was last used, and a refund may be requested. When an inmate calls a number where a collect call cannot be billed, one complimentary call is allowed, and later calls to that number need a prepaid account.",
         sourceLabel: "Official visitation and phones page",
         sourceUrl: "https://lincolncountysheriffok.gov/visitation"
       },
@@ -1790,13 +1803,20 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's Office does not post bond instructions online. Call the main line at 405-258-1191 for the bond amount on a booking and how it can be posted.",
         sourceLabel: "Official contact page",
         sourceUrl: "https://lincolncountysheriffok.gov/contact-us"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "A judge appoints the Oklahoma Indigent Defense System (OIDS) when a Lincoln County defendant cannot afford a lawyer; OIDS says a defendant cannot get one of its lawyers directly by calling or writing its office. The request is made on an application for court-appointed counsel, picked up and filed at the Court Clerk's office in the courthouse in Chandler. Filing costs $40.00, paid to the Court Fund, and the applicant may ask to have the fee deferred to the end of the case. In custody, the form can be requested from jail staff, who can be asked to take the completed application to the Court Clerk. The Lincoln County contract attorney is based in Shawnee, and the OIDS county page gives that attorney's name and contact details.",
+        sourceLabel:
+          "Oklahoma Indigent Defense System: Lincoln County coverage page and How Do I page",
+        sourceUrl: "https://oklahoma.gov/oids/about/nct-coverage-map/lincoln.html"
       }
     ],
     faq: [
       {
         question: "How do I schedule a visit at the Lincoln County jail?",
         answer:
-          "Set up a Prodigy account. Remote video visits run 6 a.m. to 10 p.m.; on-site visits must be scheduled at least 24 hours ahead and last 20 minutes, up to two a day. If scheduling fails, call the detention center at 405-258-1191."
+          "Set up a Prodigy account. The Sheriff's page lists remote video visits from 6 a.m. to 10 p.m. but also says they are not allowed from midnight to 7 a.m., 11 a.m. to 1 p.m., or 5 to 7 p.m.; on-site visits must be scheduled at least 24 hours ahead and last 20 minutes, up to two a day. If scheduling fails, call the detention center at 405-258-1191."
       },
       {
         question: "How do I put money on an inmate's account in Lincoln County?",
@@ -1820,7 +1840,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "500 Harrison Street, Pawnee, OK 74058",
     phone: "918-762-2565, ext. 2",
     operatedBy: "Pawnee County Sheriff's Office",
-    reviewedAt: "October 10, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Pawnee County Sheriff's Office runs the county jail from its office at 500 Harrison Street in Pawnee. The main line, 918-762-2565, is answered around the clock by dispatch; the jail is extension 2. Administration keeps weekday hours, 8:30 a.m. to 4:30 p.m.",
     contactSourceLabel: "Official contact page",
@@ -1849,6 +1869,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's Office does not post bond instructions online. Call the jail at 918-762-2565, ext. 2 for the bond on a booking and how to post it. Reports and other records come from the Records Division; copies cost $1 for the first page and 50 cents for each page after.",
         sourceLabel: "Official records page",
         sourceUrl: "https://www.pawneecountysook.gov/records"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "The Oklahoma Indigent Defense System (OIDS) contracts with an attorney to defend Pawnee County clients who cannot afford counsel. Its Pawnee page shows who currently holds the contract, with a Cleveland, Oklahoma mailing address and a phone number. Appointment starts with an application for court-appointed counsel, which is picked up and filed at the Court Clerk's office in the Pawnee County courthouse; the form asks about the defendant's assets, liabilities, and sources of income, and the judge decides from it whether the person qualifies. A $40.00 application fee applies, and the applicant can ask that it be deferred until the case is over. A defendant in jail can request the application from jail staff and have them deliver it to the Court Clerk.",
+        sourceLabel:
+          "Oklahoma Indigent Defense System: Pawnee County coverage page and How Do I page",
+        sourceUrl: "https://oklahoma.gov/oids/about/nct-coverage-map/pawnee.html"
+      },
+      {
+        title: "Paying the Court Clerk",
+        body: "The Pawnee County Court Clerk's office takes cash, cashier's checks, and money orders in person, and credit or debit cards over the phone. Payments can also be made online through ODCR or OSCN by choosing Pawnee and entering the case or citation number. A payment that is canceled or stopped adds a $35 fee to the case. In the courtroom, shorts, tank tops, and hats are prohibited, and so are food, beverages, and gum. The clerk's staff cannot give legal advice or help fill out paperwork.",
+        sourceLabel: "Pawnee County Court Clerk, county website",
+        sourceUrl: "https://pawneecountyok.org/court-clerk"
       }
     ],
     faq: [
@@ -6548,7 +6581,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "Vinita, OK 74301",
     phone: "918-256-6466",
     operatedBy: "Craig County Sheriff's Office",
-    reviewedAt: "November 9, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Craig County Sheriff's Office runs the county jail in Vinita. The Sheriff's Office is on the first floor of the Craig County Courthouse, 210 W. Delaware, Suite 101, and its main line is 918-256-6466; administration works 8:30 a.m. to 4:30 p.m. on weekdays and dispatch is staffed around the clock.",
     contactSourceLabel: "Official contact page",
@@ -6568,7 +6601,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Personal mail is scanned and delivered to kiosks or tablets, and the original is destroyed. Send it through jailATM.com or to JailATM.com – Craig County Jail, the inmate's ID number and full name, 12101 N. MacArthur Blvd. Ste. A, Box #421, Oklahoma City, OK 73162. The inmate's name and ID must be printed on the outside.",
+        body: "Personal mail is scanned and delivered to kiosks or tablets, and the original is destroyed. Send it through jailATM.com or to JailATM.com – Craig County Jail, the inmate's ID number and full name, 12101 N. MacArthur Blvd. Ste. A, Box #421, Oklahoma City, OK 73162. The inmate's name and ID must be printed on the outside. Legal and commercial mail still goes to the Craig County Jail itself; the Oklahoma City address is only for other mail. The inmate ID number can be found on jailATM.com or the Sheriff's inmate search.",
         sourceLabel: "Official visitation and mail page",
         sourceUrl: "https://craigcountyso.com/inmate-mail-visitation"
       },
@@ -6577,6 +6610,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's Office lists the licensed bondsmen in Craig County. Bonds that are not filled out or notarized properly are not accepted by the court clerk, and the bondsman is responsible for the paperwork.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://craigcountyso.com/bondsmen"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "Craig and Nowata counties share one Oklahoma Indigent Defense System (OIDS) contractor, whose listed address is in Oklahoma City; the OIDS Craig page has the name and phone number. A Craig County defendant who cannot afford a lawyer asks for OIDS by filing an application for court-appointed counsel at the Court Clerk's office in the county courthouse. There is a $40.00 fee to apply, and the applicant may ask that it be deferred to the end of the case. From the jail, ask staff for the application and ask them to deliver the completed form to the Court Clerk. The OIDS Non-Capital Trial main office in Norman is at 405-801-2655.",
+        sourceLabel:
+          "Oklahoma Indigent Defense System: Craig County coverage page and How Do I page",
+        sourceUrl: "https://oklahoma.gov/oids/about/nct-coverage-map/craig.html"
       }
     ],
     faq: [
@@ -6606,7 +6646,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "Perry, OK 73077",
     phone: "580-336-3517",
     operatedBy: "Noble County Sheriff's Office",
-    reviewedAt: "November 9, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Noble County Sheriff's Office runs the county jail in Perry. The Sheriff's Office is at 721 Cedar Street, and the jail answers at 580-336-3517, extension 2; administration works 8:30 a.m. to 4:30 p.m. on weekdays and dispatch is staffed around the clock.",
     contactSourceLabel: "Official contact page",
@@ -6635,6 +6675,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's Office lists the licensed bondsmen in Noble County. Bonds that are not filled out or notarized properly are not accepted by the court clerk, and the bondsman is responsible for the paperwork.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://www.noblecosook.gov/bondsmen"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "In Noble County, the Oklahoma Indigent Defense System (OIDS) provides the lawyer when a judge finds that a defendant cannot afford one. The Noble County contractor receives mail in Perry, and OIDS publishes the attorney's name and phone on its page for the county. Applications for court-appointed counsel are picked up and filed at the Court Clerk's office in the courthouse. The $40.00 application fee is paid to the Court Fund, and the applicant may ask to have it deferred until the end of the case. A person in the jail can ask jail staff for an application and ask that they deliver it to the Court Clerk.",
+        sourceLabel:
+          "Oklahoma Indigent Defense System: Noble County coverage page and How Do I page",
+        sourceUrl: "https://oklahoma.gov/oids/about/nct-coverage-map/noble.html"
       }
     ],
     faq: [
@@ -6664,7 +6711,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "Bartlesville, OK 74003",
     phone: "918-332-4011",
     operatedBy: "Washington County Sheriff's Office",
-    reviewedAt: "November 10, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Washington County Sheriff's Office runs the county jail in Bartlesville. The Sheriff's Office is at 611 SW Adams Blvd.; the jail answers at 918-332-4011, the office at 918-332-4000, and dispatch at 918-338-4001 around the clock. Administration works 8:30 a.m. to 4:30 p.m. on weekdays.",
     contactSourceLabel: "Official contact page",
@@ -6672,7 +6719,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "In-house visits are no-contact, last 15 minutes, and must be booked ahead by calling 918-337-2800. Each inmate gets one free visit every 30 days, and more cost $10 each; there are at most two visits a weekend, one on Saturday and one on Sunday. One adult and one child may visit, with photo ID, and phones are not allowed. Video visits go through City Tele Coin: one 10-minute visit a day for visitors on the approved list.",
+        body: "In-house visits are no-contact, last 15 minutes, and must be booked ahead by calling 918-337-2800. Each inmate gets one free visit every 30 days, and more cost $10 each; there are at most two visits a weekend, one on Saturday and one on Sunday. One adult and one child may visit, with photo ID, and phones are not allowed. Video visits go through City Tele Coin: one 10-minute visit a day for visitors on the approved list. The Sheriff also lists a phone visit: each inmate gets one free 15-minute visit each calendar month, for which the visitor comes to the Sheriff's Office front lobby on a Saturday or Sunday, and the inmate is responsible for scheduling it. For in-house visits, visitors are not allowed in the lobby until five minutes before the scheduled time, and they wash their hands in the lobby bathroom and use hand sanitizer before visiting. Only keys and a wallet are allowed in the lobby.",
         sourceLabel: "Official visitation page",
         sourceUrl: "https://www.washingtoncosheriff.com/visitation"
       },
@@ -6693,6 +6740,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's Office lists the licensed bondsmen in Washington County. Bonds that are not filled out or notarized properly are not accepted by the court clerk, and the bondsman is responsible for the paperwork.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://www.washingtoncosheriff.com/bondsmen"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "The Oklahoma Indigent Defense System (OIDS) contractor for Washington County uses a Bartlesville mailing address; see the OIDS Washington page for the name and telephone number of whoever holds the contract now. Appointment is made by the judge, who considers the defendant's application for court-appointed counsel; the form asks about assets, liabilities, and sources of income. It is filed with the Court Clerk at the courthouse in Bartlesville. OIDS says the application has a $40.00 fee and that a request can be made to defer the fee until the end of the case. Inside the jail, staff can be asked for the application and asked to deliver it to the Court Clerk.",
+        sourceLabel:
+          "Oklahoma Indigent Defense System: Washington County coverage page and How Do I page",
+        sourceUrl: "https://oklahoma.gov/oids/about/nct-coverage-map/washington.html"
       }
     ],
     faq: [
@@ -6723,7 +6777,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "Sheriff's Office: 1 Court Place, Suite 150, Pryor, OK 74361",
     phone: "918-825-6500",
     operatedBy: "Mayes County Sheriff's Office",
-    reviewedAt: "November 15, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Mayes County Sheriff's Office in Pryor runs the county jail and publishes a current inmate roster. The jail answers 918-825-6500, and the Sheriff's Office is reachable around the clock at 918-825-3535.",
     contactSourceLabel: "Official jail page",
@@ -6752,6 +6806,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's jail page does not explain how to post bond. Call the jail at 918-825-6500 to ask.",
         sourceLabel: "Official jail page",
         sourceUrl: "https://www.mayessheriff.org/jail"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "Mayes and Rogers counties are covered by the Oklahoma Indigent Defense System (OIDS) trial office in Claremore, 16382 East State Highway 20, Claremore, OK 74019, 918-965-3800. To have OIDS appointed, a Mayes County defendant files an application for court-appointed counsel with the Court Clerk in Pryor. The fee for the application is $40.00, and the applicant may ask that it be deferred until the end of the case. Someone in the jail who has not been given an application by the judge can ask jail staff for one and ask them to deliver it to the Court Clerk. OIDS says a defendant cannot get its lawyer directly by calling or writing, and that it refers callers to the judge in the county where they are charged.",
+        sourceLabel:
+          "Oklahoma Indigent Defense System: Mayes County coverage page and How Do I page",
+        sourceUrl: "https://oklahoma.gov/oids/about/nct-coverage-map/mayes.html"
       }
     ],
     faq: [
@@ -6776,7 +6837,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "300 North 7th Ave., Arapaho, OK 73620",
     phone: "580-323-1616",
     operatedBy: "Custer County Sheriff's Office",
-    reviewedAt: "October 31, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Custer County Sheriff's Office runs the county jail in Arapaho. The Sheriff's Office is at 580-323-1616, administration is open 8:30 a.m. to 4:30 p.m. on weekdays, and dispatch answers around the clock.",
     contactSourceLabel: "Official contact page",
@@ -6790,7 +6851,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Money and commissary",
-        body: "Add money at the kiosk in the Sheriff's Office lobby, open 24 hours; before 8 a.m., after 4 p.m., or on weekends, push the button at the door to be let in. Money can also be added online with a credit card, or by mailing a money order with the inmate's name on it to PO Box 40, Arapaho, OK 73620, addressed to the inmate. Money orders are not accepted at the front desk. For questions, call 580-323-1616 from 8:30 a.m. to 4:30 p.m. on weekdays.",
+        body: "Add money at the kiosk in the Sheriff's Office lobby, open 24 hours; before 8 a.m., after 4 p.m., or on weekends, push the button at the door to be let in. Money can also be added online with a credit card, or by mailing a money order with the inmate's name on it to PO Box 40, Arapaho, OK 73620, addressed to the inmate. Money orders are not accepted at the front desk. For questions, call 580-323-1616 from 8:30 a.m. to 4:30 p.m. on weekdays. Inmates cannot release or transfer funds from their accounts.",
         sourceLabel: "Official commissary page",
         sourceUrl: "https://custercountysheriffok.gov/commissary"
       },
@@ -6805,6 +6866,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The inmate search does not show bond amounts, and the Sheriff's site does not explain how to post bond. Call the Sheriff's Office at 580-323-1616 to ask about a bond and how to post it.",
         sourceLabel: "Official contact page",
         sourceUrl: "https://custercountysheriffok.gov/contact-us"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "Custer County is served by the Oklahoma Indigent Defense System's regional trial office in Clinton: 823 Frisco Ave, Clinton, OK 73601, 580-323-2951. The same office covers Washita, Beckham, Roger Mills, and Ellis counties. The judge appoints the office after reviewing an application for court-appointed counsel that the defendant files with the Court Clerk in Arapaho. The applicant may ask for the $40.00 application fee to be deferred until the end of the case. An inmate who wants to apply and has not received the form from the judge can request it from jail staff and ask them to deliver it to the Court Clerk.",
+        sourceLabel:
+          "Oklahoma Indigent Defense System: Custer County coverage page and How Do I page",
+        sourceUrl: "https://oklahoma.gov/oids/about/nct-coverage-map/custer.html"
       }
     ],
     faq: [
@@ -6834,7 +6902,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "600 S Main St., Altus, OK 73521",
     phone: "580-482-0408",
     operatedBy: "Jackson County Sheriff's Office",
-    reviewedAt: "October 31, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Jackson County Sheriff's Office runs the county jail on South Main Street in Altus. The Sheriff's main line is 580-482-0408, and administrative hours are 8 a.m. to 4 p.m. on weekdays.",
     contactSourceLabel: "Official contact page",
@@ -6863,6 +6931,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The inmate search does not show bond amounts. Call the Sheriff's Office at 580-482-0408 to ask about a bond. The Sheriff's Office lists registered bondsmen; a bond that is not filled out or notarized properly will not be accepted by the court clerk, and the defendant can be arrested again. Bonds need case numbers once charges are filed.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://www.jacksoncountyso.com/bondsmen"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "The Oklahoma Indigent Defense System (OIDS) has a regional trial office in Altus at 123 W Commerce St, Suite 100, Altus, OK 73521, 580-782-2429. It handles Jackson County along with Tillman, Kiowa, Greer, and Harmon counties. Appointment is decided by a judge from the defendant's application for court-appointed counsel, which is filed at the Jackson County Court Clerk's office. The application fee is $40.00 and goes to the Court Fund; a request can be made to defer it until the case ends. A person held at the jail who wants to apply should ask jail staff for the application and ask them to deliver it to the Court Clerk. OIDS points to oscn.net and odcr.com for looking up a court date, and says someone without internet access may contact the Court Clerk's office for it.",
+        sourceLabel:
+          "Oklahoma Indigent Defense System: Jackson County coverage page and How Do I page",
+        sourceUrl: "https://oklahoma.gov/oids/about/nct-coverage-map/jackson.html"
+      },
+      {
+        title: "Posting bail and custody updates",
+        body: "The Sheriff's Jail FAQ says bail for someone in custody can be posted by visiting the jail or the courthouse and following the bail posting procedures there, or through a bail bondsman. The FAQ does not say which forms of payment are taken. It also says the jail sends its custody information to VINELink, which can be used to receive updates on whether a person is still held.",
+        sourceLabel: "Jackson County Sheriff's Office: Jail FAQs",
+        sourceUrl: "https://www.jacksoncountyso.com/jail-faqs"
       }
     ],
     faq: [
@@ -6893,7 +6974,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "500 E Broadway #4, Fairview, OK 73737",
     phone: "580-227-4471",
     operatedBy: "Major County Sheriff's Office",
-    reviewedAt: "October 31, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Major County Sheriff's Office runs the county jail in Fairview. The main line is 580-227-4471; press 2 for the jail. Administration is open 8:30 a.m. to 4:30 p.m. on weekdays, and dispatch answers around the clock.",
     contactSourceLabel: "Official contact page",
@@ -6922,6 +7003,31 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The inmate search does not show bond amounts. Call the jail at 580-227-4471, option 2, to ask about a bond. The Sheriff's Office lists registered bondsmen; a bond that is not filled out or notarized properly will not be accepted by the court clerk, and the defendant can be arrested again. Bonds need case numbers once charges are filed.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://www.majorcosheriff.com/bondsmen"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "The Oklahoma Indigent Defense System (OIDS) office that covers Major County is in Woodward: 1111 Hillcrest Dr, Woodward, OK 73801, 580-331-6305. It also serves Woodward, Woods, and Dewey counties. Calling OIDS does not get a lawyer appointed; it refers callers to the judge in the county where they are charged. The way in is an application for court-appointed counsel filed with the Court Clerk in Fairview, with a $40.00 fee that the applicant may ask to defer until the end of the case. Someone in custody can ask jail staff for the application and ask them to deliver it to the Court Clerk.",
+        sourceLabel:
+          "Oklahoma Indigent Defense System: Major County coverage page and How Do I page",
+        sourceUrl: "https://oklahoma.gov/oids/about/nct-coverage-map/major.html"
+      },
+      {
+        title: "Medical fees",
+        body: "The jail takes medical fees from the inmate's commissary account. The posted prices are $93 for an office visit with the physician, $5-10 for a prescription, and $0.35 for over-the-counter medication; being seen by the medical assistant or nurse costs nothing. Fees for an inmate deemed indigent are added to court costs and fines. Outside medication needs approval from medical staff and must be in the original prescription bottle with the inmate's name on the label. The page gives (580) 227-4471 for medical staff.",
+        sourceLabel: "Major County Sheriff's Office: Inmate Medical Services",
+        sourceUrl: "https://www.majorcosheriff.com/medical-services"
+      },
+      {
+        title: "Money at release and personal items",
+        body: "The Sheriff's FAQ says money remaining on an inmate's account at release may be put on a debit card, and that there are no cash withdrawals from inmate accounts. Personal items cannot be brought to the jail for an inmate; allowed items are bought through commissary.",
+        sourceLabel: "Major County Sheriff's Office: Frequently Asked Questions",
+        sourceUrl: "https://www.majorcosheriff.com/faqs"
+      },
+      {
+        title: "Victim services",
+        body: "Victim services at the Major County Sheriff's Office are handled by a victims' advocate, reached at (580) 227-4471. The advocate's services can include accompaniment to law enforcement interviews and court dates, notice of changes in a case's status, and transportation to court. To follow the custody status of someone held in a county jail, the page directs victims to VINELink. The District 26 District Attorney's Victim/Witness Coordinator is at 500 E. Broadway, Fairview, (580) 227-4665.",
+        sourceLabel: "Major County Sheriff's Office: Victim Services",
+        sourceUrl: "https://www.majorcosheriff.com/victim-services"
       }
     ],
     faq: [
@@ -6952,7 +7058,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "105 S. Pennsylvania Ave., Mangum, OK 73554",
     phone: "580-782-3065",
     operatedBy: "Greer County Sheriff's Office",
-    reviewedAt: "October 31, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Greer County Sheriff's Office runs the county jail in Mangum, in use since 1920. It holds men and women and has room for up to 43 people. The Sheriff's main line is 580-782-3065, and the office is open 8 a.m. to 4 p.m. on weekdays.",
     contactSourceLabel: "Official contact page",
@@ -6981,6 +7087,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The inmate search does not show bond amounts. Call the Sheriff's Office at 580-782-3065 to ask about a bond. The Sheriff's Office lists registered bondsmen; a bond that is not filled out or notarized properly will not be accepted by the court clerk, and the defendant can be arrested again. Bonds need case numbers once charges are filed.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://www.greercountysheriff.org/bondsmen"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "Greer County cases are handled by the Oklahoma Indigent Defense System's regional trial office in Altus, which also covers Jackson, Tillman, Kiowa, and Harmon counties: 123 W Commerce St, Suite 100, Altus, OK 73521, 580-782-2429. A defendant who cannot afford a lawyer applies in Mangum by filing an application for court-appointed counsel with the Court Clerk. OIDS says the application has a $40.00 fee and that the applicant may ask for the fee to be deferred until the end of the case. In custody, the application comes either from the judge around the time of the initial appearance or from jail staff on request, and jail staff can be asked to deliver it to the Court Clerk.",
+        sourceLabel:
+          "Oklahoma Indigent Defense System: Greer County coverage page and How Do I page",
+        sourceUrl: "https://oklahoma.gov/oids/about/nct-coverage-map/greer.html"
+      },
+      {
+        title: "Victim services",
+        body: "The Greer County Sheriff's Office says a Victims of Crime Act grant pays for a full-time victim advocate on its staff; the contact it lists for victim services is (580) 782-3065. Its page sends people who want electronic updates on the custody status of someone in a county jail to VINELink. It also lists the District 3 District Attorney's Victim/Witness Coordinator at 106 E. Jefferson, Room 6, Mangum, (580) 782-3653.",
+        sourceLabel: "Greer County Sheriff's Office: Victim Services",
+        sourceUrl: "https://www.greercountysheriff.org/victim-services"
       }
     ],
     faq: [
@@ -7011,7 +7130,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "8339 US Highway 77, Marietta, OK 73448",
     phone: "580-276-3150",
     operatedBy: "Love County Sheriff's Office",
-    reviewedAt: "October 30, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Love County Sheriff's Office runs the Love County Justice Center, the county jail on US Highway 77 in Marietta. The main line is 580-276-3150; press 2 for the jail. Dispatch answers around the clock at 580-276-5898, and administration is open 8:30 a.m. to 4:30 p.m. on weekdays.",
     contactSourceLabel: "Official contact page",
@@ -7031,7 +7150,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Address letters to the inmate's name, Love County Justice Center, 8339 US-77, Marietta, OK 73448, with the full name and address of both sender and inmate. Photos can be no larger than 4 by 6 inches, and Polaroids are not accepted. No greeting cards, stickers, staples, scents, blank paper, envelopes, stamps, or printed social media posts. Softcover books must come new from a publisher or a store such as Amazon or Barnes & Noble. The site does not explain inmate phone calls; call the jail at 580-276-3150, option 2.",
+        body: "Address letters to the inmate's name, Love County Justice Center, 8339 US-77, Marietta, OK 73448, with the full name and address of both sender and inmate. Photos can be no larger than 4 by 6 inches, and Polaroids are not accepted. No greeting cards, stickers, staples, scents, blank paper, envelopes, stamps, or printed social media posts. Softcover books must come new from a publisher or a store such as Amazon or Barnes & Noble. The site does not explain inmate phone calls; call the jail at 580-276-3150, option 2. An inmate may have two personal books and two religious books at a time. Hardcover books are put in the inmate's property until release, and extra books must be picked up from the facility or they are disposed of. Staff can take up to 48 hours, not counting weekends and holidays, to process a book. Blank paper, envelopes, and stamps can be bought through commissary.",
         sourceLabel: "Official inmate mail page",
         sourceUrl: "https://www.lovecosheriff.com/inmate-mail"
       },
@@ -7040,6 +7159,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The inmate search does not show bond amounts. Call the jail at 580-276-3150, option 2, to ask about a bond. The Sheriff's Office lists registered bondsmen; a bond that is not filled out or notarized properly will not be accepted by the court clerk, and the defendant can be arrested again. Bonds need case numbers once charges are filed.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://www.lovecosheriff.com/bondsmen"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "Love County shares its Oklahoma Indigent Defense System (OIDS) contractor with Carter, Johnston, Marshall, and Murray counties. The contractor's office is in Ardmore, and the OIDS page for Love County says who it is and how to reach the office. A person charged in Love County applies at the Court Clerk's office in the Marietta courthouse, where the application for court-appointed counsel can be picked up and filed. Applying costs $40.00, and the applicant may ask to put the fee off until the end of the case. If the person is held in the Justice Center, jail staff can be asked for the application and asked to deliver it to the Court Clerk.",
+        sourceLabel:
+          "Oklahoma Indigent Defense System: Love County coverage page and How Do I page",
+        sourceUrl: "https://oklahoma.gov/oids/about/nct-coverage-map/love.html"
       }
     ],
     faq: [
@@ -7069,7 +7195,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "28 B St SE, Miami, OK 74354",
     phone: "918-542-2806",
     operatedBy: "Ottawa County Sheriff's Office",
-    reviewedAt: "October 30, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Ottawa County Sheriff's Office runs the county jail in Miami. The Sheriff's main line is 918-542-2806 and the non-emergency number is 918-542-5585. Administration is open Monday through Thursday from 9 a.m. to 5 p.m. and Friday from 9 a.m. to 3 p.m.; dispatch answers around the clock.",
     contactSourceLabel: "Official contact page",
@@ -7098,6 +7224,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The inmate search does not show bond amounts. Call the jail at 918-542-2806 to ask about a bond. The Sheriff's Office lists registered bondsmen; a bond that is not filled out or notarized properly will not be accepted by the court clerk, and the defendant can be arrested again. Bonds need case numbers once charges are filed.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://www.ottawacountysook.gov/bondsmen"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "Ottawa County's contract attorney for the Oklahoma Indigent Defense System (OIDS) is listed in Miami, and the OIDS Ottawa page carries the attorney's name, office address, and phone. OIDS takes a case after a judge has considered the defendant's application and appointed it. The application for court-appointed counsel is filed with the Court Clerk at the courthouse, with a $40.00 fee or a request that the fee be deferred until the case ends. From inside the jail, the application can be requested from jail staff and handed back to them for delivery to the Court Clerk. OIDS also says its offices will help someone who has trouble finding a court date online.",
+        sourceLabel:
+          "Oklahoma Indigent Defense System: Ottawa County coverage page and How Do I page",
+        sourceUrl: "https://oklahoma.gov/oids/about/nct-coverage-map/ottawa.html"
       }
     ],
     faq: [
@@ -7127,7 +7260,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "122 South 3rd Street, Muskogee, OK 74401",
     phone: "918-682-7851",
     operatedBy: "Muskogee County Sheriff's Office",
-    reviewedAt: "December 16, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Muskogee County Sheriff's Office runs the county jail on South 3rd Street in Muskogee. The jail's line is 918-682-7851; the Sheriff's Office at 220 State Street answers at 918-687-0202, with administration open 8:30 a.m. to 4:30 p.m. on weekdays.",
     contactSourceLabel: "Official contact page",
@@ -7147,7 +7280,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Since September 24, 2026, mail sent straight to the jail is returned. Send letters to the inmate's name and SO number, Muskogee County Jail, PO Box 591, Longview, Texas 75606, with a full return address. Each letter is scanned for the inmate: no more than five pages up to 8.5 by 11 inches, writing on the front only, and one photo per mailing, or the whole letter is sent back. Do not send legal or medical mail, magazines, books, or money orders to Longview. Legal and medical mail goes to the inmate's name and SO number, Muskogee County Jail, 122 S. 3rd St., Muskogee, OK 74401, and magazines, newspapers, and books are sent directly to the jail. Messages, photos, and documents can also be sent through the NCIC messaging system for 25 to 35 cents each.",
+        body: "Since September 24, 2026, mail sent straight to the jail is returned. Send letters to the inmate's name and SO number, Muskogee County Jail, PO Box 591, Longview, Texas 75606, with a full return address. Each letter is scanned for the inmate: no more than five pages up to 8.5 by 11 inches, writing on the front only, and one photo per mailing, or the whole letter is sent back. Do not send legal or medical mail, magazines, books, or money orders to Longview. Legal and medical mail goes to the inmate's name and SO number, Muskogee County Jail, 122 S. 3rd St., Muskogee, OK 74401, and magazines, newspapers, and books are sent directly to the jail. Messages, photos, and documents can also be sent through the NCIC messaging system for 25 to 35 cents each. Nothing mailed to the Longview address comes back: the original is destroyed after it has been processed, photographs included, and the page says items will not be returned or reimbursed. Inmates view the scanned mail on a kiosk inside the jail.",
         sourceLabel: "Official inmate mail page",
         sourceUrl: "https://www.muskogeeso.org/inmate-mail"
       },
@@ -7156,6 +7289,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The inmate search does not show bond amounts, and the Sheriff's site does not explain how to post bond. Call the jail at 918-682-7851 to ask about a bond and how to post it.",
         sourceLabel: "Official contact page",
         sourceUrl: "https://www.muskogeeso.org/contact-us"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "Defendants in Muskogee County who cannot afford to hire a lawyer are represented through the Oklahoma Indigent Defense System (OIDS). One Muskogee-based contractor handles Haskell and Muskogee counties; the current attorney's name and phone number appear on the OIDS Muskogee page. The application for court-appointed counsel is available at the Court Clerk's office and is filed there. It comes with a $40.00 fee that goes to the Court Fund; the applicant may ask that the fee wait until the end of the case. Someone in the jail should ask jail staff for the application, unless the judge supplies one around the time of the initial appearance, and ask staff to deliver it to the Court Clerk once it is filled out.",
+        sourceLabel:
+          "Oklahoma Indigent Defense System: Muskogee County coverage page and How Do I page",
+        sourceUrl: "https://oklahoma.gov/oids/about/nct-coverage-map/muskogee.html"
       }
     ],
     faq: [
@@ -7185,7 +7325,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "119 South Oak Street, Sallisaw, OK 74955",
     phone: "918-776-9028",
     operatedBy: "Sequoyah County Sheriff's Office",
-    reviewedAt: "October 27, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Sequoyah County Sheriff's Office in Sallisaw runs the county jail. The jail's own line is 918-776-9028; the Sheriff's Office main number is 918-775-1214 and dispatch is 918-775-9155.",
     contactSourceLabel: "Official contact page",
@@ -7205,7 +7345,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Inmate calls go through City Tele Coin; set up a prepaid account online or at 318-746-1114. Staff open and inspect general mail and may read it, and mail can be returned, kept with the inmate's property, or sent to the District Attorney if it breaks the rules. Photos must be 4 by 6 inches or smaller, unframed, not from an instant camera, and not sexual or gang-related. Legal mail is opened only in front of the inmate. Call the jail at 918-776-9028 to confirm the mailing address.",
+        body: "Inmate calls go through City Tele Coin; set up a prepaid account online or at 318-746-1114. Staff open and inspect general mail and may read it, and mail can be returned, kept with the inmate's property, or sent to the District Attorney if it breaks the rules. Photos must be 4 by 6 inches or smaller, unframed, not from an instant camera, and not sexual or gang-related. Legal mail is opened only in front of the inmate. Call the jail at 918-776-9028 to confirm the mailing address. Soft-covered books can be sent directly from a publisher or bookstore, and an inmate may keep three books at a time, puzzle books included; extra books go into the inmate's property and may be swapped out. Periodicals need approval in advance through an Inmate Request Form, and a subscription must be paid for by family or friends. Stamps, paper, and envelopes arriving by mail are returned to the sender because they are sold through commissary. An inmate whose account has shown less than $15.00 for thirty days is considered indigent and can request free writing supplies, which are issued every Friday.",
         sourceLabel: "Official mail and visitation page",
         sourceUrl: "https://scsok.org/inmate-mail-visitation"
       },
@@ -7214,6 +7354,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The inmate search does not show bond amounts. Call the jail at 918-776-9028 to ask about a bond. The Sheriff's Office lists registered bondsmen; a bond that is not filled out or notarized properly will not be accepted by the court clerk, and the defendant can be arrested again. Bonds need case numbers once charges are filed.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://scsok.org/bondsmen"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "For Sequoyah County cases, a court-appointed lawyer comes through the Oklahoma Indigent Defense System (OIDS). Sequoyah County has its own contract attorney, identified on the OIDS county page together with a mailing address and phone number. The defendant asks for appointment by filing an application for court-appointed counsel with the Court Clerk in Sallisaw, and a judge rules on it. The fee to apply is $40.00, and deferral until the end of the case can be requested. Sheriffs, jailers, and court clerks typically keep the forms on hand, according to OIDS, and a person in custody can ask jail staff to deliver the completed application to the Court Clerk.",
+        sourceLabel:
+          "Oklahoma Indigent Defense System: Sequoyah County coverage page and How Do I page",
+        sourceUrl: "https://oklahoma.gov/oids/about/nct-coverage-map/sequoyah.html"
+      },
+      {
+        title: "Victim services",
+        body: "The Sheriff's Office employs a full-time Victim Service Specialist, reached at (918) 817-9229, whose help can include safety planning, emergency protective order applications, case status updates, and court accompaniment. For updates on the custody status of someone held in a county jail, the Sheriff's page points to VINELink at vinelink.vineapps.com/state/OK or the VINELink phone app. The District 27 District Attorney's Victim/Witness Coordinator is at 120 E Chickasaw Ave., Sallisaw, (918) 775-9131.",
+        sourceLabel: "Sequoyah County Sheriff's Office: Victim Services",
+        sourceUrl: "https://scsok.org/victim-services"
       }
     ],
     faq: [
@@ -7244,9 +7397,9 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "304 N. Evans, El Reno, OK 73036",
     phone: "405-422-3188",
     operatedBy: "Canadian County Sheriff's Office",
-    reviewedAt: "December 15, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
-      "The Canadian County Jail in El Reno has 194 beds and holds both people awaiting trial and people serving sentences. It has long held more people than it has beds for, so some inmates are housed in other counties' jails, such as Grant, Dewey, Washita, Ellis, and Pottawatomie. The Sheriff's Office main line, 405-262-3434, is at 208 West Rogers.",
+      "The Canadian County Jail in El Reno has 194 beds and holds both people awaiting trial and people serving sentences. The Sheriff's Office main line, 405-262-3434, is at 208 West Rogers.",
     contactSourceLabel: "Official jail information page",
     contactSourceUrl: "https://ccsheriff.net/jail-information",
     sections: [
@@ -7273,6 +7426,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The inmate search does not show bond amounts. The Court Clerk says cash bonds must be posted in cash, not checks, money orders, or cards, before 3:30 p.m., and bondsmen post bonds at the jail. The bonds desk is at 405-295-6259.",
         sourceLabel: "Official Court Clerk page",
         sourceUrl: "https://www.canadiancounty.org/157/Court-Clerk"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "Canadian County has its own Oklahoma Indigent Defense System (OIDS) trial office in El Reno, at 220 N Admire Ave, El Reno, OK 73036, 405-295-2782. OIDS represents defendants once a judge has found they cannot afford to hire a lawyer. To be considered, file an application for court-appointed counsel at the Court Clerk's office; the applicant may ask that the $40.00 application fee be deferred to the end of the case. In custody, ask jail staff for the application and ask them to deliver it to the Court Clerk if a judge has not already provided one. The form is Form 13.3 on the Court of Criminal Appeals website.",
+        sourceLabel:
+          "Oklahoma Indigent Defense System: Canadian County coverage page and How Do I page",
+        sourceUrl: "https://oklahoma.gov/oids/about/nct-coverage-map/canadian.html"
+      },
+      {
+        title: "Paying fines and court costs",
+        body: "Court-ordered fines, fees, and costs in criminal cases are paid to the Court Clerk's Cost Administration Department in the Judicial Building, 301 N Choctaw, El Reno. It takes payments Monday through Friday from 8:00 AM until 4:00 PM by money order, cashier's check, Discover, Visa, Mastercard, or American Express. The cardholder must be present when a card is used in person, and credit card payments are also accepted over the telephone. Assessments are due on the day of sentencing unless Cost Administration gives the defendant a payout option approved by the sentencing judge or the Cost Judge; payout plans are not automatic. No appointments are made, and defendants are seen first come, first served.",
+        sourceLabel: "Canadian County Court Clerk: Criminal Department",
+        sourceUrl: "https://www.canadiancounty.org/1074/Criminal"
       }
     ],
     faq: [
@@ -7303,7 +7469,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "100 South Washington, Ardmore, OK 73401",
     phone: "580-223-6014",
     operatedBy: "Carter County Sheriff's Office",
-    reviewedAt: "October 25, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Carter County Sheriff's Office in Ardmore runs the county jail. Its administration office is open 9 a.m. to 4 p.m., Monday through Friday, and dispatch answers around the clock at the main line, 580-223-6014.",
     contactSourceLabel: "Official contact page",
@@ -7332,6 +7498,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's Office posts a list of licensed bondsmen registered in Carter County. A bond that is not filled out or notarized properly will not be accepted or filed by the court clerk, and the defendant can be arrested again; bonds also need case numbers once charges are filed. The inmate search does not show bond amounts, so call 580-223-6014 to ask.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://www.cartercountysheriff.us/bondsmen"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "The Oklahoma Indigent Defense System (OIDS) lists an Ardmore contractor for Carter County and four other counties (Johnston, Love, Marshall, and Murray). Look on the OIDS Carter page for the contractor's name, office address, and phone. OIDS is appointed by the judge after the defendant files an application for court-appointed counsel with the Carter County Court Clerk. The application carries a $40.00 fee; the applicant may ask for it to be deferred until the case ends. People held in the jail can ask staff there for the form and for it to be delivered to the Court Clerk. OIDS notes that a judge may take a posted bond into account when deciding whether someone qualifies, though a bond cannot be the only factor in the decision.",
+        sourceLabel:
+          "Oklahoma Indigent Defense System: Carter County coverage page and How Do I page",
+        sourceUrl: "https://oklahoma.gov/oids/about/nct-coverage-map/carter.html"
       }
     ],
     faq: [
@@ -7362,7 +7535,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "211 E. 2nd Street, Wewoka, OK 74884",
     phone: "405-257-5445",
     operatedBy: "Seminole County Sheriff's Office",
-    reviewedAt: "October 11, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Seminole County Sheriff's Office runs the county jail from its office at 211 E. 2nd Street in Wewoka, which is also the jail's mailing address. The main number is 405-257-5445, and the contact page lists the jail at 405-257-6235.",
     contactSourceLabel: "Official contact page",
@@ -7391,6 +7564,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's Office does not post bond instructions online. Call 405-257-5445 for the bond on a booking and how to post it. Report requests go to the administrative assistant, by email or in person during business hours. Some reports can be emailed, some need a subpoena, and the first copy is free to victims.",
         sourceLabel: "Official FAQ page",
         sourceUrl: "https://www.seminolecosheriff.com/faqs"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "One contract attorney covers Hughes and Seminole counties for the Oklahoma Indigent Defense System (OIDS), the state agency that defends people who cannot afford a lawyer. The attorney's name, Seminole mailing address, and phone number are on the OIDS page for the county. A defendant applies by completing an application for court-appointed counsel and filing it at the Court Clerk's office in Wewoka. The applicant may ask that the $40.00 fee that comes with the application be deferred until the end of the case. OIDS says that in some counties judges hand the application to people in custody around the initial appearance, and that elsewhere the person should ask jail staff for it and ask them to deliver the finished form to the Court Clerk.",
+        sourceLabel:
+          "Oklahoma Indigent Defense System: Seminole County coverage page and How Do I page",
+        sourceUrl: "https://oklahoma.gov/oids/about/nct-coverage-map/seminole.html"
       }
     ],
     faq: [

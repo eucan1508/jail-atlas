@@ -1108,6 +1108,11 @@
     "url": "https://www.courts.mo.gov/mcw/findacourt/getCountyCourtData.htm?searchCourtDropDownFooter=Caldwell",
     "status": "blocked",
     "note": "HTTP 403; page states automated access to Missouri judicial websites is prohibited. Not retried."
+   },
+   {
+    "url": "https://www.caldwellco.missouri.org/",
+    "status": "not-found",
+    "note": "county government site answered HTTP 200 with an empty body (home page and ?p=1497 Circuit Clerk page); nothing readable"
    }
   ],
   "contradictions": [
