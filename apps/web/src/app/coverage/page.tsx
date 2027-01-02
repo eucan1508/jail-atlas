@@ -483,10 +483,10 @@ export default async function CoveragePage() {
           bond. Each part names the official page it comes from.
         </p>
         <p>
-          Charge text keeps the statute number the jail prints, and every county page links to a
-          charge terms guide for its state, such as the{" "}
-          <Link href="/charge-terms/texas/">Texas guide</Link>, that explains code numbers and
-          offense levels in plain language.
+          Charge text keeps the statute number the jail prints. The{" "}
+          <Link href="/charge-terms/">charge glossary</Link> explains common abbreviations, and each
+          state has its own guide, such as the <Link href="/charge-terms/texas/">Texas guide</Link>,
+          to its offense levels and statute numbers.
         </p>
       </section>
 

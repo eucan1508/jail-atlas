@@ -35,8 +35,8 @@ answers, metadata problems, broken links, and orphans. Results are kept in `audi
 | #   | Phase                                       | Status      | Pull request |
 | --- | ------------------------------------------- | ----------- | ------------ |
 | 1   | 404s and stale-data handling                | Merged      | #320         |
-| 2   | State page duplication                      | In review   |              |
-| 3   | Charge-terms glossaries                     | Not started |              |
+| 2   | State page duplication                      | Merged      | #321         |
+| 3   | Charge-terms glossaries                     | In review   |              |
 | 4   | Repeated FAQ content                        | Not started |              |
 | 5   | Editorial quality system and flexible tests | Not started |              |
 | 6   | Guides hub and 10-12 guides                 | Not started |              |
@@ -89,6 +89,30 @@ the working network; phone numbers are published only from pages that were opene
 
 After (`audit/phase2-local.json`): state pages median 625 words, 11% shared template, 563 unique
 words. Repeated FAQ answers across the site: 38 texts, 241 instances (was 42 and 317).
+
+## Phase 3 notes
+
+Before: 19 charge-terms pages sharing 84% of their text; 44 page pairs at 0.8 similarity or more;
+ten states had no offense levels and seven had no citation guide. The OWI note read "Iowa's charge
+for driving under the influence" on every state's page and under every state's roster charges.
+
+Changes:
+
+- `/charge-terms/` is new: one glossary for the shorthand that means the same everywhere, grouped by
+  kind, with a link to each state guide.
+- State pages now hold only what is specific to the state: its offense levels, how its statute
+  numbers are built, a link to the official code, and terms used there.
+- OWI is explained per state (Iowa, Wisconsin, Indiana) with a neutral note elsewhere. Oklahoma's
+  DUI and DWI are explained as the two different charges they are. Ohio's OVI is added.
+- Offense levels added for Alabama, Arkansas, Oklahoma, Missouri, North Carolina, Tennessee,
+  Kentucky, Indiana, Louisiana, and Wisconsin; citation guides added for the seven states that had
+  none; 18 state-specific terms added.
+- `tests/unit/charge-guides.test.ts` fails if a state's terms or levels name another state, if OWI
+  mentions Iowa outside Iowa, or if two states share a sentence.
+
+Left out because the source could not be confirmed (see `research/charge-terms-*.md`): Tennessee
+Class E felony fine, Arkansas fines, Kentucky DUI penalties, the current heading of Louisiana R.S.
+14:98, Missouri parole percentages, per-offense Oklahoma felony classes.
 
 ## Open items for the owner
 

@@ -46,7 +46,34 @@ const terms: readonly Term[] = [
     term: "DWI",
     pattern: /\bDWI\b/i,
     meaning: "Driving while intoxicated by alcohol or drugs.",
-    states: ["texas", "arkansas", "missouri", "iowa", "kansas", "oklahoma", "alabama"]
+    states: ["texas", "arkansas", "missouri", "iowa", "kansas", "alabama"]
+  },
+  {
+    term: "DWI",
+    pattern: /\bDWI\b/i,
+    meaning:
+      "Driving while impaired. In Oklahoma this is a separate, lesser charge than DUI (47 O.S. 761).",
+    states: ["oklahoma"]
+  },
+  {
+    term: "DWI",
+    pattern: /\bDWI\b/i,
+    meaning:
+      "Driving while impaired. North Carolina's statute is titled Impaired driving (G.S. 20-138.1).",
+    states: ["north-carolina"]
+  },
+  {
+    term: "DWI",
+    pattern: /\bDWI\b/i,
+    meaning:
+      "Driving while intoxicated or impaired. The exact name of the offense depends on the state."
+  },
+  {
+    term: "DUI",
+    pattern: /\bDUI\b/i,
+    meaning:
+      "Driving under the influence, Oklahoma's main impaired-driving charge (47 O.S. 11-902). It also covers being in actual physical control of a vehicle.",
+    states: ["oklahoma"]
   },
   {
     term: "DUI",
@@ -56,7 +83,34 @@ const terms: readonly Term[] = [
   {
     term: "OWI",
     pattern: /\bOWI\b/i,
-    meaning: "Operating while intoxicated, Iowa's charge for driving under the influence."
+    meaning: "Operating while intoxicated, Iowa's charge for impaired driving (Iowa Code 321J.2).",
+    states: ["iowa"]
+  },
+  {
+    term: "OWI",
+    pattern: /\bOWI\b/i,
+    meaning:
+      "Operating while intoxicated. The Wisconsin law is titled Operating under influence of intoxicant or other drug (Wis. Stat. 346.63).",
+    states: ["wisconsin"]
+  },
+  {
+    term: "OWI",
+    pattern: /\bOWI\b/i,
+    meaning:
+      "Operating a vehicle while intoxicated, Indiana's impaired-driving offense (IC 9-30-5).",
+    states: ["indiana"]
+  },
+  {
+    term: "OWI",
+    pattern: /\bOWI\b/i,
+    meaning: "Operating while intoxicated, the name some states give to impaired driving."
+  },
+  {
+    term: "OVI",
+    pattern: /\bOVI\b/i,
+    meaning:
+      "Operating a vehicle while impaired, Ohio's impaired-driving offense (Ohio Revised Code 4511.19).",
+    states: ["ohio"]
   },
   { term: "BAC", pattern: /\bBAC\b/, meaning: "Blood alcohol concentration." },
   {
@@ -360,6 +414,125 @@ const terms: readonly Term[] = [
     pattern: /\bKDOC\b/,
     meaning: "Kansas Department of Corrections, the state prison system.",
     states: ["kansas"]
+  },
+  // Wisconsin (Wis. Stat. 303.08, 946.49; Wis. Admin. Code DOC 328.27).
+  {
+    term: "Huber",
+    pattern: /\bHUBER\b/i,
+    meaning:
+      "Huber privileges: a person serving a county jail sentence may leave for work and certain other purposes if the court allows it (Wis. Stat. 303.08).",
+    states: ["wisconsin"]
+  },
+  {
+    term: "Bail jumping",
+    pattern: /\bBAIL JUMP/i,
+    meaning:
+      "Breaking a condition of release on bond. It is a misdemeanor when the underlying charge is a misdemeanor and a felony when it is a felony (Wis. Stat. 946.49).",
+    states: ["wisconsin"]
+  },
+  {
+    term: "Probation hold",
+    pattern: /\b(?:PROBATION|P\.?O\.?|DOC)\s+HOLD\b/i,
+    meaning:
+      "The Department of Corrections is holding a person who is on supervision while it looks into a possible violation (Wis. Admin. Code DOC 328.27).",
+    states: ["wisconsin"]
+  },
+  // Kentucky (KRS 532.080).
+  {
+    term: "PFO",
+    pattern: /\bPFO\b|PERSISTENT FELONY OFFENDER/i,
+    meaning:
+      "Persistent felony offender: not a separate crime but a finding, based on earlier felony convictions, that raises the sentence for a new felony (KRS 532.080).",
+    states: ["kentucky"]
+  },
+  // Indiana (IC 35-50-2-8).
+  {
+    term: "Habitual offender",
+    pattern: /HABITUAL OFFENDER/i,
+    meaning:
+      "A sentence enhancement sought because of earlier felony convictions, not a separate crime (IC 35-50-2-8).",
+    states: ["indiana"]
+  },
+  // Louisiana (R.S. 14:2).
+  {
+    term: "Hard labor",
+    pattern: /HARD LABOR/i,
+    meaning:
+      "In Louisiana law, a crime that can be punished by imprisonment at hard labor is a felony (R.S. 14:2).",
+    states: ["louisiana"]
+  },
+  // Tennessee.
+  {
+    term: "TDOC",
+    pattern: /\bTDOC\b/,
+    meaning: "Tennessee Department of Correction, the state prison system.",
+    states: ["tennessee"]
+  },
+  // Alabama (Ala. Code 15-19-1, 13A-5-9, 13A-12-213, 13A-12-214, 13A-6-132).
+  {
+    term: "Youthful offender",
+    pattern: /YOUTHFUL OFFENDER|\bY\.?O\.?\b(?= STATUS| ADJ)/i,
+    meaning:
+      "A person charged with a crime committed as a minor may, if the court agrees, be handled as a youthful offender and not on the original charge (Ala. Code 15-19-1).",
+    states: ["alabama"]
+  },
+  {
+    term: "Habitual felony offender",
+    pattern: /HABITUAL FELONY OFFENDER/i,
+    meaning:
+      "A prior felony conviction raises the punishment range for a new felony (Ala. Code 13A-5-9).",
+    states: ["alabama"]
+  },
+  {
+    term: "Possession of marijuana, first degree",
+    pattern: /MARI[JH]UANA\s*(?:-\s*)?(?:1ST|FIRST|I\b)/i,
+    meaning:
+      "Possession for something other than personal use, or for personal use after an earlier conviction. It is a felony (Ala. Code 13A-12-213).",
+    states: ["alabama"]
+  },
+  {
+    term: "Possession of marijuana, second degree",
+    pattern: /MARI[JH]UANA\s*(?:-\s*)?(?:2ND|SECOND|II\b)/i,
+    meaning: "Possession for personal use only, a Class A misdemeanor (Ala. Code 13A-12-214).",
+    states: ["alabama"]
+  },
+  {
+    term: "Domestic violence, third degree",
+    pattern: /DOMESTIC VIOLENCE\s*(?:-\s*)?(?:3RD|THIRD|III\b)/i,
+    meaning:
+      "An offense such as third-degree assault, menacing, or harassment committed against a spouse, household member, or dating partner (Ala. Code 13A-6-132).",
+    states: ["alabama"]
+  },
+  // Oklahoma (21 O.S. 51.1; 47 O.S. 11-902).
+  {
+    term: "AFCF",
+    pattern: /\bAFCF\b/,
+    meaning:
+      "After former conviction of a felony: the charge carries a higher sentence range because of an earlier felony conviction (21 O.S. 51.1).",
+    states: ["oklahoma"]
+  },
+  {
+    term: "APC",
+    pattern: /\bAPC\b/,
+    meaning:
+      "Actual physical control: Oklahoma's impaired-driving law covers being in control of a vehicle while under the influence, not only driving it (47 O.S. 11-902).",
+    states: ["oklahoma"]
+  },
+  // Missouri (RSMo 558.016).
+  {
+    term: "Persistent offender",
+    pattern: /PERSISTENT OFFENDER/i,
+    meaning:
+      "A person found guilty of two or more felonies committed at different times; the finding can raise the sentence range (RSMo 558.016).",
+    states: ["missouri"]
+  },
+  // North Carolina (G.S. 15A-305).
+  {
+    term: "OFA",
+    pattern: /\bOFA\b/,
+    meaning:
+      "Order for arrest: a judge's order to take a person into custody, often issued after a missed court date (G.S. 15A-305).",
+    states: ["north-carolina"]
   }
 ];
 
@@ -505,6 +678,33 @@ export function explainCharge(
 }
 
 /** Abbreviations that can appear in a state's roster charge text, for the state's terms page. */
+/** Terms that mean the same thing on every state's rosters. */
+export function commonChargeTerms(): ChargeNote[] {
+  const list: ChargeNote[] = [];
+  for (const term of terms) {
+    if (term.states) continue;
+    if (list.some((existing) => existing.term === term.term)) continue;
+    list.push({ term: term.term, meaning: term.meaning });
+  }
+  return list;
+}
+
+/** Terms whose meaning is specific to one state, in the order they are defined. */
+export function stateChargeTerms(state: CoverageState): ChargeNote[] {
+  const list: ChargeNote[] = [];
+  for (const term of terms) {
+    if (!term.states?.includes(state)) continue;
+    if (list.some((existing) => existing.term === term.term)) continue;
+    list.push({ term: term.term, meaning: term.meaning });
+  }
+  if (state === "texas") {
+    for (const [group, meaning] of Object.entries(texasPenaltyGroups)) {
+      list.push({ term: `PG ${group}`, meaning });
+    }
+  }
+  return list;
+}
+
 export function chargeTermsForState(state: CoverageState): ChargeNote[] {
   const list: ChargeNote[] = [];
   for (const term of terms) {
@@ -521,7 +721,12 @@ export function chargeTermsForState(state: CoverageState): ChargeNote[] {
 }
 
 export type OffenseLevel = Readonly<{ name: string; meaning: string }>;
-export type OffenseLevelGuide = Readonly<{ source: string; levels: readonly OffenseLevel[] }>;
+export type OffenseLevelGuide = Readonly<{
+  source: string;
+  levels: readonly OffenseLevel[];
+  /** Shown above the table when the state's system needs a sentence of explanation. */
+  note?: string;
+}>;
 
 /** Offense classes with their maximum penalties, only for states whose statutes were checked. */
 export const offenseLevels: Partial<Record<CoverageState, OffenseLevelGuide>> = {
@@ -691,6 +896,190 @@ export const offenseLevels: Partial<Record<CoverageState, OffenseLevelGuide>> = 
       { name: "Class 1 felony", meaning: "Four to 15 years in prison." },
       { name: "Class X felony", meaning: "Six to 30 years in prison." },
       { name: "First-degree murder", meaning: "20 to 60 years in prison, or life in some cases." }
+    ]
+  },
+  alabama: {
+    source: "Code of Alabama sections 13A-5-6, 13A-5-7, 13A-5-11, and 13A-5-12",
+    levels: [
+      { name: "Violation", meaning: "Up to 30 days in jail and a $200 fine." },
+      { name: "Class C misdemeanor", meaning: "Up to three months in jail and a $500 fine." },
+      { name: "Class B misdemeanor", meaning: "Up to six months in jail and a $3,000 fine." },
+      { name: "Class A misdemeanor", meaning: "Up to one year in jail and a $6,000 fine." },
+      {
+        name: "Class D felony",
+        meaning: "One year and one day to five years, and a fine of up to $7,500."
+      },
+      {
+        name: "Class C felony",
+        meaning: "One year and one day to 10 years, and a fine of up to $15,000."
+      },
+      { name: "Class B felony", meaning: "Two to 20 years and a fine of up to $30,000." },
+      {
+        name: "Class A felony",
+        meaning: "10 to 99 years or life, and a fine of up to $60,000."
+      }
+    ]
+  },
+  arkansas: {
+    source:
+      "Arkansas Code section 5-4-401, as set out in Arkansas Sentencing Commission tables filed with the General Assembly",
+    note: "Prison and jail terms only. Fines are set separately and are not listed here.",
+    levels: [
+      { name: "Class C misdemeanor", meaning: "Up to 30 days in jail." },
+      { name: "Class B misdemeanor", meaning: "Up to 90 days in jail." },
+      { name: "Class A misdemeanor", meaning: "Up to one year in jail." },
+      { name: "Class D felony", meaning: "Up to six years in prison." },
+      { name: "Class C felony", meaning: "Three to 10 years in prison." },
+      { name: "Class B felony", meaning: "Five to 20 years in prison." },
+      { name: "Class A felony", meaning: "Six to 30 years in prison." },
+      {
+        name: "Class Y felony",
+        meaning: "10 to 40 years or life in prison. Class Y is the most serious classified felony."
+      },
+      {
+        name: "Unclassified",
+        meaning: "The penalty is written in the statute that creates the offense."
+      }
+    ]
+  },
+  oklahoma: {
+    source: "Oklahoma Statutes Title 21, sections 4 to 10 and 20A to 20P",
+    note: "Oklahoma gave its felonies lettered classes on January 1, 2026. Several of the new sections have already been amended, so confirm the class of a specific charge with the court.",
+    levels: [
+      {
+        name: "Misdemeanor",
+        meaning:
+          "No classes. Unless the offense's own statute says otherwise, up to one year in county jail and a $500 fine."
+      },
+      { name: "Class D3 felony", meaning: "Up to two years." },
+      { name: "Class D2 felony", meaning: "Up to two years." },
+      { name: "Class D1 felony", meaning: "Up to five years." },
+      { name: "Class C2 felony", meaning: "Up to seven years." },
+      { name: "Class C1 felony", meaning: "Up to eight years." },
+      {
+        name: "Class B1 to B6 and A1 to A3 felonies",
+        meaning: "The penalty is the one written in the offense's own statute."
+      },
+      { name: "Class Y felony", meaning: "First-degree murder." }
+    ]
+  },
+  missouri: {
+    source: "Missouri Revised Statutes sections 558.011, 558.002, and 557.021",
+    levels: [
+      { name: "Infraction", meaning: "No jail time. A fine of up to $400." },
+      { name: "Class D misdemeanor", meaning: "No jail time; a fine only." },
+      { name: "Class C misdemeanor", meaning: "Up to 15 days in jail and a $750 fine." },
+      { name: "Class B misdemeanor", meaning: "Up to six months in jail and a $1,000 fine." },
+      { name: "Class A misdemeanor", meaning: "Up to one year in jail and a $2,000 fine." },
+      {
+        name: "Class E felony",
+        meaning: "Up to four years in prison, or up to one year in county jail."
+      },
+      {
+        name: "Class D felony",
+        meaning: "Up to seven years in prison, or up to one year in county jail."
+      },
+      { name: "Class C felony", meaning: "Three to 10 years in prison." },
+      { name: "Class B felony", meaning: "Five to 15 years in prison." },
+      { name: "Class A felony", meaning: "10 to 30 years, or life in prison." }
+    ]
+  },
+  "north-carolina": {
+    source: "North Carolina General Statutes sections 15A-1340.17 and 15A-1340.23",
+    note: "North Carolina does not set one maximum per class. The sentence is read from a chart that crosses the class of the offense with the person's prior record, so the figures below are the top of the range for someone with the most prior convictions.",
+    levels: [
+      { name: "Class 3 misdemeanor", meaning: "Up to 20 days." },
+      { name: "Class 2 misdemeanor", meaning: "Up to 60 days." },
+      { name: "Class 1 misdemeanor", meaning: "Up to 120 days." },
+      {
+        name: "Class A1 misdemeanor",
+        meaning: "Up to 150 days. A1 is the most serious misdemeanor class."
+      },
+      {
+        name: "Felony classes I to A",
+        meaning:
+          "Ten classes, from I (least serious) through H, G, F, E, D, C, B2, and B1 to A. The sentence depends on the class and the prior record level."
+      },
+      {
+        name: "Impaired driving",
+        meaning: "Sentenced under its own set of levels, not the classes above."
+      }
+    ]
+  },
+  tennessee: {
+    source:
+      "Tennessee Code Annotated sections 40-35-110 and 40-35-111, as summarized in Tennessee Attorney General Opinion 16-03",
+    note: "For felonies the full range is shown. The range that applies to a particular person is narrower and depends on prior convictions.",
+    levels: [
+      { name: "Class C misdemeanor", meaning: "Up to 30 days in jail and a $50 fine." },
+      { name: "Class B misdemeanor", meaning: "Up to six months in jail and a $500 fine." },
+      {
+        name: "Class A misdemeanor",
+        meaning: "Up to 11 months and 29 days in jail and a $2,500 fine."
+      },
+      { name: "Class E felony", meaning: "One to six years." },
+      { name: "Class D felony", meaning: "Two to 12 years and a fine of up to $5,000." },
+      { name: "Class C felony", meaning: "Three to 15 years and a fine of up to $10,000." },
+      { name: "Class B felony", meaning: "Eight to 30 years and a fine of up to $25,000." },
+      { name: "Class A felony", meaning: "15 to 60 years and a fine of up to $50,000." }
+    ]
+  },
+  kentucky: {
+    source: "Kentucky Revised Statutes sections 532.060, 532.090, 534.030, and 534.040",
+    levels: [
+      { name: "Violation", meaning: "A fine of up to $250." },
+      { name: "Class B misdemeanor", meaning: "Up to 90 days in jail and a $250 fine." },
+      { name: "Class A misdemeanor", meaning: "Up to 12 months in jail and a $500 fine." },
+      { name: "Class D felony", meaning: "One to five years in prison." },
+      { name: "Class C felony", meaning: "Five to 10 years in prison." },
+      { name: "Class B felony", meaning: "10 to 20 years in prison." },
+      { name: "Class A felony", meaning: "20 to 50 years, or life in prison." }
+    ]
+  },
+  indiana: {
+    source: "Indiana Code 35-50-2 and 35-50-3",
+    note: "These levels apply to crimes committed after June 30, 2014. Older cases use Class A to D felonies.",
+    levels: [
+      { name: "Class C misdemeanor", meaning: "Up to 60 days in jail and a $500 fine." },
+      { name: "Class B misdemeanor", meaning: "Up to 180 days in jail and a $1,000 fine." },
+      { name: "Class A misdemeanor", meaning: "Up to one year in jail and a $5,000 fine." },
+      { name: "Level 6 felony", meaning: "Six months to two and a half years." },
+      { name: "Level 5 felony", meaning: "One to six years." },
+      { name: "Level 4 felony", meaning: "Two to 12 years." },
+      { name: "Level 3 felony", meaning: "Three to 16 years." },
+      { name: "Level 2 felony", meaning: "10 to 30 years." },
+      { name: "Level 1 felony", meaning: "20 to 40 years." },
+      { name: "Murder", meaning: "45 to 65 years." }
+    ]
+  },
+  louisiana: {
+    source: "Louisiana Revised Statutes 14:2",
+    note: "Louisiana does not sort crimes into lettered classes. Each offense's own statute sets its penalty.",
+    levels: [
+      { name: "Misdemeanor", meaning: "Any crime that is not a felony." },
+      {
+        name: "Felony",
+        meaning:
+          "A crime for which a person may be sentenced to death or to imprisonment at hard labor."
+      }
+    ]
+  },
+  wisconsin: {
+    source: "Wisconsin Statutes sections 939.50, 939.51, and 973.01",
+    note: "A felony sentence to prison is split into confinement followed by extended supervision. The felony figures below are the most that the two parts can add up to.",
+    levels: [
+      { name: "Class C misdemeanor", meaning: "Up to 30 days in jail and a $500 fine." },
+      { name: "Class B misdemeanor", meaning: "Up to 90 days in jail and a $1,000 fine." },
+      { name: "Class A misdemeanor", meaning: "Up to nine months in jail and a $10,000 fine." },
+      { name: "Class I felony", meaning: "Up to three and a half years and a $10,000 fine." },
+      { name: "Class H felony", meaning: "Up to six years and a $10,000 fine." },
+      { name: "Class G felony", meaning: "Up to 10 years and a $25,000 fine." },
+      { name: "Class F felony", meaning: "Up to 12 and a half years and a $25,000 fine." },
+      { name: "Class E felony", meaning: "Up to 15 years and a $50,000 fine." },
+      { name: "Class D felony", meaning: "Up to 25 years and a $100,000 fine." },
+      { name: "Class C felony", meaning: "Up to 40 years and a $100,000 fine." },
+      { name: "Class B felony", meaning: "Up to 60 years." },
+      { name: "Class A felony", meaning: "Life in prison." }
     ]
   }
 };

@@ -65,7 +65,7 @@ describe("charge decoder", () => {
     expect(new Set(texas).size).toBe(texas.length);
     expect(texas).toContain("PG 1-B");
     expect(terms(chargeTermsForState("iowa"))).not.toContain("PG 1");
-    expect(offenseLevels.alabama).toBeUndefined();
+    expect(offenseLevels.alabama?.levels).toHaveLength(8);
     expect(offenseLevels.texas?.levels).toHaveLength(8);
   });
 });
