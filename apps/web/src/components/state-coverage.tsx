@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/breadcrumbs";
@@ -157,6 +158,10 @@ export async function StateCoveragePage({ state }: { state: CoverageState }) {
         <div className="prose">
           <h3>If the county you need is not listed</h3>
           <p>{guide.notListed}</p>
+          <p>
+            For the searches that apply in every state, including federal and immigration custody,
+            see <Link href="/guides/find-someone-in-jail/">how to find someone in jail</Link>.
+          </p>
         </div>
       </section>
 

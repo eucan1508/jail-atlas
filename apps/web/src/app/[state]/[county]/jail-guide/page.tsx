@@ -126,6 +126,13 @@ export default async function JailGuidePage({ params }: { params: Promise<JailGu
           Jail rules change without notice. Call ahead before you travel or send money, mail, or
           property. See something out of date? <Link href="/corrections/">Report it</Link>.
         </p>
+        <p>
+          For how these things work at jails in general, see the guides on{" "}
+          <Link href="/guides/jail-visitation/">visits</Link>,{" "}
+          <Link href="/guides/jail-phone-calls/">phone calls</Link>,{" "}
+          <Link href="/guides/mail-to-someone-in-jail/">mail</Link>, and{" "}
+          <Link href="/guides/send-money-to-someone-in-jail/">sending money</Link>.
+        </p>
       </section>
 
       <JsonLd
