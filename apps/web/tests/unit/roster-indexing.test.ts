@@ -20,8 +20,14 @@ describe("county page indexing", () => {
     expect(isIndexableRosterStatus(live(118))).toBe(true);
   });
 
-  it("drops a paused county, an empty roster, and a missing source from the index", () => {
-    expect(isIndexableRosterStatus({ kind: "paused", lastCapturedAt: capturedAt })).toBe(false);
+  it("keeps a recently paused county indexed and drops one paused for weeks", () => {
+    const paused = { kind: "paused", lastCapturedAt: capturedAt } as const;
+    const day = 24 * 60 * 60 * 1_000;
+    expect(isIndexableRosterStatus(paused, capturedAt.getTime() + 3 * day)).toBe(true);
+    expect(isIndexableRosterStatus(paused, capturedAt.getTime() + 15 * day)).toBe(false);
+  });
+
+  it("drops an empty roster and a missing source from the index", () => {
     expect(isIndexableRosterStatus(live(0))).toBe(false);
     expect(isIndexableRosterStatus(null)).toBe(false);
   });

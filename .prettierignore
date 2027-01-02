@@ -8,3 +8,4 @@ playwright-report
 pnpm-lock.yaml
 test-results
 packages/database/drizzle
+docs/content-quality/audit/*.json

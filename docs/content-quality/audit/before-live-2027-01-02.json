@@ -1,0 +1,5541 @@
+{
+  "label": "before-live-2027-01-02",
+  "base": "https://jailatlas.com",
+  "generatedAt": "2027-01-02T10:31:16.986Z",
+  "totals": {
+    "crawled": 241,
+    "ok": 240,
+    "indexable": 240,
+    "inSitemap": 240,
+    "notFound": 1,
+    "redirects": 0,
+    "failed": 0
+  },
+  "typeSummary": [
+    {
+      "type": "home",
+      "pages": 1,
+      "indexable": 1,
+      "medianWords": 598,
+      "medianTemplateShare": null,
+      "medianUniqueWords": null
+    },
+    {
+      "type": "other",
+      "pages": 10,
+      "indexable": 10,
+      "medianWords": 332,
+      "medianTemplateShare": 0,
+      "medianUniqueWords": 332
+    },
+    {
+      "type": "custody",
+      "pages": 159,
+      "indexable": 159,
+      "medianWords": 1047,
+      "medianTemplateShare": 0.447,
+      "medianUniqueWords": 576
+    },
+    {
+      "type": "jail-guide",
+      "pages": 32,
+      "indexable": 32,
+      "medianWords": 955,
+      "medianTemplateShare": 0.066,
+      "medianUniqueWords": 896
+    },
+    {
+      "type": "state",
+      "pages": 19,
+      "indexable": 19,
+      "medianWords": 415,
+      "medianTemplateShare": 0.581,
+      "medianUniqueWords": 164
+    },
+    {
+      "type": "charge-terms",
+      "pages": 19,
+      "indexable": 19,
+      "medianWords": 518,
+      "medianTemplateShare": 0.837,
+      "medianUniqueWords": 84
+    }
+  ],
+  "nearDuplicatePairs": {
+    "at80": 44,
+    "at60": 152,
+    "top": [
+      {
+        "a": "/charge-terms/tennessee/",
+        "b": "/charge-terms/kentucky/",
+        "similarity": 0.975
+      },
+      {
+        "a": "/charge-terms/tennessee/",
+        "b": "/charge-terms/indiana/",
+        "similarity": 0.975
+      },
+      {
+        "a": "/charge-terms/tennessee/",
+        "b": "/charge-terms/louisiana/",
+        "similarity": 0.975
+      },
+      {
+        "a": "/charge-terms/tennessee/",
+        "b": "/charge-terms/wisconsin/",
+        "similarity": 0.975
+      },
+      {
+        "a": "/charge-terms/kentucky/",
+        "b": "/charge-terms/indiana/",
+        "similarity": 0.975
+      },
+      {
+        "a": "/charge-terms/kentucky/",
+        "b": "/charge-terms/louisiana/",
+        "similarity": 0.975
+      },
+      {
+        "a": "/charge-terms/kentucky/",
+        "b": "/charge-terms/wisconsin/",
+        "similarity": 0.975
+      },
+      {
+        "a": "/charge-terms/indiana/",
+        "b": "/charge-terms/louisiana/",
+        "similarity": 0.975
+      },
+      {
+        "a": "/charge-terms/indiana/",
+        "b": "/charge-terms/wisconsin/",
+        "similarity": 0.975
+      },
+      {
+        "a": "/charge-terms/louisiana/",
+        "b": "/charge-terms/wisconsin/",
+        "similarity": 0.975
+      },
+      {
+        "a": "/charge-terms/north-carolina/",
+        "b": "/charge-terms/tennessee/",
+        "similarity": 0.97
+      },
+      {
+        "a": "/charge-terms/north-carolina/",
+        "b": "/charge-terms/kentucky/",
+        "similarity": 0.97
+      },
+      {
+        "a": "/charge-terms/north-carolina/",
+        "b": "/charge-terms/indiana/",
+        "similarity": 0.97
+      },
+      {
+        "a": "/charge-terms/north-carolina/",
+        "b": "/charge-terms/louisiana/",
+        "similarity": 0.97
+      },
+      {
+        "a": "/charge-terms/north-carolina/",
+        "b": "/charge-terms/wisconsin/",
+        "similarity": 0.97
+      },
+      {
+        "a": "/charge-terms/alabama/",
+        "b": "/charge-terms/tennessee/",
+        "similarity": 0.946
+      },
+      {
+        "a": "/charge-terms/alabama/",
+        "b": "/charge-terms/kentucky/",
+        "similarity": 0.946
+      },
+      {
+        "a": "/charge-terms/alabama/",
+        "b": "/charge-terms/indiana/",
+        "similarity": 0.946
+      },
+      {
+        "a": "/charge-terms/alabama/",
+        "b": "/charge-terms/louisiana/",
+        "similarity": 0.946
+      },
+      {
+        "a": "/charge-terms/alabama/",
+        "b": "/charge-terms/wisconsin/",
+        "similarity": 0.946
+      },
+      {
+        "a": "/charge-terms/alabama/",
+        "b": "/charge-terms/north-carolina/",
+        "similarity": 0.94
+      },
+      {
+        "a": "/charge-terms/oklahoma/",
+        "b": "/charge-terms/alabama/",
+        "similarity": 0.909
+      },
+      {
+        "a": "/charge-terms/oklahoma/",
+        "b": "/charge-terms/tennessee/",
+        "similarity": 0.882
+      },
+      {
+        "a": "/charge-terms/oklahoma/",
+        "b": "/charge-terms/kentucky/",
+        "similarity": 0.882
+      },
+      {
+        "a": "/charge-terms/oklahoma/",
+        "b": "/charge-terms/indiana/",
+        "similarity": 0.882
+      },
+      {
+        "a": "/charge-terms/oklahoma/",
+        "b": "/charge-terms/louisiana/",
+        "similarity": 0.882
+      },
+      {
+        "a": "/charge-terms/oklahoma/",
+        "b": "/charge-terms/wisconsin/",
+        "similarity": 0.882
+      },
+      {
+        "a": "/charge-terms/oklahoma/",
+        "b": "/charge-terms/north-carolina/",
+        "similarity": 0.877
+      },
+      {
+        "a": "/charge-terms/missouri/",
+        "b": "/charge-terms/alabama/",
+        "similarity": 0.844
+      },
+      {
+        "a": "/charge-terms/arkansas/",
+        "b": "/charge-terms/alabama/",
+        "similarity": 0.834
+      },
+      {
+        "a": "/charge-terms/oklahoma/",
+        "b": "/charge-terms/arkansas/",
+        "similarity": 0.825
+      },
+      {
+        "a": "/charge-terms/oklahoma/",
+        "b": "/charge-terms/missouri/",
+        "similarity": 0.819
+      },
+      {
+        "a": "/charge-terms/missouri/",
+        "b": "/charge-terms/tennessee/",
+        "similarity": 0.818
+      },
+      {
+        "a": "/charge-terms/missouri/",
+        "b": "/charge-terms/kentucky/",
+        "similarity": 0.818
+      },
+      {
+        "a": "/charge-terms/missouri/",
+        "b": "/charge-terms/indiana/",
+        "similarity": 0.818
+      },
+      {
+        "a": "/charge-terms/missouri/",
+        "b": "/charge-terms/louisiana/",
+        "similarity": 0.818
+      },
+      {
+        "a": "/charge-terms/missouri/",
+        "b": "/charge-terms/wisconsin/",
+        "similarity": 0.818
+      },
+      {
+        "a": "/charge-terms/missouri/",
+        "b": "/charge-terms/north-carolina/",
+        "similarity": 0.814
+      },
+      {
+        "a": "/charge-terms/arkansas/",
+        "b": "/charge-terms/tennessee/",
+        "similarity": 0.809
+      },
+      {
+        "a": "/charge-terms/arkansas/",
+        "b": "/charge-terms/kentucky/",
+        "similarity": 0.809
+      }
+    ]
+  },
+  "faq": {
+    "items": 1273,
+    "repeatedAnswers": 42,
+    "repeatedAnswerInstances": 317,
+    "repeatedQuestions": 98,
+    "topRepeatedAnswers": [
+      {
+        "value": "jailatlas reads the placename county sheriff's office inmate roster twice a day the copy on this page was captured # # pm cst and lists # people",
+        "count": 53,
+        "paths": [
+          "/texas/milam-county/custody/",
+          "/texas/kendall-county/custody/",
+          "/texas/kleberg-county/custody/",
+          "/texas/burleson-county/custody/",
+          "/texas/robertson-county/custody/",
+          "/arkansas/jefferson-county/custody/"
+        ]
+      },
+      {
+        "value": "search the # people on the placename county sheriff's office inmate roster at the top of this page captured # # pm cst anyone booked after that time will not ap",
+        "count": 29,
+        "paths": [
+          "/texas/milam-county/custody/",
+          "/texas/burleson-county/custody/",
+          "/texas/robertson-county/custody/",
+          "/arkansas/lonoke-county/custody/",
+          "/arkansas/dallas-county/custody/",
+          "/arkansas/newton-county/custody/"
+        ]
+      },
+      {
+        "value": "no the state corrections system primarily covers state custody and supervision county jails are operated locally so a county roster remains the appropriate sour",
+        "count": 19,
+        "paths": [
+          "/coverage/iowa/",
+          "/coverage/minnesota/",
+          "/coverage/texas/",
+          "/coverage/arkansas/",
+          "/coverage/oklahoma/",
+          "/coverage/missouri/"
+        ]
+      },
+      {
+        "value": "each county publishes its own system and field names jailatlas preserves the source meaning while clearly separating current custody recent bookings release inf",
+        "count": 19,
+        "paths": [
+          "/coverage/iowa/",
+          "/coverage/minnesota/",
+          "/coverage/texas/",
+          "/coverage/arkansas/",
+          "/coverage/oklahoma/",
+          "/coverage/missouri/"
+        ]
+      },
+      {
+        "value": "only reviewed and approved county pages are published check the county sheriff or county government website directly and return later as jailatlas expands verif",
+        "count": 19,
+        "paths": [
+          "/coverage/iowa/",
+          "/coverage/minnesota/",
+          "/coverage/texas/",
+          "/coverage/arkansas/",
+          "/coverage/oklahoma/",
+          "/coverage/missouri/"
+        ]
+      },
+      {
+        "value": "each published county page shows its latest successful capture time custody can change at any moment so confirm time sensitive information with the responsible ",
+        "count": 19,
+        "paths": [
+          "/coverage/iowa/",
+          "/coverage/minnesota/",
+          "/coverage/texas/",
+          "/coverage/arkansas/",
+          "/coverage/oklahoma/",
+          "/coverage/missouri/"
+        ]
+      },
+      {
+        "value": "jailatlas reads the placename county sheriff's office inmate search twice a day the copy on this page was captured # # pm cst and lists # people",
+        "count": 18,
+        "paths": [
+          "/oklahoma/lincoln-county/custody/",
+          "/oklahoma/wagoner-county/custody/",
+          "/oklahoma/pawnee-county/custody/",
+          "/oklahoma/seminole-county/custody/",
+          "/oklahoma/carter-county/custody/",
+          "/oklahoma/canadian-county/custody/"
+        ]
+      },
+      {
+        "value": "search the # people on the placename county sheriff's office inmate roster at the top of this page captured # # pm cst anyone booked after that time will not ap",
+        "count": 17,
+        "paths": [
+          "/texas/kendall-county/custody/",
+          "/texas/kleberg-county/custody/",
+          "/arkansas/greene-county/custody/",
+          "/arkansas/cleburne-county/custody/",
+          "/arkansas/faulkner-county/custody/",
+          "/arkansas/baxter-county/custody/"
+        ]
+      },
+      {
+        "value": "search the # people on the placename county sheriff's office inmate search at the top of this page captured # # pm cst anyone booked after that time will not ap",
+        "count": 13,
+        "paths": [
+          "/oklahoma/seminole-county/custody/",
+          "/oklahoma/carter-county/custody/",
+          "/oklahoma/canadian-county/custody/",
+          "/oklahoma/sequoyah-county/custody/",
+          "/oklahoma/ottawa-county/custody/",
+          "/oklahoma/greer-county/custody/"
+        ]
+      },
+      {
+        "value": "jailatlas reads the placename county sheriff's office jail roster twice a day the copy on this page was captured # # pm cst and lists # people",
+        "count": 9,
+        "paths": [
+          "/iowa/johnson-county/custody/",
+          "/texas/potter-county/custody/",
+          "/arkansas/independence-county/custody/",
+          "/kansas/jackson-county/custody/",
+          "/kansas/brown-county/custody/",
+          "/kansas/nemaha-county/custody/"
+        ]
+      },
+      {
+        "value": "search the # people on the placename county sheriff's office jail roster at the top of this page captured # # pm cst anyone booked after that time will not appe",
+        "count": 7,
+        "paths": [
+          "/iowa/johnson-county/custody/",
+          "/arkansas/independence-county/custody/",
+          "/kansas/jackson-county/custody/",
+          "/kansas/brown-county/custody/",
+          "/kansas/nemaha-county/custody/",
+          "/minnesota/cottonwood-county/custody/"
+        ]
+      },
+      {
+        "value": "call # the site does not post bond steps",
+        "count": 7,
+        "paths": [
+          "/iowa/ida-county/custody/",
+          "/arkansas/poinsett-county/custody/",
+          "/missouri/lawrence-county/custody/",
+          "/missouri/morgan-county/custody/",
+          "/kansas/woodson-county/custody/",
+          "/kansas/nemaha-county/custody/"
+        ]
+      },
+      {
+        "value": "#",
+        "count": 7,
+        "paths": [
+          "/arkansas/newton-county/custody/",
+          "/arkansas/pulaski-county/custody/",
+          "/oklahoma/washington-county/custody/",
+          "/minnesota/hubbard-county/custody/",
+          "/alabama/cherokee-county/custody/",
+          "/florida/walton-county/custody/"
+        ]
+      },
+      {
+        "value": "jailatlas reads the placename county detention center portal twice a day the copy on this page was captured # # pm cst and lists # people",
+        "count": 7,
+        "paths": [
+          "/georgia/houston-county/custody/",
+          "/georgia/toombs-county/custody/",
+          "/south-carolina/pickens-county/custody/",
+          "/south-carolina/laurens-county/custody/",
+          "/south-carolina/oconee-county/custody/",
+          "/south-carolina/union-county/custody/"
+        ]
+      },
+      {
+        "value": "search the # people on the placename county jail portal at the top of this page captured # # pm cst anyone booked after that time will not appear yet so call pl",
+        "count": 5,
+        "paths": [
+          "/iowa/marshall-county/custody/",
+          "/iowa/wapello-county/custody/",
+          "/texas/upshur-county/custody/",
+          "/georgia/douglas-county/custody/",
+          "/georgia/catoosa-county/custody/"
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "duplicateTitles": [],
+    "duplicateDescriptions": [],
+    "missingDescription": [],
+    "canonicalMismatch": [],
+    "h1Problems": [],
+    "headingSkips": []
+  },
+  "links": {
+    "broken": [
+      {
+        "path": "/cdn-cgi/l/email-protection",
+        "status": 404,
+        "linkedFrom": [
+          "/about/",
+          "/contact/",
+          "/corrections/",
+          "/privacy/",
+          "/cookies/"
+        ]
+      }
+    ],
+    "redirected": [],
+    "orphans": [],
+    "sitemapNotIndexable": [],
+    "indexableNotInSitemap": []
+  },
+  "pages": [
+    {
+      "path": "/",
+      "type": "home",
+      "indexable": true,
+      "words": 598,
+      "templateShare": null,
+      "uniqueWordsEstimate": null,
+      "faqItems": 4,
+      "inboundLinks": 239,
+      "title": "County Jail Rosters by State",
+      "schemaTypes": [
+        "WebPage",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/about/",
+      "type": "other",
+      "indexable": true,
+      "words": 789,
+      "templateShare": 0,
+      "uniqueWordsEstimate": 789,
+      "faqItems": 0,
+      "inboundLinks": 239,
+      "title": "About Jail Atlas | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/alabama/cherokee-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1043,
+      "templateShare": 0.434,
+      "uniqueWordsEstimate": 590,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Cherokee County Jail Roster (AL) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/alabama/chilton-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1031,
+      "templateShare": 0.503,
+      "uniqueWordsEstimate": 512,
+      "faqItems": 8,
+      "inboundLinks": 11,
+      "title": "Chilton County Jail Roster (AL) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/alabama/colbert-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 978,
+      "templateShare": 0.516,
+      "uniqueWordsEstimate": 473,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Colbert County Jail Roster (AL) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/alabama/dekalb-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 996,
+      "templateShare": 0.463,
+      "uniqueWordsEstimate": 535,
+      "faqItems": 8,
+      "inboundLinks": 7,
+      "title": "DeKalb County Jail Roster (AL) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/alabama/elmore-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 970,
+      "templateShare": 0.536,
+      "uniqueWordsEstimate": 450,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Elmore County Jail Roster (AL) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/alabama/franklin-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1110,
+      "templateShare": 0.421,
+      "uniqueWordsEstimate": 643,
+      "faqItems": 8,
+      "inboundLinks": 11,
+      "title": "Franklin County Jail Roster (AL) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/alabama/jackson-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 996,
+      "templateShare": 0.518,
+      "uniqueWordsEstimate": 480,
+      "faqItems": 8,
+      "inboundLinks": 11,
+      "title": "Jackson County Jail Roster (AL) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/alabama/marion-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 979,
+      "templateShare": 0.52,
+      "uniqueWordsEstimate": 470,
+      "faqItems": 8,
+      "inboundLinks": 11,
+      "title": "Marion County Jail Roster (AL) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/alabama/marshall-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1024,
+      "templateShare": 0.51,
+      "uniqueWordsEstimate": 502,
+      "faqItems": 8,
+      "inboundLinks": 11,
+      "title": "Marshall County Jail Roster (AL) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/alabama/mobile-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1116,
+      "templateShare": 0.423,
+      "uniqueWordsEstimate": 644,
+      "faqItems": 8,
+      "inboundLinks": 2,
+      "title": "Mobile County Jail Roster (AL) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/alabama/mobile-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 1070,
+      "templateShare": 0.062,
+      "uniqueWordsEstimate": 1004,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Mobile County Metro Jail Guide: Video Visits, Postcard Mail, Deposits, Property, and Courts",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/alabama/st-clair-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1013,
+      "templateShare": 0.427,
+      "uniqueWordsEstimate": 580,
+      "faqItems": 8,
+      "inboundLinks": 12,
+      "title": "St. Clair County Jail Roster (AL) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/alabama/st-clair-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 597,
+      "templateShare": 0.091,
+      "uniqueWordsEstimate": 543,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "St. Clair County Jail Guide (Pell City): Video Visits, Deposits, Mail, Bonds, and Records",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/baxter-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1199,
+      "templateShare": 0.375,
+      "uniqueWordsEstimate": 749,
+      "faqItems": 8,
+      "inboundLinks": 7,
+      "title": "Baxter County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/carroll-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1047,
+      "templateShare": 0.447,
+      "uniqueWordsEstimate": 579,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Carroll County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/cleburne-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1093,
+      "templateShare": 0.419,
+      "uniqueWordsEstimate": 635,
+      "faqItems": 8,
+      "inboundLinks": 24,
+      "title": "Cleburne County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/cross-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1062,
+      "templateShare": 0.458,
+      "uniqueWordsEstimate": 576,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Cross County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/dallas-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1064,
+      "templateShare": 0.485,
+      "uniqueWordsEstimate": 548,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Dallas County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/faulkner-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1143,
+      "templateShare": 0.393,
+      "uniqueWordsEstimate": 693,
+      "faqItems": 8,
+      "inboundLinks": 25,
+      "title": "Faulkner County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/faulkner-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 981,
+      "templateShare": 0.059,
+      "uniqueWordsEstimate": 923,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Faulkner County Detention Center Guide (Conway): Units, Visits, Calls, Mail, Bonds, and Property",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/greene-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1093,
+      "templateShare": 0.42,
+      "uniqueWordsEstimate": 634,
+      "faqItems": 8,
+      "inboundLinks": 24,
+      "title": "Greene County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/hempstead-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1049,
+      "templateShare": 0.427,
+      "uniqueWordsEstimate": 601,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Hempstead County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/hot-spring-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1110,
+      "templateShare": 0.38,
+      "uniqueWordsEstimate": 688,
+      "faqItems": 8,
+      "inboundLinks": 24,
+      "title": "Hot Spring County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/independence-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 950,
+      "templateShare": 0.544,
+      "uniqueWordsEstimate": 433,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Independence County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/izard-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1048,
+      "templateShare": 0.431,
+      "uniqueWordsEstimate": 596,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Izard County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/jefferson-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1133,
+      "templateShare": 0.343,
+      "uniqueWordsEstimate": 744,
+      "faqItems": 7,
+      "inboundLinks": 24,
+      "title": "Jefferson County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/logan-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1167,
+      "templateShare": 0.377,
+      "uniqueWordsEstimate": 727,
+      "faqItems": 8,
+      "inboundLinks": 24,
+      "title": "Logan County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/lonoke-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 982,
+      "templateShare": 0.523,
+      "uniqueWordsEstimate": 468,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Lonoke County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/mississippi-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1179,
+      "templateShare": 0.334,
+      "uniqueWordsEstimate": 785,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Mississippi County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/newton-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 874,
+      "templateShare": 0.587,
+      "uniqueWordsEstimate": 361,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Newton County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/poinsett-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1003,
+      "templateShare": 0.465,
+      "uniqueWordsEstimate": 537,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Poinsett County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/pulaski-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1123,
+      "templateShare": 0.415,
+      "uniqueWordsEstimate": 657,
+      "faqItems": 8,
+      "inboundLinks": 2,
+      "title": "Pulaski County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/pulaski-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 814,
+      "templateShare": 0.071,
+      "uniqueWordsEstimate": 756,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Pulaski County Regional Detention Facility Guide (Little Rock): Visits, Mail, Money, and Bond",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/randolph-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1135,
+      "templateShare": 0.394,
+      "uniqueWordsEstimate": 688,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Randolph County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/searcy-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 894,
+      "templateShare": 0.577,
+      "uniqueWordsEstimate": 378,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Searcy County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/sebastian-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1144,
+      "templateShare": 0.41,
+      "uniqueWordsEstimate": 675,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Sebastian County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/sharp-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1150,
+      "templateShare": 0.397,
+      "uniqueWordsEstimate": 694,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Sharp County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/st-francis-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1136,
+      "templateShare": 0.351,
+      "uniqueWordsEstimate": 737,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "St. Francis County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/arkansas/stone-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1085,
+      "templateShare": 0.411,
+      "uniqueWordsEstimate": 639,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Stone County Jail Roster (AR) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/charge-terms/alabama/",
+      "type": "charge-terms",
+      "indexable": true,
+      "words": 454,
+      "templateShare": 0.957,
+      "uniqueWordsEstimate": 19,
+      "faqItems": 0,
+      "inboundLinks": 11,
+      "title": "Alabama Jail Charge Abbreviations and Codes Explained | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "DefinedTermSet",
+        "DefinedTerm",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/charge-terms/arkansas/",
+      "type": "charge-terms",
+      "indexable": true,
+      "words": 514,
+      "templateShare": 0.837,
+      "uniqueWordsEstimate": 84,
+      "faqItems": 0,
+      "inboundLinks": 24,
+      "title": "Arkansas Jail Charge Abbreviations and Codes Explained | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "DefinedTermSet",
+        "DefinedTerm",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/charge-terms/florida/",
+      "type": "charge-terms",
+      "indexable": true,
+      "words": 634,
+      "templateShare": 0.707,
+      "uniqueWordsEstimate": 185,
+      "faqItems": 0,
+      "inboundLinks": 2,
+      "title": "Florida Jail Charge Abbreviations and Codes Explained | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "DefinedTermSet",
+        "DefinedTerm",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/charge-terms/georgia/",
+      "type": "charge-terms",
+      "indexable": true,
+      "words": 584,
+      "templateShare": 0.761,
+      "uniqueWordsEstimate": 140,
+      "faqItems": 0,
+      "inboundLinks": 6,
+      "title": "Georgia Jail Charge Abbreviations and Codes Explained | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "DefinedTermSet",
+        "DefinedTerm",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/charge-terms/illinois/",
+      "type": "charge-terms",
+      "indexable": true,
+      "words": 631,
+      "templateShare": 0.701,
+      "uniqueWordsEstimate": 189,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Illinois Jail Charge Abbreviations and Codes Explained | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "DefinedTermSet",
+        "DefinedTerm",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/charge-terms/indiana/",
+      "type": "charge-terms",
+      "indexable": true,
+      "words": 448,
+      "templateShare": 0.979,
+      "uniqueWordsEstimate": 9,
+      "faqItems": 0,
+      "inboundLinks": 2,
+      "title": "Indiana Jail Charge Abbreviations and Codes Explained | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "DefinedTermSet",
+        "DefinedTerm",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/charge-terms/iowa/",
+      "type": "charge-terms",
+      "indexable": true,
+      "words": 634,
+      "templateShare": 0.685,
+      "uniqueWordsEstimate": 200,
+      "faqItems": 0,
+      "inboundLinks": 8,
+      "title": "Iowa Jail Charge Abbreviations and Codes Explained | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "DefinedTermSet",
+        "DefinedTerm",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/charge-terms/kansas/",
+      "type": "charge-terms",
+      "indexable": true,
+      "words": 626,
+      "templateShare": 0.694,
+      "uniqueWordsEstimate": 191,
+      "faqItems": 0,
+      "inboundLinks": 11,
+      "title": "Kansas Jail Charge Abbreviations and Codes Explained | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "DefinedTermSet",
+        "DefinedTerm",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/charge-terms/kentucky/",
+      "type": "charge-terms",
+      "indexable": true,
+      "words": 448,
+      "templateShare": 0.979,
+      "uniqueWordsEstimate": 9,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Kentucky Jail Charge Abbreviations and Codes Explained | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "DefinedTermSet",
+        "DefinedTerm",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/charge-terms/louisiana/",
+      "type": "charge-terms",
+      "indexable": true,
+      "words": 448,
+      "templateShare": 0.979,
+      "uniqueWordsEstimate": 9,
+      "faqItems": 0,
+      "inboundLinks": 4,
+      "title": "Louisiana Jail Charge Abbreviations and Codes Explained | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "DefinedTermSet",
+        "DefinedTerm",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/charge-terms/minnesota/",
+      "type": "charge-terms",
+      "indexable": true,
+      "words": 733,
+      "templateShare": 0.61,
+      "uniqueWordsEstimate": 286,
+      "faqItems": 0,
+      "inboundLinks": 30,
+      "title": "Minnesota Jail Charge Abbreviations and Codes Explained | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "DefinedTermSet",
+        "DefinedTerm",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/charge-terms/missouri/",
+      "type": "charge-terms",
+      "indexable": true,
+      "words": 518,
+      "templateShare": 0.841,
+      "uniqueWordsEstimate": 82,
+      "faqItems": 0,
+      "inboundLinks": 13,
+      "title": "Missouri Jail Charge Abbreviations and Codes Explained | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "DefinedTermSet",
+        "DefinedTerm",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/charge-terms/north-carolina/",
+      "type": "charge-terms",
+      "indexable": true,
+      "words": 454,
+      "templateShare": 0.973,
+      "uniqueWordsEstimate": 12,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "North Carolina Jail Charge Abbreviations and Codes Explained | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "DefinedTermSet",
+        "DefinedTerm",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/charge-terms/ohio/",
+      "type": "charge-terms",
+      "indexable": true,
+      "words": 657,
+      "templateShare": 0.672,
+      "uniqueWordsEstimate": 215,
+      "faqItems": 0,
+      "inboundLinks": 7,
+      "title": "Ohio Jail Charge Abbreviations and Codes Explained | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "DefinedTermSet",
+        "DefinedTerm",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/charge-terms/oklahoma/",
+      "type": "charge-terms",
+      "indexable": true,
+      "words": 480,
+      "templateShare": 0.907,
+      "uniqueWordsEstimate": 44,
+      "faqItems": 0,
+      "inboundLinks": 18,
+      "title": "Oklahoma Jail Charge Abbreviations and Codes Explained | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "DefinedTermSet",
+        "DefinedTerm",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/charge-terms/south-carolina/",
+      "type": "charge-terms",
+      "indexable": true,
+      "words": 636,
+      "templateShare": 0.713,
+      "uniqueWordsEstimate": 183,
+      "faqItems": 0,
+      "inboundLinks": 6,
+      "title": "South Carolina Jail Charge Abbreviations and Codes Explained | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "DefinedTermSet",
+        "DefinedTerm",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/charge-terms/tennessee/",
+      "type": "charge-terms",
+      "indexable": true,
+      "words": 448,
+      "templateShare": 0.979,
+      "uniqueWordsEstimate": 9,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Tennessee Jail Charge Abbreviations and Codes Explained | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "DefinedTermSet",
+        "DefinedTerm",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/charge-terms/texas/",
+      "type": "charge-terms",
+      "indexable": true,
+      "words": 835,
+      "templateShare": 0.544,
+      "uniqueWordsEstimate": 381,
+      "faqItems": 0,
+      "inboundLinks": 13,
+      "title": "Texas Jail Charge Abbreviations and Codes Explained | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "DefinedTermSet",
+        "DefinedTerm",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/charge-terms/wisconsin/",
+      "type": "charge-terms",
+      "indexable": true,
+      "words": 448,
+      "templateShare": 0.979,
+      "uniqueWordsEstimate": 9,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Wisconsin Jail Charge Abbreviations and Codes Explained | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "DefinedTermSet",
+        "DefinedTerm",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/contact/",
+      "type": "other",
+      "indexable": true,
+      "words": 326,
+      "templateShare": 0,
+      "uniqueWordsEstimate": 326,
+      "faqItems": 0,
+      "inboundLinks": 239,
+      "title": "Contact Jail Atlas | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/cookies/",
+      "type": "other",
+      "indexable": true,
+      "words": 187,
+      "templateShare": 0,
+      "uniqueWordsEstimate": 187,
+      "faqItems": 0,
+      "inboundLinks": 239,
+      "title": "Cookie Policy | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/corrections/",
+      "type": "other",
+      "indexable": true,
+      "words": 172,
+      "templateShare": 0,
+      "uniqueWordsEstimate": 172,
+      "faqItems": 0,
+      "inboundLinks": 239,
+      "title": "Report a Roster Data Concern | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/",
+      "type": "other",
+      "indexable": true,
+      "words": 525,
+      "templateShare": 0,
+      "uniqueWordsEstimate": 525,
+      "faqItems": 0,
+      "inboundLinks": 239,
+      "title": "County Jail Roster Coverage | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/alabama/",
+      "type": "state",
+      "indexable": true,
+      "words": 525,
+      "templateShare": 0.522,
+      "uniqueWordsEstimate": 251,
+      "faqItems": 4,
+      "inboundLinks": 16,
+      "title": "Alabama County Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/arkansas/",
+      "type": "state",
+      "indexable": true,
+      "words": 871,
+      "templateShare": 0.393,
+      "uniqueWordsEstimate": 529,
+      "faqItems": 4,
+      "inboundLinks": 29,
+      "title": "Arkansas County Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/florida/",
+      "type": "state",
+      "indexable": true,
+      "words": 255,
+      "templateShare": 0.789,
+      "uniqueWordsEstimate": 54,
+      "faqItems": 4,
+      "inboundLinks": 6,
+      "title": "Florida County Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/georgia/",
+      "type": "state",
+      "indexable": true,
+      "words": 380,
+      "templateShare": 0.6,
+      "uniqueWordsEstimate": 152,
+      "faqItems": 4,
+      "inboundLinks": 13,
+      "title": "Georgia County Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/illinois/",
+      "type": "state",
+      "indexable": true,
+      "words": 225,
+      "templateShare": 0.837,
+      "uniqueWordsEstimate": 37,
+      "faqItems": 4,
+      "inboundLinks": 4,
+      "title": "Illinois County Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/indiana/",
+      "type": "state",
+      "indexable": true,
+      "words": 260,
+      "templateShare": 0.757,
+      "uniqueWordsEstimate": 63,
+      "faqItems": 4,
+      "inboundLinks": 6,
+      "title": "Indiana County Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/iowa/",
+      "type": "state",
+      "indexable": true,
+      "words": 485,
+      "templateShare": 0.364,
+      "uniqueWordsEstimate": 309,
+      "faqItems": 4,
+      "inboundLinks": 13,
+      "title": "Iowa County Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/kansas/",
+      "type": "state",
+      "indexable": true,
+      "words": 523,
+      "templateShare": 0.544,
+      "uniqueWordsEstimate": 239,
+      "faqItems": 4,
+      "inboundLinks": 15,
+      "title": "Kansas County Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/kentucky/",
+      "type": "state",
+      "indexable": true,
+      "words": 220,
+      "templateShare": 0.855,
+      "uniqueWordsEstimate": 32,
+      "faqItems": 4,
+      "inboundLinks": 5,
+      "title": "Kentucky County Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/louisiana/",
+      "type": "state",
+      "indexable": true,
+      "words": 343,
+      "templateShare": 0.581,
+      "uniqueWordsEstimate": 144,
+      "faqItems": 4,
+      "inboundLinks": 7,
+      "title": "Louisiana Parish Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/minnesota/",
+      "type": "state",
+      "indexable": true,
+      "words": 1094,
+      "templateShare": 0.214,
+      "uniqueWordsEstimate": 860,
+      "faqItems": 4,
+      "inboundLinks": 40,
+      "title": "Minnesota County Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/missouri/",
+      "type": "state",
+      "indexable": true,
+      "words": 587,
+      "templateShare": 0.504,
+      "uniqueWordsEstimate": 291,
+      "faqItems": 4,
+      "inboundLinks": 17,
+      "title": "Missouri County Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/north-carolina/",
+      "type": "state",
+      "indexable": true,
+      "words": 236,
+      "templateShare": 0.809,
+      "uniqueWordsEstimate": 45,
+      "faqItems": 4,
+      "inboundLinks": 5,
+      "title": "North Carolina County Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/ohio/",
+      "type": "state",
+      "indexable": true,
+      "words": 445,
+      "templateShare": 0.473,
+      "uniqueWordsEstimate": 235,
+      "faqItems": 4,
+      "inboundLinks": 12,
+      "title": "Ohio County Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/oklahoma/",
+      "type": "state",
+      "indexable": true,
+      "words": 669,
+      "templateShare": 0.505,
+      "uniqueWordsEstimate": 331,
+      "faqItems": 4,
+      "inboundLinks": 23,
+      "title": "Oklahoma County Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/south-carolina/",
+      "type": "state",
+      "indexable": true,
+      "words": 415,
+      "templateShare": 0.606,
+      "uniqueWordsEstimate": 164,
+      "faqItems": 4,
+      "inboundLinks": 10,
+      "title": "South Carolina County Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/tennessee/",
+      "type": "state",
+      "indexable": true,
+      "words": 224,
+      "templateShare": 0.819,
+      "uniqueWordsEstimate": 41,
+      "faqItems": 4,
+      "inboundLinks": 4,
+      "title": "Tennessee County Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/texas/",
+      "type": "state",
+      "indexable": true,
+      "words": 541,
+      "templateShare": 0.458,
+      "uniqueWordsEstimate": 293,
+      "faqItems": 4,
+      "inboundLinks": 19,
+      "title": "Texas County Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/coverage/wisconsin/",
+      "type": "state",
+      "indexable": true,
+      "words": 225,
+      "templateShare": 0.837,
+      "uniqueWordsEstimate": 37,
+      "faqItems": 4,
+      "inboundLinks": 4,
+      "title": "Wisconsin County Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/disclaimer/",
+      "type": "other",
+      "indexable": true,
+      "words": 277,
+      "templateShare": 0,
+      "uniqueWordsEstimate": 277,
+      "faqItems": 0,
+      "inboundLinks": 239,
+      "title": "Custody Information Disclaimer | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/florida/flagler-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1077,
+      "templateShare": 0.416,
+      "uniqueWordsEstimate": 629,
+      "faqItems": 8,
+      "inboundLinks": 2,
+      "title": "Flagler County Jail Roster (FL) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/florida/walton-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1045,
+      "templateShare": 0.487,
+      "uniqueWordsEstimate": 536,
+      "faqItems": 8,
+      "inboundLinks": 3,
+      "title": "Walton County Jail Roster (FL) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/florida/walton-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 928,
+      "templateShare": 0.067,
+      "uniqueWordsEstimate": 865,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Walton County Jail Guide (DeFuniak Springs): Visits, Calls, Deposits, Mail, Medical Fees, and Property",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/georgia/athens-clarke-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1208,
+      "templateShare": 0.419,
+      "uniqueWordsEstimate": 702,
+      "faqItems": 8,
+      "inboundLinks": 7,
+      "title": "Athens-Clarke County Jail Roster (GA) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/georgia/athens-clarke-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 859,
+      "templateShare": 0.068,
+      "uniqueWordsEstimate": 801,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Clarke County Jail Guide (Athens): Video Visits, Dress Code, Mail, Accounts, and First Appearance",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/georgia/catoosa-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1010,
+      "templateShare": 0.458,
+      "uniqueWordsEstimate": 547,
+      "faqItems": 6,
+      "inboundLinks": 6,
+      "title": "Catoosa County Jail Roster (GA) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/georgia/cherokee-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1202,
+      "templateShare": 0.374,
+      "uniqueWordsEstimate": 753,
+      "faqItems": 8,
+      "inboundLinks": 7,
+      "title": "Cherokee County Jail Roster (GA) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/georgia/cherokee-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 955,
+      "templateShare": 0.062,
+      "uniqueWordsEstimate": 896,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Cherokee County Adult Detention Center Guide (Canton): Video Visits, Mail, Bonds, and Property",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/georgia/douglas-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1137,
+      "templateShare": 0.463,
+      "uniqueWordsEstimate": 610,
+      "faqItems": 8,
+      "inboundLinks": 7,
+      "title": "Douglas County Jail Roster (GA) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/georgia/douglas-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 828,
+      "templateShare": 0.076,
+      "uniqueWordsEstimate": 765,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Douglas County Jail Guide (Douglasville): Visits, Messages, Commissary, Bond Hearings, and Records",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/georgia/houston-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 971,
+      "templateShare": 0.472,
+      "uniqueWordsEstimate": 513,
+      "faqItems": 7,
+      "inboundLinks": 7,
+      "title": "Houston County Jail Roster (GA) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/georgia/houston-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 662,
+      "templateShare": 0.091,
+      "uniqueWordsEstimate": 602,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Houston County Detention Center Guide (Perry): Video Visits, Medical Care, Courts, and Records",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/georgia/toombs-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1004,
+      "templateShare": 0.369,
+      "uniqueWordsEstimate": 633,
+      "faqItems": 6,
+      "inboundLinks": 6,
+      "title": "Toombs County Jail Roster (GA) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/illinois/menard-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 895,
+      "templateShare": 0.459,
+      "uniqueWordsEstimate": 485,
+      "faqItems": 6,
+      "inboundLinks": 1,
+      "title": "Menard County Jail Roster (IL) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/indiana/jefferson-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 892,
+      "templateShare": 0.515,
+      "uniqueWordsEstimate": 433,
+      "faqItems": 6,
+      "inboundLinks": 3,
+      "title": "Jefferson County Jail Roster (IN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/indiana/wayne-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 878,
+      "templateShare": 0.461,
+      "uniqueWordsEstimate": 473,
+      "faqItems": 6,
+      "inboundLinks": 4,
+      "title": "Wayne County Jail Roster (IN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/indiana/wayne-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 871,
+      "templateShare": 0.07,
+      "uniqueWordsEstimate": 810,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Wayne County Jail Guide (Indiana): Video Visits, Phones, Commissary, and Bond",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/iowa/cedar-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 963,
+      "templateShare": 0.505,
+      "uniqueWordsEstimate": 477,
+      "faqItems": 6,
+      "inboundLinks": 8,
+      "title": "Cedar County Jail Roster (IA) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/iowa/cerro-gordo-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1164,
+      "templateShare": 0.386,
+      "uniqueWordsEstimate": 715,
+      "faqItems": 8,
+      "inboundLinks": 8,
+      "title": "Cerro Gordo County Jail Roster (IA) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/iowa/dallas-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 962,
+      "templateShare": 0.508,
+      "uniqueWordsEstimate": 474,
+      "faqItems": 6,
+      "inboundLinks": 8,
+      "title": "Dallas County Jail Roster (IA) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/iowa/ida-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 965,
+      "templateShare": 0.527,
+      "uniqueWordsEstimate": 457,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Ida County Jail Roster (IA) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/iowa/johnson-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1219,
+      "templateShare": 0.425,
+      "uniqueWordsEstimate": 701,
+      "faqItems": 8,
+      "inboundLinks": 9,
+      "title": "Johnson County Jail Roster (IA) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/iowa/johnson-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 784,
+      "templateShare": 0.079,
+      "uniqueWordsEstimate": 722,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Johnson County Jail Guide (Iowa City): Visits, Mail, Money, and Records",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/iowa/marshall-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1141,
+      "templateShare": 0.449,
+      "uniqueWordsEstimate": 629,
+      "faqItems": 8,
+      "inboundLinks": 8,
+      "title": "Marshall County Jail Roster (IA) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/iowa/wapello-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1065,
+      "templateShare": 0.488,
+      "uniqueWordsEstimate": 545,
+      "faqItems": 8,
+      "inboundLinks": 7,
+      "title": "Wapello County Jail Roster (IA) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/iowa/woodbury-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1195,
+      "templateShare": 0.422,
+      "uniqueWordsEstimate": 691,
+      "faqItems": 8,
+      "inboundLinks": 9,
+      "title": "Woodbury County Jail Roster (IA) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/iowa/woodbury-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 736,
+      "templateShare": 0.081,
+      "uniqueWordsEstimate": 676,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Woodbury County Jail Guide: Video Visits, Mail, Deposits, Bond, and Court",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/kansas/atchison-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1068,
+      "templateShare": 0.49,
+      "uniqueWordsEstimate": 544,
+      "faqItems": 8,
+      "inboundLinks": 11,
+      "title": "Atchison County Jail Roster (KS) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/kansas/bourbon-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1030,
+      "templateShare": 0.515,
+      "uniqueWordsEstimate": 500,
+      "faqItems": 8,
+      "inboundLinks": 11,
+      "title": "Bourbon County Jail Roster (KS) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/kansas/brown-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 919,
+      "templateShare": 0.549,
+      "uniqueWordsEstimate": 414,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Brown County Jail Roster (KS) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/kansas/cherokee-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 882,
+      "templateShare": 0.524,
+      "uniqueWordsEstimate": 420,
+      "faqItems": 7,
+      "inboundLinks": 7,
+      "title": "Cherokee County Jail Roster (KS) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/kansas/coffey-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1024,
+      "templateShare": 0.504,
+      "uniqueWordsEstimate": 508,
+      "faqItems": 8,
+      "inboundLinks": 11,
+      "title": "Coffey County Jail Roster (KS) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/kansas/jackson-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 890,
+      "templateShare": 0.518,
+      "uniqueWordsEstimate": 429,
+      "faqItems": 7,
+      "inboundLinks": 1,
+      "title": "Jackson County Jail Roster (KS) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/kansas/jefferson-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1047,
+      "templateShare": 0.492,
+      "uniqueWordsEstimate": 531,
+      "faqItems": 8,
+      "inboundLinks": 11,
+      "title": "Jefferson County Jail Roster (KS) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/kansas/labette-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1058,
+      "templateShare": 0.481,
+      "uniqueWordsEstimate": 549,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Labette County Jail Roster (KS) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/kansas/leavenworth-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1127,
+      "templateShare": 0.464,
+      "uniqueWordsEstimate": 604,
+      "faqItems": 8,
+      "inboundLinks": 12,
+      "title": "Leavenworth County Jail Roster (KS) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/kansas/leavenworth-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 715,
+      "templateShare": 0.083,
+      "uniqueWordsEstimate": 655,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Leavenworth County Jail Guide: Video Visits, Calls, Mail, Bonding Room, and Records Fees",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/kansas/nemaha-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1015,
+      "templateShare": 0.507,
+      "uniqueWordsEstimate": 500,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Nemaha County Jail Roster (KS) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/kansas/woodson-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 926,
+      "templateShare": 0.568,
+      "uniqueWordsEstimate": 400,
+      "faqItems": 8,
+      "inboundLinks": 11,
+      "title": "Woodson County Jail Roster (KS) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/kentucky/grayson-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 891,
+      "templateShare": 0.432,
+      "uniqueWordsEstimate": 506,
+      "faqItems": 6,
+      "inboundLinks": 2,
+      "title": "Grayson County Jail Roster (KY) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/kentucky/grayson-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 1080,
+      "templateShare": 0.053,
+      "uniqueWordsEstimate": 1023,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Grayson County Detention Center Guide: Visits, Bonds, Property, and Programs",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/louisiana/assumption-parish/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 816,
+      "templateShare": 0.323,
+      "uniqueWordsEstimate": 552,
+      "faqItems": 6,
+      "inboundLinks": 5,
+      "title": "Assumption Parish Jail Roster (LA) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/louisiana/iberville-parish/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 821,
+      "templateShare": 0.39,
+      "uniqueWordsEstimate": 500,
+      "faqItems": 6,
+      "inboundLinks": 5,
+      "title": "Iberville Parish Jail Roster (LA) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/louisiana/st-charles-parish/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 901,
+      "templateShare": 0.319,
+      "uniqueWordsEstimate": 614,
+      "faqItems": 6,
+      "inboundLinks": 5,
+      "title": "St. Charles Parish Jail Roster (LA) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/louisiana/st-john-the-baptist-parish/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 862,
+      "templateShare": 0.228,
+      "uniqueWordsEstimate": 665,
+      "faqItems": 6,
+      "inboundLinks": 5,
+      "title": "St. John the Baptist Parish Jail Roster (LA) – Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/methodology/",
+      "type": "other",
+      "indexable": true,
+      "words": 714,
+      "templateShare": 0,
+      "uniqueWordsEstimate": 714,
+      "faqItems": 0,
+      "inboundLinks": 239,
+      "title": "How We Verify Jail Rosters | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/anoka-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 962,
+      "templateShare": 0.504,
+      "uniqueWordsEstimate": 477,
+      "faqItems": 6,
+      "inboundLinks": 2,
+      "title": "Anoka County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/anoka-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 976,
+      "templateShare": 0.062,
+      "uniqueWordsEstimate": 916,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Anoka County Jail Guide: Video Visits, Calls, Mail, Property, and the Workhouse",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/benton-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1082,
+      "templateShare": 0.481,
+      "uniqueWordsEstimate": 562,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Benton County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/carlton-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1018,
+      "templateShare": 0.439,
+      "uniqueWordsEstimate": 571,
+      "faqItems": 7,
+      "inboundLinks": 30,
+      "title": "Carlton County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/clay-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1227,
+      "templateShare": 0.376,
+      "uniqueWordsEstimate": 765,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Clay County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/clearwater-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 939,
+      "templateShare": 0.505,
+      "uniqueWordsEstimate": 464,
+      "faqItems": 7,
+      "inboundLinks": 1,
+      "title": "Clearwater County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/cottonwood-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1161,
+      "templateShare": 0.445,
+      "uniqueWordsEstimate": 644,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Cottonwood County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/crow-wing-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1199,
+      "templateShare": 0.383,
+      "uniqueWordsEstimate": 740,
+      "faqItems": 8,
+      "inboundLinks": 30,
+      "title": "Crow Wing County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/dakota-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1180,
+      "templateShare": 0.427,
+      "uniqueWordsEstimate": 676,
+      "faqItems": 8,
+      "inboundLinks": 2,
+      "title": "Dakota County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/dakota-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 966,
+      "templateShare": 0.066,
+      "uniqueWordsEstimate": 902,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Dakota County Jail Guide (Hastings): Video Visits, Mail, Bail, Fees, and Release",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/douglas-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1248,
+      "templateShare": 0.411,
+      "uniqueWordsEstimate": 736,
+      "faqItems": 8,
+      "inboundLinks": 30,
+      "title": "Douglas County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/freeborn-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1145,
+      "templateShare": 0.349,
+      "uniqueWordsEstimate": 745,
+      "faqItems": 7,
+      "inboundLinks": 1,
+      "title": "Freeborn County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/hennepin-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1232,
+      "templateShare": 0.329,
+      "uniqueWordsEstimate": 826,
+      "faqItems": 7,
+      "inboundLinks": 2,
+      "title": "Hennepin County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/hennepin-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 1137,
+      "templateShare": 0.052,
+      "uniqueWordsEstimate": 1078,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Hennepin County Jail Guide (Minneapolis): Visits, Money, Bail, and Property",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/hubbard-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 991,
+      "templateShare": 0.414,
+      "uniqueWordsEstimate": 581,
+      "faqItems": 7,
+      "inboundLinks": 1,
+      "title": "Hubbard County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/kanabec-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 929,
+      "templateShare": 0.561,
+      "uniqueWordsEstimate": 408,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Kanabec County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/kandiyohi-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1214,
+      "templateShare": 0.415,
+      "uniqueWordsEstimate": 710,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Kandiyohi County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/meeker-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1000,
+      "templateShare": 0.511,
+      "uniqueWordsEstimate": 489,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Meeker County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/nobles-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1137,
+      "templateShare": 0.443,
+      "uniqueWordsEstimate": 633,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Nobles County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/otter-tail-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1287,
+      "templateShare": 0.354,
+      "uniqueWordsEstimate": 831,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Otter Tail County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/ramsey-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 982,
+      "templateShare": 0.394,
+      "uniqueWordsEstimate": 595,
+      "faqItems": 5,
+      "inboundLinks": 2,
+      "title": "Ramsey County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/ramsey-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 1131,
+      "templateShare": 0.055,
+      "uniqueWordsEstimate": 1069,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Ramsey County Jail Guide (St. Paul): Video Visits, Mail, Money, Bail, and Medical",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/redwood-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1093,
+      "templateShare": 0.485,
+      "uniqueWordsEstimate": 563,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Redwood County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/renville-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1145,
+      "templateShare": 0.438,
+      "uniqueWordsEstimate": 644,
+      "faqItems": 8,
+      "inboundLinks": 7,
+      "title": "Renville County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/roseau-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 977,
+      "templateShare": 0.487,
+      "uniqueWordsEstimate": 501,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Roseau County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/sherburne-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1268,
+      "templateShare": 0.393,
+      "uniqueWordsEstimate": 769,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Sherburne County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/st-louis-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1259,
+      "templateShare": 0.333,
+      "uniqueWordsEstimate": 840,
+      "faqItems": 8,
+      "inboundLinks": 31,
+      "title": "St. Louis County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/st-louis-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 979,
+      "templateShare": 0.05,
+      "uniqueWordsEstimate": 930,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "St. Louis County Jail Guide (Duluth): Visits, Mail, Money, and Records",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/stearns-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 848,
+      "templateShare": 0.508,
+      "uniqueWordsEstimate": 417,
+      "faqItems": 5,
+      "inboundLinks": 1,
+      "title": "Stearns County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/steele-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1089,
+      "templateShare": 0.367,
+      "uniqueWordsEstimate": 689,
+      "faqItems": 7,
+      "inboundLinks": 30,
+      "title": "Steele County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/washington-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1199,
+      "templateShare": 0.334,
+      "uniqueWordsEstimate": 799,
+      "faqItems": 8,
+      "inboundLinks": 2,
+      "title": "Washington County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/washington-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 1257,
+      "templateShare": 0.044,
+      "uniqueWordsEstimate": 1201,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Washington County Jail Guide (Stillwater): Visits, Deposits, Bail, Release, and Property",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/watonwan-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1049,
+      "templateShare": 0.491,
+      "uniqueWordsEstimate": 534,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Watonwan County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/wilkin-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 910,
+      "templateShare": 0.549,
+      "uniqueWordsEstimate": 410,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Wilkin County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/winona-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1122,
+      "templateShare": 0.413,
+      "uniqueWordsEstimate": 659,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Winona County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/wright-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1202,
+      "templateShare": 0.415,
+      "uniqueWordsEstimate": 703,
+      "faqItems": 8,
+      "inboundLinks": 31,
+      "title": "Wright County Jail Roster (MN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/minnesota/wright-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 1045,
+      "templateShare": 0.06,
+      "uniqueWordsEstimate": 983,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Wright County Jail Guide (Buffalo): Visiting Hours, Mail, Deposits, Bail, and Jail Fees",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/missouri/andrew-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1004,
+      "templateShare": 0.525,
+      "uniqueWordsEstimate": 477,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Andrew County Jail Roster (MO) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/missouri/benton-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1018,
+      "templateShare": 0.478,
+      "uniqueWordsEstimate": 531,
+      "faqItems": 8,
+      "inboundLinks": 13,
+      "title": "Benton County Jail Roster (MO) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/missouri/caldwell-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 989,
+      "templateShare": 0.45,
+      "uniqueWordsEstimate": 544,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Caldwell County Jail Roster (MO) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/missouri/callaway-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 989,
+      "templateShare": 0.51,
+      "uniqueWordsEstimate": 485,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Callaway County Jail Roster (MO) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/missouri/camden-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1038,
+      "templateShare": 0.465,
+      "uniqueWordsEstimate": 556,
+      "faqItems": 8,
+      "inboundLinks": 13,
+      "title": "Camden County Jail Roster (MO) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/missouri/cape-girardeau-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1062,
+      "templateShare": 0.436,
+      "uniqueWordsEstimate": 599,
+      "faqItems": 8,
+      "inboundLinks": 2,
+      "title": "Cape Girardeau County Jail Roster (MO) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/missouri/cape-girardeau-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 657,
+      "templateShare": 0.083,
+      "uniqueWordsEstimate": 603,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Cape Girardeau County Jail Guide (Jackson): Video Visits, Calls, Postcard Mail, and Courts",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/missouri/crawford-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1157,
+      "templateShare": 0.41,
+      "uniqueWordsEstimate": 683,
+      "faqItems": 8,
+      "inboundLinks": 13,
+      "title": "Crawford County Jail Roster (MO) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/missouri/lawrence-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 968,
+      "templateShare": 0.535,
+      "uniqueWordsEstimate": 450,
+      "faqItems": 8,
+      "inboundLinks": 13,
+      "title": "Lawrence County Jail Roster (MO) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/missouri/lewis-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 943,
+      "templateShare": 0.546,
+      "uniqueWordsEstimate": 428,
+      "faqItems": 8,
+      "inboundLinks": 7,
+      "title": "Lewis County Jail Roster (MO) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/missouri/morgan-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 997,
+      "templateShare": 0.485,
+      "uniqueWordsEstimate": 513,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Morgan County Jail Roster (MO) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/missouri/polk-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 938,
+      "templateShare": 0.559,
+      "uniqueWordsEstimate": 414,
+      "faqItems": 8,
+      "inboundLinks": 13,
+      "title": "Polk County Jail Roster (MO) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/missouri/saline-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1008,
+      "templateShare": 0.506,
+      "uniqueWordsEstimate": 498,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Saline County Jail Roster (MO) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/missouri/stone-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 983,
+      "templateShare": 0.527,
+      "uniqueWordsEstimate": 465,
+      "faqItems": 8,
+      "inboundLinks": 13,
+      "title": "Stone County Jail Roster (MO) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/north-carolina/catawba-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 956,
+      "templateShare": 0.426,
+      "uniqueWordsEstimate": 548,
+      "faqItems": 6,
+      "inboundLinks": 3,
+      "title": "Catawba County Jail Roster (NC) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/north-carolina/catawba-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 963,
+      "templateShare": 0.063,
+      "uniqueWordsEstimate": 903,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Catawba County Detention Facility Guide: Visits, Mail Scanning, Money, and Court",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/ohio/ashland-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 926,
+      "templateShare": 0.496,
+      "uniqueWordsEstimate": 466,
+      "faqItems": 6,
+      "inboundLinks": 7,
+      "title": "Ashland County Jail Roster (OH) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/ohio/clermont-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 906,
+      "templateShare": 0.492,
+      "uniqueWordsEstimate": 461,
+      "faqItems": 6,
+      "inboundLinks": 8,
+      "title": "Clermont County Jail Roster (OH) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/ohio/clermont-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 938,
+      "templateShare": 0.064,
+      "uniqueWordsEstimate": 878,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Clermont County Jail Guide: Mail, Phones, Deposits, Bond, and Records",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/ohio/knox-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 861,
+      "templateShare": 0.544,
+      "uniqueWordsEstimate": 392,
+      "faqItems": 6,
+      "inboundLinks": 7,
+      "title": "Knox County Jail Roster (OH) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/ohio/lake-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1048,
+      "templateShare": 0.397,
+      "uniqueWordsEstimate": 632,
+      "faqItems": 6,
+      "inboundLinks": 8,
+      "title": "Lake County Jail Roster (OH) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/ohio/lake-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 1334,
+      "templateShare": 0.044,
+      "uniqueWordsEstimate": 1275,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Lake County Jail Guide (Ohio): Visits, Mail, Medication, Bond, and Programs",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/ohio/licking-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 962,
+      "templateShare": 0.433,
+      "uniqueWordsEstimate": 546,
+      "faqItems": 6,
+      "inboundLinks": 7,
+      "title": "Licking County Jail Roster (OH) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/ohio/paulding-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 816,
+      "templateShare": 0.562,
+      "uniqueWordsEstimate": 357,
+      "faqItems": 6,
+      "inboundLinks": 7,
+      "title": "Paulding County Jail Roster (OH) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/ohio/tuscarawas-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 874,
+      "templateShare": 0.541,
+      "uniqueWordsEstimate": 401,
+      "faqItems": 6,
+      "inboundLinks": 7,
+      "title": "Tuscarawas County Jail Roster (OH) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/canadian-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1232,
+      "templateShare": 0.427,
+      "uniqueWordsEstimate": 706,
+      "faqItems": 8,
+      "inboundLinks": 19,
+      "title": "Canadian County Jail Roster (OK) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/canadian-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 697,
+      "templateShare": 0.091,
+      "uniqueWordsEstimate": 633,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Canadian County Jail Guide (El Reno): Video Visits, Mail, Cash Bonds, and Records Fees",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/carter-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1143,
+      "templateShare": 0.449,
+      "uniqueWordsEstimate": 630,
+      "faqItems": 8,
+      "inboundLinks": 18,
+      "title": "Carter County Jail Roster (OK) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/craig-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 942,
+      "templateShare": 0.498,
+      "uniqueWordsEstimate": 473,
+      "faqItems": 7,
+      "inboundLinks": 1,
+      "title": "Craig County Jail Roster (OK) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/custer-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1182,
+      "templateShare": 0.444,
+      "uniqueWordsEstimate": 657,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Custer County Jail Roster (OK) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/greer-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1108,
+      "templateShare": 0.478,
+      "uniqueWordsEstimate": 578,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Greer County Jail Roster (OK) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/jackson-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1110,
+      "templateShare": 0.474,
+      "uniqueWordsEstimate": 584,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Jackson County Jail Roster (OK) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/lincoln-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1173,
+      "templateShare": 0.388,
+      "uniqueWordsEstimate": 718,
+      "faqItems": 8,
+      "inboundLinks": 18,
+      "title": "Lincoln County Jail Roster (OK) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/love-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1173,
+      "templateShare": 0.397,
+      "uniqueWordsEstimate": 708,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Love County Jail Roster (OK) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/major-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1150,
+      "templateShare": 0.458,
+      "uniqueWordsEstimate": 623,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Major County Jail Roster (OK) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/mayes-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 887,
+      "templateShare": 0.583,
+      "uniqueWordsEstimate": 370,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Mayes County Jail Roster (OK) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/muskogee-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1168,
+      "templateShare": 0.448,
+      "uniqueWordsEstimate": 644,
+      "faqItems": 8,
+      "inboundLinks": 2,
+      "title": "Muskogee County Jail Roster (OK) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/muskogee-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 544,
+      "templateShare": 0.113,
+      "uniqueWordsEstimate": 482,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Muskogee County Jail Guide: Online Visits, Messages, Commissary, and the New Mail Rules",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/noble-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 944,
+      "templateShare": 0.547,
+      "uniqueWordsEstimate": 427,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Noble County Jail Roster (OK) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/ottawa-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1157,
+      "templateShare": 0.447,
+      "uniqueWordsEstimate": 640,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Ottawa County Jail Roster (OK) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/pawnee-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1164,
+      "templateShare": 0.423,
+      "uniqueWordsEstimate": 672,
+      "faqItems": 8,
+      "inboundLinks": 18,
+      "title": "Pawnee County Jail Roster (OK) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/seminole-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1132,
+      "templateShare": 0.444,
+      "uniqueWordsEstimate": 629,
+      "faqItems": 8,
+      "inboundLinks": 18,
+      "title": "Seminole County Jail Roster (OK) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/sequoyah-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1193,
+      "templateShare": 0.447,
+      "uniqueWordsEstimate": 659,
+      "faqItems": 8,
+      "inboundLinks": 7,
+      "title": "Sequoyah County Jail Roster (OK) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/wagoner-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1199,
+      "templateShare": 0.378,
+      "uniqueWordsEstimate": 746,
+      "faqItems": 8,
+      "inboundLinks": 18,
+      "title": "Wagoner County Jail Roster (OK) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/oklahoma/washington-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1007,
+      "templateShare": 0.407,
+      "uniqueWordsEstimate": 597,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Washington County Jail Roster (OK) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/privacy/",
+      "type": "other",
+      "indexable": true,
+      "words": 398,
+      "templateShare": 0,
+      "uniqueWordsEstimate": 398,
+      "faqItems": 0,
+      "inboundLinks": 239,
+      "title": "Privacy and Data Retention | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/source-policy/",
+      "type": "other",
+      "indexable": true,
+      "words": 332,
+      "templateShare": 0,
+      "uniqueWordsEstimate": 332,
+      "faqItems": 0,
+      "inboundLinks": 239,
+      "title": "Official Jail Roster Source Policy | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/south-carolina/anderson-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1010,
+      "templateShare": 0.385,
+      "uniqueWordsEstimate": 621,
+      "faqItems": 6,
+      "inboundLinks": 7,
+      "title": "Anderson County Jail Roster (SC) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/south-carolina/anderson-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 754,
+      "templateShare": 0.081,
+      "uniqueWordsEstimate": 693,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Anderson County Detention Center Guide: Visits, Calls, Deposits, Mail, Bond Court, and Records",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/south-carolina/colleton-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 810,
+      "templateShare": 0.498,
+      "uniqueWordsEstimate": 407,
+      "faqItems": 5,
+      "inboundLinks": 6,
+      "title": "Colleton County Jail Roster (SC) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/south-carolina/laurens-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 877,
+      "templateShare": 0.436,
+      "uniqueWordsEstimate": 495,
+      "faqItems": 6,
+      "inboundLinks": 6,
+      "title": "Laurens County Jail Roster (SC) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/south-carolina/oconee-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 957,
+      "templateShare": 0.435,
+      "uniqueWordsEstimate": 541,
+      "faqItems": 6,
+      "inboundLinks": 6,
+      "title": "Oconee County Jail Roster (SC) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/south-carolina/pickens-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1016,
+      "templateShare": 0.406,
+      "uniqueWordsEstimate": 604,
+      "faqItems": 6,
+      "inboundLinks": 6,
+      "title": "Pickens County Jail Roster (SC) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/south-carolina/union-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 880,
+      "templateShare": 0.44,
+      "uniqueWordsEstimate": 493,
+      "faqItems": 6,
+      "inboundLinks": 6,
+      "title": "Union County Jail Roster (SC) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/tennessee/fayette-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 790,
+      "templateShare": 0.593,
+      "uniqueWordsEstimate": 322,
+      "faqItems": 6,
+      "inboundLinks": 2,
+      "title": "Fayette County Jail Roster (TN) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/terms/",
+      "type": "other",
+      "indexable": true,
+      "words": 259,
+      "templateShare": 0,
+      "uniqueWordsEstimate": 259,
+      "faqItems": 0,
+      "inboundLinks": 239,
+      "title": "Terms of Use | JailAtlas",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/texas/angelina-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1256,
+      "templateShare": 0.417,
+      "uniqueWordsEstimate": 732,
+      "faqItems": 8,
+      "inboundLinks": 12,
+      "title": "Angelina County Jail Roster (TX) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/texas/burleson-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1145,
+      "templateShare": 0.444,
+      "uniqueWordsEstimate": 637,
+      "faqItems": 8,
+      "inboundLinks": 12,
+      "title": "Burleson County Jail Roster (TX) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/texas/galveston-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1077,
+      "templateShare": 0.466,
+      "uniqueWordsEstimate": 575,
+      "faqItems": 8,
+      "inboundLinks": 2,
+      "title": "Galveston County Jail Roster (TX) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/texas/galveston-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 817,
+      "templateShare": 0.067,
+      "uniqueWordsEstimate": 762,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Galveston County Jail Guide: Visiting Schedule, Dress Code, Mail, Bond, and Records",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/texas/jefferson-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1039,
+      "templateShare": 0.449,
+      "uniqueWordsEstimate": 572,
+      "faqItems": 8,
+      "inboundLinks": 2,
+      "title": "Jefferson County Jail Roster (TX) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/texas/jefferson-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 1080,
+      "templateShare": 0.055,
+      "uniqueWordsEstimate": 1021,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Jefferson County Correctional Facility Guide (Beaumont): Visits, Mail, Money, and Bond",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/texas/kendall-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1101,
+      "templateShare": 0.403,
+      "uniqueWordsEstimate": 657,
+      "faqItems": 7,
+      "inboundLinks": 12,
+      "title": "Kendall County Jail Roster (TX) – Current Inmates & Jail Log",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/texas/kleberg-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1147,
+      "templateShare": 0.396,
+      "uniqueWordsEstimate": 692,
+      "faqItems": 8,
+      "inboundLinks": 12,
+      "title": "Kleberg County Jail Roster (TX) – Current Inmates & Jail Log",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/texas/milam-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 950,
+      "templateShare": 0.521,
+      "uniqueWordsEstimate": 455,
+      "faqItems": 6,
+      "inboundLinks": 12,
+      "title": "Milam County Jail Roster (TX) – Current Inmates & Jail Log",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/texas/potter-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1117,
+      "templateShare": 0.406,
+      "uniqueWordsEstimate": 663,
+      "faqItems": 8,
+      "inboundLinks": 2,
+      "title": "Potter County Jail Roster (TX) – Current Inmates & Jail Log",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/texas/potter-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 1031,
+      "templateShare": 0.061,
+      "uniqueWordsEstimate": 968,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Potter County Detention Center Guide (Amarillo): Visits, Mail, Money, and Records",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/texas/robertson-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1096,
+      "templateShare": 0.474,
+      "uniqueWordsEstimate": 576,
+      "faqItems": 8,
+      "inboundLinks": 7,
+      "title": "Robertson County Jail Roster (TX) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/texas/tom-green-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1288,
+      "templateShare": 0.329,
+      "uniqueWordsEstimate": 865,
+      "faqItems": 8,
+      "inboundLinks": 13,
+      "title": "Tom Green County Jail Roster (TX) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/texas/tom-green-county/jail-guide/",
+      "type": "jail-guide",
+      "indexable": true,
+      "words": 1313,
+      "templateShare": 0.042,
+      "uniqueWordsEstimate": 1258,
+      "faqItems": 0,
+      "inboundLinks": 1,
+      "title": "Tom Green County Jail Guide: Visits, Mail, Money, and Bail",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/texas/upshur-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1009,
+      "templateShare": 0.519,
+      "uniqueWordsEstimate": 486,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Upshur County Jail Roster (TX) – Current Inmates & Jail Log",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/texas/washington-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 1110,
+      "templateShare": 0.373,
+      "uniqueWordsEstimate": 696,
+      "faqItems": 8,
+      "inboundLinks": 1,
+      "title": "Washington County Jail Roster (TX) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/wisconsin/dunn-county/custody/",
+      "type": "custody",
+      "indexable": true,
+      "words": 989,
+      "templateShare": 0.427,
+      "uniqueWordsEstimate": 567,
+      "faqItems": 6,
+      "inboundLinks": 2,
+      "title": "Dunn County Jail Roster (WI) – Current Inmates",
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Article",
+        "Place",
+        "Organization",
+        "WebSite"
+      ]
+    }
+  ]
+}

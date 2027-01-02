@@ -55,6 +55,30 @@ if (productionLike) {
   });
 }
 
+// The states with coverage pages; kept in step with CoverageState by a unit test.
+export const coverageStateSlugs = [
+  "iowa",
+  "minnesota",
+  "texas",
+  "arkansas",
+  "oklahoma",
+  "missouri",
+  "kansas",
+  "alabama",
+  "florida",
+  "georgia",
+  "south-carolina",
+  "ohio",
+  "illinois",
+  "north-carolina",
+  "tennessee",
+  "kentucky",
+  "indiana",
+  "louisiana",
+  "wisconsin"
+];
+const coverageStates = coverageStateSlugs.join("|");
+
 const nextConfig: NextConfig = {
   devIndicators: false,
   // ISR pages revalidate every 10 minutes; a stale copy may be served for at most 10 more minutes
@@ -77,6 +101,18 @@ const nextConfig: NextConfig = {
     "@jail-atlas/test-fixtures",
     "@jail-atlas/ui"
   ],
+  // A county's and a state's own address have no page of their own. They lead to the page that
+  // answers them, so a shortened or guessed address never dead-ends.
+  redirects() {
+    return Promise.resolve([
+      {
+        source: `/:state(${coverageStates})/:county`,
+        destination: "/:state/:county/custody/",
+        permanent: true
+      },
+      { source: `/:state(${coverageStates})`, destination: "/coverage/:state/", permanent: true }
+    ]);
+  },
   headers() {
     return Promise.resolve([
       {

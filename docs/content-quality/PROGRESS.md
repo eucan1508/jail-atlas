@@ -1,0 +1,66 @@
+# Content quality project: progress log
+
+Started 2027-01-02. The owner's brief: raise editorial quality, originality, and on-page SEO after
+AdSense rejected the site for low-value content. Each phase lands as its own pull request; the live
+server is updated only with the owner's approval. This file is the place to resume from.
+
+## How to measure
+
+```text
+# Serve a production build locally (needs a database), then:
+node apps/web/scripts/content-audit.mjs --base http://localhost:3210 --out docs/content-quality/audit --label <name>
+```
+
+The audit crawls every page, drops navigation, the footer, and the roster itself, and reports per
+page type how much of the text is shared template, which pages are near-copies, repeated FAQ
+answers, metadata problems, broken links, and orphans. Results are kept in `audit/`.
+
+## Baseline (live site, 2027-01-02, `audit/before-live-2027-01-02.json`)
+
+| Page type     | Pages | Median words | Median template share | Median unique words |
+| ------------- | ----- | ------------ | --------------------- | ------------------- |
+| County roster | 159   | 1,047        | 45%                   | 576                 |
+| Jail guide    | 32    | 955          | 7%                    | 896                 |
+| State         | 19    | 415          | 58%                   | 164                 |
+| Charge terms  | 19    | 518          | 84%                   | 84                  |
+
+- Near-copy page pairs (similarity 0.8 or more): 44, all among charge-terms pages.
+- FAQ items: 1,273; answers repeated on more than one page: 42 texts, 317 instances.
+- Duplicate titles or descriptions: 0. Canonical mismatches: 0. Pages without exactly one H1: 0.
+- Broken internal link: `/cdn-cgi/l/email-protection` (added by Cloudflare's email obfuscation on
+  five pages; a Cloudflare dashboard setting, not site code).
+
+## Phases
+
+| #   | Phase                                       | Status      | Pull request |
+| --- | ------------------------------------------- | ----------- | ------------ |
+| 1   | 404s and stale-data handling                | In progress |              |
+| 2   | State page duplication                      | Not started |              |
+| 3   | Charge-terms glossaries                     | Not started |              |
+| 4   | Repeated FAQ content                        | Not started |              |
+| 5   | Editorial quality system and flexible tests | Not started |              |
+| 6   | Guides hub and 10-12 guides                 | Not started |              |
+| 7   | County pages, in groups of 15-20            | Not started |              |
+| 8   | Internal linking and technical SEO          | Not started |              |
+| 9   | Final audit and reports                     | Not started |              |
+
+## Phase 1 notes
+
+Findings before any change:
+
+- A county whose roster went stale did not return 404: its page stayed up with the guide and a
+  notice, but it was marked noindex, dropped from the sitemap, and dropped from every county list,
+  which left it unlinked.
+- A county's own address (`/wisconsin/dunn-county/`) and a state's (`/wisconsin/`) returned 404.
+
+Changes:
+
+- A county paused for up to 14 days stays indexed, in the sitemap, and in county lists. The old
+  roster is still never shown. After 14 days it drops out of the index until it refreshes.
+- `/{state}/{county}/` redirects permanently to its custody page and `/{state}/` to
+  `/coverage/{state}/`, for known states only.
+
+## Open items for the owner
+
+- Publisher identity on the About page: on hold by the owner's decision.
+- Cloudflare email obfuscation creates a link that returns 404 to crawlers.
