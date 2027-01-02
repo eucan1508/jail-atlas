@@ -1,4 +1,4 @@
 import { guideArticlesA } from "./guide-articles-a";
-import type { Guide } from "./guides";
+import { guideArticlesB } from "./guide-articles-b";
 
-export const guideArticles: readonly Guide[] = [...guideArticlesA];
+export const guideArticles = [...guideArticlesA, ...guideArticlesB];
