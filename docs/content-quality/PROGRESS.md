@@ -143,3 +143,36 @@ that county. Measured with phases 3 to 5 in `audit/phase5-local.json`.
 
 A separate reviewer read the state guides, charge guides, and glossary in three passes and returned
 243 findings. What was fixed, kept, and left open is in `EDITORIAL_REVIEW.md`.
+
+## Phases 6 to 8 (branch `content-quality-6-guides`, in progress)
+
+Done on the branch:
+
+- `/guides/` hub, article page, `/editorial-policy/`, "Guides" in the header and footer, guides in
+  the sitemap with `lastModified` from real review dates.
+- Six guides in `src/lib/guide-articles-a.ts`, written from `research/guides-a-jail-basics.md`.
+- Privacy and cookie pages now describe the analytics scripts that actually run.
+- "Human publication review" wording removed from the home page, methodology, source policy, and
+  coverage page, because no record shows a person doing it.
+- Home page: featured guides, first questions, recently reviewed guides, links from the terminology
+  block, "How JailAtlas verifies information".
+- County pages: the checklist steps no longer carry the same explanatory sentence on every county;
+  each step links to the county's own section and to a general guide. The "not a finding of guilt"
+  sentence was in 112 county overviews and is now shown once by the page template.
+- 61 one-line county FAQ answers rewritten from each county's own verified facts, 3 dropped.
+  Ratchets lowered: shared sentences 94 to 89, one-line answers 64 to 0.
+- Accessibility tests cover the guides hub, a guide, the glossary, and the editorial policy.
+- Reports written: `CONTENT_AUDIT_BEFORE.md`, `SOURCE_VERIFICATION.md`.
+
+Still to do, in order:
+
+1. Seven more guides in `src/lib/guide-articles-b.ts` (bail-vs-bond, send-money-to-someone-in-jail,
+   jail-phone-calls, jail-visitation, mail-to-someone-in-jail, find-a-court-date,
+   jail-release-and-transfers) from `research/guides-b-family-tasks.md`, then add them to
+   `guide-articles.ts`. Until then two tests in `guides.test.ts` fail by design.
+2. Independent three-pass review of the guides, the editorial policy, and the rewritten county FAQ
+   answers; apply fixes; add the results to `EDITORIAL_REVIEW.md`.
+3. `corepack pnpm check`, PR, merge after checks pass, then run "External link check".
+4. Local build and `content-audit.mjs` for the after-numbers; write `CONTENT_AUDIT_AFTER.md`,
+   `SEO_AUDIT.md`, `ADSENSE_READINESS.md`.
+5. Ask the owner before updating the live server.

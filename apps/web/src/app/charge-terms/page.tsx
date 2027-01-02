@@ -137,7 +137,9 @@ export default async function ChargeTermsIndexPage() {
         <p>
           A roster line can also be something other than a new charge. A hold, a warrant from
           another county, or a probation violation keeps a person in custody without any new
-          offense, which is why several entries below describe orders and not crimes.
+          offense, which is why several entries below describe orders and not crimes. Two guides go
+          further: <Link href="/guides/how-to-read-a-jail-roster/">how to read a jail roster</Link>{" "}
+          and <Link href="/guides/jail-holds-and-detainers/">holds and detainers</Link>.
         </p>
       </section>
 

@@ -459,9 +459,7 @@
   "links": {
     "broken": [],
     "redirected": [],
-    "orphans": [
-      "/iowa/black-hawk-county/jail-guide/"
-    ],
+    "orphans": ["/iowa/black-hawk-county/jail-guide/"],
     "sitemapNotIndexable": [],
     "indexableNotInSitemap": []
   },
@@ -476,14 +474,7 @@
       "faqItems": 4,
       "inboundLinks": 242,
       "title": "County Jail Rosters by State",
-      "schemaTypes": [
-        "WebPage",
-        "FAQPage",
-        "Question",
-        "Answer",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["WebPage", "FAQPage", "Question", "Answer", "Organization", "WebSite"]
     },
     {
       "path": "/about/",
@@ -495,12 +486,7 @@
       "faqItems": 0,
       "inboundLinks": 242,
       "title": "About Jail Atlas | JailAtlas",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Organization", "WebSite"]
     },
     {
       "path": "/alabama/cherokee-county/custody/",
@@ -732,14 +718,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Mobile County Metro Jail Guide: Video Visits, Postcard Mail, Deposits, Property, and Courts",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/alabama/pickens-county/custody/",
@@ -795,14 +774,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "St. Clair County Jail Guide (Pell City): Video Visits, Deposits, Mail, Bonds, and Records",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/arkansas/baxter-county/custody/",
@@ -946,14 +918,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Faulkner County Detention Center Guide (Conway): Units, Visits, Calls, Mail, Bonds, and Property",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/arkansas/greene-county/custody/",
@@ -1229,14 +1194,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Pulaski County Regional Detention Facility Guide (Little Rock): Visits, Mail, Money, and Bond",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/arkansas/randolph-county/custody/",
@@ -1741,12 +1699,7 @@
       "faqItems": 0,
       "inboundLinks": 242,
       "title": "Contact Jail Atlas | JailAtlas",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Organization", "WebSite"]
     },
     {
       "path": "/cookies/",
@@ -1758,12 +1711,7 @@
       "faqItems": 0,
       "inboundLinks": 242,
       "title": "Cookie Policy | JailAtlas",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Organization", "WebSite"]
     },
     {
       "path": "/corrections/",
@@ -1775,12 +1723,7 @@
       "faqItems": 0,
       "inboundLinks": 242,
       "title": "Report a Roster Data Concern | JailAtlas",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Organization", "WebSite"]
     },
     {
       "path": "/coverage/",
@@ -1792,12 +1735,7 @@
       "faqItems": 0,
       "inboundLinks": 242,
       "title": "County Jail Roster Coverage | JailAtlas",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Organization", "WebSite"]
     },
     {
       "path": "/coverage/alabama/",
@@ -2208,12 +2146,7 @@
       "faqItems": 0,
       "inboundLinks": 242,
       "title": "Custody Information Disclaimer | JailAtlas",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Organization", "WebSite"]
     },
     {
       "path": "/florida/flagler-county/custody/",
@@ -2269,14 +2202,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Walton County Jail Guide (DeFuniak Springs): Visits, Calls, Deposits, Mail, Medical Fees, and Property",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/georgia/athens-clarke-county/custody/",
@@ -2310,14 +2236,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Clarke County Jail Guide (Athens): Video Visits, Dress Code, Mail, Accounts, and First Appearance",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/georgia/catoosa-county/custody/",
@@ -2373,14 +2292,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Cherokee County Adult Detention Center Guide (Canton): Video Visits, Mail, Bonds, and Property",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/georgia/douglas-county/custody/",
@@ -2414,14 +2326,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Douglas County Jail Guide (Douglasville): Visits, Messages, Commissary, Bond Hearings, and Records",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/georgia/houston-county/custody/",
@@ -2455,14 +2360,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Houston County Detention Center Guide (Perry): Video Visits, Medical Care, Courts, and Records",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/georgia/toombs-county/custody/",
@@ -2562,14 +2460,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Wayne County Jail Guide (Indiana): Video Visits, Phones, Commissary, and Bond",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/iowa/black-hawk-county/custody/",
@@ -2603,14 +2494,7 @@
       "faqItems": 0,
       "inboundLinks": 0,
       "title": "Black Hawk County Jail Guide: Visits, Mail, Money, Bond, and Records",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/iowa/cedar-county/custody/",
@@ -2732,14 +2616,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Johnson County Jail Guide (Iowa City): Visits, Mail, Money, and Records",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/iowa/marshall-county/custody/",
@@ -2817,14 +2694,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Woodbury County Jail Guide: Video Visits, Mail, Deposits, Bond, and Court",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/kansas/atchison-county/custody/",
@@ -3034,14 +2904,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Leavenworth County Jail Guide: Video Visits, Calls, Mail, Bonding Room, and Records Fees",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/kansas/nemaha-county/custody/",
@@ -3119,14 +2982,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Grayson County Detention Center Guide: Visits, Bonds, Property, and Programs",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/louisiana/assumption-parish/custody/",
@@ -3226,12 +3082,7 @@
       "faqItems": 0,
       "inboundLinks": 242,
       "title": "How We Verify Jail Rosters | JailAtlas",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Organization", "WebSite"]
     },
     {
       "path": "/minnesota/anoka-county/custody/",
@@ -3265,14 +3116,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Anoka County Jail Guide: Video Visits, Calls, Mail, Property, and the Workhouse",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/minnesota/benton-county/custody/",
@@ -3438,14 +3282,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Dakota County Jail Guide (Hastings): Video Visits, Mail, Bail, Fees, and Release",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/minnesota/douglas-county/custody/",
@@ -3523,14 +3360,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Hennepin County Jail Guide (Minneapolis): Visits, Money, Bail, and Property",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/minnesota/hubbard-county/custody/",
@@ -3696,14 +3526,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Ramsey County Jail Guide (St. Paul): Video Visits, Mail, Money, Bail, and Medical",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/minnesota/redwood-county/custody/",
@@ -3825,14 +3648,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "St. Louis County Jail Guide (Duluth): Visits, Mail, Money, and Records",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/minnesota/stearns-county/custody/",
@@ -3910,14 +3726,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Washington County Jail Guide (Stillwater): Visits, Deposits, Bail, Release, and Property",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/minnesota/watonwan-county/custody/",
@@ -4017,14 +3826,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Wright County Jail Guide (Buffalo): Visiting Hours, Mail, Deposits, Bail, and Jail Fees",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/missouri/andrew-county/custody/",
@@ -4168,14 +3970,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Cape Girardeau County Jail Guide (Jackson): Video Visits, Calls, Postcard Mail, and Courts",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/missouri/crawford-county/custody/",
@@ -4363,14 +4158,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Catawba County Detention Facility Guide: Visits, Mail Scanning, Money, and Court",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/ohio/ashland-county/custody/",
@@ -4426,14 +4214,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Clermont County Jail Guide: Mail, Phones, Deposits, Bond, and Records",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/ohio/knox-county/custody/",
@@ -4489,14 +4270,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Lake County Jail Guide (Ohio): Visits, Mail, Medication, Bond, and Programs",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/ohio/licking-county/custody/",
@@ -4596,14 +4370,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Canadian County Jail Guide (El Reno): Video Visits, Mail, Cash Bonds, and Records Fees",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/oklahoma/carter-county/custody/",
@@ -4835,14 +4602,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Muskogee County Jail Guide: Online Visits, Messages, Commissary, and the New Mail Rules",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/oklahoma/noble-county/custody/",
@@ -5008,12 +4768,7 @@
       "faqItems": 0,
       "inboundLinks": 242,
       "title": "Privacy and Data Retention | JailAtlas",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Organization", "WebSite"]
     },
     {
       "path": "/source-policy/",
@@ -5025,12 +4780,7 @@
       "faqItems": 0,
       "inboundLinks": 242,
       "title": "Official Jail Roster Source Policy | JailAtlas",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Organization", "WebSite"]
     },
     {
       "path": "/south-carolina/anderson-county/custody/",
@@ -5064,14 +4814,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Anderson County Detention Center Guide: Visits, Calls, Deposits, Mail, Bond Court, and Records",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/south-carolina/colleton-county/custody/",
@@ -5215,12 +4958,7 @@
       "faqItems": 0,
       "inboundLinks": 242,
       "title": "Terms of Use | JailAtlas",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Organization", "WebSite"]
     },
     {
       "path": "/texas/angelina-county/custody/",
@@ -5298,14 +5036,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Galveston County Jail Guide: Visiting Schedule, Dress Code, Mail, Bond, and Records",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/texas/jefferson-county/custody/",
@@ -5339,14 +5070,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Jefferson County Correctional Facility Guide (Beaumont): Visits, Mail, Money, and Bond",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/texas/kendall-county/custody/",
@@ -5446,14 +5170,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Potter County Detention Center Guide (Amarillo): Visits, Mail, Money, and Records",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/texas/robertson-county/custody/",
@@ -5509,14 +5226,7 @@
       "faqItems": 0,
       "inboundLinks": 1,
       "title": "Tom Green County Jail Guide: Visits, Mail, Money, and Bail",
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "Article",
-        "Place",
-        "Organization",
-        "WebSite"
-      ]
+      "schemaTypes": ["BreadcrumbList", "ListItem", "Article", "Place", "Organization", "WebSite"]
     },
     {
       "path": "/texas/upshur-county/custody/",

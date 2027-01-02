@@ -28,7 +28,7 @@ export default function PrivacyPage() {
           heading: "Logs and operational data",
           paragraphs: [
             "Structured logs use run, source, adapter, outcome, duration, and aggregate-count identifiers. Names, booking identifiers, charge text, contact-form narratives, raw source bodies, cookies, authorization values, and secrets are redacted or omitted. Logs have a separate, time-limited operational retention policy.",
-            "The site does not run third-party analytics scripts."
+            "The site measures visits with Google Analytics, loaded through Google Tag Manager, and with Cloudflare Web Analytics. Google Analytics sets cookies in your browser (their names begin with _ga) to count visits and show which pages are used. These tools report page addresses, approximate location, and device type in aggregate; we do not send them custody records or correction reports, and a name typed into a roster search goes only to this site and never becomes part of the page address. Google offers a browser add-on that turns Google Analytics off on every site."
           ]
         },
         {

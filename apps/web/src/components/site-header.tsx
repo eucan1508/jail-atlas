@@ -19,6 +19,9 @@ export function SiteHeader({ brandName }: { brandName: string }) {
                 <Link href="/coverage/">Coverage</Link>
               </li>
               <li>
+                <Link href="/guides/">Guides</Link>
+              </li>
+              <li>
                 <Link href="/methodology/">How it works</Link>
               </li>
               <li>

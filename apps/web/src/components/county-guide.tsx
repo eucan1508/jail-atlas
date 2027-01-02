@@ -5,6 +5,7 @@ import type { CountyCoverageBrief } from "@/lib/coverage-catalog";
 import { findCountyGuide, type CountyGuideProfile } from "@/lib/county-guides";
 import { findCountyCourts } from "@/lib/county-courts";
 import { guidanceQuestion, reviewedDateIso } from "@/lib/county-summary";
+import { findGuide, guidePath } from "@/lib/guides";
 import type { PublishedCountyCoverage } from "@/lib/published-coverage";
 import { absoluteUrl } from "@/lib/site";
 
@@ -12,11 +13,18 @@ function sectionAnchor(index: number): string {
   return `guidance-${index + 1}`;
 }
 
-type FirstStep = Readonly<{ title: string; body: string; link?: { href: string; label: string } }>;
+type StepLink = Readonly<{ href: string; label: string }>;
+type FirstStep = Readonly<{
+  title: string;
+  body?: string;
+  link?: StepLink;
+  guide?: StepLink | undefined;
+}>;
 
 /**
- * The first things a family usually needs after an arrest, in order. Every step points to this
- * county's verified guidance below rather than restating it, so no step adds facts of its own.
+ * The first things a family usually needs after an arrest, in order. Each step points to this
+ * county's verified guidance further down and to the general guide on the subject. The steps add
+ * no facts of their own, and they carry no explanatory text that would repeat on every county.
  */
 function firstSteps({
   profile,
@@ -41,6 +49,8 @@ function firstSteps({
   const visit = find(/visit/i);
   const money = find(/money/i);
   const contact = find(/phone|mail|messag|communication/i);
+  const guide = (slug: string, label: string): StepLink | undefined =>
+    findGuide(slug) ? { href: guidePath(slug), label } : undefined;
 
   const steps: FirstStep[] = [
     {
@@ -48,39 +58,40 @@ function firstSteps({
       body:
         rosterPublished && capturedLabel
           ? `Search the name in the roster above. Anyone booked after ${capturedLabel} will not appear yet, so call ${facility} at ${profile.phone} if you cannot find them.`
-          : `Call ${facility} at ${profile.phone} and ask whether the person has been booked there.`
+          : `Call ${facility} at ${profile.phone} and ask whether the person has been booked there.`,
+      guide: guide("find-someone-in-jail", "When a name is not on the roster")
     },
     {
-      title: "Write down the booking details",
-      body: "Note the full name exactly as the jail lists it, the booking number if one is shown, and each charge. You may be asked for them when you call the jail, send money, or ask about bail."
+      title: "Write down the name as listed, the booking number, and each charge",
+      guide: guide("how-to-read-a-jail-roster", "How to read a roster entry")
     }
   ];
   if (bail) {
     steps.push({
       title: "Ask about bail and the first court date",
-      body: "Find out whether bail has been set, how it can be paid, and which court has the case.",
-      link: { href: bail.href, label: `How bail works at ${facility}` }
+      link: { href: bail.href, label: `Bail and court at ${facility}` },
+      guide: guide("bail-vs-bond", "Bail and bond explained")
     });
   }
   if (money) {
     steps.push({
       title: "Set up money for commissary and calls",
-      body: "People in custody use their account for commissary items and, at many jails, phone time.",
-      link: { href: money.href, label: `How to send money to ${facility}` }
+      link: { href: money.href, label: `Sending money to ${facility}` },
+      guide: guide("send-money-to-someone-in-jail", "How jail accounts work")
     });
   }
   if (contact) {
     steps.push({
-      title: "Learn the rules for calls and mail",
-      body: "Check what is allowed before you send anything, because mail that breaks the rules can be rejected.",
-      link: { href: contact.href, label: `Phone and mail at ${facility}` }
+      title: "Check the rules for calls and mail before sending anything",
+      link: { href: contact.href, label: `Phone and mail at ${facility}` },
+      guide: guide("jail-phone-calls", "How jail phone calls work")
     });
   }
   if (visit) {
     steps.push({
       title: "Plan a visit",
-      body: "Check the schedule, sign-up rules, and ID requirements before you travel.",
-      link: { href: visit.href, label: `Visiting ${facility}` }
+      link: { href: visit.href, label: `Visiting ${facility}` },
+      guide: guide("jail-visitation", "How jail visits work")
     });
   }
   return steps;
@@ -130,7 +141,7 @@ export function CountyGuide({
             <h2 id="first-steps-heading">What to do in the first 24 hours</h2>
             <p className="section-lede">
               A short checklist for {facility}. Each step links to the official details further down
-              this page.
+              this page and to a general guide.
             </p>
           </div>
         </div>
@@ -138,8 +149,13 @@ export function CountyGuide({
           {steps.map((step) => (
             <li key={step.title}>
               <h3>{step.title}</h3>
-              <p>{step.body}</p>
+              {step.body ? <p>{step.body}</p> : null}
               {step.link ? <a href={step.link.href}>{step.link.label}</a> : null}
+              {step.guide ? (
+                <Link className="first-steps__guide" href={step.guide.href}>
+                  {step.guide.label}
+                </Link>
+              ) : null}
             </li>
           ))}
         </ol>
@@ -156,6 +172,10 @@ export function CountyGuide({
           </div>
         </div>
         <p>{profile.overview}</p>
+        <p className="county-guide__not-conviction">
+          A listing is a record of a booking, not a finding of guilt. Charges shown are the ones
+          recorded at booking and can change in court.
+        </p>
         <table className="county-facts">
           <caption className="ui-visually-hidden">{facility} facts</caption>
           <tbody>

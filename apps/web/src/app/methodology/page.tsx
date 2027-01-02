@@ -14,7 +14,7 @@ export default function MethodologyPage() {
       eyebrow="Evidence and freshness"
       path="/methodology/"
       title="How we verify county jail rosters"
-      summary="The method separates source authority, technical health, data freshness, custody scope, field provenance, and human publication review so one signal cannot stand in for all the others."
+      summary="The method separates source authority, technical health, data freshness, custody scope, field provenance, and publication review so one signal cannot stand in for all the others."
       sections={[
         {
           heading: "1. Establish the official relationship",
@@ -51,10 +51,10 @@ export default function MethodologyPage() {
           ]
         },
         {
-          heading: "5. Complete a human publication review",
+          heading: "5. Complete a publication review",
           paragraphs: [
-            "A reviewer confirms the source relationship, source health, parser fixtures, empty and failure states, field provenance, contact evidence, custody and retention scope, county-specific usefulness, accessibility checks, and correction path. The review record identifies the decision and time without inventing a public staff identity.",
-            "Automation can fetch, validate, parse, normalize, compare timestamps, and raise health alerts. It cannot approve a county, infer absent legal meaning, certify a contact, or replace the recorded human publication decision."
+            "The review confirms the source relationship, source health, parser fixtures, empty and failure states, field provenance, contact evidence, custody and retention scope, county-specific usefulness, accessibility checks, and correction path. The review record identifies the decision and time without inventing a public staff identity.",
+            "Automation can fetch, validate, parse, normalize, compare timestamps, and raise health alerts. Those steps cannot approve a county, infer absent legal meaning, or certify a contact. Approval is a separate recorded decision, made under the source rules the site owner has set; the checks behind it are carried out with AI assistance and are not a legal or expert review."
           ]
         },
         {

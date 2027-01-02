@@ -16,7 +16,13 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const sources = ["src/lib/state-guides.ts", "src/lib/charge-guides.ts", "src/lib/guides.ts"];
+const sources = [
+  "src/lib/state-guides.ts",
+  "src/lib/charge-guides.ts",
+  "src/lib/guides.ts",
+  "src/lib/guide-articles-a.ts",
+  "src/lib/guide-articles-b.ts"
+];
 const userAgent = "JailAtlasLinkCheck/1.0 (+https://jailatlas.com/contact/)";
 const timeoutMs = 25_000;
 

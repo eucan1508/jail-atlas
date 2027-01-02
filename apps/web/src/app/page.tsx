@@ -4,6 +4,7 @@ import { CountyFinder } from "@/components/county-finder";
 import { FaqList, type FaqItem } from "@/components/faq-list";
 import { JsonLd } from "@/components/json-ld";
 import { canRenderSyntheticScottCounty } from "@/lib/publication";
+import { findGuide, guideDateLabel, guidePath, recentlyReviewedGuides } from "@/lib/guides";
 import { getPublishedCountyCoverage } from "@/lib/published-coverage";
 import { absoluteUrl, createPageMetadata } from "@/lib/site";
 import { coveragePreviewAllowed } from "@/lib/coverage-catalog";
@@ -54,6 +55,35 @@ function updatedAgo(capturedAt: Date): string {
 export default async function HomePage() {
   const prototypeAvailable = canRenderSyntheticScottCounty();
   const published = await getPublishedCountyCoverage();
+  const featuredGuides = [
+    "find-someone-in-jail",
+    "how-to-read-a-jail-roster",
+    "bail-vs-bond",
+    "what-happens-after-an-arrest"
+  ].flatMap((slug) => {
+    const guide = findGuide(slug);
+    return guide ? [guide] : [];
+  });
+  const recentGuides = recentlyReviewedGuides(4);
+  const popularQuestions = [
+    {
+      question: "Why is someone not on the jail roster?",
+      href: "/guides/find-someone-in-jail/"
+    },
+    {
+      question: "What does a hold mean?",
+      href: "/guides/jail-holds-and-detainers/"
+    },
+    { question: "How do I find the court date?", href: "/guides/find-a-court-date/" },
+    {
+      question: "How do phone calls from jail work?",
+      href: "/guides/jail-phone-calls/"
+    },
+    {
+      question: "How do I send money to someone in jail?",
+      href: "/guides/send-money-to-someone-in-jail/"
+    }
+  ].filter((item) => findGuide(item.href.split("/")[2] ?? ""));
   const stateDirectory = [
     { code: "IA", name: "Iowa", slug: "iowa" },
     {
@@ -242,6 +272,60 @@ export default async function HomePage() {
         </section>
       ) : null}
 
+      {featuredGuides.length > 0 ? (
+        <section className="home-section site-shell" aria-labelledby="home-guides-heading">
+          <div className="section-heading-row">
+            <div>
+              <p className="eyebrow">Guides</p>
+              <h2 id="home-guides-heading">Featured guides</h2>
+              <p className="section-lede">
+                What to do after someone is arrested, written from official sources, with the date
+                the sources were read.
+              </p>
+            </div>
+            <Link className="section-link" href="/guides/">
+              All guides
+            </Link>
+          </div>
+          <div className="feature-definition-grid home-guides">
+            {featuredGuides.map((guide) => (
+              <article key={guide.slug}>
+                <h3>
+                  <Link href={guidePath(guide.slug)}>{guide.title}</Link>
+                </h3>
+                <p>{guide.description}</p>
+              </article>
+            ))}
+          </div>
+          <div className="home-guides__more">
+            <div>
+              <h3>Questions people ask first</h3>
+              <ul>
+                {popularQuestions.map((item) => (
+                  <li key={item.href}>
+                    <Link href={item.href}>{item.question}</Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h3>Recently reviewed guides</h3>
+              <ul>
+                {recentGuides.map((guide) => (
+                  <li key={guide.slug}>
+                    <Link href={guidePath(guide.slug)}>{guide.title}</Link>{" "}
+                    <span className="home-guides__date">
+                      Sources read{" "}
+                      <time dateTime={guide.reviewedOn}>{guideDateLabel(guide.reviewedOn)}</time>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </section>
+      ) : null}
+
       <section className="home-section home-section--tinted">
         <div className="site-shell">
           <div className="section-heading-row">
@@ -279,10 +363,12 @@ export default async function HomePage() {
         <div className="section-heading-row">
           <div>
             <p className="eyebrow">Roster terminology</p>
-            <h2 id="terminology-heading">Understanding jail roster results</h2>
+            <h2 id="terminology-heading">Understanding jail records</h2>
             <p className="section-lede">
-              Labels and available information vary by county system. These terms describe different
-              kinds of custody information.
+              Counties label their lists differently. Here is what the common labels mean. For the
+              lines on a single entry, see{" "}
+              <Link href="/guides/how-to-read-a-jail-roster/">how to read a jail roster</Link> and
+              the <Link href="/charge-terms/">charge terms glossary</Link>.
             </p>
           </div>
         </div>
@@ -301,7 +387,13 @@ export default async function HomePage() {
           </div>
           <div>
             <dt>State corrections search</dt>
-            <dd>State correctional custody or supervision; it is not a county jail roster.</dd>
+            <dd>
+              State correctional custody or supervision; it is not a county jail roster. See{" "}
+              <Link href="/guides/county-jail-vs-state-prison/">
+                county jail, state prison, and federal custody
+              </Link>
+              .
+            </dd>
           </div>
         </dl>
       </section>
@@ -341,7 +433,12 @@ export default async function HomePage() {
           <div className="section-heading-row">
             <div>
               <p className="eyebrow">How confidence is earned</p>
-              <h2>Three checks remain visible</h2>
+              <h2>How JailAtlas verifies information</h2>
+              <p className="section-lede">
+                Rosters are checked by the three steps below, set out in the{" "}
+                <Link href="/methodology/">methodology</Link>; written guides follow the{" "}
+                <Link href="/editorial-policy/">editorial policy</Link>.
+              </p>
             </div>
           </div>
           <ol className="confidence-steps">
@@ -363,10 +460,10 @@ export default async function HomePage() {
             </li>
             <li>
               <span>03</span>
-              <h3>Human publication review</h3>
+              <h3>Publication review</h3>
               <p>
                 Contacts, scope, field provenance, local guidance, fixtures, and regression tests
-                must be reviewed before a county can appear publicly.
+                are checked before a county can appear publicly.
               </p>
             </li>
           </ol>

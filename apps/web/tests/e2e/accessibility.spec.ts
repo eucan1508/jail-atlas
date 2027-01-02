@@ -4,6 +4,10 @@ import { countyPath, expectNoAxeViolations, roster } from "./support/contracts";
 for (const testCase of [
   { name: "home", path: "/" },
   { name: "state directory", path: "/coverage/iowa/" },
+  { name: "guides hub", path: "/guides/" },
+  { name: "guide", path: "/guides/find-someone-in-jail/" },
+  { name: "charge glossary", path: "/charge-terms/" },
+  { name: "editorial policy", path: "/editorial-policy/" },
   { name: "county roster", path: countyPath },
   { name: "corrections", path: "/corrections/" }
 ]) {

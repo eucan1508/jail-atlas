@@ -1681,7 +1681,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Bond and fees must be paid in exact cash; call 409-726-2540 for details. A listing is a record of a booking, not a finding of guilt.",
+        body: "Bond and fees must be paid in exact cash; call 409-726-2540 for details.",
         sourceLabel: "Official Corrections page",
         sourceUrl: "https://www.sheriff.jeffersoncountytx.gov/corrections"
       }
@@ -1703,7 +1703,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How is bond paid?",
-        answer: "In exact cash; call 409-726-2540 for details."
+        answer:
+          "Bond and any fees have to be paid in exact cash, so bring the exact amount. The inmate log lists 409-726-2540 as the number for bond and fee details; call it before you go."
       }
     ]
   },
@@ -1796,7 +1797,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's pages do not explain how to post bond, and the Sheriff's Office does not give out court dates. Call the Detention Center at 806-335-4100 about bond. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's pages do not explain how to post bond, and the Sheriff's Office does not give out court dates. Call the Detention Center at 806-335-4100 about bond.",
         sourceLabel: "Official FAQ",
         sourceUrl: "https://www.pottercountysheriff.org/faq"
       }
@@ -1857,7 +1858,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The jail portal lists each charge or warrant with its bond, but the county site does not explain how to post bond. Call the Sheriff's Office at 903-843-2541 to ask. A listing is a record of a booking, not a finding of guilt.",
+        body: "The jail portal lists each charge or warrant with its bond, but the county site does not explain how to post bond. Call the Sheriff's Office at 903-843-2541 to ask.",
         sourceLabel: "Official Sheriff's Office page",
         sourceUrl: "https://www.countyofupshur.com/page/sheriff"
       }
@@ -1916,7 +1917,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The jail portal lists each charge or warrant with its bond. Bail bond companies in the county are licensed by the Washington County Bail Bond Board, which posts its approved list on the county site. For how to post bond, call the Sheriff's Office at 979-277-6251. A listing is a record of a booking, not a finding of guilt.",
+        body: "The jail portal lists each charge or warrant with its bond. Bail bond companies in the county are licensed by the Washington County Bail Bond Board, which posts its approved list on the county site. For how to post bond, call the Sheriff's Office at 979-277-6251.",
         sourceLabel: "Official Bail Bond Board page",
         sourceUrl: "https://newtools.cira.state.tx.us/page/washington.BailBond"
       }
@@ -1975,7 +1976,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The roster shows the bond listed for each booking. The Sheriff's Office does not post how bonds are paid, so call 979-828-3299 to ask. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "The roster shows the bond listed for each booking. The Sheriff's Office does not post how bonds are paid, so call 979-828-3299 to ask.",
         sourceLabel: "Official Jail Information page",
         sourceUrl: "https://www.robertsoncountysherifftx.org/jail-information"
       }
@@ -1998,7 +1999,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I set up phone calls with a Robertson County inmate?",
-        answer: "Create an account through NCIC Inmate Communications."
+        answer:
+          "Phone accounts are set up through NCIC Inmate Communications. Messages and photos can be sent to an inmate through NCIC as well."
       }
     ]
   },
@@ -2033,7 +2035,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Angelina County Bail Bond Board licenses the bondsmen who can write bonds in the county; its page lists the licensed companies and their phone numbers, most of them on E. Lufkin Ave. near the jail. The bond on each charge appears on the roster, and jail staff at 936-634-2724 can answer questions about a release. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "The Angelina County Bail Bond Board licenses the bondsmen who can write bonds in the county; its page lists the licensed companies and their phone numbers, most of them on E. Lufkin Ave. near the jail. The bond on each charge appears on the roster, and jail staff at 936-634-2724 can answer questions about a release.",
         sourceLabel: "Official Bail Bond Board page",
         sourceUrl: "https://www.angelinacounty.net/bailbond/"
       }
@@ -2151,7 +2153,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's site does not explain how to post bond. Call the Sheriff's Office at 417-777-9020 to ask. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's site does not explain how to post bond. Call the Sheriff's Office at 417-777-9020 to ask.",
         sourceLabel: "Official corrections division page",
         sourceUrl: "https://www.polkcountymosheriff.org/corrections-division"
       }
@@ -2164,7 +2166,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I get commissary to a Polk County inmate?",
-        answer: "Order it through Tiger Online."
+        answer:
+          "Commissary orders for an inmate are placed by family and friends through Tiger Online. The jail does not accept property or money for inmates during visits. To ask about other ways to add money, call the Sheriff's Office at 417-777-9020."
       },
       {
         question: "How do phone calls work at the Polk County Jail?",
@@ -2173,7 +2176,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I find out about bond in Polk County?",
-        answer: "Call the Sheriff's Office at 417-777-9020."
+        answer:
+          "The Sheriff's site has no instructions for posting bond, so call to ask. The Sheriff's Office answers 417-777-9020 around the clock, and its administrative hours are 8 a.m. to 4 p.m. on weekdays."
       }
     ]
   },
@@ -2208,7 +2212,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's site does not explain how to post bond; call the detention facility at 660-438-6135. For court dates, contact the Benton County Circuit Court at 660-438-7712 or search Missouri Case.net. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's site does not explain how to post bond; call the detention facility at 660-438-6135. For court dates, contact the Benton County Circuit Court at 660-438-7712 or search Missouri Case.net.",
         sourceLabel: "Official detention facility page",
         sourceUrl: "https://www.bentoncountysheriffmo.org/detention-facility"
       }
@@ -2265,7 +2269,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The roster does not explain how to post bond, and the Sheriff's site does not either. Call the corrections line at 573-317-0981 to ask. A listing is a record of a booking, not a finding of guilt.",
+        body: "The roster does not explain how to post bond, and the Sheriff's site does not either. Call the corrections line at 573-317-0981 to ask.",
         sourceLabel: "Official detention facility page",
         sourceUrl: "https://www.camdencountymosheriff.org/detention-facility"
       }
@@ -2288,7 +2292,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I find out about bond in Camden County?",
-        answer: "Call the corrections line at 573-317-0981."
+        answer:
+          "Neither the roster nor the Sheriff's site explains how to post bond. Ask on the corrections line, 573-317-0981. If you cannot get through there, the Sheriff's Office answers around the clock at 573-346-2243."
       }
     ]
   },
@@ -2323,7 +2328,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's Office posts a list of approved bonding companies, which it updates as needed. Call 620-223-1440 to ask about a bond. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's Office posts a list of approved bonding companies, which it updates as needed. Call 620-223-1440 to ask about a bond.",
         sourceLabel: "Official bonding companies page",
         sourceUrl: "https://www.bourboncountysheriffks.org/bonding-companies"
       }
@@ -2381,7 +2386,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's Office posts a list of approved bonding agencies, valid through December 31, 2026. Call the jail at 620-364-3199 to ask about a bond. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's Office posts a list of approved bonding agencies, valid through December 31, 2026. Call the jail at 620-364-3199 to ask about a bond.",
         sourceLabel: "Official bonding agencies page",
         sourceUrl: "https://www.coffeycountysheriff.org/bonding-agencies"
       }
@@ -2439,7 +2444,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The site does not explain how to post bond. Call 620-625-8640 to ask about a bond amount and how to pay it. Victims can register with Kansas VINE at 866-574-8463 to be told when an offender is released. A listing is a record of a booking, not a finding of guilt.",
+        body: "The site does not explain how to post bond. Call 620-625-8640 to ask about a bond amount and how to pay it. Victims can register with Kansas VINE at 866-574-8463 to be told when an offender is released.",
         sourceLabel: "Official FAQ page",
         sourceUrl: "https://www.woodsonsheriff.com/faqs"
       }
@@ -2455,12 +2460,9 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         answer: "105 West Rutledge Street, Yates Center, KS 66783. It answers at 620-625-8640."
       },
       {
-        question: "How can a victim know when someone is released?",
-        answer: "Register with Kansas VINE at 866-574-8463."
-      },
-      {
         question: "How do I post bond in Woodson County?",
-        answer: "Call 620-625-8640; the site does not post bond steps."
+        answer:
+          "Bond steps are not posted on the Sheriff's site. Call 620-625-8640 and ask for the bond amount and how it can be paid; the office answers that number around the clock."
       }
     ]
   },
@@ -2495,7 +2497,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Ask the jail staff for the charges and bond amount, decide whether to pay a cash bond or use a bonding agent, and tell the staff at 620-429-3897. A bonding agent must be approved by the 11th Judicial District. A listing is a record of a booking, not a finding of guilt.",
+        body: "Ask the jail staff for the charges and bond amount, decide whether to pay a cash bond or use a bonding agent, and tell the staff at 620-429-3897. A bonding agent must be approved by the 11th Judicial District.",
         sourceLabel: "Official jail page",
         sourceUrl: "https://www.cherokeecountykssheriff.com/jail"
       }
@@ -2574,7 +2576,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "What is the Labette County Sheriff's Office phone number?",
-        answer: "620-795-2565, answered 24 hours a day."
+        answer:
+          "The Sheriff's non-emergency line is 620-795-2565, and it is answered 24 hours a day. Jail staff can confirm a person's charges and bond amount. To reach an inmate by phone or video, use NCIC Correctional Services at (800) 943-2189."
       }
     ]
   },
@@ -2610,7 +2613,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Ask the jail staff for the charges and bond amount, decide on a cash bond or a bonding agent approved by the 2nd Judicial District, and tell the staff at 785-364-4121. A cash bond is posted in the defendant's name only and is not refunded to the person who pays it. A listing is a record of a booking, not a finding of guilt.",
+        body: "Ask the jail staff for the charges and bond amount, decide on a cash bond or a bonding agent approved by the 2nd Judicial District, and tell the staff at 785-364-4121. A cash bond is posted in the defendant's name only and is not refunded to the person who pays it.",
         sourceLabel: "Official jail information page",
         sourceUrl: "https://www.jasoks.org/divisions/jail-division/information/"
       }
@@ -2623,7 +2626,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I put money on a Jackson County inmate's account?",
-        answer: "At citytelecoin.com or the jail lobby kiosk."
+        answer:
+          "City Tele-Coin runs commissary here, and you can add money any time on its website or at the kiosk in the jail lobby. If the money is meant for a bond, choose the BOND account. A phone account can also be set up by calling City Tele-Coin at 800-682-0707."
       },
       {
         question: "How do I post bond in Jackson County?",
@@ -2668,7 +2672,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's Office lists the bonding companies allowed to write bail bonds in Brown County, with each company's per-bond limit. Call 785-742-7125 to ask about a bond. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's Office lists the bonding companies allowed to write bail bonds in Brown County, with each company's per-bond limit. Call 785-742-7125 to ask about a bond.",
         sourceLabel: "Official bail bonds page",
         sourceUrl: "https://www.brownso.org/bail-bonds/"
       }
@@ -2724,7 +2728,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The site does not explain how to post bond. Call the Sheriff's Office at 785-336-2311 to ask about a bond amount and how to pay it. A listing is a record of a booking, not a finding of guilt.",
+        body: "The site does not explain how to post bond. Call the Sheriff's Office at 785-336-2311 to ask about a bond amount and how to pay it.",
         sourceLabel: "Official contact page",
         sourceUrl: "https://nemahasoks.gov/contact-us/"
       }
@@ -2746,7 +2750,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I post bond in Nemaha County?",
-        answer: "Call 785-336-2311; the site does not post bond steps."
+        answer:
+          "You will need to ask the Sheriff's Office directly, because its site does not explain how bond is posted. The office is open 24 hours a day at 785-336-2311; call to ask about the bond amount and how to pay it."
       }
     ]
   },
@@ -2781,7 +2786,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "A bond can be made three ways: pay the full cash amount at the clerk's office in the courthouse and bring the receipt to the jail; use a property bond with a Revenue Commissioner assessment worth at least the bond; or use a bondsman licensed in Franklin County, who takes 10 percent. Every bond also needs a $35 filing fee by money order payable to the Franklin County Circuit Clerk. A listing is a record of a booking, not a finding of guilt.",
+        body: "A bond can be made three ways: pay the full cash amount at the clerk's office in the courthouse and bring the receipt to the jail; use a property bond with a Revenue Commissioner assessment worth at least the bond; or use a bondsman licensed in Franklin County, who takes 10 percent. Every bond also needs a $35 filing fee by money order payable to the Franklin County Circuit Clerk.",
         sourceLabel: "Official detention center page",
         sourceUrl: "https://www.franklinsheriff.org/detention-center"
       }
@@ -2840,7 +2845,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Bonds can be posted three ways: with the Circuit Clerk's Office on the third floor of the courthouse, weekdays 8 a.m. to 5 p.m. (205-755-4275); as a property bond at the jail any time, with property worth three times the bond and two owners for a felony; or through a bonding company approved by the Sheriff. Bonds over $1,000,000 need Circuit Court approval. A listing is a record of a booking, not a finding of guilt.",
+        body: "Bonds can be posted three ways: with the Circuit Clerk's Office on the third floor of the courthouse, weekdays 8 a.m. to 5 p.m. (205-755-4275); as a property bond at the jail any time, with property worth three times the bond and two owners for a felony; or through a bonding company approved by the Sheriff. Bonds over $1,000,000 need Circuit Court approval.",
         sourceLabel: "Official corrections page",
         sourceUrl: "https://www.chiltoncountyso.org/corrections"
       }
@@ -2897,7 +2902,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "All bonds are made at the Sheriff's Office, at 48 6th St. in Ashville or 1610 Cogswell Ave. in Pell City. Property bonds are approved by the Sheriff and need two property owners on felony charges; a defendant cannot use their own property. A listing is a record of a booking, not a finding of guilt.",
+        body: "All bonds are made at the Sheriff's Office, at 48 6th St. in Ashville or 1610 Cogswell Ave. in Pell City. Property bonds are approved by the Sheriff and need two property owners on felony charges; a defendant cannot use their own property.",
         sourceLabel: "Official corrections page",
         sourceUrl: "https://www.stclairsheriff.org/corrections"
       }
@@ -2905,7 +2910,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     faq: [
       {
         question: "How do I visit someone at the St. Clair County Jail?",
-        answer: "Schedule a video visit at inmatesales.com."
+        answer:
+          "Visits are video visits and need an appointment. Appointments are made online with Combined Public Communications, the jail's phone provider, on its InmateSales site. If you have questions, call the jail at 205-814-3525."
       },
       {
         question: "How do I put money on a St. Clair County inmate's account?",
@@ -2914,7 +2920,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "Where do I send a letter to a St. Clair County inmate?",
-        answer: "To the inmate at 100 18th St. North, Pell City, AL 35125."
+        answer:
+          "Address the letter to the inmate at 100 18th St. North, Pell City, AL 35125. Expect it to be searched; the only mail the jail does not search is legal mail. Do not enclose cash or a money order, since the jail does not take either."
       },
       {
         question: "Where do I post bond in St. Clair County?",
@@ -2954,7 +2961,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "A person may be released on their own recognizance, through a private bonding company, on a property bond, or on a cash bond. Cash bonds cannot be paid at the jail; pay them at the Jackson County Clerk's Office or the city that is owed. Call the jail to learn the bond type for a specific person. A listing is a record of a booking, not a finding of guilt.",
+        body: "A person may be released on their own recognizance, through a private bonding company, on a property bond, or on a cash bond. Cash bonds cannot be paid at the jail; pay them at the Jackson County Clerk's Office or the city that is owed. Call the jail to learn the bond type for a specific person.",
         sourceLabel: "Official FAQ page",
         sourceUrl: "https://www.jacksoncountysheriffal.org/faqs"
       }
@@ -3011,7 +3018,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Cash bonds are paid in full at the Circuit Clerk's office, weekdays 8 a.m. to 4:30 p.m., and the receipt brought to the Sheriff's Office. Property bond signers are approved by the Sheriff, and most felony bonds need two property owners. Every bond also carries a $35 transmittal fee paid to the Sheriff's Office in exact cash. A listing is a record of a booking, not a finding of guilt.",
+        body: "Cash bonds are paid in full at the Circuit Clerk's office, weekdays 8 a.m. to 4:30 p.m., and the receipt brought to the Sheriff's Office. Property bond signers are approved by the Sheriff, and most felony bonds need two property owners. Every bond also carries a $35 transmittal fee paid to the Sheriff's Office in exact cash.",
         sourceLabel: "Official corrections page",
         sourceUrl: "https://www.marshallso.org/corrections"
       }
@@ -3068,7 +3075,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The site does not explain how to post bond. Call the Sheriff's Office at 205-921-7433, or the courthouse office at 205-921-2101, to ask about a bond. A listing is a record of a booking, not a finding of guilt.",
+        body: "The site does not explain how to post bond. Call the Sheriff's Office at 205-921-7433, or the courthouse office at 205-921-2101, to ask about a bond.",
         sourceLabel: "Official contact information",
         sourceUrl: "https://www.marionsoal.com/marion-county-sheriffs-office-contact-information"
       }
@@ -3090,7 +3097,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I post bond in Marion County?",
-        answer: "Call 205-921-7433; the site does not post bond steps."
+        answer:
+          "The Sheriff's site gives no steps for posting bond. Two offices can answer bond questions: the Sheriff's Office at 205-921-7433, which picks up around the clock, and the courthouse office at 205-921-2101."
       }
     ]
   },
@@ -3125,7 +3133,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "A person may be released on their own recognizance, through a private bonding company, on a property bond, or on a cash bond. The bond required depends on the charge, so call the Detention Center to learn the type for a specific person. A listing is a record of a booking, not a finding of guilt.",
+        body: "A person may be released on their own recognizance, through a private bonding company, on a property bond, or on a cash bond. The bond required depends on the charge, so call the Detention Center to learn the type for a specific person.",
         sourceLabel: "Official FAQ page",
         sourceUrl: "https://www.dekalbcountysheriff.org/faq"
       }
@@ -3148,7 +3156,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "Where is the DeKalb County Sheriff's Office?",
-        answer: "2801 Jordan Road SW, Fort Payne, AL 35968."
+        answer:
+          "It is at 2801 Jordan Road SW in Fort Payne, AL 35968, and the phone number is 256-845-3801. The kiosk in the Sheriff's Office lobby is where visits can be booked in person. Deposits go through a separate VendEngine kiosk in the Detention Center lobby."
       }
     ]
   },
@@ -3183,7 +3192,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's pages do not explain how to post bond. Call the Sheriff's automated line at 251-574-6412 or the Sheriff's Office at 251-574-2423 to ask. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's pages do not explain how to post bond. Call the Sheriff's automated line at 251-574-6412 or the Sheriff's Office at 251-574-2423 to ask.",
         sourceLabel: "Official Metro Jail page",
         sourceUrl: "https://www.mobileso.com/metro-jail-2/"
       }
@@ -3241,7 +3250,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's jail page does not explain how to post bond. Call the jail at 334-567-5441 to ask. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's jail page does not explain how to post bond. Call the jail at 334-567-5441 to ask.",
         sourceLabel: "Official jail page",
         sourceUrl: "https://www.elmoreso.com/jail"
       }
@@ -3321,7 +3330,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "What is the Cherokee County Detention Center phone number?",
-        answer: "256-927-6435."
+        answer:
+          "The Detention Center's number is 256-927-6435. Officers cannot schedule visits, so for a video visit appointment or phone funds call 1-877-998-5678 instead."
       }
     ]
   },
@@ -3413,7 +3423,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's site does not explain how to post bond. Call the jail at 205-367-2000. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's site does not explain how to post bond. Call the jail at 205-367-2000.",
         sourceLabel: "Official jail page",
         sourceUrl: "https://www.pcsoal.org/jail"
       }
@@ -3436,7 +3446,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "What is the Pickens County Jail phone number?",
-        answer: "205-367-2000. For visit appointments, call 205-367-2006."
+        answer:
+          "Call 205-367-2000, which the Sheriff's Office answers around the clock. Visit appointments use a different line, 205-367-2006, on weekdays from 8 a.m. to 5 p.m. Neither number reaches an inmate: they cannot receive calls, and staff do not pass on messages."
       }
     ]
   },
@@ -3495,7 +3506,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "What is the Walton County Jail phone number?",
-        answer: "850-892-8196."
+        answer:
+          "The jail's number is 850-892-8196. You cannot call an inmate there, because only inmates can place calls. Calls, messages, and video go through GettingOut by Telmate once you have verified your identity."
       }
     ]
   },
@@ -3530,7 +3542,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Cash bonds are paid in cash or by cashier's check at the Adult Detention Center, plus a separate $20 state bond fee in exact cash; bonds can also be paid online through Bail.cash. Approved bonding companies charge a non-refundable fee of 15% or at least $50 per charge, and property bonds need the deed, a paid tax receipt, and a current mortgage statement. The Bond Administrator answers at 678-493-4164. A listing is a record of a booking, not a finding of guilt.",
+        body: "Cash bonds are paid in cash or by cashier's check at the Adult Detention Center, plus a separate $20 state bond fee in exact cash; bonds can also be paid online through Bail.cash. Approved bonding companies charge a non-refundable fee of 15% or at least $50 per charge, and property bonds need the deed, a paid tax receipt, and a current mortgage statement. The Bond Administrator answers at 678-493-4164.",
         sourceLabel: "Official bond page",
         sourceUrl: "https://sheriff.cherokeecountyga.gov/jail/bond.php"
       }
@@ -3589,7 +3601,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The jail portal lists each charge or warrant with its bond. Bond hearings are held at the Douglas County Courthouse, 8700 Hospital Dr., Courtroom 2, at 9 a.m. on Monday, Wednesday, and Friday and 8:30 a.m. on Tuesday and Thursday. A property bond needs the deed, a current tax statement, and the latest mortgage statement; printouts from the internet are not accepted. Probation violations have no bond. A listing is a record of a booking, not a finding of guilt.",
+        body: "The jail portal lists each charge or warrant with its bond. Bond hearings are held at the Douglas County Courthouse, 8700 Hospital Dr., Courtroom 2, at 9 a.m. on Monday, Wednesday, and Friday and 8:30 a.m. on Tuesday and Thursday. A property bond needs the deed, a current tax statement, and the latest mortgage statement; printouts from the internet are not accepted. Probation violations have no bond.",
         sourceLabel: "Official jail information page",
         sourceUrl: "https://sheriff.douglas.ga.us/jail-division/jail-information/"
       }
@@ -3648,7 +3660,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The county's listing shows each person's first charge only, so someone may face other charges too. First appearance hearings, where bond is considered, are held every day: on weekdays usually at 8:30 a.m. at the Clarke County Courthouse, and on weekends and holidays at the jail. The county site does not explain how to pay a bond; call the jail at 706-613-3270. A listing is a record of a booking, not a finding of guilt.",
+        body: "The county's listing shows each person's first charge only, so someone may face other charges too. First appearance hearings, where bond is considered, are held every day: on weekdays usually at 8:30 a.m. at the Clarke County Courthouse, and on weekends and holidays at the jail. The county site does not explain how to pay a bond; call the jail at 706-613-3270.",
         sourceLabel: "Official current list of inmates page",
         sourceUrl: "https://www.accgov.com/1299/Current-List-of-Inmates-Clarke-County-Ja"
       }
@@ -3707,7 +3719,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The jail portal lists each charge or warrant with its bond, but the county site does not explain how to post bond. Call the Detention Center at 478-218-4900 to ask. A listing is a record of a booking, not a finding of guilt.",
+        body: "The jail portal lists each charge or warrant with its bond, but the county site does not explain how to post bond. Call the Detention Center at 478-218-4900 to ask.",
         sourceLabel: "Official Sheriff page",
         sourceUrl: "https://www.houstoncountyga.gov/government/sheriff.cms"
       }
@@ -3720,7 +3732,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I reach the Houston County Detention Center?",
-        answer: "Call 478-218-4900."
+        answer:
+          "Call the Detention Center at 478-218-4900. That is also the number to use for questions about inmate money, mail, and posting bond, none of which the county site explains. The Sheriff's Office is at 201 Perry Parkway, Perry, GA 31069."
       },
       {
         question: "How do I find out about bond in Houston County?",
@@ -3760,7 +3773,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Bonds and bond conditions are set at First Appearance Hearings, held by video with the Magistrate Judge at 1 p.m. on weekdays and at other times the judge sets; many people cannot bond out before that hearing. Bonds can be posted as a property bond (Georgia property only), through a bonding company approved by the Sheriff, or in cash with exact change; checks and cards are not accepted. Every bond also needs a $20 state fee paid in cash. A listing is a record of a booking, not a finding of guilt.",
+        body: "Bonds and bond conditions are set at First Appearance Hearings, held by video with the Magistrate Judge at 1 p.m. on weekdays and at other times the judge sets; many people cannot bond out before that hearing. Bonds can be posted as a property bond (Georgia property only), through a bonding company approved by the Sheriff, or in cash with exact change; checks and cards are not accepted. Every bond also needs a $20 state fee paid in cash.",
         sourceLabel: "Official jail general information and First Appearance Hearings pages",
         sourceUrl: "https://www.catoosacountysheriff.com/general-information/"
       }
@@ -3815,7 +3828,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The jail portal lists each charge or warrant with its bond, and the Sheriff's site keeps a list of approved bonding companies. For how to post bond, call the Detention Center at 912-526-1002, ext. 24. A listing is a record of a booking, not a finding of guilt.",
+        body: "The jail portal lists each charge or warrant with its bond, and the Sheriff's site keeps a list of approved bonding companies. For how to post bond, call the Detention Center at 912-526-1002, ext. 24.",
         sourceLabel: "Official Detention Center helpful information page",
         sourceUrl: "https://www.toombscosheriff.org/divisions/detention-center/helpful-information/"
       }
@@ -3868,7 +3881,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The jail portal lists each charge or warrant with its bond, and Anderson County Bond Court at 2404 North Main Street holds bond hearings daily at 6:30 a.m. and 4 p.m. (864-231-3119). The county does not explain how to pay a bond, so call the detention center at 864-260-4201 to ask. A listing is a record of a booking, not a finding of guilt.",
+        body: "The jail portal lists each charge or warrant with its bond, and Anderson County Bond Court at 2404 North Main Street holds bond hearings daily at 6:30 a.m. and 4 p.m. (864-231-3119). The county does not explain how to pay a bond, so call the detention center at 864-260-4201 to ask.",
         sourceLabel: "Official Detention Bureau page",
         sourceUrl: "https://www.andersonsheriff.org/copy-of-detention-bureau"
       }
@@ -3926,7 +3939,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Magistrates set bonds at 9 a.m. and 4 p.m., seven days a week, and arraigned inmates who are eligible are released at those times. Someone charged by a city police department is taken back to that city's recorder to finish their paperwork. A listing is a record of a booking, not a finding of guilt.",
+        body: "Magistrates set bonds at 9 a.m. and 4 p.m., seven days a week, and arraigned inmates who are eligible are released at those times. Someone charged by a city police department is taken back to that city's recorder to finish their paperwork.",
         sourceLabel: "Official detention FAQ page",
         sourceUrl:
           "https://pickenssheriff.com/divisions/detention__judicial_services_division/faq.php"
@@ -3980,7 +3993,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The jail portal lists each charge or warrant with its bond, but the Sheriff's site does not explain how to post bond. Call the detention center at 864-638-4228 to ask. A listing is a record of a booking, not a finding of guilt.",
+        body: "The jail portal lists each charge or warrant with its bond, but the Sheriff's site does not explain how to post bond. Call the detention center at 864-638-4228 to ask.",
         sourceLabel: "Official Sheriff's contact page",
         sourceUrl: "https://www.oconeelaw.com/contactus"
       }
@@ -4033,7 +4046,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The jail portal lists each charge or warrant with its bond. On weekends and county holidays, bond court is held at 9 a.m. only. For bond questions, call the detention center at 864-683-4055. A listing is a record of a booking, not a finding of guilt.",
+        body: "The jail portal lists each charge or warrant with its bond. On weekends and county holidays, bond court is held at 9 a.m. only. For bond questions, call the detention center at 864-683-4055.",
         sourceLabel: "Official jail information page",
         sourceUrl: "https://www.laurenscountysheriff.org/jail-info"
       }
@@ -4086,7 +4099,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The jail portal lists each charge or warrant with its bond, but the county page does not explain how to post bond. Call the detention center at 864-429-2818 to ask. A listing is a record of a booking, not a finding of guilt.",
+        body: "The jail portal lists each charge or warrant with its bond, but the county page does not explain how to post bond. Call the detention center at 864-429-2818 to ask.",
         sourceLabel: "Official Detention Center page",
         sourceUrl: "https://gearupunionsc.com/departments/detention-center"
       }
@@ -4103,7 +4116,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I reach the Union County Detention Center?",
-        answer: "Call the detention center director at 864-429-2818."
+        answer:
+          "The detention center director answers at 864-429-2818, and the building is at 1657 Jonesville Highway in Union. Video visits and phone service are not arranged through that number; those go through CIDNET at 888-984-1903."
       }
     ]
   },
@@ -4138,7 +4152,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The jail portal lists each charge or warrant with its bond, but the Sheriff's page does not explain how to post bond. Call the detention center at 843-549-5742 to ask. A listing is a record of a booking, not a finding of guilt.",
+        body: "The jail portal lists each charge or warrant with its bond, but the Sheriff's page does not explain how to post bond. Call the detention center at 843-549-5742 to ask.",
         sourceLabel: "Official Sheriff's divisions page",
         sourceUrl: "https://www.colletoncounty.org/sheriffs-office/sheriffs-divisions"
       }
@@ -4151,7 +4165,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I reach the Colleton County Detention Center?",
-        answer: "Call 843-549-5742."
+        answer:
+          "Call the detention center at 843-549-5742; it is at 22 Klein St. in Walterboro. Use that number before sending mail or to ask about bond, since the Sheriff's page covers neither. Attorneys can call it to schedule visits."
       }
     ]
   },
@@ -4186,7 +4201,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's FAQ does not explain how to post bond; it points to the jail inmate search and the Clerk of Courts for case and bond information. Call the jail at 513-732-7500 before going. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's FAQ does not explain how to post bond; it points to the jail inmate search and the Clerk of Courts for case and bond information. Call the jail at 513-732-7500 before going.",
         sourceLabel: "Official Corrections FAQ",
         sourceUrl: "https://clermontsheriff.org/corrections-frequently-asked-questions"
       }
@@ -4240,7 +4255,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The inmate list shows bond amounts inside each charge's court notes, but the Sheriff's page does not explain how to post bond. Call the Justice Center at 740-670-5501 to ask. A listing is a record of a booking, not a finding of guilt.",
+        body: "The inmate list shows bond amounts inside each charge's court notes, but the Sheriff's page does not explain how to post bond. Call the Justice Center at 740-670-5501 to ask.",
         sourceLabel: "Official Jail Inmate Information page",
         sourceUrl: "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm"
       }
@@ -4296,7 +4311,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Bonds are set by the court. Call 440-350-5602 to find out a bond amount and whether it can be posted at the jail; you may be sent to the court or the arresting agency. Once a bond is paid, the person is released as soon as possible. A listing is a record of a booking, not a finding of guilt.",
+        body: "Bonds are set by the court. Call 440-350-5602 to find out a bond amount and whether it can be posted at the jail; you may be sent to the court or the arresting agency. Once a bond is paid, the person is released as soon as possible.",
         sourceLabel: "Official jail FAQ",
         sourceUrl:
           "https://wpassets.lakecountyohio.gov/wp-content/uploads/sites/46/2023/01/30151009/2023-Jails-Most-Frequently-Asked-Questions.pdf"
@@ -4315,7 +4330,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I find out a Lake County inmate's bond?",
-        answer: "Call 440-350-5602; bonds are set by the court."
+        answer:
+          "Bond amounts are set by the court, and the Corrections Division takes bond questions at 440-350-5602. Staff can tell you the amount and whether it can be posted at the jail. You may be directed to the court or the arresting agency instead."
       }
     ]
   },
@@ -4354,7 +4370,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's pages do not explain how to post bond. Call the jail at 330-339-7783 to ask. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's pages do not explain how to post bond. Call the jail at 330-339-7783 to ask.",
         sourceLabel: "Official Jail Overview page",
         sourceUrl:
           "https://www.co.tuscarawas.oh.us/government/sheriff/divisions/jail/jail_overview.php"
@@ -4408,7 +4424,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Jail Division page does not explain how to post bond. Call the jail at 740-399-3940 to ask. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Jail Division page does not explain how to post bond. Call the jail at 740-399-3940 to ask.",
         sourceLabel: "Official Jail Division page",
         sourceUrl: "https://www.co.knox.oh.us/327/Jail-Division"
       }
@@ -4461,7 +4477,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The portal lists the bond set for each charge, but the Sheriff's page does not explain how to post it. Call Corrections at 419-281-9009 to ask. A listing is a record of a booking, not a finding of guilt.",
+        body: "The portal lists the bond set for each charge, but the Sheriff's page does not explain how to post it. Call Corrections at 419-281-9009 to ask.",
         sourceLabel: "Official Corrections page",
         sourceUrl: "https://www.ashlandcountysheriff.org/corrections"
       }
@@ -4515,7 +4531,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The portal lists the bond set for each charge, and the Sheriff's site points to Access Corrections for bonds. Call the jail at 419-399-2170 with questions. A listing is a record of a booking, not a finding of guilt.",
+        body: "The portal lists the bond set for each charge, and the Sheriff's site points to Access Corrections for bonds. Call the jail at 419-399-2170 with questions.",
         sourceLabel: "Official Sheriff's Office site",
         sourceUrl: "https://www.pauldingohsheriff.com/"
       }
@@ -4568,7 +4584,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Cash and card payments, bonds included, go in the lobby kiosk, and bonds can also be posted online through JailATM. The portal lists the bond set for each charge. A listing is a record of a booking, not a finding of guilt.",
+        body: "Cash and card payments, bonds included, go in the lobby kiosk, and bonds can also be posted online through JailATM. The portal lists the bond set for each charge.",
         sourceLabel: "Official Sheriff's page",
         sourceUrl: "https://menardcountyil.com/elected-officials/sh/"
       }
@@ -4625,7 +4641,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's page lists the Magistrate's Office at 828-695-6119 in Newton and 828-327-9093 in Hickory, and the Clerk of Court at 828-695-6100. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's page lists the Magistrate's Office at 828-695-6119 in Newton and 828-327-9093 in Hickory, and the Clerk of Court at 828-695-6100.",
         sourceLabel: "Official Detention General Information page",
         sourceUrl:
           "https://www.catawbacountync.gov/county-services/sheriffs-office/detention-facilities/general-information/"
@@ -4644,7 +4660,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I reach the Catawba County jail?",
-        answer: "Call the detention facility at 828-465-8999."
+        answer:
+          "The detention facility answers at 828-465-8999. It sits on the county government campus in Newton; the Sheriff's page gives the office address, 100 Government Drive, Building E, but no separate street address for the jail."
       }
     ]
   },
@@ -4680,7 +4697,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Bond is set throughout the day; people booked after 8 PM have bond set the next day. The jail portal shows the bond. Cash bonds up to a set limit can be paid at the lobby kiosk Monday through Friday, 8:30 AM to 4:30 PM. A listing is a record of a booking, not a finding of guilt.",
+        body: "Bond is set throughout the day; people booked after 8 PM have bond set the next day. The jail portal shows the bond. Cash bonds up to a set limit can be paid at the lobby kiosk Monday through Friday, 8:30 AM to 4:30 PM.",
         sourceLabel: "Official County Jail page",
         sourceUrl: "https://fcsotn.org/county-jail"
       }
@@ -4688,7 +4705,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     faq: [
       {
         question: "How do I visit someone at the Fayette County, TN jail?",
-        answer: "Visits are set up through GTL (ViaPath)."
+        answer:
+          "Visits are arranged through GTL (ViaPath). The Sheriff's page lists no visiting hours, so check with the Sheriff's Office at 901-465-3456 or booking at 901-465-5247 before making plans."
       },
       {
         question: "Where do I send mail to a Fayette County, TN inmate?",
@@ -4732,7 +4750,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Under an agreement with the Grayson County Circuit Clerk, the jail accepts District and Circuit ROR bonds, and District and Circuit cash bonds after the Clerk's office closes. Surety and partially secured bonds are posted at the Circuit Clerk's office. A listing is a record of custody, not a finding of guilt.",
+        body: "Under an agreement with the Grayson County Circuit Clerk, the jail accepts District and Circuit ROR bonds, and District and Circuit cash bonds after the Clerk's office closes. Surety and partially secured bonds are posted at the Circuit Clerk's office.",
         sourceLabel: "Official Services page",
         sourceUrl: "https://gcdetention.com/posting-bonds/"
       }
@@ -4785,7 +4803,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Before the first hearing, or when the Clerk's Office is closed, bond can be paid at the Sheriff's Office at any hour, by debit or credit card at the jail. After the first hearing, bond is paid at the Clerk's Office with a $5 fee, and any bond over $10,000 goes to the Clerk. Bonds cannot be split, and photo ID is required. A listing is a record of a booking, not a finding of guilt.",
+        body: "Before the first hearing, or when the Clerk's Office is closed, bond can be paid at the Sheriff's Office at any hour, by debit or credit card at the jail. After the first hearing, bond is paid at the Clerk's Office with a $5 fee, and any bond over $10,000 goes to the Clerk. Bonds cannot be split, and photo ID is required.",
         sourceLabel: "Official Inmate Information page",
         sourceUrl: "https://www.jeffersoncounty.in.gov/273/Inmate-Information-Roster"
       }
@@ -4803,7 +4821,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I reach the Jefferson County, IN jail?",
-        answer: "Call Jail Control at 812-265-2649."
+        answer:
+          "The county lists the Jail Control and Communication Center at 812-265-2649, at 1150 JA Berry Lane in Madison. The Jail Commander has a separate line, 812-274-3962, ext. 1201. Visits cannot be booked by phone; that is done online or at the kiosk."
       }
     ]
   },
@@ -4838,7 +4857,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Bond is paid at a kiosk in the Detention Center lobby, 24 hours a day; credit card and remote bonds are not accepted. For the bond amount, type, and charges, call jail information at 765-973-9397. A listing is a record of a booking, not a finding of guilt.",
+        body: "Bond is paid at a kiosk in the Detention Center lobby, 24 hours a day; credit card and remote bonds are not accepted. For the bond amount, type, and charges, call jail information at 765-973-9397.",
         sourceLabel: "Official Bonding page",
         sourceUrl: "https://www.sheriff.co.wayne.in.us/bonding"
       }
@@ -4884,7 +4903,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Fines and bond refunds",
-        body: "The Sheriff's Bonds and Fines Section is on the second floor of the courthouse at 15045 River Road, Hahnville, open 8 a.m. to 4:30 p.m. on weekdays (985-783-1151). It takes traffic and criminal fines in person, by mail to P.O. Box 426, Hahnville, LA 70057, or online through nCourt. Bond refunds go out twice a month. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's Bonds and Fines Section is on the second floor of the courthouse at 15045 River Road, Hahnville, open 8 a.m. to 4:30 p.m. on weekdays (985-783-1151). It takes traffic and criminal fines in person, by mail to P.O. Box 426, Hahnville, LA 70057, or online through nCourt. Bond refunds go out twice a month.",
         sourceLabel: "Official Bonds and Fines page",
         sourceUrl: "https://www.stcharlessheriff.org/109/Bonds-Fines"
       },
@@ -4937,7 +4956,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Victim notification",
-        body: "The Sheriff points victims to Louisiana's victim notification program, LAVNS, at 1-866-528-6748 or through VINE. For help, call 985-652-9513, extension 8702. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff points victims to Louisiana's victim notification program, LAVNS, at 1-866-528-6748 or through VINE. For help, call 985-652-9513, extension 8702.",
         sourceLabel: "Official Victim Notification page",
         sourceUrl: "https://stjohnsheriff.org/louisiana-victims-notification-program/"
       },
@@ -4985,7 +5004,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Booking and bonds",
-        body: "The jail processes everyone arrested in the parish and handles bonding. The Sheriff's site does not give bond hours, payment methods, or a bond desk number; ask the jail at 225-687-3553. A listing is a record of a booking, not a finding of guilt.",
+        body: "The jail processes everyone arrested in the parish and handles bonding. The Sheriff's site does not give bond hours, payment methods, or a bond desk number; ask the jail at 225-687-3553.",
         sourceLabel: "Official Corrections and Parish Jail page",
         sourceUrl: "https://ibervillesheriff.com/department/corrections-parish-jail/"
       },
@@ -5050,7 +5069,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Fines and criminal records",
-        body: "The Sheriff's Civil and Administrative Division collects fines and keeps criminal records. The Sheriff's site gives no payment steps or request form for either; call the administrative office at 985-369-7281. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's Civil and Administrative Division collects fines and keeps criminal records. The Sheriff's site gives no payment steps or request form for either; call the administrative office at 985-369-7281.",
         sourceLabel: "Official Divisions page",
         sourceUrl: "https://www.assumptionsheriff.com/about-us/divisions/"
       }
@@ -5105,7 +5124,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Jail contacts",
-        body: "The jail is at 615 Stokke Parkway, Menomonie, WI 54751. Its phone and auto attendant are at 715-232-2220 and its fax is 715-232-1845; the jail nurse is at 715-231-2943. A listing on the roster is a record of a booking, not a finding of guilt.",
+        body: "The jail is at 615 Stokke Parkway, Menomonie, WI 54751. Its phone and auto attendant are at 715-232-2220 and its fax is 715-232-1845; the jail nurse is at 715-231-2943.",
         sourceLabel: "Official Jail page",
         sourceUrl: "https://dunncountywi.gov/jail"
       }
@@ -5177,11 +5196,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "When can bond be posted at the Flagler County jail?",
-        answer: "Bonds and cash are accepted 24 hours a day."
+        answer:
+          "Any hour of any day; bonds and cash are accepted 24 hours a day. A cash bond means the full amount, while a surety bond goes through a bonding agency registered with the Flagler County Clerk of Court. Before posting, call (386) 437-4116 to confirm the person is in jail."
       },
       {
         question: "What is the Flagler County jail phone number?",
-        answer: "(386) 437-4116."
+        answer:
+          "The facility's number is (386) 437-4116, which is also the number to call to confirm someone is in jail before posting bond. The Video Visitation Center at 1001 Justice Lane has its own line, (386) 586-4871."
       }
     ]
   },
@@ -5217,7 +5238,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Call the jail at 913-804-6080 before you come to post bond, then use the control tower window at the main entrance. Cash bonds must be the exact amount. Surety bonds have to come from a bondsman approved by the Atchison County District Court. A listing is a record of a booking, not a finding of guilt.",
+        body: "Call the jail at 913-804-6080 before you come to post bond, then use the control tower window at the main entrance. Cash bonds must be the exact amount. Surety bonds have to come from a bondsman approved by the Atchison County District Court.",
         sourceLabel: "Official bond information page",
         sourceUrl: "https://www.atcosheriffks.org/inmate-bond-information"
       }
@@ -5276,7 +5297,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Bonds are posted in the Bonding Room on the east side of the Justice Center, off Second Street at the back of the sally port circle; do not park in the circle drive. Bring the exact cash amount, since staff cannot make change, or pay by card through GovPayNet at 877-392-2455. The Sheriff's Office lists the bonding companies authorized for the district and city courts. A listing is a record of a booking, not a finding of guilt.",
+        body: "Bonds are posted in the Bonding Room on the east side of the Justice Center, off Second Street at the back of the sally port circle; do not park in the circle drive. Bring the exact cash amount, since staff cannot make change, or pay by card through GovPayNet at 877-392-2455. The Sheriff's Office lists the bonding companies authorized for the district and city courts.",
         sourceLabel: "Official detention FAQ",
         sourceUrl: "https://www.lvsheriff.org/faqs-detention"
       }
@@ -5334,7 +5355,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The site does not explain how to post bond. Call the Sheriff's Office at 785-863-2765 to ask about a bond amount and how to pay it. A listing is a record of a booking, not a finding of guilt.",
+        body: "The site does not explain how to post bond. Call the Sheriff's Office at 785-863-2765 to ask about a bond amount and how to pay it.",
         sourceLabel: "Official contact page",
         sourceUrl: "https://www.jeffersoncountykssheriff.com/contact"
       }
@@ -5347,7 +5368,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I put money on a Jefferson County inmate's account?",
-        answer: "Use the lobby kiosk, JailATM.com, or mail a money order."
+        answer:
+          "Three ways work: the kiosk in the Sheriff's Office lobby, JailATM online, or a money order sent by mail. Cash and personal checks that arrive by mail are sent back. Tablet accounts are separate and are funded through Combined Public Communications at 877-998-5678."
       },
       {
         question: "Where do I send a letter to a Jefferson County inmate?",
@@ -5391,7 +5413,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The site does not explain how to post bond. Call the jail at 417-357-6652 to ask about a bond amount and how to pay it. A listing is a record of a booking, not a finding of guilt.",
+        body: "The site does not explain how to post bond. Call the jail at 417-357-6652 to ask about a bond amount and how to pay it.",
         sourceLabel: "Official FAQ page",
         sourceUrl: "https://www.stonecountymosheriff.com/faqs"
       }
@@ -5447,7 +5469,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The site does not explain how to post bond. Call 417-466-2131 to ask about a bond amount and how to pay it. A listing is a record of a booking, not a finding of guilt.",
+        body: "The site does not explain how to post bond. Call 417-466-2131 to ask about a bond amount and how to pay it.",
         sourceLabel: "Official FAQ page",
         sourceUrl: "https://www.lawrencecosheriff.com/faqs"
       }
@@ -5455,7 +5477,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     faq: [
       {
         question: "How do I visit someone at the Lawrence County Jail?",
-        answer: "Visiting rules are not posted online. Call 417-466-2131."
+        answer:
+          "No visiting rules or hours are posted online by the Sheriff's Office. Before you make the trip, call 417-466-2131, which is answered around the clock, and ask how and when visits work. Do not plan on bringing anything for the inmate; items cannot be brought in."
       },
       {
         question: "How do I put money on a Lawrence County inmate's account?",
@@ -5468,7 +5491,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I post bond in Lawrence County?",
-        answer: "Call 417-466-2131; the site does not post bond steps."
+        answer:
+          "Nothing on the Sheriff's site covers posting bond. The office at 417-466-2131 answers at all hours and is the place to ask what the bond amount is and how it can be paid."
       }
     ]
   },
@@ -5503,7 +5527,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The court sets the bond type. A cash or cash-only bond can be paid only in cash; a corporate surety bond can be posted by a bail bonding company; property and signature bonds need court approval. Money or property put up for bond can be applied to fines, costs, or restitution. A listing is a record of a booking, not a finding of guilt.",
+        body: "The court sets the bond type. A cash or cash-only bond can be paid only in cash; a corporate surety bond can be posted by a bail bonding company; property and signature bonds need court approval. Money or property put up for bond can be applied to fines, costs, or restitution.",
         sourceLabel: "Official FAQ page",
         sourceUrl: "https://www.lewiscosheriff.org/faq"
       }
@@ -5516,7 +5540,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I put money on a Lewis County inmate's account?",
-        answer: "Commissary items are ordered through Tiger Commissary."
+        answer:
+          "Family and friends can order commissary items for an inmate through Tiger Commissary. For any other question about an inmate's account, call the Sheriff's Office at 573-767-5287, which is open around the clock."
       },
       {
         question: "Where is the Lewis County Sheriff's Office?",
@@ -5560,7 +5585,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The site does not explain how to post bond. Call 573-378-5481 to ask about a bond amount and how to pay it. A listing is a record of a booking, not a finding of guilt.",
+        body: "The site does not explain how to post bond. Call 573-378-5481 to ask about a bond amount and how to pay it.",
         sourceLabel: "Official adult detention center page",
         sourceUrl: "https://www.morgancountymoso.org/adult-detention-center"
       }
@@ -5582,7 +5607,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I post bond in Morgan County?",
-        answer: "Call 573-378-5481; the site does not post bond steps."
+        answer:
+          "Posting bond is not explained on the Sheriff's site. Call 573-378-5481 to get the bond amount and find out how to pay it. That line is answered around the clock, though administrative hours are 8 a.m. to 4 p.m. on weekdays."
       }
     ]
   },
@@ -5617,7 +5643,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The jail page lists local bonding agents for Andrew and Buchanan counties, and a full list of qualified bonding agents is available from the Office of State Courts Administrator in Jefferson City. A listing is a record of a booking, not a finding of guilt.",
+        body: "The jail page lists local bonding agents for Andrew and Buchanan counties, and a full list of qualified bonding agents is available from the Office of State Courts Administrator in Jefferson City.",
         sourceLabel: "Official jail page",
         sourceUrl: "https://www.andrewcountysheriff.org/jail"
       }
@@ -5639,7 +5665,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "Where is the Andrew County Jail?",
-        answer: "400 East Main Street, Savannah, MO 64485."
+        answer:
+          "The jail is at 400 East Main Street, Savannah, MO 64485, and it is open 24 hours a day. The kiosk for adding money is in the Sheriff's Office lobby. To reach the jail administrator by phone, call 816-324-4114."
       }
     ]
   },
@@ -5697,7 +5724,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "What is the Callaway County Sheriff's Office number?",
-        answer: "573-642-7291, answered 24 hours a day."
+        answer:
+          "Call 573-642-7291, which is answered around the clock; the administrative office is open 8:00 a.m. to 5:00 p.m. Jail staff cannot pass messages to inmates, so that line will not get word to someone in custody."
       }
     ]
   },
@@ -5754,7 +5782,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "What is the Saline County Sheriff's Office phone number?",
-        answer: "660-886-5512, answered 24 hours a day."
+        answer:
+          "The main number is 660-886-5512, and someone answers it around the clock. Questions about visitation changes go to a second Sheriff's Office line, 660-886-5511. The office is at 1915 W. Arrow St. in Marshall."
       }
     ]
   },
@@ -5789,7 +5818,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's jail page does not explain how to post bond. Call the Jail Division at 573-243-3551 (option 1). A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's jail page does not explain how to post bond. Call the Jail Division at 573-243-3551 (option 1).",
         sourceLabel: "Official jail information page",
         sourceUrl: "https://www.capecountysheriff.org/inmate-facility-information"
       }
@@ -5812,7 +5841,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "What is the Cape Girardeau County Jail phone number?",
-        answer: "573-243-3551, option 1 for the Jail Division."
+        answer:
+          "Call 573-243-3551 and press option 1 for the Jail Division. Officers do not pass phone messages to detainees, who can make only collect calls through Securus (800-844-6591). Call the Jail Division before going in person for a visit."
       }
     ]
   },
@@ -5870,7 +5900,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "What is the Caldwell County Detention Center phone number?",
-        answer: "816-586-5245."
+        answer:
+          "The Detention Center is at 816-586-5245. Use it for bond information, and before planning a visit or sending mail, because the Sheriff's site has not published visiting or mail rules. Questions about inmate banking can go to Stellar Services at (870) 627-5476."
       }
     ]
   },
@@ -5906,7 +5937,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Bond can be posted 24 hours a day, and every bond condition, including a working GPS monitor, must be met before release. Cash-only bonds take cash or a cashier's check, never a personal check; surety bonds need a professional bond agent. Bonds for people in custody can also be paid online at allpaid.com with the case number and bond amount, for a service fee, and every bond carries a $10 fee. A listing is a record of a booking, not a finding of guilt.",
+        body: "Bond can be posted 24 hours a day, and every bond condition, including a working GPS monitor, must be met before release. Cash-only bonds take cash or a cashier's check, never a personal check; surety bonds need a professional bond agent. Bonds for people in custody can also be paid online at allpaid.com with the case number and bond amount, for a service fee, and every bond carries a $10 fee.",
         sourceLabel: "Official jail division page",
         sourceUrl: "https://www.crawfordcountyso.org/jail-division"
       }
@@ -5965,7 +5996,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's Office lists the licensed bondsmen in Craig County. Bonds that are not filled out or notarized properly are not accepted by the court clerk, and the bondsman is responsible for the paperwork. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's Office lists the licensed bondsmen in Craig County. Bonds that are not filled out or notarized properly are not accepted by the court clerk, and the bondsman is responsible for the paperwork.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://craigcountyso.com/bondsmen"
       }
@@ -6023,7 +6054,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's Office lists the licensed bondsmen in Noble County. Bonds that are not filled out or notarized properly are not accepted by the court clerk, and the bondsman is responsible for the paperwork. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's Office lists the licensed bondsmen in Noble County. Bonds that are not filled out or notarized properly are not accepted by the court clerk, and the bondsman is responsible for the paperwork.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://www.noblecosook.gov/bondsmen"
       }
@@ -6045,7 +6076,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "Where is the Noble County Sheriff's Office?",
-        answer: "721 Cedar Street, Perry, OK 73077."
+        answer:
+          "You will find it at 721 Cedar Street in Perry, OK 73077. Administration works 8:30 a.m. to 4:30 p.m. on weekdays, and dispatch is staffed around the clock. The jail is reached at 580-336-3517, extension 2."
       }
     ]
   },
@@ -6080,7 +6112,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's Office lists the licensed bondsmen in Washington County. Bonds that are not filled out or notarized properly are not accepted by the court clerk, and the bondsman is responsible for the paperwork. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's Office lists the licensed bondsmen in Washington County. Bonds that are not filled out or notarized properly are not accepted by the court clerk, and the bondsman is responsible for the paperwork.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://www.washingtoncosheriff.com/bondsmen"
       }
@@ -6103,7 +6135,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "What is the jail's phone number?",
-        answer: "918-332-4011."
+        answer:
+          "The jail answers at 918-332-4011. Other lines: the Sheriff's Office at 918-332-4000, dispatch around the clock at 918-338-4001, and 918-337-2800 to book an in-house visit."
       }
     ]
   },
@@ -6138,7 +6171,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's jail page does not explain how to post bond. Call the jail at 918-825-6500 to ask. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's jail page does not explain how to post bond. Call the jail at 918-825-6500 to ask.",
         sourceLabel: "Official jail page",
         sourceUrl: "https://www.mayessheriff.org/jail"
       }
@@ -6146,7 +6179,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     faq: [
       {
         question: "How do I video visit someone at the Mayes County jail?",
-        answer: "Use the Prodigylink app or prodigytel.com (1-866-700-4545)."
+        answer:
+          "Video visits happen in the Prodigylink app, on a phone or a computer. You need a Prodigy account, the same one used for phone time, and it can include friends and family. Prodigy's number is 1-866-700-4545."
       },
       {
         question: "How do I put money on a Mayes County inmate's account?",
@@ -6156,10 +6190,6 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "What is the Mayes County jail phone number?",
         answer: "918-825-6500. The Sheriff's Office 24-hour line is 918-825-3535."
-      },
-      {
-        question: "Where is the Mayes County Sheriff's Office?",
-        answer: "1 Court Place, Suite 150, Pryor, OK 74361."
       }
     ]
   },
@@ -6195,7 +6225,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The inmate search does not show bond amounts, and the Sheriff's site does not explain how to post bond. Call the Sheriff's Office at 580-323-1616 to ask about a bond and how to post it. A listing is a record of a booking, not a finding of guilt.",
+        body: "The inmate search does not show bond amounts, and the Sheriff's site does not explain how to post bond. Call the Sheriff's Office at 580-323-1616 to ask about a bond and how to post it.",
         sourceLabel: "Official contact page",
         sourceUrl: "https://custercountysheriffok.gov/contact-us"
       }
@@ -6253,7 +6283,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The inmate search does not show bond amounts. Call the Sheriff's Office at 580-482-0408 to ask about a bond. The Sheriff's Office lists registered bondsmen; a bond that is not filled out or notarized properly will not be accepted by the court clerk, and the defendant can be arrested again. Bonds need case numbers once charges are filed. A listing is a record of a booking, not a finding of guilt.",
+        body: "The inmate search does not show bond amounts. Call the Sheriff's Office at 580-482-0408 to ask about a bond. The Sheriff's Office lists registered bondsmen; a bond that is not filled out or notarized properly will not be accepted by the court clerk, and the defendant can be arrested again. Bonds need case numbers once charges are filed.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://www.jacksoncountyso.com/bondsmen"
       }
@@ -6312,7 +6342,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The inmate search does not show bond amounts. Call the jail at 580-227-4471, option 2, to ask about a bond. The Sheriff's Office lists registered bondsmen; a bond that is not filled out or notarized properly will not be accepted by the court clerk, and the defendant can be arrested again. Bonds need case numbers once charges are filed. A listing is a record of a booking, not a finding of guilt.",
+        body: "The inmate search does not show bond amounts. Call the jail at 580-227-4471, option 2, to ask about a bond. The Sheriff's Office lists registered bondsmen; a bond that is not filled out or notarized properly will not be accepted by the court clerk, and the defendant can be arrested again. Bonds need case numbers once charges are filed.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://www.majorcosheriff.com/bondsmen"
       }
@@ -6371,7 +6401,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The inmate search does not show bond amounts. Call the Sheriff's Office at 580-782-3065 to ask about a bond. The Sheriff's Office lists registered bondsmen; a bond that is not filled out or notarized properly will not be accepted by the court clerk, and the defendant can be arrested again. Bonds need case numbers once charges are filed. A listing is a record of a booking, not a finding of guilt.",
+        body: "The inmate search does not show bond amounts. Call the Sheriff's Office at 580-782-3065 to ask about a bond. The Sheriff's Office lists registered bondsmen; a bond that is not filled out or notarized properly will not be accepted by the court clerk, and the defendant can be arrested again. Bonds need case numbers once charges are filed.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://www.greercountysheriff.org/bondsmen"
       }
@@ -6430,7 +6460,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The inmate search does not show bond amounts. Call the jail at 580-276-3150, option 2, to ask about a bond. The Sheriff's Office lists registered bondsmen; a bond that is not filled out or notarized properly will not be accepted by the court clerk, and the defendant can be arrested again. Bonds need case numbers once charges are filed. A listing is a record of a booking, not a finding of guilt.",
+        body: "The inmate search does not show bond amounts. Call the jail at 580-276-3150, option 2, to ask about a bond. The Sheriff's Office lists registered bondsmen; a bond that is not filled out or notarized properly will not be accepted by the court clerk, and the defendant can be arrested again. Bonds need case numbers once charges are filed.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://www.lovecosheriff.com/bondsmen"
       }
@@ -6488,7 +6518,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The inmate search does not show bond amounts. Call the jail at 918-542-2806 to ask about a bond. The Sheriff's Office lists registered bondsmen; a bond that is not filled out or notarized properly will not be accepted by the court clerk, and the defendant can be arrested again. Bonds need case numbers once charges are filed. A listing is a record of a booking, not a finding of guilt.",
+        body: "The inmate search does not show bond amounts. Call the jail at 918-542-2806 to ask about a bond. The Sheriff's Office lists registered bondsmen; a bond that is not filled out or notarized properly will not be accepted by the court clerk, and the defendant can be arrested again. Bonds need case numbers once charges are filed.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://www.ottawacountysook.gov/bondsmen"
       }
@@ -6546,7 +6576,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The inmate search does not show bond amounts, and the Sheriff's site does not explain how to post bond. Call the jail at 918-682-7851 to ask about a bond and how to post it. A listing is a record of a booking, not a finding of guilt.",
+        body: "The inmate search does not show bond amounts, and the Sheriff's site does not explain how to post bond. Call the jail at 918-682-7851 to ask about a bond and how to post it.",
         sourceLabel: "Official contact page",
         sourceUrl: "https://www.muskogeeso.org/contact-us"
       }
@@ -6604,7 +6634,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The inmate search does not show bond amounts. Call the jail at 918-776-9028 to ask about a bond. The Sheriff's Office lists registered bondsmen; a bond that is not filled out or notarized properly will not be accepted by the court clerk, and the defendant can be arrested again. Bonds need case numbers once charges are filed. A listing is a record of a booking, not a finding of guilt.",
+        body: "The inmate search does not show bond amounts. Call the jail at 918-776-9028 to ask about a bond. The Sheriff's Office lists registered bondsmen; a bond that is not filled out or notarized properly will not be accepted by the court clerk, and the defendant can be arrested again. Bonds need case numbers once charges are filed.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://scsok.org/bondsmen"
       }
@@ -6663,7 +6693,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The inmate search does not show bond amounts. The Court Clerk says cash bonds must be posted in cash, not checks, money orders, or cards, before 3:30 p.m., and bondsmen post bonds at the jail. The bonds desk is at 405-295-6259. A listing is a record of a booking, not a finding of guilt.",
+        body: "The inmate search does not show bond amounts. The Court Clerk says cash bonds must be posted in cash, not checks, money orders, or cards, before 3:30 p.m., and bondsmen post bonds at the jail. The bonds desk is at 405-295-6259.",
         sourceLabel: "Official Court Clerk page",
         sourceUrl: "https://www.canadiancounty.org/157/Court-Clerk"
       }
@@ -6722,7 +6752,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's Office posts a list of licensed bondsmen registered in Carter County. A bond that is not filled out or notarized properly will not be accepted or filed by the court clerk, and the defendant can be arrested again; bonds also need case numbers once charges are filed. The inmate search does not show bond amounts, so call 580-223-6014 to ask. A listing is a record of a booking, not a finding of guilt.",
+        body: "The Sheriff's Office posts a list of licensed bondsmen registered in Carter County. A bond that is not filled out or notarized properly will not be accepted or filed by the court clerk, and the defendant can be arrested again; bonds also need case numbers once charges are filed. The inmate search does not show bond amounts, so call 580-223-6014 to ask.",
         sourceLabel: "Official bondsmen page",
         sourceUrl: "https://www.cartercountysheriff.us/bondsmen"
       }
@@ -7135,7 +7165,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The roster shows the bonds set for each person, including when none is allowed. The county does not post how bonds are paid, so call jail administration at 320-968-8180 to ask. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "The roster shows the bonds set for each person, including when none is allowed. The county does not post how bonds are paid, so call jail administration at 320-968-8180 to ask.",
         sourceLabel: "Official Jail Division page",
         sourceUrl: "https://www.bentoncountymn.gov/220/Jail-Division"
       }
@@ -7194,7 +7224,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "New arrests go to court Monday through Friday at 11 a.m., usually the day after the arrest and sometimes the second day. There is no court on weekends, holidays, or evenings. People released after their first appearance usually leave between 2 and 3 p.m. The county does not post how bail is paid, so call Master Control at 507-377-4683 to ask. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "New arrests go to court Monday through Friday at 11 a.m., usually the day after the arrest and sometimes the second day. There is no court on weekends, holidays, or evenings. People released after their first appearance usually leave between 2 and 3 p.m. The county does not post how bail is paid, so call Master Control at 507-377-4683 to ask.",
         sourceLabel: "Official Adult Detention Center page",
         sourceUrl: "https://www.freeborncountymn.gov/296/Adult-Detention-Center"
       }
@@ -7254,7 +7284,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: 'The roster lists each bail amount set by the court or a warrant, and "ROR" means release on recognizance. The Sheriff\'s Office does not post how bail is paid, so call the jail at 507-831-1375 to ask. A roster entry is a record of arrest, not a finding of guilt.',
+        body: 'The roster lists each bail amount set by the court or a warrant, and "ROR" means release on recognizance. The Sheriff\'s Office does not post how bail is paid, so call the jail at 507-831-1375 to ask.',
         sourceLabel: "Official Jail Roster page",
         sourceUrl:
           "https://www.cottonwoodcountymn.gov/departments/courts___legal/sheriff/jail_roster.php"
@@ -7317,7 +7347,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "On weekdays from 8:30 a.m. to 4:30 p.m., post bail for a Hubbard County charge at the Clerk of Court on the first floor of the Court House. After hours, or for another county's charge, post it in cash at the Detention Center, which cannot make change. A court-approved bondsman can also help. A listing is a record of a booking, not a finding of guilt.",
+        body: "On weekdays from 8:30 a.m. to 4:30 p.m., post bail for a Hubbard County charge at the Clerk of Court on the first floor of the Court House. After hours, or for another county's charge, post it in cash at the Detention Center, which cannot make change. A court-approved bondsman can also help.",
         sourceLabel: "Official bail page",
         sourceUrl:
           "https://www.hubbardcounty.gov/index.asp?SEC={E17333A0-C576-4828-9075-8A04AD64DE56}"
@@ -7340,7 +7370,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "What is the jail's phone number?",
-        answer: "218-732-2512."
+        answer:
+          "For the jail, call 218-732-2512. The Sheriff's Office and dispatch use a different number, 218-732-3331. The jail is in the Law Enforcement Center at 203 Court Avenue in Park Rapids, north of the Government Center."
       }
     ]
   },
@@ -7375,7 +7406,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Bail on warrants can be posted at the dispatch center inside the jail, 24 hours a day, and a bail bond agent can help. A listing is a record of a booking, not a finding of guilt.",
+        body: "Bail on warrants can be posted at the dispatch center inside the jail, 24 hours a day, and a bail bond agent can help.",
         sourceLabel: "Official jail page",
         sourceUrl: "https://www.kanabeccountymn.gov/departments/jail.php"
       }
@@ -7387,15 +7418,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I leave a message for a Kanabec County inmate?",
-        answer: "Call 320-515-2209 and follow the prompts."
-      },
-      {
-        question: "Where do I send mail to a Kanabec County inmate?",
-        answer: "Kanabec County Jail, 100 S. Vine, Mora, MN 55051."
+        answer:
+          "Messages for an inmate are left at 320-515-2209. That line is separate from the jail's own number, 320-679-8402, which is answered around the clock."
       },
       {
         question: "Where can I post bail in Kanabec County?",
-        answer: "At the dispatch center inside the jail, 24 hours a day."
+        answer:
+          "Bail on warrants can be posted at the dispatch center inside the jail, at 100 S. Vine in Mora, 24 hours a day. A bail bond agent can also help. The jail answers at 320-679-8402 around the clock if you have questions first."
       }
     ]
   },
@@ -7430,7 +7459,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's site does not explain how to post bail; call the jail at 320-693-5415. Sentenced inmates are released after 8 a.m. on their release date and can be picked up at the jail entrance. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "The Sheriff's site does not explain how to post bail; call the jail at 320-693-5415. Sentenced inmates are released after 8 a.m. on their release date and can be picked up at the jail entrance.",
         sourceLabel: "Official inmate release times page",
         sourceUrl: "https://www.meekercountymn.gov/305/Inmate-Release-Times"
       }
@@ -7447,11 +7476,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I leave a message for a Meeker County inmate?",
-        answer: "Call 320-434-1240 and leave a short voicemail."
+        answer:
+          "Inmates cannot take incoming calls, but you can leave a short voicemail at 320-434-1240. Keep in mind that calls, texts, and video messages at this jail are recorded."
       },
       {
         question: "When are sentenced inmates released?",
-        answer: "After 8 a.m. on their release date, at the jail entrance."
+        answer:
+          "Sentenced inmates are let out after 8 a.m. on their release date, and whoever is picking them up can meet them at the jail entrance. The jail is on the main floor of the Justice Center at 325 N Sibley Avenue in Litchfield; its number is 320-693-5415."
       }
     ]
   },
@@ -7486,7 +7517,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The jail page does not explain how to post bail; call 218-643-1205. Charge descriptions on this page are shown as the county's report prints them, which can cut long descriptions short; the statute number is complete. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "The jail page does not explain how to post bail; call 218-643-1205. Charge descriptions on this page are shown as the county's report prints them, which can cut long descriptions short; the statute number is complete.",
         sourceLabel: "Official Jail page",
         sourceUrl: "https://wilkincounty.gov/countyjail"
       }
@@ -7502,7 +7533,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "Where is the Wilkin County Jail?",
-        answer: "515 Dacotah Ave, Breckenridge, MN 56520."
+        answer:
+          "The jail is at 515 Dacotah Ave, Breckenridge, MN 56520, and answers at 218-643-1205. Visits have to be scheduled online through Inmate Canteen before you come; staff do not schedule them by phone. Call before mailing anything to that address."
       },
       {
         question: "Why do some charge descriptions look cut off?",
@@ -7542,7 +7574,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Bail can be posted once the court has set an amount. Pay it in cash at the Court Administration Office in the Roseau County Court House, 606 5th Ave SW, Room 20, from 8 a.m. to 4:30 p.m. on weekdays; at other times, post it at the jail. Bail on another county's case must be posted at the Detention Center, and a bail bond agent can help. A listing is a record of a booking, not a finding of guilt.",
+        body: "Bail can be posted once the court has set an amount. Pay it in cash at the Court Administration Office in the Roseau County Court House, 606 5th Ave SW, Room 20, from 8 a.m. to 4:30 p.m. on weekdays; at other times, post it at the jail. Bail on another county's case must be posted at the Detention Center, and a bail bond agent can help.",
         sourceLabel: "Official Detention Center page",
         sourceUrl: "https://www.roseaucountymn.gov/government/offices/sheriff/detention_center.php"
       }
@@ -7550,7 +7582,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     faq: [
       {
         question: "Where is the Roseau County Detention Center?",
-        answer: "604 5th Ave SW, Roseau, MN 56751."
+        answer:
+          "The Detention Center is at 604 5th Ave SW, Roseau, MN 56751. The Sheriff's Office, which runs it, answers at 218-463-1421 and is open 8 a.m. to 4:30 p.m. on weekdays. The Court House, where bail is paid on weekdays, is at 606 5th Ave SW."
       },
       {
         question: "How do I post bail in Roseau County?",
@@ -7564,7 +7597,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "Can children come into the detention area?",
-        answer: "No. No one under 18 is allowed into the detention area."
+        answer:
+          "No. Nobody under 18 is allowed into the detention area. The Sheriff's page links video visitation through Inmate Canteen but posts no hours or rules for it, so call the Sheriff's Office at 218-463-1421 to ask what is possible for a child."
       }
     ]
   },
@@ -7602,7 +7636,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The inmate list does not show bail amounts, and the county site does not explain how to post bail. Call the Sheriff's Office at 218-694-6226 to ask about bail. A listing is a record of a booking, not a finding of guilt.",
+        body: "The inmate list does not show bail amounts, and the county site does not explain how to post bail. Call the Sheriff's Office at 218-694-6226 to ask about bail.",
         sourceLabel: "Official Sheriff's Office page",
         sourceUrl: "https://clearwatercountymn.gov/sheriff"
       }
@@ -7660,7 +7694,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The roster lists each person's bail as the jail records it, such as a surety bond with or without conditions. The site does not explain how to post it; call the jail at 507-375-1206. A listing is a record of a booking, not a finding of guilt.",
+        body: "The roster lists each person's bail as the jail records it, such as a surety bond with or without conditions. The site does not explain how to post it; call the jail at 507-375-1206.",
         sourceLabel: "Official county jail page",
         sourceUrl: "https://www.watonwancountymn.gov/204/The-County-Jail"
       }
@@ -7717,7 +7751,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The roster lists the bail set for each person when there is one. The Sheriff's Office does not post how bail is paid, so call the jail at 507-637-1313 to ask. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "The roster lists the bail set for each person when there is one. The Sheriff's Office does not post how bail is paid, so call the jail at 507-637-1313 to ask.",
         sourceLabel: "Official In Custody page",
         sourceUrl: "https://redwoodcounty-mn.gov/departments/sheriffs-office/in-custody/"
       }
@@ -7776,7 +7810,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's Office does not post how to post bail. Call the jail at 507-295-5290 to ask about an inmate's bail and how to pay it. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "The Sheriff's Office does not post how to post bail. Call the jail at 507-295-5290 to ask about an inmate's bail and how to pay it.",
         sourceLabel: "Official jail information guide",
         sourceUrl: "https://www.co.nobles.mn.us/departments/sheriff/nobles-county-jail/"
       }
@@ -7835,7 +7869,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Bail is posted 24 hours a day at the in-custody records window in the Public Safety Facility, after weapons screening. Bring the case or warrant number and the exact amount in cash; the jail makes no change, has no cash machine, and does not take checks or cards. A bonding agency can post a bond instead, but the jail will not refer you to one. For bail information by phone, call 612-348-5112 with the detainee's full name and date of birth. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "Bail is posted 24 hours a day at the in-custody records window in the Public Safety Facility, after weapons screening. Bring the case or warrant number and the exact amount in cash; the jail makes no change, has no cash machine, and does not take checks or cards. A bonding agency can post a bond instead, but the jail will not refer you to one. For bail information by phone, call 612-348-5112 with the detainee's full name and date of birth.",
         sourceLabel: "Official jail page",
         sourceUrl: "https://www.hennepinsheriff.org/jail-warrants/jail"
       }
@@ -7894,7 +7928,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Bail is posted at the courthouse reception desk, 171 West 3rd Street, Monday through Friday from 8 a.m. to 4 p.m., or at the jail's North Lobby, 203 West 3rd Street, on nights and weekends. Questions about court dates and fines go to Winona County Court Administration at 507-615-5183. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "Bail is posted at the courthouse reception desk, 171 West 3rd Street, Monday through Friday from 8 a.m. to 4 p.m., or at the jail's North Lobby, 203 West 3rd Street, on nights and weekends. Questions about court dates and fines go to Winona County Court Administration at 507-615-5183.",
         sourceLabel: "Official Sheriff's Office FAQ",
         sourceUrl: "https://www.winonacounty.gov/Faq.aspx?QID=152"
       }
@@ -7953,7 +7987,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Bail is posted in the public lobby. Press the intercom, say who you are bailing out and how much, and wait for staff before you put money into the Turnkey kiosk. If the court order allows it, a bail bondsman can post the bond instead. Release takes several steps after bail is paid, so the person may not walk out right away. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "Bail is posted in the public lobby. Press the intercom, say who you are bailing out and how much, and wait for staff before you put money into the Turnkey kiosk. If the court order allows it, a bail bondsman can post the bond instead. Release takes several steps after bail is paid, so the person may not walk out right away.",
         sourceLabel: "Official bail page",
         sourceUrl: "https://claycountymn.gov/1493/How-to-Post-Bail-at-the-Correctional-Fac"
       }
@@ -8071,7 +8105,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's Office does not post bail steps on its jail pages. Pretrial release can be reached at 515-875-5750, and court dates, times, and rooms come from the Clerk of Court at 515-286-3765. Jail court hearings can be watched on closed-circuit television in the jail lobby. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "The Sheriff's Office does not post bail steps on its jail pages. Pretrial release can be reached at 515-875-5750, and court dates, times, and rooms come from the Clerk of Court at 515-286-3765. Jail court hearings can be watched on closed-circuit television in the jail lobby.",
         sourceLabel: "Official jail how-do-I page",
         sourceUrl: "https://www.polkcountyiowa.gov/county-sheriff/how-do-i/jail-how-do-i/"
       }
@@ -8130,7 +8164,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Call 712-279-6040 to confirm a bond amount and the conditions of release. A cash bond is posted with the Woodbury County Clerk of Court, Monday through Friday from 8 a.m. to 4:30 p.m., and at the jail after hours. Approved bondsmen are listed in the local yellow pages. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "Call 712-279-6040 to confirm a bond amount and the conditions of release. A cash bond is posted with the Woodbury County Clerk of Court, Monday through Friday from 8 a.m. to 4:30 p.m., and at the jail after hours. Approved bondsmen are listed in the local yellow pages.",
         sourceLabel: "Official jail page",
         sourceUrl: "https://www.woodburycountyiowa.gov/sheriff/jail/"
       }
@@ -8189,7 +8223,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The jail portal lists each charge, warrant, or hold with its bond: cash only, cash or surety, or no bond. Call the Sheriff's Office at 563-242-9211 to confirm an amount and how to post it. An inmate can also have money from their own account released to post their own bond. A listing is a record of a hold, not a finding of guilt.",
+        body: "The jail portal lists each charge, warrant, or hold with its bond: cash only, cash or surety, or no bond. Call the Sheriff's Office at 563-242-9211 to confirm an amount and how to post it. An inmate can also have money from their own account released to post their own bond.",
         sourceLabel: "Official inmate money page",
         sourceUrl: "https://www.clintoncounty-ia.gov/sheriff/inmate_money/"
       }
@@ -8248,7 +8282,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The site does not explain how to post bond. Call 712-364-3146 to ask about a bond amount and how to pay it. A listing is a record of a booking, not a finding of guilt.",
+        body: "The site does not explain how to post bond. Call 712-364-3146 to ask about a bond amount and how to pay it.",
         sourceLabel: "Official FAQ page",
         sourceUrl: "https://www.idacountysheriff.us/faqs"
       }
@@ -8256,11 +8290,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     faq: [
       {
         question: "When can I visit someone at the Ida County Jail?",
-        answer: "Thursday afternoons from 2 to 4 p.m., except holidays."
+        answer:
+          "Visiting is on Thursday afternoons from 2 to 4 p.m., and there are no visits when a holiday lands on a Thursday. A visit on any other day must be cleared by the Sheriff or jail staff. People who were held in the Ida County Jail within the last six months cannot visit."
       },
       {
         question: "How do I put money on an Ida County inmate's account?",
-        answer: "Online at mycarepack.com. The jail does not take cash."
+        answer:
+          "Deposits to the commissary account are made online through mycarepack; cash is not taken at the jail. Orders collected on Tuesdays are delivered that Friday. The Sheriff's Office can apply money in the account to what the inmate owes it, such as housing or medical charges."
       },
       {
         question: "Where do I send a letter to an Ida County inmate?",
@@ -8268,7 +8304,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I post bond in Ida County?",
-        answer: "Call 712-364-3146; the site does not post bond steps."
+        answer:
+          "There are no bond instructions on the Sheriff's site. To learn a bond amount and how to pay it, call the Sheriff's Office at 712-364-3146."
       }
     ]
   },
@@ -8303,7 +8340,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The jail portal lists each charge, warrant, or hold with its bond, but the county site does not explain how to post bond. Call the jail at 641-684-4350 to ask. A listing is a record of a booking, not a finding of guilt.",
+        body: "The jail portal lists each charge, warrant, or hold with its bond, but the county site does not explain how to post bond. Call the jail at 641-684-4350 to ask.",
         sourceLabel: "Official Sheriff and Jail page",
         sourceUrl: "https://www.wapellocounty.org/sheriff_and_jail/"
       }
@@ -8361,7 +8398,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The jail portal lists each charge, warrant, or hold with its bond: cash only, cash or surety, cash in the defendant's name only, or no bond. Call the jail at 641-754-6380 to confirm an amount and how to post it. A listing is a record of a hold, not a finding of guilt.",
+        body: "The jail portal lists each charge, warrant, or hold with its bond: cash only, cash or surety, cash in the defendant's name only, or no bond. Call the jail at 641-754-6380 to confirm an amount and how to post it.",
         sourceLabel: "Official jail page",
         sourceUrl: "https://www.marshallcountysheriff.com/jail/"
       }
@@ -8715,7 +8752,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The roster shows the bond listed for each booking, but the Sheriff's Department does not post how bonds are paid. Call 870-368-4203 to confirm the amount and how to post it. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "The roster shows the bond listed for each booking, but the Sheriff's Department does not post how bonds are paid. Call 870-368-4203 to confirm the amount and how to post it.",
         sourceLabel: "Official inmate roster",
         sourceUrl: "https://www.izardcountysheriff.org/roster-choose"
       }
@@ -8774,7 +8811,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The site does not explain how to post bond. Call 870-578-2116 to ask about a bond amount and how to pay it. A listing is a record of a booking, not a finding of guilt.",
+        body: "The site does not explain how to post bond. Call 870-578-2116 to ask about a bond amount and how to pay it.",
         sourceLabel: "Official detention center page",
         sourceUrl: "https://www.poinsettsheriffar.gov/detention-center"
       }
@@ -8782,7 +8819,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     faq: [
       {
         question: "How do I visit someone at the Poinsett County Detention Center?",
-        answer: "Visiting rules are not posted online. Call 870-578-2116."
+        answer:
+          "Visiting hours and rules are not on the Sheriff's website. Call the Sheriff's Office at 870-578-2116 before you go; office hours are 8:30 a.m. to 4:30 p.m. on weekdays. Only medications, Bibles, and eyeglasses or contacts can be dropped off for an inmate."
       },
       {
         question: "How do I put money on a Poinsett County inmate's account?",
@@ -8796,7 +8834,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "How do I post bond in Poinsett County?",
-        answer: "Call 870-578-2116; the site does not post bond steps."
+        answer:
+          "How bond is paid has not been posted by the Sheriff's Office. Ask at 870-578-2116 for the bond amount and the way to pay it. Office hours there are 8:30 a.m. to 4:30 p.m. on weekdays."
       }
     ]
   },
@@ -8831,7 +8870,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: 'Most warrants carry a bond set by the court; on a "No Bond" warrant the person stays in custody until seeing a judge. The Sheriff\'s Office takes cash or a surety bond from a licensed bail bonding company, and generally does not accept release on own recognizance or a property bond. Call 870-423-2901 for warrant and bond information. A listing is a record of a booking, not a finding of guilt.',
+        body: 'Most warrants carry a bond set by the court; on a "No Bond" warrant the person stays in custody until seeing a judge. The Sheriff\'s Office takes cash or a surety bond from a licensed bail bonding company, and generally does not accept release on own recognizance or a property bond. Call 870-423-2901 for warrant and bond information.',
         sourceLabel: "Official FAQ page",
         sourceUrl: "https://www.carrollcountysheriffar.gov/frequently-asked-questions"
       }
@@ -8889,7 +8928,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Most warrants carry a bond set by the court, which has to be posted before release. The Sheriff's Office takes cash or a surety bond from a licensed bail bonding company; it does not accept release on own recognizance or property bonds. Someone held on a no-bond warrant stays in jail until they see a judge. The roster does not show bond amounts, so call 870-238-5700 to ask. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "Most warrants carry a bond set by the court, which has to be posted before release. The Sheriff's Office takes cash or a surety bond from a licensed bail bonding company; it does not accept release on own recognizance or property bonds. Someone held on a no-bond warrant stays in jail until they see a judge. The roster does not show bond amounts, so call 870-238-5700 to ask.",
         sourceLabel: "Official frequently asked questions",
         sourceUrl: "https://www.crosscountysheriff.org/frequently-asked-questions"
       }
@@ -8948,7 +8987,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The roster shows the bond amounts listed for each person. The Sheriff's Office does not post how bonds are paid, so call the jail at 501-676-6494 to ask. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "The roster shows the bond amounts listed for each person. The Sheriff's Office does not post how bonds are paid, so call the jail at 501-676-6494 to ask.",
         sourceLabel: "Official Jail Roster page",
         sourceUrl: "https://www.lonokeso.org/JailLog/JailLog.html"
       }
@@ -9006,7 +9045,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The roster does not list bond amounts, and the Sheriff's Office does not post how bonds are paid. Call the jail at 870-612-6880 to ask. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "The roster does not list bond amounts, and the Sheriff's Office does not post how bonds are paid. Call the jail at 870-612-6880 to ask.",
         sourceLabel: "Official visitation and jail page",
         sourceUrl: "https://www.independencesheriff.org/visitationRulesAndSchedule"
       }
@@ -9017,17 +9056,14 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         answer: "At 569 W Main St., Batesville, AR 72501. The jail's number is 870-612-6880."
       },
       {
-        question: "How do I put money on an Independence County inmate's account?",
-        answer: "The Sheriff's Office points to JailATM for deposits."
-      },
-      {
         question: "How do I pick up an inmate's property?",
         answer:
           "The inmate must fill out a property release form naming you. Property is released Monday, Thursday, and Friday from 8 a.m. to 3 p.m., and you need a photo ID."
       },
       {
         question: "Can I drop off items for an Independence County inmate?",
-        answer: "No, not unless jail administration has approved it first."
+        answer:
+          "Not without approval. The jail accepts property for an inmate only when jail administration has approved it ahead of time, so call the jail at 870-612-6880 and ask before you bring anything."
       }
     ]
   },
@@ -9062,7 +9098,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's site does not explain how to post bond. Call 870-446-5124 to ask about a bond and how to post it. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "The Sheriff's site does not explain how to post bond. Call 870-446-5124 to ask about a bond and how to post it.",
         sourceLabel: "Official Sheriff's site",
         sourceUrl: "https://www.newtoncountysheriff.org/"
       }
@@ -9070,15 +9106,18 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     faq: [
       {
         question: "What is the phone number for the Newton County Sheriff's Office?",
-        answer: "870-446-5124."
+        answer:
+          "Call 870-446-5124. Because its site does not cover visiting, inmate money, mail, or bond, that number is where all of those questions go. Administrative hours are 8 a.m. to 2 p.m. on weekdays."
       },
       {
         question: "Where is the Newton County Sheriff's Office?",
-        answer: "300 North Spring St., Jasper, AR 72641."
+        answer:
+          "The office is at 300 North Spring St. in Jasper, AR 72641. Its mailing address is different: P.O. Box 312, Jasper, AR 72641. Call 870-446-5124 before you send anything to an inmate, since no mail rules are posted."
       },
       {
         question: "When is the Sheriff's administrative office open?",
-        answer: "Monday through Friday, 8 a.m. to 2 p.m."
+        answer:
+          "Administrative hours are Monday through Friday, 8 a.m. to 2 p.m. The office can be reached at 870-446-5124."
       },
       {
         question: "How do I visit someone at the Newton County Jail?",
@@ -9117,7 +9156,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "For court information on people held on felony charges, the Sheriff points to the Arkansas courts' public case search; for misdemeanor charges, call the District Court office at 870-448-5411, 8 a.m. to 4 p.m. on weekdays. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "For court information on people held on felony charges, the Sheriff points to the Arkansas courts' public case search; for misdemeanor charges, call the District Court office at 870-448-5411, 8 a.m. to 4 p.m. on weekdays.",
         sourceLabel: "Official Jail Roster page",
         sourceUrl: "https://www.searcycountysheriff.org/jail-roster"
       }
@@ -9125,11 +9164,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     faq: [
       {
         question: "What is the phone number for the Searcy County Sheriff's Office?",
-        answer: "870-448-2340, answered 24 hours a day."
+        answer:
+          "Reach the Sheriff's Office at 870-448-2340 at any hour; administrative staff work 8 a.m. to 4 p.m. on weekdays. For court information on a misdemeanor charge, the number is the District Court office, 870-448-5411."
       },
       {
         question: "Where is the Searcy County Sheriff's Office?",
-        answer: "301 Factory Road, Marshall, AR 72650."
+        answer:
+          "Its street address is 301 Factory Road, Marshall, AR 72650. Mail for the office goes to PO Box 812, Marshall, AR 72650. The site posts no inmate mail rules, so call 870-448-2340 before sending anything to someone in the jail."
       },
       {
         question: "How do I check court dates for a misdemeanor charge?",
@@ -9172,7 +9213,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Cash bonds for the Detention Facility are processed by the Sheriff's Judicial Division in the basement of the Pulaski County Courthouse, 401 West Markham, during courthouse hours (501-340-8450). A listing is a record of a booking, not a finding of guilt.",
+        body: "Cash bonds for the Detention Facility are processed by the Sheriff's Judicial Division in the basement of the Pulaski County Courthouse, 401 West Markham, during courthouse hours (501-340-8450).",
         sourceLabel: "Official Judicial Division page",
         sourceUrl: "https://pcso.org/enforcement/judicial-division/"
       }
@@ -9190,11 +9231,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "Where is the Pulaski County Regional Detention Facility?",
-        answer: "3201 West Roosevelt Road, Little Rock, AR 72204."
+        answer:
+          "The facility is at 3201 West Roosevelt Road, Little Rock, AR 72204. Two things happen elsewhere: cash bonds are processed in the basement of the Pulaski County Courthouse at 401 West Markham, and inmate letters are mailed to an address in Conway."
       },
       {
         question: "What is the non-emergency number?",
-        answer: "501-340-7001."
+        answer:
+          "For non-emergencies, call 501-340-7001; choose option 1 for visitation. Cash bond questions go to the Sheriff's Judicial Division at the courthouse, 501-340-8450."
       }
     ]
   },
@@ -9292,7 +9335,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "A person can be released on their own recognizance, through a private bonding company, or by posting a property bond or a cash bond, depending on the charge. Call the jail at 870-352-2002 to find out the bond required for a particular person. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "A person can be released on their own recognizance, through a private bonding company, or by posting a property bond or a cash bond, depending on the charge. Call the jail at 870-352-2002 to find out the bond required for a particular person.",
         sourceLabel: "Official frequently asked questions",
         sourceUrl: "https://www.dallascosoar.gov/faq-s"
       }
@@ -9314,7 +9357,8 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         question: "Does the Dallas County Jail hold women?",
-        answer: "No. The Dallas County Jail holds men only."
+        answer:
+          "No. The jail in Fordyce holds men only, and the county does not house women. If you are trying to find out where someone is being held, call the Sheriff's Office at 870-352-2002, Monday through Friday from 8 a.m. to 4:30 p.m."
       }
     ]
   },
@@ -9349,7 +9393,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The roster shows the bond listed for each booking, but the Sheriff's Office does not post how bonds are paid. Call 870-777-6727 to confirm the amount and how to post it. A roster entry is a record of arrest, not a finding of guilt.",
+        body: "The roster shows the bond listed for each booking, but the Sheriff's Office does not post how bonds are paid. Call 870-777-6727 to confirm the amount and how to post it.",
         sourceLabel: "Official inmate roster",
         sourceUrl: "https://www.hempsteadcountysheriff.org/roster-choose"
       }

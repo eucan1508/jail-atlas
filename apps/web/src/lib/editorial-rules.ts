@@ -96,7 +96,14 @@ const officialHosts = new Set([
   "websrv.myfloridacounty.com",
   "pubapps.fdc.myflorida.com",
   "www.fdc.myflorida.com",
-  "www.iowacourts.state.ia.us"
+  "www.iowacourts.state.ia.us",
+  // County governments that publish on a .org address.
+  "app.miottawa.org",
+  "ucnj.org",
+  // Maricopa County Sheriff's Office, Arizona.
+  "mcso.org",
+  // The Postal Service publishes its mailing standards on this host.
+  "pe.usps.com"
 ]);
 
 export function isOfficialHost(url: string): boolean {
