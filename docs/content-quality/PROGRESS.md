@@ -138,3 +138,8 @@ that county. Measured with phases 3 to 5 in `audit/phase5-local.json`.
 
 - Publisher identity on the About page: on hold by the owner's decision.
 - Cloudflare email obfuscation creates a link that returns 404 to crawlers.
+
+## Independent review of phases 2 and 3
+
+A separate reviewer read the state guides, charge guides, and glossary in three passes and returned
+243 findings. What was fixed, kept, and left open is in `EDITORIAL_REVIEW.md`.
