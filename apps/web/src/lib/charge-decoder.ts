@@ -46,7 +46,7 @@ const terms: readonly Term[] = [
     term: "DWI",
     pattern: /\bDWI\b/i,
     meaning: "Driving while intoxicated by alcohol or drugs.",
-    states: ["texas", "arkansas", "missouri", "iowa", "kansas", "alabama"]
+    states: ["texas", "arkansas", "missouri"]
   },
   {
     term: "DWI",
@@ -427,7 +427,7 @@ const terms: readonly Term[] = [
     term: "Bail jumping",
     pattern: /\bBAIL JUMP/i,
     meaning:
-      "Breaking a condition of release on bond. It is a misdemeanor when the underlying charge is a misdemeanor and a felony when it is a felony (Wis. Stat. 946.49).",
+      "A Class A misdemeanor when the underlying charge is a misdemeanor and a Class H felony when the underlying charge is a felony (Wis. Stat. 946.49).",
     states: ["wisconsin"]
   },
   {
@@ -449,8 +449,7 @@ const terms: readonly Term[] = [
   {
     term: "Habitual offender",
     pattern: /HABITUAL OFFENDER/i,
-    meaning:
-      "A sentence enhancement sought because of earlier felony convictions, not a separate crime (IC 35-50-2-8).",
+    meaning: "A sentence enhancement, not a separate crime (IC 35-50-2-8).",
     states: ["indiana"]
   },
   // Louisiana (R.S. 14:2).
@@ -473,21 +472,21 @@ const terms: readonly Term[] = [
     term: "Youthful offender",
     pattern: /YOUTHFUL OFFENDER|\bY\.?O\.?\b(?= STATUS| ADJ)/i,
     meaning:
-      "A person charged with a crime committed as a minor may, if the court agrees, be handled as a youthful offender and not on the original charge (Ala. Code 15-19-1).",
+      "A status under Alabama's Youthful Offender Act (Ala. Code 15-19-1). Commitment for a youthful offender is capped at three years (Ala. Code 15-19-6).",
     states: ["alabama"]
   },
   {
     term: "Habitual felony offender",
     pattern: /HABITUAL FELONY OFFENDER/i,
     meaning:
-      "A prior felony conviction raises the punishment range for a new felony (Ala. Code 13A-5-9).",
+      "A sentencing provision of Alabama's Habitual Felony Offender law (Ala. Code 13A-5-9), not a separate crime.",
     states: ["alabama"]
   },
   {
     term: "Possession of marijuana, first degree",
     pattern: /MARI[JH]UANA\s*(?:-\s*)?(?:1ST|FIRST|I\b)/i,
     meaning:
-      "Possession for something other than personal use, or for personal use after an earlier conviction. It is a felony (Ala. Code 13A-12-213).",
+      "Unlawful possession of marihuana in the first degree, a felony (Ala. Code 13A-12-213).",
     states: ["alabama"]
   },
   {
@@ -499,8 +498,7 @@ const terms: readonly Term[] = [
   {
     term: "Domestic violence, third degree",
     pattern: /DOMESTIC VIOLENCE\s*(?:-\s*)?(?:3RD|THIRD|III\b)/i,
-    meaning:
-      "An offense such as third-degree assault, menacing, or harassment committed against a spouse, household member, or dating partner (Ala. Code 13A-6-132).",
+    meaning: "Domestic violence in the third degree, the offense set out in Ala. Code 13A-6-132.",
     states: ["alabama"]
   },
   // Oklahoma (21 O.S. 51.1; 47 O.S. 11-902).
@@ -523,15 +521,14 @@ const terms: readonly Term[] = [
     term: "Persistent offender",
     pattern: /PERSISTENT OFFENDER/i,
     meaning:
-      "A person found guilty of two or more felonies committed at different times; the finding can raise the sentence range (RSMo 558.016).",
+      "A finding under Missouri's prior and persistent offender statute (RSMo 558.016), not a separate crime.",
     states: ["missouri"]
   },
   // North Carolina (G.S. 15A-305).
   {
     term: "OFA",
     pattern: /\bOFA\b/,
-    meaning:
-      "Order for arrest: a judge's order to take a person into custody, often issued after a missed court date (G.S. 15A-305).",
+    meaning: "Order for arrest (G.S. 15A-305).",
     states: ["north-carolina"]
   }
 ];
@@ -923,7 +920,7 @@ export const offenseLevels: Partial<Record<CoverageState, OffenseLevelGuide>> = 
   arkansas: {
     source:
       "Arkansas Code section 5-4-401, as set out in Arkansas Sentencing Commission tables filed with the General Assembly",
-    note: "Prison and jail terms only. Fines are set separately and are not listed here.",
+    note: "Prison and jail terms only. Fines are not listed here.",
     levels: [
       { name: "Class C misdemeanor", meaning: "Up to 30 days in jail." },
       { name: "Class B misdemeanor", meaning: "Up to 90 days in jail." },
@@ -943,8 +940,8 @@ export const offenseLevels: Partial<Record<CoverageState, OffenseLevelGuide>> = 
     ]
   },
   oklahoma: {
-    source: "Oklahoma Statutes Title 21, sections 4 to 10 and 20A to 20P",
-    note: "Oklahoma gave its felonies lettered classes on January 1, 2026. Several of the new sections have already been amended, so confirm the class of a specific charge with the court.",
+    source: "Oklahoma Statutes Title 21, sections 4 to 6, 10, and 20A",
+    note: "Oklahoma gave its felonies lettered classes on January 1, 2026. Several of the new sections have more than one 2026 version, so the class of a specific charge is best read from the court record.",
     levels: [
       {
         name: "Misdemeanor",
@@ -957,16 +954,15 @@ export const offenseLevels: Partial<Record<CoverageState, OffenseLevelGuide>> = 
       { name: "Class C2 felony", meaning: "Up to seven years." },
       { name: "Class C1 felony", meaning: "Up to eight years." },
       {
-        name: "Class B1 to B6 and A1 to A3 felonies",
-        meaning: "The penalty is the one written in the offense's own statute."
-      },
-      { name: "Class Y felony", meaning: "First-degree murder." }
+        name: "Class B1 to B6, A1 to A3, and Y felonies",
+        meaning: "Most of these classes point back to the offense's own statute for the penalty."
+      }
     ]
   },
   missouri: {
     source: "Missouri Revised Statutes sections 558.011, 558.002, and 557.021",
     levels: [
-      { name: "Infraction", meaning: "No jail time. A fine of up to $400." },
+      { name: "Infraction", meaning: "A fine of up to $400." },
       { name: "Class D misdemeanor", meaning: "No jail time; a fine only." },
       { name: "Class C misdemeanor", meaning: "Up to 15 days in jail and a $750 fine." },
       { name: "Class B misdemeanor", meaning: "Up to six months in jail and a $1,000 fine." },
@@ -1008,8 +1004,8 @@ export const offenseLevels: Partial<Record<CoverageState, OffenseLevelGuide>> = 
   },
   tennessee: {
     source:
-      "Tennessee Code Annotated sections 40-35-110 and 40-35-111, as summarized in Tennessee Attorney General Opinion 16-03",
-    note: "For felonies the full range is shown. The range that applies to a particular person is narrower and depends on prior convictions.",
+      "Tennessee Code Annotated sections 40-35-110 and 40-35-111, as summarized in Tennessee Attorney General and court opinions",
+    note: "For felonies the full range is shown. The range that applies to a particular person is narrower and depends on the offender's range (Range I, II, or III).",
     levels: [
       { name: "Class C misdemeanor", meaning: "Up to 30 days in jail and a $50 fine." },
       { name: "Class B misdemeanor", meaning: "Up to six months in jail and a $500 fine." },
@@ -1066,7 +1062,7 @@ export const offenseLevels: Partial<Record<CoverageState, OffenseLevelGuide>> = 
   },
   wisconsin: {
     source: "Wisconsin Statutes sections 939.50, 939.51, and 973.01",
-    note: "A felony sentence to prison is split into confinement followed by extended supervision. The felony figures below are the most that the two parts can add up to.",
+    note: "A felony sentence to prison is split into confinement followed by extended supervision (Wis. Stat. 973.01). The felony figures below are the maximum terms of imprisonment in Wis. Stat. 939.50.",
     levels: [
       { name: "Class C misdemeanor", meaning: "Up to 30 days in jail and a $500 fine." },
       { name: "Class B misdemeanor", meaning: "Up to 90 days in jail and a $1,000 fine." },

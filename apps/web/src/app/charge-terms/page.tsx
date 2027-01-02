@@ -9,7 +9,7 @@ import { absoluteUrl, createPageMetadata } from "@/lib/site";
 
 const path = "/charge-terms/";
 const description =
-  "Plain-English meanings for the abbreviations on county jail rosters: FTA, PCS, DWLS, capias, mittimus, ICE hold, and more, with a guide for each state.";
+  "Plain-English meanings for the abbreviations on county jail rosters: FTA, PCS, DWLS, capias, mittimus, ICE hold, and more, with a guide for each covered state.";
 
 export const metadata = createPageMetadata({
   path,
@@ -26,7 +26,7 @@ const groups: readonly Readonly<{ id: string; heading: string; lede: string; ter
     {
       id: "court",
       heading: "Warrants, holds, and court orders",
-      lede: "These describe why the person is being held, which is often not a new crime at all.",
+      lede: "These describe why the person is being held, which is often not a new crime.",
       terms: [
         "FTA",
         "FTP",
@@ -119,9 +119,9 @@ export default async function ChargeTermsIndexPage() {
         summary={
           <p>
             Jail rosters print charges the way the booking system stores them: clipped, abbreviated,
-            and often led by a statute number. This glossary covers the shorthand that means the
-            same thing in every state. Offense classes, penalties, and statute numbers differ by
-            state and have their own pages, listed at the end.
+            and often starting with a statute number. This glossary covers shorthand used across
+            states. Offense classes, penalties, and statute numbers differ by state and have their
+            own pages, listed at the end.
           </p>
         }
       />

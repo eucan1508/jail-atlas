@@ -43,7 +43,7 @@ export const chargeGuides: Record<CoverageState, ChargeGuide> = {
     description:
       "GM, DANCO, OFP, DAC, and other codes on Minnesota jail rosters, plus how to read a Minnesota Statutes citation down to the subdivision.",
     intro:
-      "Minnesota rosters print the statute number down to the subdivision and mark the level with short codes such as GM. Several court-order terms on them, DANCO and OFP among them, are Minnesota's own.",
+      "Minnesota rosters print the statute number down to the subdivision and mark the level with short codes such as GM. Several court-order terms on them, such as DANCO and OFP, are Minnesota's own.",
     citation: [
       "Minnesota rosters often print a Minnesota Statutes citation such as 609.52.2(a)(1). That means section 609.52 (in chapter 609, the Criminal Code), subdivision 2, paragraph (a), clause (1).",
       "Chapter 609 holds most criminal offenses, chapter 152 covers drug crimes, chapter 169A covers driving while impaired, and chapter 171 covers driver's licenses."
@@ -73,7 +73,7 @@ export const chargeGuides: Record<CoverageState, ChargeGuide> = {
     state: "arkansas",
     name: "Arkansas",
     description:
-      "Class Y felonies, Schedule VI, LT and GT, and Arkansas Code citations: the terms that appear on Arkansas detention center rosters.",
+      "Class Y felonies, drug-weight shorthand such as LT and GT, and Arkansas Code citations as they appear on Arkansas detention center rosters.",
     intro:
       "Arkansas adds a class above A, the Class Y felony, and its rosters use shorthand such as LT and GT for drug weights.",
     citation: [
@@ -91,7 +91,7 @@ export const chargeGuides: Record<CoverageState, ChargeGuide> = {
     description:
       "DUI versus DWI, AFCF, APC, and Oklahoma's new lettered felony classes, for reading the charges on an Oklahoma county jail roster.",
     intro:
-      "Oklahoma treats DUI and DWI as two different charges, and since January 1, 2026 its felonies carry lettered classes that older references do not mention.",
+      "Oklahoma treats DUI and DWI as two different charges, and since January 1, 2026, its felonies carry lettered classes.",
     citation: [
       "Oklahoma rosters cite the Oklahoma Statutes by title and section. In 21 O.S. 1283, 21 is the title and 1283 the section.",
       "Some titles use hyphenated section numbers, such as 47 O.S. 11-902 for driving under the influence and 63 O.S. 2-402 for possession of a controlled dangerous substance."
@@ -111,7 +111,7 @@ export const chargeGuides: Record<CoverageState, ChargeGuide> = {
       "Missouri rosters often carry a long state charge code after the statute number. Offenses are classed A to E for felonies and A to D for misdemeanors.",
     citation: [
       "Missouri rosters cite the Revised Statutes of Missouri. In 565.225, 565 is the chapter and 225 the section.",
-      "Some Missouri rosters add a longer number after the section, such as 565.225-006Y202053. That is a state charge code that identifies the exact version of the offense."
+      "Some Missouri rosters add a longer number after the section, such as 565.225-006Y202053. That longer number is a state charge code."
     ],
     statuteSource: { label: "Revised Statutes of Missouri", href: "https://revisor.mo.gov/" },
     reviewedOn: "2027-01-02"
@@ -162,7 +162,7 @@ export const chargeGuides: Record<CoverageState, ChargeGuide> = {
     ],
     statuteSource: {
       label: "Florida Statutes, Online Sunshine",
-      href: "http://www.leg.state.fl.us/statutes/"
+      href: "https://www.leg.state.fl.us/statutes/"
     }
   },
   georgia: {
@@ -191,7 +191,7 @@ export const chargeGuides: Record<CoverageState, ChargeGuide> = {
     ],
     statuteSource: {
       label: "South Carolina Code of Laws",
-      href: "https://www.scstatehouse.gov/code/statmast.php"
+      href: "https://www.scstatehouse.gov/code/statmast"
     }
   },
   ohio: {
@@ -226,7 +226,7 @@ export const chargeGuides: Record<CoverageState, ChargeGuide> = {
     description:
       "OFA, DWI, Class A1, and G.S. citations on North Carolina jail rosters, and why a North Carolina class has no single maximum sentence.",
     intro:
-      "North Carolina numbers its misdemeanor classes and letters its felony classes, and the sentence for each depends on the person's prior record as much as on the class.",
+      "North Carolina numbers its misdemeanor classes and letters its felony classes, and the sentence for each depends on both the class and the person's prior record.",
     citation: [
       "North Carolina rosters cite the General Statutes, written G.S. and then the chapter and section. In G.S. 14-33, 14 is the chapter (criminal law) and 33 the section.",
       "Chapter 14 holds most crimes, chapter 90 covers controlled substances, such as 90-95, and chapter 20 covers motor vehicles, such as 20-138.1 for impaired driving."
@@ -243,13 +243,13 @@ export const chargeGuides: Record<CoverageState, ChargeGuide> = {
     description:
       "T.C.A. citations, TDOC, capias, and Class A to E felonies on Tennessee jail rosters, with the sentence range for each class.",
     intro:
-      "Tennessee uses Classes A to E for felonies and A to C for misdemeanors. The familiar 11 months and 29 days is the most a Class A misdemeanor can carry.",
+      "Tennessee uses Classes A to E for felonies and A to C for misdemeanors. A Class A misdemeanor carries up to 11 months and 29 days.",
     citation: [
       "Tennessee rosters cite the Tennessee Code Annotated (T.C.A.) by title, chapter, and section. In 39-13-101, 39 is the title (criminal offenses), 13 the chapter, and 101 the section.",
       "Title 39 holds most crimes, such as 39-17-418 for simple possession. Title 55 covers motor vehicles, such as 55-10-401 for driving under the influence, and title 40 covers criminal procedure, such as 40-35-311 for a probation violation warrant."
     ],
     statuteSource: {
-      label: "Tennessee Attorney General Opinion 16-03",
+      label: "Tennessee Attorney General Opinion 16-03 (misdemeanor sentences)",
       href: "https://www.tn.gov/content/dam/tn/attorneygeneral/documents/ops/2016/op16-003.pdf"
     },
     reviewedOn: "2027-01-02"
@@ -260,7 +260,7 @@ export const chargeGuides: Record<CoverageState, ChargeGuide> = {
     description:
       "KRS citations, PFO, and Class A to D felonies on Kentucky detention center rosters, with the jail and prison range for each class.",
     intro:
-      "Kentucky classes felonies A to D and misdemeanors A and B. A roster entry of PFO is not a separate crime but a sentence enhancement.",
+      "Kentucky classes felonies A to D and misdemeanors A and B. PFO on a roster is a sentence enhancement, not a separate crime.",
     citation: [
       "Kentucky rosters cite the Kentucky Revised Statutes (KRS) by chapter and section. In KRS 508.030, 508 is the chapter and 030 the section.",
       "Chapters 500 to 534 make up the Penal Code, chapter 218A covers controlled substances, and chapter 189A covers driving under the influence."
@@ -289,9 +289,9 @@ export const chargeGuides: Record<CoverageState, ChargeGuide> = {
     state: "louisiana",
     name: "Louisiana",
     description:
-      "R.S. citations on Louisiana parish jail rosters, what hard labor means, and why Louisiana has no lettered felony or misdemeanor classes.",
+      "R.S. citations on Louisiana parish jail rosters, how hard labor defines a felony, and why Louisiana has no lettered felony or misdemeanor classes.",
     intro:
-      "Louisiana writes citations with a colon, as in R.S. 14:35, and defines a felony by the kind of sentence it can bring, not by a class.",
+      "Louisiana writes citations with a colon, as in R.S. 14:35, and defines a felony by the sentence it can carry, not by a class.",
     citation: [
       "Louisiana rosters cite the Louisiana Revised Statutes (R.S.) by title and section, separated by a colon. In R.S. 14:35, 14 is the title (criminal law) and 35 the section.",
       "Title 14 holds most crimes, such as 14:98 for impaired driving, and title 40 covers controlled substances, such as 40:966. Articles of the Code of Criminal Procedure are cited by article number."
@@ -308,7 +308,7 @@ export const chargeGuides: Record<CoverageState, ChargeGuide> = {
     description:
       "Huber, OWI, bail jumping, and Class A to I felonies on Wisconsin jail rosters, plus how to read a Wisconsin Statutes section number.",
     intro:
-      "Wisconsin has nine felony classes, A to I, and three misdemeanor classes. Its rosters also use terms found in few other states, Huber and bail jumping among them.",
+      "Wisconsin has nine felony classes, A to I, and three misdemeanor classes. Its rosters also use the terms Huber and bail jumping.",
     citation: [
       "A Wisconsin Statutes citation has two parts, a chapter and a section: in 940.19, 940 is the chapter and 19 the section.",
       "Chapters 939 to 951 make up the Criminal Code, chapter 961 covers controlled substances, and chapter 346 covers rules of the road, such as 346.63 for operating while intoxicated."

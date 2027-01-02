@@ -20,6 +20,13 @@ const sources = ["src/lib/state-guides.ts", "src/lib/charge-guides.ts", "src/lib
 const userAgent = "JailAtlasLinkCheck/1.0 (+https://jailatlas.com/contact/)";
 const timeoutMs = 25_000;
 
+/**
+ * Hosts that answer 404 to automated requests for pages a person can open in a browser. A 404
+ * from one of these is reported as "could not check" and has to be looked at by hand.
+ * drc.ohio.gov: three pages read in a browser on 2027-01-02 returned 404 to this script the same day.
+ */
+const unreliableHosts = new Set(["drc.ohio.gov"]);
+
 function collect() {
   const found = new Map();
   for (const file of sources) {
@@ -49,7 +56,10 @@ async function check(url) {
     await response.body?.cancel();
     const finalUrl = response.url && response.url !== url ? response.url : undefined;
     if (response.ok) return { result: "ok", status: response.status, finalUrl };
-    if ([404, 410].includes(response.status)) return { result: "missing", status: response.status };
+    if ([404, 410].includes(response.status)) {
+      const result = unreliableHosts.has(new URL(url).host) ? "unchecked" : "missing";
+      return { result, status: response.status };
+    }
     return { result: "unchecked", status: response.status };
   } catch (error) {
     const code = error?.cause?.code ?? error?.name ?? "error";

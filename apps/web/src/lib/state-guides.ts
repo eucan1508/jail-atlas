@@ -57,10 +57,10 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     description:
       "Iowa county jail rosters by county, plus where to look next: the state prison search, Iowa Courts Online, and IowaVINE custody alerts.",
     intro:
-      "County jail rosters for Iowa, searchable by county or city. The notes under the list cover the state prison search, Iowa Courts Online, and IowaVINE.",
+      "County jail rosters for Iowa, searchable by county or city. In Iowa a sentence of more than a year is served in state prison, not the county jail.",
     system: [
-      "Iowa's county jails are in the charge of the county sheriffs (Iowa Code 356.1), and the same jails hold people sentenced under city ordinances. The Iowa Department of Corrections inspects every jail and municipal holding facility and can bar a jail from holding people until a problem is corrected (Iowa Code 356.43).",
-      "Length of sentence decides the place. Confinement of one year or less is served in a facility the county provides; anything longer is a commitment to the director of the Department of Corrections (Iowa Code 903.4). A person who drops off a county roster after sentencing may be on the way to a state prison."
+      "Iowa's county jails are in the charge of the county sheriffs (Iowa Code 356.1). The Iowa Department of Corrections inspects every jail and can prohibit a jail from holding people (Iowa Code 356.43).",
+      "Where an Iowa sentence is served depends on its length. Confinement of one year or less is served in a facility the county provides; anything longer is a commitment to the director of the Department of Corrections (Iowa Code 903.4). A person who disappears from a county roster after sentencing may have been sent to a state prison."
     ],
     resources: [
       {
@@ -79,22 +79,22 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
         kind: "victims",
         name: "IowaVINE",
         href: "https://www.iowaattorneygeneral.gov/for-crime-victims/iowavine",
-        note: "Run by the Attorney General's Victim Assistance Section. It sends alerts on release, transfer, escape, or death for people in Iowa jails and prisons. Sign up at vinelink.com or by phone at 1-888-742-8463."
+        note: "The Iowa Attorney General's custody notification service for people in Iowa jails and prisons. Phone 1-888-742-8463."
       }
     ],
     notListed:
-      "IowaVINE follows custody in Iowa jails as well as prisons, so it can confirm a booking in a county that is not listed here. The sheriff's office for that county remains the authority on who is in its jail.",
+      "IowaVINE follows custody in Iowa jails as well as prisons, so it can confirm a booking in a county that is not listed here. The county sheriff's office has the final word on who is in its jail.",
     faq: [
       {
         question: "Can I read Iowa criminal court filings online?",
         answer:
-          "You can see the docket, which lists hearings, filings, and case events, on Iowa Courts Online at no cost and without an account. The documents themselves are not posted; the Judicial Branch makes them available on public terminals at the courthouse."
+          "You can see the docket on Iowa Courts Online at no cost and without an account. The documents themselves are not posted; the Judicial Branch makes them available on public terminals at the courthouse."
       },
       {
         question:
           "Someone was sentenced to more than a year in Iowa. Will they stay in the county jail?",
         answer:
-          "Not for the sentence itself. Iowa Code 903.4 sends confinement of more than one year to the Department of Corrections, and a year or less to a county facility. After a transfer, use the department's Offender Search, not the county roster."
+          "No, not to serve the sentence. Iowa Code 903.4 sends confinement of more than one year to the Department of Corrections, and a year or less to a county facility. After a transfer, use the department's Offender Search, not the county roster."
       }
     ],
     sources: [
@@ -123,10 +123,10 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     description:
       "Minnesota county jail rosters by county, with the MNDOC Locator, Minnesota Court Records Online, and public jail inspection reports explained.",
     intro:
-      "Search Minnesota jail rosters by county. Further down: the MNDOC Locator, court records, and where the state posts its jail inspection reports.",
+      "Search Minnesota jail rosters by county. State law makes jail inspection reports public, and people committed to state prison are listed in the MNDOC Locator instead.",
     system: [
-      "A Minnesota sheriff has charge and custody of the county jail (Minn. Stat. 387.11). The Department of Corrections inspects and licenses jails and lockups at least once every two years, and state law requires each inspection report to be posted on the department's website within 30 days (Minn. Stat. 241.021).",
-      "Prison sentences for felonies are served in the custody of the commissioner of corrections. Shorter sentences, with the line drawn at about one year, are served in a county jail, workhouse, or work farm (Minn. Stat. 609.105)."
+      "A Minnesota sheriff has charge and custody of the county jail (Minn. Stat. 387.11). The Department of Corrections inspects and licenses jails at least once every two years, and state law requires each inspection report to be posted publicly within 30 days (Minn. Stat. 241.021).",
+      "Prison sentences for felonies are served in the custody of the commissioner of corrections. Sentences of one year or less are served in a county jail, workhouse, or work farm (Minn. Stat. 609.105)."
     ],
     resources: [
       {
@@ -139,13 +139,13 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
         kind: "courts",
         name: "Minnesota Court Records Online (MCRO)",
         href: "https://publicaccess.courts.state.mn.us/",
-        note: "The Judicial Branch's free search for district court cases and documents. Some case types and older documents are not available remotely."
+        note: "The Judicial Branch's free search for court cases and documents. Some case types and older documents are not available remotely."
       },
       {
         kind: "oversight",
-        name: "Department of Corrections jail inspections",
+        name: "Minn. Stat. 241.021: jail licensing and inspection",
         href: "https://www.revisor.mn.gov/statutes/cite/241.021",
-        note: "The licensing law behind Minnesota's jail inspections, including the rule that inspection reports are made public."
+        note: "The state law that requires jail licensing and inspections and makes the inspection reports public."
       }
     ],
     notListed:
@@ -154,7 +154,7 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       {
         question: "Are Minnesota jail inspection reports public?",
         answer:
-          "Yes. Minn. Stat. 241.021 directs the Department of Corrections to post each jail inspection report on its website within 30 days of completing it."
+          "Yes. Minn. Stat. 241.021 directs the Department of Corrections to make each jail inspection report public within 30 days."
       },
       {
         question: "Why can't I find a newly sentenced person in the MNDOC Locator?",
@@ -188,12 +188,12 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     state: "texas",
     name: "Texas",
     description:
-      "Texas county jail rosters by county. Also: county jail versus state jail versus TDCJ, where court records live, and the IVSS custody alert system.",
+      "Texas jail rosters by county, plus how county jail, state jail, and TDCJ differ, where court records are kept, and the IVSS custody alert system.",
     intro:
-      "Texas has county jails, state jails, and state prisons, and they are easy to mix up. Find a county roster here, then see how the three differ.",
+      "Texas has county jails, state jails, and state prisons. Find a county roster here, then see how the three differ.",
     system: [
-      "The sheriff is the keeper of the county jail in Texas (Local Government Code 351.041). County jails hold people awaiting trial and people serving misdemeanor time: up to one year for a Class A misdemeanor and up to 180 days for a Class B (Penal Code 12.21, 12.22).",
-      "A state jail is a different place. A state jail felony carries 180 days to two years in a state jail, and first-, second-, and third-degree felonies carry imprisonment in the Texas Department of Criminal Justice (Penal Code 12.32 to 12.35). Neither group stays on a county roster once transferred."
+      "The sheriff is the keeper of the county jail in Texas (Local Government Code 351.041). County jails are where misdemeanor confinement is served: up to one year for a Class A misdemeanor and up to 180 days for a Class B (Penal Code 12.21, 12.22).",
+      "A state jail is not a county jail. A state jail felony carries 180 days to two years in a state jail, and first-, second-, and third-degree felonies carry imprisonment in the Texas Department of Criminal Justice (Penal Code 12.32 to 12.35). Neither group stays on a county roster once transferred."
     ],
     resources: [
       {
@@ -206,11 +206,11 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
         kind: "courts",
         name: "Texas State Law Library: court records guide",
         href: "https://guides.sll.texas.gov/court-records",
-        note: "Texas has no single database of court records. The library explains re:SearchTX, which has a free plan but may not hold every county's records, and the portals some county and district clerks run."
+        note: "Texas has no single database of court records. The library explains re:SearchTX, which has a free plan but may not have all records, and the portals some county and district clerks run."
       },
       {
         kind: "victims",
-        name: "Integrated Victim Services System (IVSS)",
+        name: "TDCJ IVSS",
         href: "https://ivss.tdcj.texas.gov/frequently-asked-questions/",
         note: "Texas no longer uses VINE. IVSS covers people in TDCJ custody or on parole, (800) 848-4284. A separate IVSS-Counties service covers county jails in many counties, 866-268-8959."
       },
@@ -222,17 +222,17 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       }
     ],
     notListed:
-      "Texas has 254 counties, and each sheriff's office decides how, or whether, to post its jail list online. IVSS-Counties covers county jails in many counties, though not all, and the county's district or county clerk can confirm whether a case has been filed.",
+      "Not every Texas county is on JailAtlas. IVSS-Counties covers county jails in many counties, though not all; where it does not, call the sheriff's office, which keeps the jail.",
     faq: [
       {
         question: "What is the difference between a county jail and a state jail in Texas?",
         answer:
-          "A county jail is run by the sheriff and holds people awaiting trial or serving misdemeanor sentences. A state jail is where a state jail felony sentence of 180 days to two years is served under Penal Code 12.35. State jail inmates appear in the TDCJ search, not on a county roster."
+          "A county jail is kept by the sheriff and is where misdemeanor sentences are served. A state jail is where a state jail felony sentence of 180 days to two years is served under Penal Code 12.35."
       },
       {
         question: "Is there one website for Texas criminal court records?",
         answer:
-          "No. The Texas State Law Library says the state does not have a single database. re:SearchTX offers a free plan but is mostly civil and may be missing records from some counties, so the clerk of the court where the case was filed is the dependable source."
+          "No. The Texas State Law Library says the state does not have a single database. re:SearchTX offers a free plan but is mostly civil and may not have all records, so check with the clerk of the court where the case was filed."
       },
       {
         question: "How do I report a problem at a Texas county jail?",
@@ -270,50 +270,50 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     description:
       "Arkansas county jail rosters by county, with the ADC inmate search, Arkansas VINE, and what the ADC waiting list means for people held in county jails.",
     intro:
-      "Arkansas detention center rosters, by county. Some people sentenced to state prison are still held in these jails, for reasons explained below the list.",
+      "Arkansas detention center rosters, by county. Some people sentenced to state prison are still held in these jails while on the state's waiting list.",
     system: [
-      "County jails and detention centers in Arkansas are local facilities. The Arkansas Department of Corrections says plainly that it is not responsible for people held in a city or county jail and sends questions about them to the jail itself.",
-      "The two systems overlap in one place. A person sentenced to the Division of Correction can wait in a county jail until a bed opens, and the state's inmate search does not show them until the transfer happens. During that wait the county roster is the only public list that includes them."
+      "County jails and detention centers in Arkansas are local facilities. The Arkansas Department of Corrections says it is not responsible for people held in a city or county jail.",
+      "There is one overlap. A person sentenced to the Division of Correction can be on the division's waiting list while still held in a county jail, and the state's inmate search does not show them until the transfer happens."
     ],
     resources: [
       {
         kind: "prison",
         name: "Arkansas Division of Correction Inmate Search",
-        href: "https://apps.ark.org/inmate_info/index.php",
+        href: "https://inmate.ark.org/",
         note: "People in Division of Correction custody. Anyone still on the waiting list in a county jail is left out until transferred."
       },
       {
         kind: "courts",
         name: "Search ARCourts",
         href: "https://arcourts.gov/administration/acap/courtconnect",
-        note: "The Arkansas Judiciary's case search. Circuit courts are included; only some district courts take part."
+        note: "The Arkansas Judiciary's case search. Every circuit court provides at least case statistics; only some district courts take part."
       },
       {
         kind: "victims",
         name: "Arkansas VINE",
         href: "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
-        note: "Operated by the Arkansas Crime Information Center with data from every county jail, the Division of Correction, and Community Correction. Registration is at vinelink.com or 1-800-510-0415."
+        note: "Operated by the Arkansas Crime Information Center with data from every county jail, the Division of Correction, and Community Correction. Phone 1-800-510-0415."
       },
       {
         kind: "oversight",
         name: "Criminal Detention Facilities Review Committees",
         href: "https://dps.arkansas.gov/law-enforcement/clest/criminal-detention-facilities-review-committees/",
-        note: "Governor-appointed committees that evaluate each jail every year. Citizen inquiries about a jail: (501) 324-9493."
+        note: "Committees that evaluate each jail every year. Citizen inquiries about a jail: (501) 324-9493."
       }
     ],
     notListed:
-      "Arkansas VINE receives booking data from all county jails, which makes it the quickest way to check a county that JailAtlas does not list. For charges and bond, call that county's sheriff or detention center.",
+      "Arkansas VINE receives booking data from all county jails, so it can be used to check a county that JailAtlas does not list. For charges and bond, call that county's sheriff or detention center.",
     faq: [
       {
         question:
           "Someone was sentenced to prison in Arkansas but is not in the state inmate search. Where are they?",
         answer:
-          "Probably still in the county jail. The Department of Corrections explains that people on the Division of Correction waiting list do not appear in its inmate search until they are moved to a state unit. Check the county roster or call the jail."
+          "They may still be in the county jail. The Department of Corrections explains that people on the Division of Correction waiting list do not appear in its inmate search until they are moved to a state unit. Check the county roster or call the jail."
       },
       {
         question: "Who checks on conditions in Arkansas county jails?",
         answer:
-          "Criminal Detention Facilities Review Committees, appointed by the Governor and organized by district, evaluate each jail once a year. Citizen inquiries about a jail go to (501) 324-9493."
+          "Criminal Detention Facilities Review Committees evaluate each jail once a year. Citizen inquiries about a jail go to (501) 324-9493."
       }
     ],
     sources: [
@@ -336,47 +336,47 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     state: "oklahoma",
     name: "Oklahoma",
     description:
-      "Oklahoma county jail rosters by county. Includes the ODOC Offender Lookup, OSCN dockets, OK VINE, and published state jail inspection results.",
+      "Oklahoma county jail rosters by county, with the state's published jail inspection results, the ODOC Offender Lookup, OSCN, and OK VINE.",
     intro:
-      "Jail rosters for Oklahoma counties. The state publishes jail inspection results and court dockets online, and both are linked after the county list.",
+      "Jail rosters for Oklahoma counties. The State Department of Health publishes jail inspection results, and people sentenced to prison often wait months in a county jail.",
     system: [
-      "Most Oklahoma county jails are run by the sheriff. A county may instead hand its jail to a public trust, as Oklahoma County has done, in which case the trust and not the sheriff answers for it. The State Department of Health inspects city and county jails at least once a year.",
-      "A prison sentence does not empty the county cell right away. The Department of Corrections says people typically wait about six to nine months in county jail after sentencing before they are moved into state custody, so a sentenced person can stay on a county roster for a long time."
+      "An Oklahoma county jail is run by the sheriff unless the county has placed it under a public jail trust, in which case the trust runs it. The State Department of Health inspects city and county jails at least once a year.",
+      "A prison sentence does not mean an immediate transfer. The Department of Corrections says people typically wait about six to nine months in county jail after sentencing before they are moved into state custody, so a sentenced person can stay on a county roster for a long time."
     ],
     resources: [
       {
         kind: "prison",
         name: "ODOC Offender Lookup",
         href: "https://okoffender.doc.ok.gov/",
-        note: "The Oklahoma Department of Corrections' search for people sentenced to state custody."
+        note: "The Oklahoma Department of Corrections' public offender search."
       },
       {
         kind: "courts",
-        name: "Oklahoma State Courts Network dockets",
+        name: "Oklahoma State Courts Network (OSCN)",
         href: "https://www.oscn.net/dockets/",
-        note: "The state courts' docket search. Use it to look up a case number, the charges as filed, and upcoming hearings."
+        note: "The official website of the Oklahoma state courts."
       },
       {
         kind: "victims",
         name: "OK VINE",
         href: "https://oklahoma.gov/ppb/victim-services/vine.html",
-        note: "Free custody alerts at vinelink.com or 1-877-654-8463. It does not send parole notices; the Pardon and Parole Board runs its own program for those."
+        note: "Custody alerts, by phone at 1-877-654-8463. It does not send parole notices; the Pardon and Parole Board runs its own program for those."
       },
       {
         kind: "oversight",
         name: "Oklahoma State Department of Health: jail inspections",
         href: "https://oklahoma.gov/health/services/licensing-inspections/health-resources-development-service/jails.html",
-        note: "Posts jail inspection results by year and takes complaints through a Jail Inspection Complaint Form or at (405) 426-8170."
+        note: "Posts jail inspection results by year and takes complaints about jails at (405) 426-8170."
       }
     ],
     notListed:
-      "For a county that is not on JailAtlas, search OSCN for the court case and contact the sheriff or jail trust for custody. OK VINE can also be searched by name.",
+      "For a county that is not on JailAtlas, contact the sheriff or the jail trust about custody, and the court clerk in that county about the case.",
     faq: [
       {
         question:
           "Why is someone still in an Oklahoma county jail months after being sentenced to prison?",
         answer:
-          "That is normal in Oklahoma. The Department of Corrections says the usual wait in county jail before transfer to state custody is roughly six to nine months."
+          "The wait is typical. The Department of Corrections says the usual wait in county jail before transfer to state custody is roughly six to nine months."
       },
       {
         question: "Can I see how an Oklahoma jail did on its last inspection?",
@@ -386,7 +386,7 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       {
         question: "Does OK VINE tell me about parole hearings?",
         answer:
-          "No. OK VINE covers custody changes such as release or transfer. Parole notifications come from a separate program run by the Pardon and Parole Board."
+          "No. OK VINE is a custody notification service. Parole notifications come from a separate program run by the Pardon and Parole Board."
       }
     ],
     sources: [
@@ -401,10 +401,6 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       {
         label: "Pardon and Parole Board: VINE",
         href: "https://oklahoma.gov/ppb/victim-services/vine.html"
-      },
-      {
-        label: "Attorney General Opinion 2026-8 (jail trusts)",
-        href: "https://oklahoma.gov/content/dam/ok/en/oag/opinions/ag-opinions/2026/A.G.%20Opinion%202026-8.pdf"
       }
     ],
     reviewedOn: REVIEWED
@@ -415,10 +411,10 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     description:
       "Missouri county jail rosters by county, plus Case.net for court cases, the Department of Corrections offender search, and MOVANS custody alerts.",
     intro:
-      "Missouri jail rosters by county, followed by the statewide tools that go with them: Case.net, the state offender search, and MOVANS.",
+      "Missouri jail rosters by county. Some counties share a regional jail district, so a roster may belong to a jail in another county.",
     system: [
       "Missouri law makes the sheriff of each county the jailer (RSMo 221.020). Some counties share a regional jail district instead of each keeping its own jail, so the facility named on a roster is not always in the county where the arrest happened.",
-      "Misdemeanor sentences are served in the county jail, up to one year for a Class A misdemeanor. Felony sentences go to the Department of Corrections, although a court may order a county jail term of up to one year for a Class D or E felony (RSMo 558.011)."
+      "A Class A misdemeanor carries up to one year. Felony prison terms are served in the Department of Corrections, although a court may order a county jail term of up to one year for a Class D or E felony (RSMo 558.011)."
     ],
     resources: [
       {
@@ -431,22 +427,22 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
         kind: "courts",
         name: "Missouri Case.net",
         href: "https://www.courts.mo.gov/cnet/",
-        note: "The state courts' case search. Public documents filed on or after July 1, 2023 can be opened remotely; older ones are read at the courthouse."
+        note: "The state courts' case search. Public documents filed on or after July 1, 2023 can be opened remotely."
       },
       {
         kind: "victims",
         name: "MOVANS",
         href: "https://dps.mo.gov/dir/programs/cvsu/movans.php",
-        note: "The Missouri Victim Automated Notification System, run by the Department of Public Safety. It covers the Department of Corrections and participating county jails."
+        note: "The state's victim notification system, run by the Department of Public Safety. It covers the Department of Corrections and participating county jails."
       }
     ],
     notListed:
-      "Case.net covers courts statewide, so it can show whether a case exists even when the county's jail is not on JailAtlas. For custody itself, ask the sheriff; not every jail reports to MOVANS.",
+      "Case.net can show whether a case exists even when the county's jail is not on JailAtlas. For custody itself, ask the sheriff; not every jail reports to MOVANS.",
     faq: [
       {
         question: "Can I open Missouri court documents from home?",
         answer:
-          "For newer filings, yes. Case.net gives remote access to public documents filed on or after July 1, 2023. Earlier documents are available on public terminals at the courthouse."
+          "For newer filings, yes. Case.net gives remote access to public documents filed on or after July 1, 2023. For earlier documents, ask the clerk of the court where the case was filed."
       },
       {
         question: "Can a felony sentence be served in a Missouri county jail?",
@@ -476,7 +472,7 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     description:
       "Kansas county jail rosters by county. Also covers KASPER for state prison records, the courts' CaseSearch site, and Kansas VINE for county jails.",
     intro:
-      "Who is in a Kansas county jail, by county. KASPER, the district court case search, and the state's two notification services are described below.",
+      "Kansas county jail rosters by county. Kansas VINE covers county jails only, and state prison records are in KASPER.",
     system: [
       "In Kansas the sheriff has charge and custody of the county jail (K.S.A. 19-811). Misdemeanor confinement is served there: up to one year for a Class A misdemeanor, six months for Class B, and one month for Class C (K.S.A. 21-6602).",
       "People sentenced to the Secretary of Corrections are tracked by the Kansas Department of Corrections, which keeps its own public record of each person's custody and supervision history."
@@ -484,15 +480,15 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     resources: [
       {
         kind: "prison",
-        name: "KASPER (Kansas Adult Supervised Population Electronic Repository)",
+        name: "KASPER",
         href: "https://kdocrepository.doc.ks.gov/kasper/",
-        note: "People sentenced to the Secretary of Corrections since 1980, whether incarcerated, on post-release supervision, or discharged."
+        note: "The Kansas Department of Corrections' public record of people sentenced to the Secretary of Corrections since 1980."
       },
       {
         kind: "courts",
         name: "Kansas district court CaseSearch",
         href: "https://casesearch.kscourts.gov/",
-        note: "The Judicial Branch replaced its older public access portal with this site in November 2025. Searching is free. It is not the official court record."
+        note: "The Judicial Branch replaced its older public access portal with this site in November 2025. Searching is free."
       },
       {
         kind: "victims",
@@ -502,7 +498,7 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       }
     ],
     notListed:
-      "Kansas VINE follows adults in county jails across the state and can be searched by name. The sheriff's office in that county can confirm custody by phone.",
+      "Kansas VINE covers adults held in county jails. The sheriff's office in that county can confirm custody by phone.",
     faq: [
       {
         question: "Does Kansas VINE cover people in state prison?",
@@ -537,10 +533,10 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     description:
       "Alabama county jail rosters by county, with the ADOC inmate search, the state's own victim notification system, and what Alabama court records cost.",
     intro:
-      "Alabama jail rosters by county. The state handles court record fees and victim notices in its own way; both are covered after the list.",
+      "Alabama jail rosters by county. Alabama charges for online court record searches and runs its own victim notification system.",
     system: [
       "The sheriff has legal custody and charge of the county jail in Alabama (Ala. Code 14-6-1). State prisons are a separate system under the Alabama Department of Corrections.",
-      "The department's inmate search is narrow by design. It lists only people currently in its custody, keeps no history of past inmates, and leaves out cases handled under the Youthful Offender Act."
+      "The department's inmate search is narrow. It lists only people currently in its custody, keeps no history of past inmates, and leaves out cases handled under the Youthful Offender Act."
     ],
     resources: [
       {
@@ -553,7 +549,7 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
         kind: "courts",
         name: "Just One Look",
         href: "https://pa.alacourt.com/",
-        note: "Alabama's public court record search charges $9.99 for each name or case search. Records can be viewed without that fee at the circuit clerk's office."
+        note: "Alabama's public court record search charges $9.99 for each name or case search. Records can be viewed without that fee at the clerk's office."
       },
       {
         kind: "victims",
@@ -563,12 +559,12 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       }
     ],
     notListed:
-      "The state notification system is built around Department of Corrections custody, so for a county jail that is not listed here the sheriff's office is the place to ask.",
+      "For a county jail that is not listed here, ask the sheriff's office, which has legal custody of the jail. The Department of Corrections search lists state inmates only.",
     faq: [
       {
         question: "Are Alabama court records free to search online?",
         answer:
-          "No. Just One Look, the public search, costs $9.99 per name or case search. You can look at a case file in person at the circuit clerk's office instead."
+          "No. Just One Look, the public search, costs $9.99 per name or case search. You can look at a case file in person at the clerk's office instead."
       },
       {
         question: "Why is a person missing from the ADOC inmate search?",
@@ -595,10 +591,10 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     description:
       "Florida county jail rosters by county. Explains who runs Florida jails, the one-year line between jail and prison, and the state offender search.",
     intro:
-      "Florida jail rosters by county. The jail is not always the sheriff's here, and the notes below show how to tell who runs it.",
+      "Florida jail rosters by county. In Florida the sheriff does not always run the jail; a county may run it instead.",
     system: [
-      "Florida lets each county decide who operates its jail. State law allows a county detention facility to be run by the county commission, the sheriff, or another entity (F.S. 951.23), and a county may name the sheriff its chief correctional officer by ordinance (F.S. 951.061). Where the county runs the jail, the roster comes from a county corrections department and not the sheriff's website.",
-      "Florida has no state agency that inspects jails. Operators must instead adopt the Florida Model Jail Standards. On sentences, the statute is short: a term that exceeds one year is served in state prison, and a misdemeanor carries up to one year in a county facility (F.S. 775.08)."
+      "Florida lets each county decide who operates its jail. State law allows a county detention facility to be run by the county commission, the sheriff, or another entity (F.S. 951.23), and a county may designate the sheriff its chief correctional officer (F.S. 951.061).",
+      "The statute does not set up a state agency to inspect jails; operators must adopt the Florida Model Jail Standards. A sentence that exceeds one year is served in state prison, and a misdemeanor carries up to one year in a county facility (F.S. 775.08)."
     ],
     resources: [
       {
@@ -617,7 +613,7 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
         kind: "victims",
         name: "Florida VINE",
         href: "https://www.fdc.myflorida.com/victim-services/vine-services",
-        note: "Custody alerts for people in Department of Corrections custody or supervision, through vinelink.com."
+        note: "Custody alerts for Department of Corrections inmates."
       }
     ],
     notListed:
@@ -631,7 +627,7 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       {
         question: "Is there a statewide search for Florida criminal cases?",
         answer:
-          "Not for trial courts. Each county's clerk of court keeps its own records and runs its own search. The state's online case system covers appellate courts."
+          "Not for trial courts. Each county's clerk of court keeps its own records and runs its own search."
       }
     ],
     sources: [
@@ -641,11 +637,11 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       },
       {
         label: "F.S. 951.061 (chief correctional officer)",
-        href: "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0951/Sections/0951.061.html"
+        href: "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0951/Sections/0951.061.html"
       },
       {
         label: "F.S. 775.08 (felony and misdemeanor defined)",
-        href: "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0775/Sections/0775.08.html"
+        href: "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0775/Sections/0775.08.html"
       },
       {
         label: "Florida Department of Corrections: offender search",
@@ -660,10 +656,10 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     description:
       "Georgia county jail rosters by county, plus the GDC offender search and the difference between a county jail and a county correctional institution.",
     intro:
-      "Georgia jail rosters by county. The state also has county-run prisons that are not jails, a difference explained after the list.",
+      "Georgia jail rosters by county. The state also has county-run prisons, called county correctional institutions, which are not jails.",
     system: [
-      "Georgia law names sheriffs the jailers of their counties (O.C.G.A. 42-4-1). The county jail holds people arrested in the county and waiting for court.",
-      "A county correctional institution is something else: a county-operated prison that holds state-sentenced people under contract with the Georgia Department of Corrections, alongside the state prisons and a few private ones. Someone held there shows up in the state's offender search, not on the sheriff's roster."
+      "Georgia law names sheriffs the jailers of their counties (O.C.G.A. 42-4-1).",
+      "A county correctional institution is a county-operated prison that holds state-sentenced people under contract with the Georgia Department of Corrections, alongside the state prisons and a few private ones."
     ],
     resources: [
       {
@@ -674,19 +670,19 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       },
       {
         kind: "victims",
-        name: "Georgia Victim Information Program (GA-V.I.P.)",
+        name: "GA-V.I.P.",
         href: "https://pap.georgia.gov/georgia-office-victim-services/victim-information-program-vip",
-        note: "Run by the Georgia Office of Victim Services for people in state custody."
+        note: "The state's victim notification program for people in state custody."
       },
       {
-        kind: "oversight",
+        kind: "prison",
         name: "GDC Facilities Division",
         href: "https://gdc.georgia.gov/organization/about-gdc/divisions-and-org-chart/facilities-division",
         note: "Lists the state prisons, county correctional institutions, and private prisons that hold state-sentenced people."
       }
     ],
     notListed:
-      "Georgia court files are kept by the clerk of court in each county, and jail custody is confirmed by the sheriff. Check both for a county that is not on JailAtlas.",
+      "For a county that is not on JailAtlas, ask the sheriff, who is the county's jailer under Georgia law. The state's offender search will not show a person held in a county jail.",
     faq: [
       {
         question: "What is a county correctional institution in Georgia?",
@@ -719,12 +715,12 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     state: "south-carolina",
     name: "South Carolina",
     description:
-      "South Carolina county detention center rosters by county. Covers the three-month rule, the SCDC inmate search, and county court case records.",
+      "South Carolina county detention center rosters by county. Covers who runs each jail, where a sentence over three months is served, and the SCDC inmate search.",
     intro:
-      "Detention center rosters for South Carolina counties, with notes on who runs these jails, the three-month rule, and the statewide searches.",
+      "Detention center rosters for South Carolina counties. Some are run by the sheriff and others by the county.",
     system: [
-      "By default the sheriff has custody of the county jail in South Carolina, but the law lets a sheriff turn that duty over to the county's governing body (S.C. Code 24-5-10, 24-5-12). That is why some South Carolina detention centers are county departments with a director instead of a sheriff's division. A Department of Corrections division inspects local facilities at least once a year (S.C. Code 24-9-20).",
-      "The dividing line for sentences is three months. A sentence longer than that places the person in Department of Corrections custody; three months or less is served locally when the county has facilities for it (S.C. Code 24-3-20, 24-3-30)."
+      "By default the sheriff has custody of the county jail in South Carolina, but the law lets a sheriff turn that duty over to the county's governing body (S.C. Code 24-5-10, 24-5-12). That is why some South Carolina detention centers are run by the county and not by the sheriff. A Department of Corrections division inspects local facilities at least once a year (S.C. Code 24-9-20).",
+      "A sentence longer than three months places the person in Department of Corrections custody; three months or less is served locally when the county has facilities for it (S.C. Code 24-3-20, 24-3-30)."
     ],
     resources: [
       {
@@ -743,7 +739,7 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
         kind: "victims",
         name: "SC VINE",
         href: "https://scvine.sc.gov/",
-        note: "The state's notification system for county detention centers, the Department of Corrections, and the probation and parole agency."
+        note: "The state's victim notification system."
       }
     ],
     notListed:
@@ -765,15 +761,15 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     sources: [
       {
         label: "S.C. Code Title 24, ch. 5 (jails)",
-        href: "https://www.scstatehouse.gov/code/t24c005.php"
+        href: "https://www.scstatehouse.gov/code/t24c005"
       },
       {
         label: "S.C. Code Title 24, ch. 3 (state custody)",
-        href: "https://www.scstatehouse.gov/code/t24c003.php"
+        href: "https://www.scstatehouse.gov/code/t24c003"
       },
       {
         label: "S.C. Code Title 24, ch. 9 (inspections)",
-        href: "https://www.scstatehouse.gov/code/t24c009.php"
+        href: "https://www.scstatehouse.gov/code/t24c009"
       },
       { label: "South Carolina Judicial Branch", href: "https://www.sccourts.org/" }
     ],
@@ -785,7 +781,7 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     description:
       "Ohio county jail rosters by county, with the ODRC Offender Search, regional jails and CBCFs explained, and where Ohio court records are kept.",
     intro:
-      "Ohio jail rosters by county. Regional jails and community-based facilities sit alongside county jails here, and the notes below tell them apart.",
+      "Ohio jail rosters by county. Ohio also has regional jails and community based correctional facilities, which are not county jails.",
     system: [
       "An Ohio sheriff has charge of the county jail and the people confined in it (ORC 341.01). Neighboring counties may also join in a multicounty correctional center governed by a corrections commission (ORC 307.93), so a person arrested in one county can be held at a regional jail in another.",
       "The Department of Rehabilitation and Correction's Bureau of Adult Detention inspects jails against the Minimum Standards for Jails in Ohio. The department also funds community based correctional facilities, known as CBCFs: secure residential programs for people under felony supervision. A CBCF is neither a county jail nor a state prison."
@@ -801,13 +797,13 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
         kind: "victims",
         name: "ODRC Office of Victim Services",
         href: "https://drc.ohio.gov/victim-services",
-        note: "Registers victims for notice of prison transfers and releases. County jail custody alerts go through Ohio VINE."
+        note: "Registers victims for notice of prison transfers and releases."
       },
       {
         kind: "oversight",
         name: "Bureau of Adult Detention",
         href: "https://drc.ohio.gov/about/about-the-odrc/division-of-parole-and-community-services/division-of-parole-and-community-services",
-        note: "Inspects county and municipal jails for compliance with state minimum standards. Phone 614-387-0813."
+        note: "Inspects jails for compliance with state minimum standards. Phone 614-387-0813."
       }
     ],
     notListed:
@@ -816,13 +812,13 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       {
         question: "What is a CBCF in Ohio?",
         answer:
-          "A community based correctional facility is a secure residential program for people on felony supervision, usually sent there by a common pleas court. The Department of Rehabilitation and Correction funds them."
+          "A community based correctional facility is a secure residential program for people on felony supervision, The Department of Rehabilitation and Correction funds them."
       },
       {
         question:
           "Why is someone arrested in one Ohio county held in a jail with a different name?",
         answer:
-          "Several Ohio counties share a multicounty or regional jail, which state law allows under ORC 307.93. The arresting county's sheriff can tell you which facility holds its prisoners."
+          "State law lets neighboring counties share a multicounty correctional center (ORC 307.93). The arresting county's sheriff can tell you which facility holds its prisoners."
       }
     ],
     sources: [
@@ -837,10 +833,6 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       {
         label: "ODRC Division of Parole and Community Services",
         href: "https://drc.ohio.gov/about/about-the-odrc/division-of-parole-and-community-services/division-of-parole-and-community-services"
-      },
-      {
-        label: "ODRC: community sanctions",
-        href: "https://drc.ohio.gov/systems-and-services/1-parole/community-sanctions"
       }
     ],
     reviewedOn: REVIEWED
@@ -851,10 +843,10 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     description:
       "Illinois county jail rosters by county. Explains why rosters no longer show cash bail, plus the IDOC custody search and Illinois VINE.",
     intro:
-      "Illinois jail rosters by county. Cash bail ended here in 2023, which changes what a roster shows; details follow the county list.",
+      "Illinois jail rosters by county. Illinois ended cash bail in 2023, so rosters no longer show a bond amount.",
     system: [
-      "The sheriff is custodian of the county jail in Illinois (55 ILCS 5/3-6017). The Department of Corrections' Jail and Detention Standards Unit inspects each county jail every year and counts 92 county jails across the state's 102 counties, so some counties house their detainees in a neighbor's jail.",
-      "Illinois abolished monetary bail. The change, part of what the courts call the Pretrial Fairness Act, took effect on September 18, 2023. Judges now decide whether a person is released with conditions or detained, and no dollar amount is set for pretrial release."
+      "The sheriff is custodian of the county jail in Illinois (55 ILCS 5/3-6017). The Department of Corrections' Jail and Detention Standards Unit inspects each county jail every year and counts 92 county jails across the state's 102 counties, so not every county has a jail of its own.",
+      "Illinois abolished monetary bail. The change, part of what the courts call the Pretrial Fairness Act, took effect on September 18, 2023. No dollar amount is set for pretrial release."
     ],
     resources: [
       {
@@ -867,13 +859,13 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
         kind: "courts",
         name: "Illinois Courts",
         href: "https://www.illinoiscourts.gov/",
-        note: "The statewide document site, re:SearchIL, gives the public free access to appellate court documents. For a county criminal case, use the circuit clerk's website for that county."
+        note: "The statewide document site, re:SearchIL, gives the public free access to reviewing court documents filed from May 1, 2025. For a county criminal case, use the circuit clerk's website for that county."
       },
       {
         kind: "victims",
         name: "Illinois VINE",
         href: "https://illinoisattorneygeneral.gov/safer-communities/supporting-victims-of-crime/victim-notification-system/",
-        note: "A free service of the Attorney General, fed by county jail booking systems, the Department of Corrections, and circuit clerks. Register at vinelink.com or call 1-866-566-8439."
+        note: "The Attorney General's victim notification system. Phone 1-866-566-8439."
       },
       {
         kind: "oversight",
@@ -883,17 +875,16 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       }
     ],
     notListed:
-      "Illinois VINE draws on county jail booking systems statewide and can be searched by name. Some counties have no jail of their own, so the person may be held in a neighboring county.",
+      "Not every Illinois county has a jail of its own, so a person may be held in another county. The sheriff's office can say where its detainees are.",
     faq: [
       {
         question: "Why don't Illinois jail rosters show a bond amount?",
-        answer:
-          "Because Illinois courts stopped setting monetary bail on September 18, 2023. A judge either releases the person, with or without conditions, or orders detention after a hearing."
+        answer: "Because Illinois courts stopped setting monetary bail on September 18, 2023."
       },
       {
         question: "My county has no jail listed. Where are its detainees held?",
         answer:
-          "The Department of Corrections counts 92 county jails for 102 counties. A county without its own jail contracts with another county, and the sheriff's office can tell you which one."
+          "The Department of Corrections counts 92 county jails for 102 counties. The sheriff's office of a county without a jail can tell you where its detainees are held."
       }
     ],
     sources: [
@@ -922,10 +913,10 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     description:
       "North Carolina county jail rosters by county, with the state offender search, the eCourts Portal, NC SAVAN, and who serves sentences in local jails.",
     intro:
-      "North Carolina detention rosters by county. The statewide offender search leaves county jails out entirely, so the other links below matter.",
+      "North Carolina detention rosters by county. The statewide offender search does not include county jails.",
     system: [
-      "The sheriff has the care and custody of the jail in each North Carolina county (G.S. 162-22). Inspections come from an unexpected place: the Department of Health and Human Services, whose jails and detention unit inspects county, municipal, and regional jails twice a year.",
-      "County jails in North Carolina hold more sentenced people than in many states. Under the Statewide Misdemeanant Confinement Program, misdemeanor sentences longer than 90 days and impaired-driving sentences are served in local confinement facilities, not in state prison (G.S. 148-32.1)."
+      "The sheriff has the care and custody of the jail in each North Carolina county (G.S. 162-22). Jail inspections are done by the Department of Health and Human Services, whose jails and detention unit inspects county, municipal, and regional jails twice a year.",
+      "Under the Statewide Misdemeanant Confinement Program, misdemeanor sentences longer than 90 days and impaired-driving sentences are served in local confinement facilities, not in state prison (G.S. 148-32.1)."
     ],
     resources: [
       {
@@ -944,7 +935,7 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
         kind: "victims",
         name: "NC SAVAN",
         href: "https://www.dac.nc.gov/information-and-services/victim-support-services/NCSAVAN",
-        note: "Statewide notifications covering county jails as well as state prisons, probation, and parole. Register through VINELink or call 1-877-627-2826."
+        note: "Statewide notifications that cover county jails. Phone 1-877-627-2826."
       },
       {
         kind: "oversight",
@@ -954,7 +945,7 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       }
     ],
     notListed:
-      "NC SAVAN covers county jails across the state, so a name search there can confirm custody in a county that is not listed here. The eCourts Portal will show the case and the next court date.",
+      "NC SAVAN covers county jails across the state, so a name search there can confirm custody in a county that is not listed here. The eCourts Portal gives public access to the court record.",
     faq: [
       {
         question:
@@ -994,9 +985,9 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     description:
       "Tennessee county jail rosters by county. Explains TDOC backup and locally sentenced felons, the FOIL offender lookup, and county court clerks.",
     intro:
-      "Tennessee jail rosters by county. These jails hold many people with felony sentences, and the terms used for them are explained below.",
+      "Tennessee jail rosters by county. County jails there also hold people with felony sentences, whom the state counts as locally sentenced felons or TDOC backup.",
     system: [
-      "Local jails, workhouses, and lock-ups in Tennessee answer to standards set by the Tennessee Corrections Institute, whose board inspects and certifies them.",
+      "Local jails in Tennessee are subject to minimum standards set by the Tennessee Corrections Institute, which certifies the facilities that meet them.",
       "Tennessee county jails hold two groups of sentenced felons that the Department of Correction counts separately in its monthly jail report. Locally sentenced felons are serving their felony time in the county jail. TDOC backup refers to people sentenced to state prison who are waiting in a county jail for a bed. Both groups can appear on a county roster long after the court case is over."
     ],
     resources: [
@@ -1010,13 +1001,13 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
         kind: "courts",
         name: "Tennessee Courts: find a court clerk",
         href: "https://www.tncourts.gov/programs/self-help-center/find-court-clerk",
-        note: "Trial court records are kept by the clerk in the county where the case began. The state's online case history covers appellate courts only."
+        note: "Trial court records are kept by the clerk in the county where the case began."
       },
       {
         kind: "victims",
         name: "TDOC Victim Services",
         href: "https://www.tn.gov/correction/victim-services.html",
-        note: "Notification through VINELink for felony offenders in Department of Correction custody. Support line (888) 868-4631."
+        note: "Notification through VINELink for felony offenders in Department of Correction custody. Phone (888) 868-4631."
       },
       {
         kind: "oversight",
@@ -1026,7 +1017,7 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       }
     ],
     notListed:
-      "With no statewide trial court search, the county is the place to look: the sheriff for custody and the circuit, criminal, or general sessions court clerk for the case.",
+      "Ask the sheriff about custody and the court clerk in that county about the case; the Tennessee courts' website points to county clerks for trial court records.",
     faq: [
       {
         question: "What does TDOC backup mean?",
@@ -1036,7 +1027,7 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       {
         question: "Is there a statewide search for Tennessee criminal court cases?",
         answer:
-          "Not for trial courts. The Tennessee courts' website sends people to the clerk of the county where the case started, and its public case history covers the appellate courts."
+          "Not for trial courts. The Tennessee courts' website sends people to the clerk of the county where the case started."
       }
     ],
     sources: [
@@ -1059,7 +1050,7 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     description:
       "Kentucky county jail rosters by county. Covers elected jailers, Class D state inmates in county jails, KOOL, CourtNet, and the ban on bail bondsmen.",
     intro:
-      "Rosters for Kentucky's county detention centers. Jails here differ from most states in three ways, set out after the list.",
+      "Rosters for Kentucky's county detention centers. An elected jailer, not the sheriff, runs each Kentucky jail, and many of them hold state inmates.",
     system: [
       "Kentucky counties elect a jailer, and that official, not the sheriff, has custody of the county jail and everyone committed to it (KRS 71.020). The Department of Corrections' Division of Local Facilities inspects each jail twice a year (KRS 441.064).",
       "County jails also hold state prisoners. A Class D felon with a sentence of five years or less generally serves it in a county jail that has agreed to house state inmates (KRS 532.100), which is why a person with a state sentence can stay on a county roster for years."
@@ -1075,28 +1066,22 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
         kind: "courts",
         name: "Kentucky Court of Justice: CourtNet",
         href: "https://www.kycourts.gov/Pages/CourtNet-Contact.aspx",
-        note: "Public case information from all 120 counties. It is not updated in real time, so a same-day filing may be missing."
-      },
-      {
-        kind: "victims",
-        name: "Kentucky VINE",
-        href: "https://corrections.ky.gov/public-information/kool/Pages/default.aspx",
-        note: "Custody notifications covering county jails, state prisons, and juvenile detention centers, through vinelink.com."
+        note: "Case information from all 120 counties. It is not updated in real time."
       },
       {
         kind: "oversight",
         name: "Division of Local Facilities",
         href: "https://corrections.ky.gov/Facilities/Pages/localfacilities.aspx",
-        note: "The state office that inspects county and regional jails."
+        note: "The state office that inspects jails twice a year."
       }
     ],
     notListed:
-      "KOOL is worth a try even for a county jail, because it lists state-sentenced people held locally. For someone awaiting trial in a county not listed here, contact that county's jailer.",
+      "KOOL includes state inmates housed in county jails, so it can help even with a county jail. For someone awaiting trial in a county not listed here, contact that county's jailer.",
     faq: [
       {
         question: "Can I hire a bail bondsman in Kentucky?",
         answer:
-          "No. Kentucky outlawed commercial bail bonding in 1976. Bond is posted with the court, and the court system's Pretrial Services interviews people within 24 hours of arrest to help the judge decide on release."
+          "Kentucky outlawed commercial bail bonding in 1976. The court system's Pretrial Services interviews people within 24 hours of arrest."
       },
       {
         question: "Who is in charge of a Kentucky county jail?",
@@ -1135,33 +1120,33 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     description:
       "Indiana county jail rosters by county, plus MyCase for court cases, the IDOC incarcerated search, and where a Level 6 felony sentence is served.",
     intro:
-      "Indiana jail rosters by county, with MyCase, the state incarcerated search, and an answer to the Level 6 felony question.",
+      "Indiana jail rosters by county, with MyCase, the state incarcerated search, and where a Level 6 felony sentence is served.",
     system: [
-      "Taking care of the county jail and its prisoners is one of an Indiana sheriff's statutory duties (IC 36-2-13-5). The Department of Correction's Jail Services Division inspects every county jail at least once a year.",
-      "Where a Level 6 felony sentence is served turns on the date of the offense. For offenses before July 1, 2022, courts generally could not commit the person to the Department of Correction, so the time was served in the county jail or on community supervision. For later offenses a court may choose the department (IC 35-38-3-3)."
+      "An Indiana sheriff is required by law to take care of the county jail and its prisoners (IC 36-2-13-5). The Department of Correction's Jail Services Division inspects every county jail at least once a year.",
+      "Where a Level 6 felony sentence is served turns on the date of the offense. For offenses before July 1, 2022, courts generally could not commit the person to the Department of Correction. For later offenses a court may choose the department (IC 35-38-3-3)."
     ],
     resources: [
       {
         kind: "prison",
         name: "Indiana Incarcerated Database Search",
         href: "https://offenderlocator.idoc.in.gov/",
-        note: "The Department of Correction's search by name or DOC number."
+        note: "The Department of Correction's public search."
       },
       {
         kind: "courts",
         name: "MyCase",
         href: "https://mycase.in.gov/",
-        note: "Free search of non-confidential cases. The courts caution that not every Indiana court is included, that it is not a complete criminal history, and that it is not the official court record."
+        note: "Free case search. The courts caution that not every Indiana court is included, that it is not a complete criminal history, and that it is not the official court record."
       },
       {
         kind: "victims",
         name: "Indiana SAVIN",
         href: "https://indianasavin.in.gov/",
-        note: "The statewide victim notification service run by the Department of Correction."
+        note: "The statewide victim notification service."
       }
     ],
     notListed:
-      "MyCase reaches many Indiana courts and can show charges and hearing dates for a county JailAtlas does not list. Custody itself is confirmed by that county's sheriff.",
+      "MyCase includes many Indiana courts, though not all, and can be searched for a county JailAtlas does not list. Custody itself is confirmed by that county's sheriff.",
     faq: [
       {
         question: "Does a Level 6 felony sentence mean county jail or state prison in Indiana?",
@@ -1171,7 +1156,7 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       {
         question: "Is MyCase a complete record of someone's Indiana cases?",
         answer:
-          "No. The Indiana courts say MyCase does not cover every court, goes back different lengths of time in different counties, leaves out confidential cases, and should not be treated as a criminal history or the official record."
+          "No. The Indiana courts say MyCase does not cover every court and should not be treated as a criminal history or the official record."
       }
     ],
     sources: [
@@ -1194,43 +1179,43 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     description:
       "Louisiana parish jail rosters by parish. Explains why parish jails hold state prisoners, how to locate a state inmate, and LA VINE.",
     intro:
-      "Louisiana jail rosters by parish. Parish jails also hold many people serving state sentences, which the section after the list explains.",
+      "Louisiana jail rosters by parish. Parish jails also hold many people who are serving state sentences.",
     system: [
-      "Louisiana has parishes where other states have counties, and each sheriff is keeper of the parish jail (R.S. 15:704). A few parishes use a detention commission instead.",
-      "The Department of Public Safety and Corrections says more than 30,000 people are serving state felony sentences while state facilities have room for just under 19,000. The state pays parish and private jails to hold the rest. A person on a parish roster may therefore be awaiting trial or years into a state sentence, and state-sentenced people housed locally use that jail's phone system and rules."
+      "Louisiana has parishes where other states have counties, and each sheriff is the keeper of the parish jail (R.S. 15:704). A few parishes use a detention commission instead.",
+      "The Department of Public Safety and Corrections says more than 30,000 people are serving state felony sentences while state facilities hold just under 19,000. The state pays parish and private jails to hold the rest. A person on a parish roster may therefore be awaiting trial or years into a state sentence, and state-sentenced people housed locally use that jail's phone system and rules."
     ],
     resources: [
       {
         kind: "prison",
         name: "Louisiana DPS&C: locate an imprisoned person",
         href: "https://doc.la.gov/",
-        note: "The department has no name search of its own; its locate link opens VINELink. An automated line at (225) 383-4580 gives a state-sentenced person's facility and release date once the time has been calculated."
+        note: "The department has no name search of its own; its locate link opens VINELink. An automated line at (225) 383-4580 gives a state-sentenced person's facility and release date."
       },
       {
         kind: "victims",
         name: "LA VINE",
         href: "https://doc.la.gov/public-programs-resources/victim-services/",
-        note: "Custody alerts at vinelink.com or (866) 528-6748. Registering here is separate from the Louisiana Victim Outreach program, which is what sends notice of a state inmate's release date."
+        note: "Custody alerts, by phone at (866) 528-6748. Registering here is separate from the Louisiana Victim Outreach program, which is what sends notice of a state inmate's release date."
       },
       {
-        kind: "oversight",
+        kind: "prison",
         name: "DPS&C frequently asked questions",
         href: "https://doc.la.gov/public-programs-resources/frequently-asked-questions/",
-        note: "Explains time calculation, transfers, and how people held in local jails raise questions about their sentence."
+        note: "The department's answers to common questions about people serving state sentences."
       }
     ],
     notListed:
-      "Court records in Louisiana are kept by each parish's clerk of court. For custody in a parish that is not on JailAtlas, search LA VINE by name or call the sheriff.",
+      "Court records in Louisiana are kept by each parish's clerk of court. For custody in a parish that is not on JailAtlas, call the sheriff's office.",
     faq: [
       {
         question: "Why is someone serving a state sentence in a Louisiana parish jail?",
         answer:
-          "Because the state does not have enough prison beds. The Department of Public Safety and Corrections reports more than 30,000 people serving state felony time and capacity for just under 19,000 in state facilities, so it pays parish and private jails to house many of them."
+          "The Department of Public Safety and Corrections reports more than 30,000 people serving state felony time, with just under 19,000 of them in state facilities. It pays parish and private jails to house the rest."
       },
       {
         question: "How do I find out where a Louisiana state inmate is held?",
         answer:
-          "Call the department's automated line at (225) 383-4580, which gives the facility and release date after the sentence has been calculated, or search VINELink. The department's website does not have its own name search."
+          "Call the department's automated line at (225) 383-4580, which gives the facility and release date, or search VINELink. The department's website does not have its own name search."
       },
       {
         question: "Is LA VINE enough to be told about a state inmate's release date?",
@@ -1258,12 +1243,12 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
     state: "wisconsin",
     name: "Wisconsin",
     description:
-      "Wisconsin county jail rosters by county. Covers Huber release, the one-year rule, the DOC Offender Locator, and CCAP court records.",
+      "Wisconsin county jail rosters by county. Covers Huber release, whether a one-year sentence means jail or prison, the DOC Offender Locator, and court records.",
     intro:
-      "Wisconsin jail rosters by county. A few roster terms, Huber among them, are explained in the notes below.",
+      "Wisconsin jail rosters by county. Wisconsin rosters use the term Huber, and a sentence of exactly one year can mean jail or prison.",
     system: [
-      "A Wisconsin sheriff takes the charge and custody of the county jail (Wis. Stat. 59.27). The Department of Corrections' Office of Detention Facilities inspects each jail annually (Wis. Stat. 301.37).",
-      "Sentence length is the sorting rule, with one wrinkle. Less than a year is served in the county jail and more than a year in state prison, while a sentence of exactly one year can go to either (Wis. Stat. 973.02). A person serving jail time may also be granted Huber privileges, which let them leave for work and certain other purposes if the court allows it (Wis. Stat. 303.08)."
+      "A Wisconsin sheriff has charge and custody of the county jail (Wis. Stat. 59.27). The Department of Corrections' Office of Detention Facilities inspects each jail annually (Wis. Stat. 301.37).",
+      "Less than a year is served in the county jail and more than a year in state prison, while a sentence of exactly one year can go to either (Wis. Stat. 973.02). A person serving jail time may also be granted Huber privileges, which let them leave for work and certain other purposes if the court allows it (Wis. Stat. 303.08)."
     ],
     resources: [
       {
@@ -1276,7 +1261,7 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
         kind: "courts",
         name: "Wisconsin Circuit Court Access",
         href: "https://wcca.wicourts.gov",
-        note: "The statewide circuit court case search, often called CCAP. It shows open records only, and the documents in a case file must be requested from the courthouse."
+        note: "The statewide circuit court case search. It shows open records only."
       },
       {
         kind: "victims",
@@ -1286,17 +1271,17 @@ export const stateGuides: Record<CoverageState, StateGuide> = {
       }
     ],
     notListed:
-      "Wisconsin Circuit Court Access covers every county's circuit court, and Wisconsin VINE covers county jails, so between them you can usually confirm a case and custody for a county not listed here.",
+      "For a county not listed here, use Wisconsin Circuit Court Access for the case and Wisconsin VINE for county jail custody.",
     faq: [
       {
         question: "What does Huber mean on a Wisconsin jail roster?",
         answer:
-          "It refers to Wis. Stat. 303.08, known as the Huber Law. A person sentenced to county jail can be allowed to leave for work, job searches, school, and similar reasons, returning to the jail afterward. The privilege exists only if the court grants it."
+          "It refers to Wis. Stat. 303.08, known as the Huber Law. A person sentenced to county jail can be allowed to leave for work and the other purposes the statute lists. The privilege exists only if the court grants it."
       },
       {
         question: "Can I use a bail bond company in Wisconsin?",
         answer:
-          "No. Wis. Stat. 969.12 requires a surety to be a natural person who is not paid for acting as surety, which rules out commercial bail bonds. Ask the jail or the clerk of circuit court how to post bail directly."
+          "Wis. Stat. 969.12 requires a surety to be a natural person who is not paid for acting as surety, which excludes a bail bond company."
       },
       {
         question: "Does a one-year sentence in Wisconsin mean jail or prison?",
