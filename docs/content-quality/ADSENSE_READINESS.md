@@ -39,8 +39,8 @@ The AdSense verification code, `ads.txt`, and ad placements were not touched.
    birth dates, and addresses, states that custody is not a conviction, and has a corrections route.
    Ad networks can still restrict this category regardless of content quality.
 6. **Data freshness depends on others.** When a sheriff's site changes or blocks requests, that
-   county shows a notice instead of a roster. Several such pages at once make the site look thin.
-   Today 3 of 161 sources are failing for reasons on the source's side.
+   county shows a notice instead of a roster. Several such pages at once make the site look thin. In
+   the last check before this project, three sources were failing for reasons on the source's side.
 7. **Sources that could not be verified from here.** 18 cited official pages refuse automated
    checks, and some facts were left out because the official page could not be opened. See
    `SOURCE_VERIFICATION.md`.

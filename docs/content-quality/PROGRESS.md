@@ -164,15 +164,13 @@ Done on the branch:
 - Accessibility tests cover the guides hub, a guide, the glossary, and the editorial policy.
 - Reports written: `CONTENT_AUDIT_BEFORE.md`, `SOURCE_VERIFICATION.md`.
 
-Still to do, in order:
+All nine phases are merged to `main` (PRs 320 to 326). Final reports are in this folder.
 
-1. Seven more guides in `src/lib/guide-articles-b.ts` (bail-vs-bond, send-money-to-someone-in-jail,
-   jail-phone-calls, jail-visitation, mail-to-someone-in-jail, find-a-court-date,
-   jail-release-and-transfers) from `research/guides-b-family-tasks.md`, then add them to
-   `guide-articles.ts`. Until then two tests in `guides.test.ts` fail by design.
-2. Independent three-pass review of the guides, the editorial policy, and the rewritten county FAQ
-   answers; apply fixes; add the results to `EDITORIAL_REVIEW.md`.
-3. `corepack pnpm check`, PR, merge after checks pass, then run "External link check".
-4. Local build and `content-audit.mjs` for the after-numbers; write `CONTENT_AUDIT_AFTER.md`,
-   `SEO_AUDIT.md`, `ADSENSE_READINESS.md`.
-5. Ask the owner before updating the live server.
+Not done, and why:
+
+- The live server has not been updated. It needs the owner's approval.
+- No new county facts were added; most sheriff sites cannot be reached from where the work was done.
+  89 shared sentences remain in county guides.
+- Nine older charge guides were not re-researched.
+- The review fixes to the guides have not had a second independent reading.
+- Core Web Vitals were not measured.
