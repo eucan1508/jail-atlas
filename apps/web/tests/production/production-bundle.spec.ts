@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { guides } from "../../src/lib/guides";
 
 const productionOrigin = "https://production-smoke.invalid";
 const approvedIndexablePaths = [
@@ -8,12 +9,15 @@ const approvedIndexablePaths = [
   "/contact/",
   "/methodology/",
   "/source-policy/",
+  "/editorial-policy/",
+  "/guides/",
+  ...guides.map((guide) => `/guides/${guide.slug}/`),
   "/corrections/",
   "/privacy/",
   "/cookies/",
   "/terms/",
   "/disclaimer/"
-] as const;
+];
 
 const unavailableProductionPaths = [
   "/design-lab/",

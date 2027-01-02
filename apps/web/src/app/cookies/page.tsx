@@ -28,7 +28,14 @@ export default function CookiesPage() {
           heading: "Advertising cookies",
           paragraphs: [
             "The site shows ads through Google AdSense. Google and other third-party vendors set cookies to serve ads based on a visitor's prior visits to this site and other sites, and to measure how ads perform.",
-            "You can opt out of personalized advertising in Google's Ads Settings (adssettings.google.com), or opt out of some third-party vendors' cookies at aboutads.info. The site does not set third-party analytics cookies."
+            "You can opt out of personalized advertising in Google's Ads Settings (adssettings.google.com), or opt out of some third-party vendors' cookies at aboutads.info."
+          ]
+        },
+        {
+          heading: "Measurement cookies",
+          paragraphs: [
+            "Google Analytics, loaded through Google Tag Manager, sets cookies whose names begin with _ga. They let the site count visits and see which pages are used. They are not needed to read a roster, and blocking them does not change what the pages show.",
+            "Cloudflare, the network that delivers the site, also runs its Web Analytics script to measure page loads."
           ]
         },
         {

@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { guides } from "../../src/lib/guides";
 import { countyCanonical, countyPath, expectSingleCanonical } from "./support/contracts";
 
 test.describe("county indexation contract", () => {
@@ -48,6 +49,9 @@ test.describe("county indexation contract", () => {
       "/contact/",
       "/methodology/",
       "/source-policy/",
+      "/editorial-policy/",
+      "/guides/",
+      ...guides.map((guide) => `/guides/${guide.slug}/`),
       "/corrections/",
       "/privacy/",
       "/cookies/",

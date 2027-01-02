@@ -586,7 +586,7 @@ textarea {
 .lab-direction {
   --lab-accent: var(--color-action);
   --lab-bg: var(--color-surface);
-  --lab-border: var(--color-border);
+  --lab-border: var(--color-border-strong);
   --lab-ink: var(--color-ink);
   background: var(--color-canvas-subtle);
   border: var(--border-thin);
@@ -1022,7 +1022,7 @@ textarea {
 }
 
 .charge-notes {
-  border-inline-start: 2px solid var(--color-border);
+  border-inline-start: 2px solid var(--color-border-strong);
   display: grid;
   gap: 0.2rem;
   margin: 0.15rem 0 0;
@@ -1059,7 +1059,7 @@ textarea {
 .roster-charges__disclosure > summary {
   align-items: center;
   background: var(--color-action-soft);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
   border-radius: 0.5rem;
   color: var(--color-action);
   cursor: pointer;
@@ -1252,7 +1252,7 @@ textarea {
 }
 
 .recent-county-grid > a {
-  border-bottom: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border-strong);
   color: inherit;
   display: grid;
   gap: 0.35rem;
@@ -1328,7 +1328,7 @@ textarea {
 }
 
 .terminology-grid > div {
-  border-bottom: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border-strong);
   padding: 1.35rem 0;
 }
 
@@ -1357,7 +1357,7 @@ textarea {
 }
 
 .faq-item {
-  border-bottom: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border-strong);
 }
 
 .faq-item summary {
@@ -1472,7 +1472,7 @@ textarea {
 }
 
 .guidance-grid article {
-  border-bottom: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border-strong);
   padding: 1.35rem 0;
 }
 
@@ -1492,7 +1492,7 @@ textarea {
 }
 
 .related-county-grid > a {
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-md);
   color: inherit;
   display: grid;
@@ -4257,4 +4257,61 @@ textarea {
 
 .state-guide__sources li + li {
   margin-top: var(--space-1);
+}
+
+/* Editorial guides under /guides/. */
+.guide-list {
+  display: grid;
+  gap: var(--space-5);
+  list-style: none;
+  margin: 0;
+  max-width: 78ch;
+  padding: 0;
+}
+
+.guide-list h3 {
+  font-size: 1.15rem;
+  margin: 0 0 var(--space-1);
+}
+
+.guide-list p {
+  color: var(--color-ink-soft);
+  margin: 0;
+}
+
+.guide-list .guide-list__meta,
+.guide-page__dates {
+  color: var(--color-ink-soft);
+  font-size: var(--text-sm);
+  margin-top: var(--space-1);
+}
+
+.guide-page__short ul {
+  margin: 0;
+  max-width: 78ch;
+  padding-left: 1.2rem;
+}
+
+.guide-page__short li + li {
+  margin-top: var(--space-2);
+}
+
+.guide-example {
+  border-left: 3px solid var(--color-border-strong);
+  margin: var(--space-5) 0;
+  max-width: 78ch;
+  padding: var(--space-1) 0 var(--space-1) var(--space-4);
+}
+
+.guide-example p {
+  margin: 0;
+}
+
+.guide-example p + p {
+  margin-top: var(--space-2);
+}
+
+.guide-example__place {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
 }

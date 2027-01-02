@@ -96,7 +96,10 @@ const officialHosts = new Set([
   "websrv.myfloridacounty.com",
   "pubapps.fdc.myflorida.com",
   "www.fdc.myflorida.com",
-  "www.iowacourts.state.ia.us"
+  "www.iowacourts.state.ia.us",
+  // County governments that publish on a .org address.
+  "app.miottawa.org",
+  "ucnj.org"
 ]);
 
 export function isOfficialHost(url: string): boolean {
