@@ -43,7 +43,7 @@ export default function SourcePolicyPage() {
             "Field provenance and source retention scope are documented.",
             "Official contact information is supported and verified.",
             "Useful county-specific editorial information is tied to evidence.",
-            "A human publication review records the final decision."
+            "A publication review records the final decision."
           ]
         },
         {

@@ -463,9 +463,9 @@ export default async function CoveragePage() {
         <p>
           Verified does not mean that this publisher is the official source. It means the official
           institution-to-roster relationship is documented, a live fetch and source-specific parser
-          work, field provenance and retention are known, contacts are checked, and a human review
-          is recorded. Health and freshness can change after publication, so county pages show those
-          states separately.
+          work, field provenance and retention are known, contacts are checked, and a publication
+          review is recorded. Health and freshness can change after publication, so county pages
+          show those states separately.
         </p>
         <p>
           <Link href="/source-policy/">Read the complete source policy</Link>.
