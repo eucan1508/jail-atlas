@@ -1,0 +1,632 @@
+{
+ "date": "2027-01-02",
+ "findings": [
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "find-someone-in-jail",
+   "quote": "A shorter search leaves less to mistype; Alameda County's advice below is to rec",
+   "action": "applied",
+   "note": "Replaced with 'if nothing comes up, recheck the spelling'."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "find-someone-in-jail",
+   "quote": "Not every jail may take part, so treat a blank result as unknown, not as proof o",
+   "action": "applied",
+   "note": "Dropped 'Not every jail may take part'; now 'A blank result there is not proof of release, so confirm it with the jail.'"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "find-someone-in-jail",
+   "quote": "Staff can confirm custody that a website does not show.",
+   "action": "applied",
+   "note": "Key point now tells the reader to call the booking or records line and ask; no promise that staff will confirm."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "how-to-read-a-jail-roster",
+   "quote": "Illinois ended cash bail on September 18, 2023, its courts say.",
+   "action": "removed",
+   "note": "Illinois sentence and its source removed from the roster guide."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "how-to-read-a-jail-roster",
+   "quote": "A county booking number will not work in a state or federal search.",
+   "action": "removed",
+   "note": "Sentence removed."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "how-to-read-a-jail-roster",
+   "quote": "A roster answers one question well, whether the jail listed this person when the",
+   "action": "removed",
+   "note": "Aphorism removed; the 'trust' section was folded into 'What a roster shows'."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "how-to-read-a-jail-roster",
+   "quote": "A booking number belongs to the jail. A court case number belongs to the court. ",
+   "action": "applied",
+   "note": "Key point now: 'The booking number is the jail's own number. It is not the court case number.'"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "county-jail-vs-state-prison",
+   "quote": "so the bureau's jail surveys cover local jails in the other 45 and leave those s",
+   "action": "applied",
+   "note": "Now 'so the bureau's jail surveys leave those six out'."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "county-jail-vs-state-prison",
+   "quote": "A roster therefore changes daily in a way a prison list does not.",
+   "action": "removed",
+   "note": "Removed outright; the suggested replacement was still an inference."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "county-jail-vs-state-prison",
+   "quote": "Six states skip the distinction.",
+   "action": "applied",
+   "note": "Now 'In six states there is no separate local jail system.'"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "what-happens-after-an-arrest",
+   "quote": "After an arrest without a warrant, a judge must decide whether there was probabl",
+   "action": "modified",
+   "note": "Key points rebuilt on state first-hearing deadlines (TX 48h, MN 36h, SC 24h; IA/KS/TN no hour figure) plus 'A deadline for a hearing is not a release date.' McLaughlin moved to the body with the statement that it limits the judge's review and does not mean the person goes home at 48 hours."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "what-happens-after-an-arrest",
+   "quote": "The Sixth Amendment right to counsel attaches at the first appearance before a m",
+   "action": "modified",
+   "note": "Plain words: 'The right to a lawyer begins at the first appearance before a magistrate'. Federal Rule 44 appointed-counsel clause cut as federal detail."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "what-happens-after-an-arrest",
+   "quote": "We found no official source that says how long booking takes.",
+   "action": "applied",
+   "note": "Now 'No official page read for this guide gives booking a fixed length', followed by Washington County, AR and Utah County, UT statements."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "what-happens-after-an-arrest",
+   "quote": "Arraignment is a separate step under federal Rule 10.",
+   "action": "modified",
+   "note": "Federal Rule 10 and Rule 5.1 removed. The guide now says the hearing has more than one name and gives Texas, South Carolina and Lassen County, CA wording."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "what-happens-after-an-arrest",
+   "quote": "The federal rule gives a fair picture of the content.",
+   "action": "modified",
+   "note": "Announcing sentence removed. Federal Rule 5(d) list kept as one paragraph labeled as governing federal cases only, with a note that state rules on this point were not read."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "jail-holds-and-detainers",
+   "quote": "Rosters often show the word hold without explaining it.",
+   "action": "removed",
+   "note": "Sentence removed; opening section now says how far official pages go (Yavapai) and that none defines the word."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "jail-holds-and-detainers",
+   "quote": "The plainest kind is a warrant from another county or state.",
+   "action": "modified",
+   "note": "Replaced by a sourced section on another county's warrant (Texas CCP 15.19-15.21; Washington County, MN bail window) and a section on out-of-state warrants (IA, MN, FL, KS, TX extradition sections, with the caution)."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "jail-holds-and-detainers",
+   "quote": "A hold is not a new charge. It is a claim on the person by another agency or cou",
+   "action": "removed",
+   "note": "Definition removed; summary now states that no official page read defines the word."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "jail-holds-and-detainers",
+   "quote": "Whether a given jail honors those requests is decided by state law and local pol",
+   "action": "removed",
+   "note": "Sentence removed."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "jail-holds-and-detainers",
+   "quote": "ICE, for example, asks jails to hold a person up to 48 hours past the time they ",
+   "action": "removed",
+   "note": "ICE 48-hour fact now appears once, in the body."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "jail-holds-and-detainers",
+   "quote": "No official source we found describes probation holds for the whole country.",
+   "action": "modified",
+   "note": "'we found' sentence removed; probation/parole section rebuilt on MN, TX, KS, FL, IA statutes. California parole FAQ and Interstate Agreement on Detainers cut."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "jail-holds-and-detainers",
+   "quote": "Only the jail or the agency that placed the hold can say whether it is still act",
+   "action": "applied",
+   "note": "Now a key point and body sentence telling the reader to ask the jail which agency the hold is for and whether it is still active."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "how-often-jail-rosters-update",
+   "quote": "Other pages give no interval and show a timestamp.",
+   "action": "applied",
+   "note": "Now 'Other pages are less specific.' Ottawa sentence no longer claims it gives no interval."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "how-often-jail-rosters-update",
+   "quote": "The [methodology page](/methodology/) has the rest.",
+   "action": "removed",
+   "note": "Pointer to the methodology page removed; the twice-a-day and 30-hour facts kept as statements about this site."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "how-often-jail-rosters-update",
+   "quote": "For a release happening today, the jail's phone line is faster than any website.",
+   "action": "applied",
+   "note": "Now 'call the jail instead of waiting for a website to change'."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "bail-vs-bond",
+   "quote": "Ask a bonding company in writing what its fee covers and whether any of it is re",
+   "action": "modified",
+   "note": "New section 'A bail bond company's fee does not come back' built on MN House Research, Olmsted County MN, Fulton County GA, Iowa Judicial Branch, with the Georgia bench card as secondary (draft noted); plus a Collateral section (TX, FL, SC). Summary and a key point state it."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "bail-vs-bond",
+   "quote": "Delaware's courts state the general rule for cash paid to the court:",
+   "action": "modified",
+   "note": "Delaware removed entirely. Refund section is now a list of named states (IA, KS, TX, FL, GA/Fulton)."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "bail-vs-bond",
+   "quote": "On a roster the two words are often used for the same line.",
+   "action": "removed",
+   "note": "Sentence removed, with the old key point 1 about roster bond figures."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "bail-vs-bond",
+   "quote": "King County, Washington, says on its bail page that bail bond agencies are priva",
+   "action": "removed",
+   "note": "King County sentence and source removed from this guide; Illinois folded into the list of states in the first section."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "bail-vs-bond",
+   "quote": "The Justice Department says a federal defendant who cannot post bail may be held",
+   "action": "removed",
+   "note": "Whole federal paragraph (18 U.S.C. 3142 and Justice 101) removed."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "send-money-to-someone-in-jail",
+   "quote": "The deposit company sets the fee.",
+   "action": "removed",
+   "note": "Sentence removed."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "send-money-to-someone-in-jail",
+   "quote": "Deposits usually carry a processing fee set by the vendor.",
+   "action": "modified",
+   "note": "Key point now names Multnomah (fee on every transaction) and King (vendor shows potential fees) instead of 'usually'."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "send-money-to-someone-in-jail",
+   "quote": "The balance leaves with the person, in a form the jail chooses.",
+   "action": "applied",
+   "note": "Now 'Three counties describe what happens to the balance' (Multnomah, Manitowoc WI added, Clark)."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-phone-calls",
+   "quote": "Treat the numbers above as the rule on the day the sources were read.",
+   "action": "modified",
+   "note": "Now 'These figures are the federal rule as it read on the day this guide's sources were checked.' The 'changed repeatedly' wording was not used because the history sources were removed."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-phone-calls",
+   "quote": "The practical point for families is narrower: a call to you is never exempt.",
+   "action": "modified",
+   "note": "Now 'None of the pages read for this guide exempts a call to family.'"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-phone-calls",
+   "quote": "Jails that publish phone rules say the same thing in different words.",
+   "action": "modified",
+   "note": "Opening rebuilt on named counties (Washington County AR, Anoka MN, Clark WA); no collective claim."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-phone-calls",
+   "quote": "in April 2026 it gave one provider a temporary waiver on video pricing",
+   "action": "removed",
+   "note": "Whole regulatory-history sentence removed with its four FCC sources (2024 release, 2025 waiver, FCC 25-75, April 2026 waiver)."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-visitation",
+   "quote": "There are three arrangements in use: in person through a window, video from a te",
+   "action": "modified",
+   "note": "Now 'The jails read for this guide use three arrangements: in-person visits, video from a terminal in the jail lobby, and video from your own phone or computer' ('through a window' dropped)."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-visitation",
+   "quote": "A photo of your ID on a phone may not be accepted.",
+   "action": "applied",
+   "note": "Key point now 'Jefferson County does not accept digital ID.'"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-visitation",
+   "quote": "Children are generally admitted with an adult, under limits each jail sets.",
+   "action": "removed",
+   "note": "Sentence removed; children rules given per county."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "mail-to-someone-in-jail",
+   "quote": "Publications follow a separate rule at nearly every jail that publishes one: the",
+   "action": "applied",
+   "note": "Exact fix applied. No other change to the mail guide."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "find-a-court-date",
+   "quote": "The jail holds the person; the court holds the schedule.",
+   "action": "modified",
+   "note": "Summary now opens 'Court dates are kept by the court.' followed by King County's statement, avoiding the 'X, not Y' form."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "find-a-court-date",
+   "quote": "Jail numbers are explained in [how to read a jail roster](/guides/how-to-read-a-",
+   "action": "removed",
+   "note": "Whole 'Keep the two numbers apart' section removed."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "find-a-court-date",
+   "quote": "Iowa's statewide docket search is free; Hawaii charges for documents online.",
+   "action": "modified",
+   "note": "Key point now: Iowa needs no registration or subscription; Minnesota charges nothing for documents. Hawaii, Colorado, Washington and D.C. examples replaced by IA, MN, SC, TN, KS, TX."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-release-and-transfers",
+   "quote": "Bail has to be paid on every charge, and a charge with no bail set keeps the per",
+   "action": "applied",
+   "note": "Key point names Clark County, Washington, and says 'marked no bail'."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-release-and-transfers",
+   "quote": "Property and account balances are returned at release. After a transfer there is",
+   "action": "modified",
+   "note": "Key point now names the jails and gives Tarrant's 30 days and Clark's 60."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-release-and-transfers",
+   "quote": "Personal property taken at booking is returned when the person is released.",
+   "action": "applied",
+   "note": "Now 'Clark County says personal property taken at booking is returned when the person is released.'"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-release-and-transfers",
+   "quote": "The common destinations are another county with a warrant, the state prison syst",
+   "action": "applied",
+   "note": "Now 'They may have gone to another county, the state prison system, federal custody, or immigration authorities'."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-release-and-transfers",
+   "quote": "Federal moves are hard to follow from outside.",
+   "action": "removed",
+   "note": "Sentence removed along with the BOP designation and federal VNS paragraphs."
+  }
+ ],
+ "guides": [
+  {
+   "slug": "find-someone-in-jail",
+   "sourcesAdded": [
+    "https://www.washingtoncountyar.gov/government/departments-f-z/sheriff/faqs/detention-center-faqs"
+   ],
+   "sourcesRemoved": [],
+   "keyPointsBefore": 4,
+   "keyPointsAfter": 4,
+   "sectionsBefore": 4,
+   "sectionsAfter": 4,
+   "wordsBefore": 681,
+   "wordsAfter": 636
+  },
+  {
+   "slug": "how-to-read-a-jail-roster",
+   "sourcesAdded": [
+    "https://www.washingtoncountyar.gov/government/departments-f-z/sheriff/faqs/detention-center-faqs"
+   ],
+   "sourcesRemoved": [
+    "https://www.illinoiscourts.gov/News/1279/Illinois-Supreme-Courts-comprehensive-preparations-for-the-end-of-cash-bail/news-detail/"
+   ],
+   "keyPointsBefore": 4,
+   "keyPointsAfter": 5,
+   "sectionsBefore": 5,
+   "sectionsAfter": 4,
+   "wordsBefore": 630,
+   "wordsAfter": 582
+  },
+  {
+   "slug": "county-jail-vs-state-prison",
+   "sourcesAdded": [],
+   "sourcesRemoved": [],
+   "keyPointsBefore": 4,
+   "keyPointsAfter": 3,
+   "sectionsBefore": 5,
+   "sectionsAfter": 4,
+   "wordsBefore": 644,
+   "wordsAfter": 549
+  },
+  {
+   "slug": "what-happens-after-an-arrest",
+   "sourcesAdded": [
+    "https://www.washingtoncountyar.gov/government/departments-f-z/sheriff/faqs/detention-center-faqs",
+    "https://sheriff.utahcounty.gov/corrections/bookingProcess",
+    "https://www.anokacountymn.gov/2216/Phone-Calls-Messages",
+    "https://www.tarrantcountytx.gov/en/sheriff/detention-bureau/inmate-phone-service.html",
+    "https://www.revisor.mn.gov/court_rules/cr/id/4/",
+    "https://www.scstatehouse.gov/code/t22c005.php",
+    "https://www.legis.iowa.gov/docs/code/804.22.pdf",
+    "https://ksrevisor.gov/statutes/chapters/ch22/022_029_0001.html",
+    "https://www.tncourts.gov/courts/rules-criminal-procedure/rules/rules-criminal-procedure-rules/rule-5-initial-appearance",
+    "https://www.house.mn.gov/hrd/pubs/ss/ssbailmn.pdf",
+    "https://www.legis.iowa.gov/docs/code/811.2.pdf"
+   ],
+   "sourcesRemoved": [
+    "https://www.justice.gov/usao/justice-101/initial-hearing",
+    "https://www.uscourts.gov/services-forms/probation-and-pretrial-services/pretrial-services"
+   ],
+   "keyPointsBefore": 4,
+   "keyPointsAfter": 5,
+   "sectionsBefore": 5,
+   "sectionsAfter": 4,
+   "wordsBefore": 721,
+   "wordsAfter": 922
+  },
+  {
+   "slug": "jail-holds-and-detainers",
+   "sourcesAdded": [
+    "https://tcss.legis.texas.gov/resources/CR/htm/CR.15.htm",
+    "https://www.washingtoncountymn.gov/3214/Inmate-Information",
+    "https://www.legis.iowa.gov/docs/code/820.15.pdf",
+    "https://www.legis.iowa.gov/docs/code/820.17.pdf",
+    "https://www.revisor.mn.gov/statutes/cite/629.15",
+    "https://www.revisor.mn.gov/statutes/cite/629.17",
+    "https://www.flsenate.gov/Laws/Statutes/2024/941.15",
+    "https://www.flsenate.gov/Laws/Statutes/2024/941.17",
+    "https://ksrevisor.gov/statutes/chapters/ch22/022_027_0015.html",
+    "https://tcss.legis.texas.gov/resources/CR/htm/CR.51.htm",
+    "https://www.revisor.mn.gov/statutes/cite/244.1951",
+    "https://tcss.legis.texas.gov/resources/GV/htm/GV.508.htm",
+    "https://ksrevisor.gov/statutes/chapters/ch22/022_037_0016.html",
+    "https://www.flsenate.gov/Laws/Statutes/2024/948.06",
+    "https://www.legis.iowa.gov/docs/code/908.1.pdf"
+   ],
+   "sourcesRemoved": [
+    "https://www.govinfo.gov/content/pkg/USCODE-2023-title18/html/USCODE-2023-title18-app-interstat.htm",
+    "https://courts.ca.gov/sites/default/files/courts/default/2024-12/faqs-parole-revocation-proceedings_0.pdf"
+   ],
+   "keyPointsBefore": 4,
+   "keyPointsAfter": 4,
+   "sectionsBefore": 5,
+   "sectionsAfter": 5,
+   "wordsBefore": 572,
+   "wordsAfter": 912
+  },
+  {
+   "slug": "how-often-jail-rosters-update",
+   "sourcesAdded": [],
+   "sourcesRemoved": [],
+   "keyPointsBefore": 4,
+   "keyPointsAfter": 3,
+   "sectionsBefore": 4,
+   "sectionsAfter": 4,
+   "wordsBefore": 481,
+   "wordsAfter": 390
+  },
+  {
+   "slug": "bail-vs-bond",
+   "sourcesAdded": [
+    "https://www.house.mn.gov/hrd/pubs/ss/ssbailmn.pdf",
+    "https://www.legis.iowa.gov/docs/code/811.2.pdf",
+    "https://ksrevisor.gov/statutes/chapters/ch22/022_028_0002.html",
+    "https://tcss.legis.texas.gov/resources/CR/htm/CR.17.htm",
+    "https://www.flsenate.gov/Laws/Statutes/2024/907.041",
+    "https://www.iowacourts.gov/faq/criminal-cases/",
+    "https://olmstedcounty.gov/government/county-departments/sheriffs-office/adult-detention-center-adc/posting-bail",
+    "https://www.fultoncountyga.gov/inside-fulton-county/fulton-county-departments/sheriff/law-enforcement/bond-administration-unit",
+    "https://assets.georgiacourts.gov/2/wp-content/uploads/2024/05/19110848/Misdemeanor-Bail-Practices-Bench-card.pdf",
+    "https://www.scstatehouse.gov/code/t38c053.php",
+    "https://www.flsenate.gov/Laws/Statutes/2024/648.33",
+    "https://tcss.legis.texas.gov/resources/OC/htm/OC.1704.htm",
+    "https://www.flsenate.gov/Laws/Statutes/2024/648.442",
+    "https://www.flsenate.gov/Laws/Statutes/2024/648.571",
+    "https://www.washingtoncountymn.gov/3214/Inmate-Information",
+    "https://www.flsenate.gov/Laws/Statutes/2024/903.105"
+   ],
+   "sourcesRemoved": [
+    "https://www.courts.wa.gov/newsinfo/resources/?fa=newsinfo_jury.termguide",
+    "https://www.courts.delaware.gov/help/bail/",
+    "https://www.govinfo.gov/content/pkg/USCODE-2023-title18/html/USCODE-2023-title18-partII-chap207-sec3142.htm",
+    "https://www.justice.gov/usao/justice-101/initial-hearing",
+    "https://kingcounty.gov/en/dept/dajd/courts-jails-legal-system/information-services-jail-detention/pay-bail"
+   ],
+   "keyPointsBefore": 4,
+   "keyPointsAfter": 5,
+   "sectionsBefore": 5,
+   "sectionsAfter": 5,
+   "wordsBefore": 850,
+   "wordsAfter": 1144
+  },
+  {
+   "slug": "send-money-to-someone-in-jail",
+   "sourcesAdded": [
+    "https://manitowoccountywi.gov/departments/jail/inmate-financials"
+   ],
+   "sourcesRemoved": [
+    "https://www.bop.gov/inmates/communications.jsp"
+   ],
+   "keyPointsBefore": 4,
+   "keyPointsAfter": 4,
+   "sectionsBefore": 5,
+   "sectionsAfter": 4,
+   "wordsBefore": 712,
+   "wordsAfter": 608
+  },
+  {
+   "slug": "jail-phone-calls",
+   "sourcesAdded": [
+    "https://www.washingtoncountyar.gov/government/departments-f-z/sheriff/faqs/detention-center-faqs",
+    "https://www.anokacountymn.gov/2216/Phone-Calls-Messages",
+    "https://www.fultoncountyga.gov/-/media/Departments/Sheriff/ICSolutionsFamily--Friends-1.pdf",
+    "https://www.washingtoncountymn.gov/3214/Inmate-Information"
+   ],
+   "sourcesRemoved": [
+    "https://docs.fcc.gov/public/attachments/DOC-404087A1.txt",
+    "https://docs.fcc.gov/public/attachments/DA-25-565A1.txt",
+    "https://docs.fcc.gov/public/attachments/DOC-415141A1.pdf",
+    "https://docs.fcc.gov/public/attachments/DA-26-319A1.txt"
+   ],
+   "keyPointsBefore": 4,
+   "keyPointsAfter": 5,
+   "sectionsBefore": 5,
+   "sectionsAfter": 5,
+   "wordsBefore": 741,
+   "wordsAfter": 964
+  },
+  {
+   "slug": "jail-visitation",
+   "sourcesAdded": [
+    "https://www.fultoncountyga.gov/-/media/Departments/Sheriff/ICSolutionsFamily--Friends-1.pdf"
+   ],
+   "sourcesRemoved": [],
+   "keyPointsBefore": 4,
+   "keyPointsAfter": 3,
+   "sectionsBefore": 6,
+   "sectionsAfter": 4,
+   "wordsBefore": 664,
+   "wordsAfter": 588
+  },
+  {
+   "slug": "mail-to-someone-in-jail",
+   "sourcesAdded": [],
+   "sourcesRemoved": [],
+   "keyPointsBefore": 4,
+   "keyPointsAfter": 4,
+   "sectionsBefore": 5,
+   "sectionsAfter": 5,
+   "wordsBefore": 794,
+   "wordsAfter": 789
+  },
+  {
+   "slug": "find-a-court-date",
+   "sourcesAdded": [
+    "https://www.washingtoncountyar.gov/government/departments-f-z/sheriff/faqs/detention-center-faqs",
+    "https://www.iowacourts.gov/faq/criminal-cases/",
+    "https://mncourts.gov/access-case-records/mcro",
+    "https://mncourts.gov/access-case-records",
+    "https://www.sccourts.org/case-records-search/",
+    "https://www.tncourts.gov/programs/self-help-center/find-court-clerk",
+    "https://kscourts.gov/",
+    "https://guides.sll.texas.gov/court-records"
+   ],
+   "sourcesRemoved": [
+    "https://dw.courts.wa.gov/",
+    "https://www.coloradojudicial.gov/dockets",
+    "https://www.courts.state.hi.us/legal_references/records/jims_system_availability",
+    "https://www.dccourts.gov/superior-court/cases-online"
+   ],
+   "keyPointsBefore": 4,
+   "keyPointsAfter": 3,
+   "sectionsBefore": 5,
+   "sectionsAfter": 4,
+   "wordsBefore": 702,
+   "wordsAfter": 619
+  },
+  {
+   "slug": "jail-release-and-transfers",
+   "sourcesAdded": [
+    "https://www.washingtoncountymn.gov/3214/Inmate-Information",
+    "https://olmstedcounty.gov/government/county-departments/sheriffs-office/adult-detention-center-adc/posting-bail",
+    "https://www.washingtoncountyar.gov/government/departments-f-z/sheriff/faqs/detention-center-faqs",
+    "https://manitowoccountywi.gov/departments/jail/inmate-financials",
+    "https://ovc.ojp.gov/topics/victim-notification"
+   ],
+   "sourcesRemoved": [
+    "https://sheriff.columbiacountyor.gov/departments/Corrections/inmateservices",
+    "https://prod.usmarshals.gov/sites/default/files/media/document/2026-Prisoner-Operations.pdf",
+    "https://www.bop.gov/inmates/custody_and_care/designations.jsp",
+    "https://www.justice.gov/criminal/vns"
+   ],
+   "keyPointsBefore": 4,
+   "keyPointsAfter": 4,
+   "sectionsBefore": 5,
+   "sectionsAfter": 4,
+   "wordsBefore": 754,
+   "wordsAfter": 658
+  }
+ ],
+ "factsNotUsed": [
+  {
+   "fact": "Hernando County (FL) warrant check on every person leaving the jail",
+   "reason": "host hernandosheriff.org is not an allowed official host in editorial-rules.ts"
+  },
+  {
+   "fact": "Travis County (TX) bond info, roster bond-line wording, personal bond, property, prepaid phone account, booking flowchart",
+   "reason": "host tcsheriff.org not allowed"
+  },
+  {
+   "fact": "Bay County (FL) first appearance within 24 hours of booking; debit card at release",
+   "reason": "host bayso.org not allowed"
+  },
+  {
+   "fact": "Johnson County (KS) bonding takes several hours; bond categories",
+   "reason": "host jocogov.org not allowed"
+  },
+  {
+   "fact": "Denver intake 2-6 hours; Orange County (FL) money release; Washoe County 15-minute roster updates",
+   "reason": "hosts denvergov.org, ocfl.net, washoesheriff.com not allowed"
+  },
+  {
+   "fact": "Georgia 48/72-hour first-appearance deadline",
+   "reason": "only source is the Judicial Council bench card marked DRAFT (misdemeanors only); statutes not read"
+  },
+  {
+   "fact": "Florida Rule 3.130 24-hour first appearance; Dakota County (MN) hold definitions; Wisconsin DOC 328.27; collect calls not working to cell phones",
+   "reason": "[S] only"
+  }
+ ],
+ "tests": {
+  "prettier": "ok",
+  "tsc": "exit 0",
+  "vitest guides.test.ts": "8 passed"
+ }
+}

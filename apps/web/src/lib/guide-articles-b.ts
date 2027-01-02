@@ -6,18 +6,6 @@ const glossary = {
   label: "U.S. Courts: glossary of legal terms",
   href: "https://www.uscourts.gov/glossary"
 };
-const usc3142 = {
-  label: "18 U.S.C. 3142, release or detention of a defendant pending trial",
-  href: "https://www.govinfo.gov/content/pkg/USCODE-2023-title18/html/USCODE-2023-title18-partII-chap207-sec3142.htm"
-};
-const delawareBail = {
-  label: "Delaware Courts: bail",
-  href: "https://www.courts.delaware.gov/help/bail/"
-};
-const washingtonTerms = {
-  label: "Washington Courts: guide to terms",
-  href: "https://www.courts.wa.gov/newsinfo/resources/?fa=newsinfo_jury.termguide"
-};
 const illinoisCashBail = {
   label: "Illinois Courts: preparations for the end of cash bail",
   href: "https://www.illinoiscourts.gov/News/1279/Illinois-Supreme-Courts-comprehensive-preparations-for-the-end-of-cash-bail/news-detail/"
@@ -25,14 +13,6 @@ const illinoisCashBail = {
 const florida903286 = {
   label: "Florida Statutes 903.286",
   href: "https://www.flsenate.gov/Laws/Statutes/2024/903.286"
-};
-const justice101 = {
-  label: "U.S. Department of Justice: Justice 101, initial hearing",
-  href: "https://www.justice.gov/usao/justice-101/initial-hearing"
-};
-const kingBail = {
-  label: "King County, Washington: pay bail",
-  href: "https://kingcounty.gov/en/dept/dajd/courts-jails-legal-system/information-services-jail-detention/pay-bail"
 };
 const tarrantBond = {
   label: "Tarrant County, Texas, Sheriff: bond information",
@@ -62,10 +42,6 @@ const cattaraugusMail = {
   label: "Cattaraugus County, New York, Sheriff: inmate mail",
   href: "https://cattco.gov/sheriffs-office/jail-division/inmate-mail"
 };
-const bopCommunications = {
-  label: "Federal Bureau of Prisons: stay in touch",
-  href: "https://www.bop.gov/inmates/communications.jsp"
-};
 const cfr646030 = {
   label: "47 CFR 64.6030, rate caps for incarcerated people's communications services (eCFR)",
   href: "https://www.ecfr.gov/current/title-47/section-64.6030"
@@ -81,23 +57,6 @@ const cfr646080 = {
 const fr2025 = {
   label: "Federal Register, Dec. 5, 2025: incarcerated people's communications services",
   href: "https://www.govinfo.gov/content/pkg/FR-2025-12-05/html/2025-22125.htm"
-};
-const fcc2024Caps = {
-  label: "FCC: July 18, 2024, news release on incarcerated people's communications rates",
-  href: "https://docs.fcc.gov/public/attachments/DOC-404087A1.txt"
-};
-const fcc2025Waiver = {
-  label: "FCC Wireline Competition Bureau: June 30, 2025, order waiving the 2024 deadlines",
-  href: "https://docs.fcc.gov/public/attachments/DA-25-565A1.txt"
-};
-const fcc2025Order = {
-  label:
-    "FCC: October 28, 2025, action on incarcerated people's communications rate caps (FCC 25-75)",
-  href: "https://docs.fcc.gov/public/attachments/DOC-415141A1.pdf"
-};
-const fcc2026Waiver = {
-  label: "FCC: April 3, 2026, waiver of video per-minute pricing rules for one provider",
-  href: "https://docs.fcc.gov/public/attachments/DA-26-319A1.txt"
 };
 const fccGuide = {
   label: "FCC consumer guide (complaint line only; its rate table predates the current caps)",
@@ -191,25 +150,9 @@ const pacerFees = {
   label: "PACER: pricing and how fees work",
   href: "https://pacer.uscourts.gov/pacer-pricing-how-fees-work"
 };
-const washingtonSearch = {
-  label: "Washington Courts: search case records",
-  href: "https://dw.courts.wa.gov/"
-};
 const iowaCourtsOnline = {
   label: "Iowa Courts Online",
   href: "https://www.iowacourts.state.ia.us/ESAWebApp/DefaultFrame"
-};
-const coloradoDockets = {
-  label: "Colorado Judicial Branch: docket search",
-  href: "https://www.coloradojudicial.gov/dockets"
-};
-const dcCases = {
-  label: "District of Columbia Courts: cases online",
-  href: "https://www.dccourts.gov/superior-court/cases-online"
-};
-const hawaiiRecords = {
-  label: "Hawaii State Judiciary: eCourt Kokua",
-  href: "https://www.courts.state.hi.us/legal_references/records/jims_system_availability"
 };
 const kingCourt = {
   label: "King County, Washington: court information for people in jail",
@@ -227,21 +170,119 @@ const tarrantProperty = {
   label: "Tarrant County, Texas, Sheriff: property and money release",
   href: "https://www.tarrantcountytx.gov/en/sheriff/detention-bureau/property-and-money-release.html"
 };
-const marshalsPrisoners = {
-  label: "U.S. Marshals Service: prisoner operations fact sheet",
-  href: "https://prod.usmarshals.gov/sites/default/files/media/document/2026-Prisoner-Operations.pdf"
-};
-const bopDesignations = {
-  label: "Federal Bureau of Prisons: designations",
-  href: "https://www.bop.gov/inmates/custody_and_care/designations.jsp"
-};
 const clarkVine = {
   label: "Clark County, Washington: VINE notifications",
   href: "https://clark.wa.gov/jail-services/vine-victim-information-and-inmate-status-notifications"
 };
-const dojVns = {
-  label: "U.S. Department of Justice: Victim Notification System",
-  href: "https://www.justice.gov/criminal/vns"
+
+const mnHouseBail = {
+  label:
+    "Minnesota House Research Department: Bail and Pretrial Release in Minnesota (August 2024)",
+  href: "https://www.house.mn.gov/hrd/pubs/ss/ssbailmn.pdf"
+};
+const olmstedBail = {
+  label: "Olmsted County, Minnesota, Sheriff: posting bail",
+  href: "https://olmstedcounty.gov/government/county-departments/sheriffs-office/adult-detention-center-adc/posting-bail"
+};
+const fultonBond = {
+  label: "Fulton County, Georgia, Sheriff: Bond Administration Unit",
+  href: "https://www.fultoncountyga.gov/inside-fulton-county/fulton-county-departments/sheriff/law-enforcement/bond-administration-unit"
+};
+const gaBenchCard = {
+  label: "Judicial Council of Georgia: misdemeanor bail practices bench card (marked draft)",
+  href: "https://assets.georgiacourts.gov/2/wp-content/uploads/2024/05/19110848/Misdemeanor-Bail-Practices-Bench-card.pdf"
+};
+const iowaCriminalFaq = {
+  label: "Iowa Judicial Branch: criminal cases FAQ",
+  href: "https://www.iowacourts.gov/faq/criminal-cases/"
+};
+const iowa8112 = {
+  label: "Iowa Code 811.2",
+  href: "https://www.legis.iowa.gov/docs/code/811.2.pdf"
+};
+const ks222802 = {
+  label: "Kansas Statutes 22-2802",
+  href: "https://ksrevisor.gov/statutes/chapters/ch22/022_028_0002.html"
+};
+const texas17 = {
+  label: "Texas Code of Criminal Procedure, chapter 17",
+  href: "https://tcss.legis.texas.gov/resources/CR/htm/CR.17.htm"
+};
+const fl907041 = {
+  label: "Florida Statutes 907.041",
+  href: "https://www.flsenate.gov/Laws/Statutes/2024/907.041"
+};
+const fl903105 = {
+  label: "Florida Statutes 903.105",
+  href: "https://www.flsenate.gov/Laws/Statutes/2024/903.105"
+};
+const sc3853 = {
+  label: "South Carolina Code of Laws, Title 38, Chapter 53 (section 38-53-170)",
+  href: "https://www.scstatehouse.gov/code/t38c053.php"
+};
+const fl64833 = {
+  label: "Florida Statutes 648.33",
+  href: "https://www.flsenate.gov/Laws/Statutes/2024/648.33"
+};
+const fl648442 = {
+  label: "Florida Statutes 648.442",
+  href: "https://www.flsenate.gov/Laws/Statutes/2024/648.442"
+};
+const fl648571 = {
+  label: "Florida Statutes 648.571",
+  href: "https://www.flsenate.gov/Laws/Statutes/2024/648.571"
+};
+const texasOcc1704 = {
+  label: "Texas Occupations Code, chapter 1704",
+  href: "https://tcss.legis.texas.gov/resources/OC/htm/OC.1704.htm"
+};
+const washingtonMn = {
+  label: "Washington County, Minnesota, Sheriff: inmate information",
+  href: "https://www.washingtoncountymn.gov/3214/Inmate-Information"
+};
+const washingtonArFaq = {
+  label: "Washington County, Arkansas, Sheriff: detention center FAQs",
+  href: "https://www.washingtoncountyar.gov/government/departments-f-z/sheriff/faqs/detention-center-faqs"
+};
+const anokaPhone = {
+  label: "Anoka County, Minnesota, Sheriff: phone calls and messages",
+  href: "https://www.anokacountymn.gov/2216/Phone-Calls-Messages"
+};
+const fultonPhoneFlyer = {
+  label: "Fulton County, Georgia, Sheriff: phone service flyer for family and friends",
+  href: "https://www.fultoncountyga.gov/-/media/Departments/Sheriff/ICSolutionsFamily--Friends-1.pdf"
+};
+const manitowocMoney = {
+  label: "Manitowoc County, Wisconsin, Jail: inmate financials",
+  href: "https://manitowoccountywi.gov/departments/jail/inmate-financials"
+};
+const mnMcro = {
+  label: "Minnesota Judicial Branch: Minnesota Court Records Online (MCRO)",
+  href: "https://mncourts.gov/access-case-records/mcro"
+};
+const mnAccessRecords = {
+  label: "Minnesota Judicial Branch: access case records",
+  href: "https://mncourts.gov/access-case-records"
+};
+const scCaseRecords = {
+  label: "South Carolina Judicial Branch: case records search",
+  href: "https://www.sccourts.org/case-records-search/"
+};
+const tnCourtClerk = {
+  label: "Tennessee Administrative Office of the Courts: find a court clerk",
+  href: "https://www.tncourts.gov/programs/self-help-center/find-court-clerk"
+};
+const ksCourts = {
+  label: "Kansas Judicial Branch",
+  href: "https://kscourts.gov/"
+};
+const texasLawLibrary = {
+  label: "Texas State Law Library: court records",
+  href: "https://guides.sll.texas.gov/court-records"
+};
+const ovcVine = {
+  label: "Office for Victims of Crime: victim notification",
+  href: "https://ovc.ojp.gov/topics/victim-notification"
 };
 
 export const guideArticlesB: readonly Guide[] = [
@@ -251,93 +292,91 @@ export const guideArticlesB: readonly Guide[] = [
     title: "Bail and bond: what the words mean and how cash bail is refunded",
     metaTitle: "Bail vs. Bond: What Each Means and How Cash Bail Is Refunded",
     description:
-      "What bail is, how a bond differs, the kinds of release a court can order, and who refunds cash bail when the case is over. With rules from named courts.",
+      "What bail is, why a bail bond company's fee is not refunded, what collateral is, and who returns cash bail when a case ends. With rules from named states.",
     summary:
-      "Bail is the security a court sets so that a person can be released and still come back to court. A bond is the written promise that goes with it, signed by the defendant or by someone who agrees to pay if the defendant does not appear. The words overlap in everyday use, and the rules behind them are set state by state.",
+      "Bail is security, usually money, given to a court so that a person can be released and will come back for court dates. A bail bond company can post it for a fee. The two payments end differently: cash bail paid in full can be refunded when the case is over, and the company's fee is not, according to Minnesota's House Research Department and sheriff's pages in Minnesota and Georgia.",
     keyPoints: [
-      "A bond amount on a roster is what the court or jail has recorded for that charge. It can change at the next hearing.",
-      "Release does not always cost money. Courts also release people on a signed promise to return.",
-      "Cash paid in full to the court can come back when the case ends, sometimes with court costs taken out. Ask a bonding company in writing what its fee covers and whether any of it is returned.",
-      "Ask the jail how and when it accepts payment before you go. Hours and accepted forms of payment differ."
+      "Cash bail paid in full can be refunded after the case ends. In Iowa and Kansas law the refund depends on the person making the required court appearances.",
+      "A bail bond company's fee is its charge for posting the bond. Minnesota's House Research Department, the Olmsted County, Minnesota, Sheriff, and the Fulton County, Georgia, Sheriff each say it is not refundable.",
+      "Collateral is separate from the fee. Florida, Texas, and South Carolina law set deadlines for a bond company to return it.",
+      "A court can take money out of a cash refund. Florida withholds unpaid court costs and penalties, and Texas an administrative fee.",
+      "Release does not always cost money. Iowa, Minnesota, and Kansas each provide for release on the person's own recognizance, without posting money."
     ],
     sections: [
       {
         id: "words",
-        heading: "What courts mean by bail and by bond",
+        heading: "What bail is, and the ways a court can release someone",
         blocks: [
           {
             type: "paragraph",
-            text: "The federal courts define bail as security, usually money, given for a defendant's release to secure their appearance on the day the court sets. State courts use close variants. Washington's courts describe bail as money set by the judge and posted with the court clerk, and a bail bond as a third party's agreement to pay if the defendant fails to appear."
-          },
-          {
-            type: "example",
-            place: "Delaware",
-            text: "The state courts call bail the money a defendant must post to be released until trial, and a bail bond the written promise that the defendant will attend all further court proceedings.",
-            source: delawareBail
+            text: "The federal courts' glossary defines bail as security, usually money, given for a defendant's release to secure their appearance on the day the court sets. Money is one of several options a judge has."
           },
           {
             type: "paragraph",
-            text: "On a roster the two words are often used for the same line. What matters to a family is the type of release the court ordered, covered below, and whether a [hold](/guides/jail-holds-and-detainers/) would keep the person in custody even after the amount is paid."
-          }
-        ]
-      },
-      {
-        id: "types",
-        heading: "The kinds of release a court can order",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Delaware's courts publish a plain list of four types, and it is a useful map for the terms other states use:"
+            text: "Minnesota's House Research Department lists a judge's choices in that state: release without any conditions (called OR or PR, for own or personal recognizance), an amount of bail the person must post, or release with specific conditions. Other states' laws read this way:"
           },
           {
             type: "list",
             items: [
-              "Own recognizance: no money is posted. The defendant signs a bond promising to appear.",
-              "Unsecured, or signature: the defendant signs and owes a set amount only if they fail to appear.",
-              "Secured: cash or property is posted by the defendant or by someone else, such as a relative or a bail bondsman.",
-              "Cash only: the full amount has to be paid in cash."
+              "Iowa: a bailable defendant is to be released on personal recognizance or an unsecured appearance bond, unless the magistrate decides that will not reasonably assure their appearance or will jeopardize another person's safety.",
+              "Kansas: a court may release a person on their own recognizance, and that kind of release cannot require a cash deposit.",
+              "Texas: a magistrate may release a defendant on a personal bond, with no sureties or other security.",
+              "Florida: the law presumes release on nonmonetary conditions for a person granted pretrial release, unless the charge is a dangerous crime.",
+              "Illinois: the state's courts say Illinois abolished bail bondsmen in 1963 and ended cash bail on September 18, 2023."
             ]
-          },
-          {
-            type: "paragraph",
-            text: "In federal court the law starts from release without money. A federal judge must order release on personal recognizance or an unsecured appearance bond unless that will not reasonably assure the person's appearance or the safety of others, and the statute says a judge may not set a financial condition that results in the person's detention. The Justice Department says a federal defendant who cannot post bail may be held by the U.S. Marshals until trial."
-          },
-          {
-            type: "paragraph",
-            text: "Your state may use other names, and it may not use money bail in the same way. Read the release type as the court wrote it and ask the court clerk or the defense lawyer what it requires."
           }
         ]
       },
       {
-        id: "states",
-        heading: "Not every state uses cash bail or bondsmen",
+        id: "bondsman",
+        heading: "A bail bond company's fee does not come back",
         blocks: [
           {
+            type: "paragraph",
+            text: "A bail bond company posts a bond on the defendant's behalf. Iowa's Judicial Branch describes the arrangement: where the judge has allowed a surety bond, you enter into an agreement with a bonding company, which posts the bond for a fee."
+          },
+          {
             type: "example",
-            place: "Illinois",
-            text: "The state's courts say Illinois abolished bail bondsmen in 1963 and became the first state to abolish cash bail on September 18, 2023.",
-            source: illinoisCashBail
+            place: "Minnesota",
+            text: "The House Research Department writes that cash bail is deposited with the court and can be refunded, while bail bond companies charge a premium for posting a bond on the defendant's behalf. Minnesota allows a charge of up to 10 percent of the bail amount. The department's next sentence: \"The premium is not refundable.\"",
+            source: mnHouseBail
           },
           {
             type: "paragraph",
-            text: "King County, Washington, says on its bail page that bail bond agencies are privately run and separate from the jail. JailAtlas does not list or recommend bonding companies."
+            text: "Two sheriffs say the same on their own pages. The Olmsted County, Minnesota, Sheriff says bail bond agents charge a fee, usually 10 percent of the bail, for fronting the money to the court, and that the fee is not refundable. The Fulton County, Georgia, Sheriff calls a bonding company's fee non-refundable. A bench card on misdemeanor bail written for Georgia judges, which is marked as a draft, uses the word nonrefundable as well."
+          },
+          {
+            type: "paragraph",
+            text: "Some states limit the charge. South Carolina caps the premium at 15 percent of the bond. Florida requires a bail bond agent to charge the premium rate filed with and approved by the state, no more and no less."
+          },
+          {
+            type: "paragraph",
+            text: "The one refund rule read for this guide is narrow. In Texas, if a bondsman surrenders a client back to custody and the court finds there was no reasonable cause, the court may order all or part of the fee refunded. Get the fee and any refund terms in writing before you sign."
+          }
+        ]
+      },
+      {
+        id: "collateral",
+        heading: "Collateral",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "A bond company may also hold collateral. Texas law describes it as security held for payment of the bail bond fee or to assure the person's appearance in court. These three states set rules for getting it back:"
+          },
+          {
+            type: "list",
+            items: [
+              "Florida: collateral must be reasonable in relation to the amount of the bond, and the agent must give a written, numbered receipt for it. It is returned when liability on the bond ends, within 21 days after the discharge is provided. A quitclaim deed for property may not be taken as collateral.",
+              "Texas: a bondsman may not hold the security more than 30 days after the owner asks for it back in writing and gives written evidence that the payment agreement, or every criminal case it was given for, has concluded.",
+              "South Carolina: collateral must be returned within ten days after liability on the bond ends, unless a bench warrant has been issued."
+            ]
           }
         ]
       },
       {
         id: "paying",
-        heading: "Paying bail at the jail",
+        heading: "Paying cash bail at a jail",
         blocks: [
-          {
-            type: "paragraph",
-            text: "King County's jail accepts bail on behalf of the courts; other jails set their own terms."
-          },
-          {
-            type: "example",
-            place: "King County, Washington",
-            text: "Bail is accepted from 7 a.m. to 10 p.m. every day, by cash, cashier's check, or money order. Personal checks are not taken. Checks and money orders have to be verified first, which may delay release.",
-            source: kingBail
-          },
           {
             type: "example",
             place: "Tarrant County, Texas",
@@ -345,29 +384,34 @@ export const guideArticlesB: readonly Guide[] = [
             source: tarrantBond
           },
           {
+            type: "example",
+            place: "Olmsted County, Minnesota",
+            text: "The Adult Detention Center cannot make change, so cash bail has to be the exact amount. The receipt is required to get the person released.",
+            source: olmstedBail
+          },
+          {
             type: "paragraph",
-            text: "Before you travel, call the jail listed on the county's page and ask three things: the total for all charges, the forms of payment accepted, and the hours. Release after payment is not immediate; see [how release works](/guides/jail-release-and-transfers/)."
+            text: "Iowa's courts say checks are not accepted for bond, and that where a judge allows 10 percent to be posted, it is paid to the clerk of court or to the jail, depending on the county. Washington County, Minnesota, says verifying a bail payment made at its kiosk could take up to a couple of hours, and that comes before the [release processing](/guides/jail-release-and-transfers/) itself."
           }
         ]
       },
       {
         id: "refund",
-        heading: "Who gets the money back",
+        heading: "Getting cash bail back",
         blocks: [
-          {
-            type: "paragraph",
-            text: "Delaware's courts state the general rule for cash paid to the court: once the defendant's trial has concluded, the bail is returned to the individual who posted it, and it may be forfeited if the defendant fails to appear. Two details vary by place and are worth asking about when you pay."
-          },
           {
             type: "list",
             items: [
-              "Who issues the refund. King County says the courts, not the jail, are responsible for refunding cash or check payments after a case is resolved.",
-              "What can be taken out first. Florida law requires the clerk to withhold unpaid costs of prosecution, court fees and costs, and criminal penalties from a cash bond before returning it, unless a licensed bail bond agent posted it, and requires cash bond forms to carry that warning."
+              "Iowa: a cash bond is released only on a judge's order or when the charges are dismissed, and only to the person who posted it. The clerk may hold it to cover anything that person owes the State of Iowa.",
+              "Kansas: a person who deposits the full amount of the bond in cash is entitled to a refund on final disposition if the required appearances were made, after deductions.",
+              "Texas: on the court's order, the deposit is refunded in the amount shown on the face of the receipt, less an administrative fee.",
+              "Florida: the clerk must withhold unpaid costs of prosecution, court fees and costs, and criminal penalties from a cash bond before returning it, unless a licensed bail bond agent posted it. Where a 10 percent deposit is made with the clerk, the clerk keeps 25 percent of that deposit as bail costs.",
+              "Georgia: the Fulton County Sheriff says a cash bond may be refunded only after the court case has been completed, and that the only person who can receive the refund is the surety."
             ]
           },
           {
             type: "paragraph",
-            text: "Keep the receipt and the case number. Under Delaware's rule the refund goes to the individual who posted the money, so the name on the payment matters."
+            text: "In Iowa the refund goes only to the person who posted the bond, so the name on the payment matters. Keep the receipt."
           }
         ]
       }
@@ -375,14 +419,25 @@ export const guideArticlesB: readonly Guide[] = [
     related: ["what-happens-after-an-arrest", "jail-release-and-transfers", "find-a-court-date"],
     sources: [
       glossary,
-      washingtonTerms,
-      delawareBail,
-      usc3142,
-      justice101,
+      mnHouseBail,
+      iowa8112,
+      ks222802,
+      texas17,
+      fl907041,
       illinoisCashBail,
-      kingBail,
+      iowaCriminalFaq,
+      olmstedBail,
+      fultonBond,
+      gaBenchCard,
+      sc3853,
+      fl64833,
+      texasOcc1704,
+      fl648442,
+      fl648571,
       tarrantBond,
-      florida903286
+      washingtonMn,
+      florida903286,
+      fl903105
     ],
     publishedOn: READ,
     reviewedOn: READ
@@ -395,12 +450,12 @@ export const guideArticlesB: readonly Guide[] = [
     description:
       "How jail accounts are funded: online vendors, lobby kiosks, and money orders, what jails refuse, what fees and deductions to expect, and a scam to watch for.",
     summary:
-      "Each jail chooses how money reaches a person's account, and the choices are not interchangeable. One jail takes money orders by mail and the next refuses them. Look up the jail's own deposit page before sending anything, and have the person's name and jail ID ready.",
+      "Money reaches a person's jail account only by the routes that jail accepts. King County, Washington, takes money orders by mail, and Multnomah County, Oregon, refuses them. Look up the jail's own deposit page before sending anything, and have the person's name and jail ID ready.",
     keyPoints: [
-      "Common routes are a vendor's website or app, a phone line, a kiosk in the jail lobby, and in some places a mailed money order.",
-      "Deposits usually carry a processing fee set by the vendor. The fee should be shown before you confirm.",
-      "Money on the account may go to the jail's own charges first, and it belongs to the person in custody once deposited.",
-      "King County and Jefferson County, Colorado, both warn that jail staff will not call asking for money for release. Treat such a call as a scam."
+      "The routes listed by the jails read for this guide are a vendor's website or app, a phone line, a kiosk in the jail lobby, and in some places a mailed money order.",
+      "Expect a processing fee. Multnomah County, Oregon, charges one on every transaction, and King County, Washington, says the vendor shows potential fees before the payment is final.",
+      "In Jefferson County, Colorado, a deposit goes to the person's outstanding jail fees first, and the money belongs to the person in custody once it is deposited.",
+      "King County and Jefferson County both warn that jail staff will not call asking for money for release. Treat such a call as a scam."
     ],
     sections: [
       {
@@ -409,7 +464,7 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Deposits are matched to a person by name and by the jail's own ID number. The number has different names in different places. King County, Washington, calls it the booking or B/A number; Clark County, Washington, uses a CFN; Multnomah County, Oregon, uses a SWIS ID. The jail's lookup or staff can give it to you. [How to read a jail roster](/guides/how-to-read-a-jail-roster/) explains booking numbers."
+            text: "Deposits are matched to a person by name and by the jail's own ID number, which goes by different names. King County, Washington, calls it the booking or B/A number. Clark County, Washington, uses a CFN, and Multnomah County, Oregon, a SWIS ID. King County's jail lookup shows the number."
           },
           {
             type: "paragraph",
@@ -426,7 +481,7 @@ export const guideArticlesB: readonly Guide[] = [
             items: [
               "Online or by app, through the company the jail has hired.",
               "By phone, through the same company.",
-              "At a kiosk in the jail lobby. Some take cash only, as in Clark County, Washington; others also take cards.",
+              "At a kiosk in the jail lobby. Clark County's takes cash only, and Multnomah County's takes cash, debit, and credit cards.",
               "By mail, with a money order or cashier's check, where the jail allows it.",
               "With cash at a participating retailer, which King County offers after you register."
             ]
@@ -445,17 +500,17 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "Those two counties sit in neighboring states and have opposite rules on money orders. Columbia County, Oregon, also refuses money orders and cash by mail, and Cattaraugus County, New York, accepts money orders but holds them 10 days before the deposit posts. Mailing a money order to a jail that does not take them costs days when someone needs money for a phone call."
+            text: "Columbia County, Oregon, also refuses money orders and cash by mail. Cattaraugus County, New York, accepts money orders but holds them 10 days before the deposit posts."
           }
         ]
       },
       {
         id: "fees",
-        heading: "Fees, and where the money goes first",
+        heading: "Fees, deductions, and the balance at release",
         blocks: [
           {
             type: "paragraph",
-            text: "The deposit company sets the fee. King County says the vendor will notify you of potential fees before the payment is final. Compare the fee across methods on that screen."
+            text: "King County says the vendor will notify you of potential fees before the payment is final, so that screen is the place to compare one method with another."
           },
           {
             type: "example",
@@ -465,21 +520,7 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "If the person is about to be released or moved, ask the jail what happens to the balance before you add more."
-          }
-        ]
-      },
-      {
-        id: "leftover",
-        heading: "What happens to the balance at release",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "The balance leaves with the person, in a form the jail chooses. Multnomah County says people receive the balance of their account on release. Clark County, Washington, says all remaining funds are received on a debit card, and that cash a person was carrying at booking is placed in the same account. In Multnomah County, a person still in custody can also release funds to someone outside, up to $500 twice in 30 days."
-          },
-          {
-            type: "paragraph",
-            text: "State and federal prisons run separate systems. The Federal Bureau of Prisons, for example, lists MoneyGram, Western Union, and mail through the Postal Service for people in its facilities. For the difference between the systems, see [county jail, state prison, and federal custody](/guides/county-jail-vs-state-prison/)."
+            text: "Three counties describe what happens to the balance. Multnomah County and Manitowoc County, Wisconsin, each say people receive the balance of their account on release. Clark County says all remaining funds are received on a debit card, and that cash a person was carrying at booking is placed in the same account. In Multnomah County, a person still in custody can also release funds to someone outside, up to $500 twice in 30 days."
           }
         ]
       },
@@ -503,7 +544,7 @@ export const guideArticlesB: readonly Guide[] = [
       clarkMoney,
       clarkMail,
       jeffcoMoney,
-      bopCommunications
+      manitowocMoney
     ],
     publishedOn: READ,
     reviewedOn: READ
@@ -514,14 +555,15 @@ export const guideArticlesB: readonly Guide[] = [
     title: "How phone and video calls from jail work, and what they can cost",
     metaTitle: "Jail Phone Calls: How They Work and What They Cost",
     description:
-      "Why you cannot call into a jail, how calls out are paid for, the federal per-minute caps providers have had to meet since April 6, 2026, and what is recorded.",
+      "Why you cannot call into a jail, how to set up and pay for calls out, the federal per-minute caps providers have had to meet since April 6, 2026, and recording.",
     summary:
-      "Calls go one way: the person in custody calls you. They are placed through a company the jail has hired, paid by the minute, and recorded unless the call is to a lawyer whose number the jail has exempted. Federal rules cap the per-minute price, and the cap depends on the size of the jail.",
+      "Calls go one way: the person in custody calls you, through a phone company the jail has hired. The jails read for this guide describe two ways to pay, a prepaid account that a family member opens for their own number or phone time the person buys from their jail account. Federal rules cap the per-minute price, and the cap depends on the size of the jail.",
     keyPoints: [
-      "You cannot call a person in jail. To pass on an urgent message, call the jail's main number and ask what it allows.",
+      "You cannot call a person in jail, and Washington County, Arkansas, says its staff will not pass on a message or a phone number.",
+      "If you cannot accept collect calls, open a prepaid account with the jail's phone company. Anoka County, Minnesota, and Fulton County, Georgia, both describe one.",
       "Federal caps on audio calls from jails run from 8 to 17 cents a minute by jail size, plus up to 2 cents for facility costs.",
       "Providers may not add a connection charge or separate service fees on top of the per-minute rate.",
-      "Personal calls are recorded. Do not discuss the case on a jail phone."
+      "The jails read for this guide record personal calls. Do not discuss the case on a jail phone."
     ],
     sections: [
       {
@@ -530,11 +572,44 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Jails that publish phone rules say the same thing in different words. Jefferson County, Colorado: all calls are collect and inmates cannot receive incoming calls. Multnomah County, Oregon: the public cannot call in. Clark County, Washington, adds one exception of its own, a three-minute voicemail that can be left for a fee. Calls are also timed; Jefferson, Multnomah, and Clark counties each cap a call at 15 minutes."
+            text: "Washington County, Arkansas, says detainees cannot receive incoming calls and can make outgoing collect calls from the housing area. Asked whether staff will give a detainee a message or a phone number, its answer is no. Anoka County, Minnesota, says people in its jail are in general not allowed to receive incoming calls or messages. Clark County, Washington, has one exception of its own, a three-minute voicemail that can be left for a fee."
           },
           {
             type: "paragraph",
-            text: "Tarrant County, Texas, gives free local calls from the holding cells during booking, so a person can arrange bail or reach family or a lawyer; after that its calls are collect. If you have not heard from someone, the [arrest timeline](/guides/what-happens-after-an-arrest/) explains where in the process they may be."
+            text: "The first call may be free. Anoka County provides an initial free call at booking, and Tarrant County, Texas, gives free local calls from the holding cells during booking and collect calls after that. Calls are also timed: Jefferson County, Colorado, Multnomah County, Oregon, and Clark County each cap a call at 15 minutes."
+          }
+        ]
+      },
+      {
+        id: "setup",
+        heading: "Getting set up to receive and pay for calls",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "A flyer the Fulton County, Georgia, Sheriff publishes from its phone company describes two kinds of account."
+          },
+          {
+            type: "list",
+            items: [
+              "A prepaid account lets anyone buy prepaid phone service to receive calls from the person, on one specific number that the buyer designates.",
+              "A debit account lets the person in custody call any number the facility has not blocked, using phone time bought from their commissary account."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "To open a prepaid account under that flyer, you give the name and address of the person who will be called, the designated telephone number, and the name of the facility. Visa, MasterCard, debit cards, and Western Union are taken online or by phone, and money orders and cashier's checks by mail."
+          },
+          {
+            type: "paragraph",
+            text: "Anoka County says family members may set up a prepaid account by telephone or on its phone company's website, and that every call from the jail begins with a recorded message on how to accept or decline it. Washington County, Arkansas, points people who cannot accept collect calls to a service that sells prepaid minutes for home phones and cell phones. In Washington County, Minnesota, people in the jail are unable to make collect calls at all. Anoka County and Washington County, Arkansas, each print the phone company's number on the page."
+          },
+          {
+            type: "paragraph",
+            text: "A debit account draws on the person's commissary money, which family can add to by [sending money](/guides/send-money-to-someone-in-jail/)."
+          },
+          {
+            type: "paragraph",
+            text: "To stop calls you do not want, Washington County, Arkansas, will block your number from one detainee or from all of them, and in Multnomah County, Oregon, pressing 6 blocks the jail's calls."
           }
         ]
       },
@@ -562,11 +637,11 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "The same rules bar providers from charging per call or per connection and from adding ancillary service charges. A jail may charge less than the cap. King County, Washington, gives two free calls a week and charges 5 cents a minute after that."
+            text: "The same rules bar providers from charging per call or per connection and from adding ancillary service charges. A jail may charge less than the cap: King County, Washington, gives two free calls a week and charges 5 cents a minute after that."
           },
           {
             type: "paragraph",
-            text: "The FCC adopted caps in July 2024, delayed them in June 2025, and replaced them in October 2025, and in April 2026 it gave one provider a temporary waiver on video pricing. Treat the numbers above as the rule on the day the sources were read. To report a rate above the cap, the FCC's consumer line is 1-888-225-5322."
+            text: "These figures are the federal rule as it read on the day this guide's sources were checked. To report a rate above the cap, the FCC's consumer line is 1-888-225-5322."
           }
         ]
       },
@@ -576,7 +651,7 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Personal calls are monitored and recorded, and the jails say so on their phone pages. Calls to a lawyer are treated differently, but only after a step is taken."
+            text: "The Fulton County flyer says all inmate telephone calls, messages, and visits are subject to monitoring and recording, with the exception of registered attorneys. None of the pages read for this guide exempts a call to family."
           },
           {
             type: "example",
@@ -586,7 +661,7 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "King County keeps a Do Not Record list that a defense team registers with, and Jefferson County says calls to attorneys are subject to monitoring unless an exemption is filed. The practical point for families is narrower: a call to you is never exempt."
+            text: "King County keeps a Do Not Record list that a defense team registers with, and Jefferson County says calls to attorneys are subject to monitoring unless an exemption is filed."
           }
         ]
       },
@@ -595,10 +670,6 @@ export const guideArticlesB: readonly Guide[] = [
         heading: "Video calls",
         blocks: [
           {
-            type: "paragraph",
-            text: "Each jail sets its own video prices, within the federal caps, and its own limits on how many visits a person gets."
-          },
-          {
             type: "example",
             place: "Fairfax County, Virginia",
             text: "A video visit from home costs 10 cents a minute. The same visit from a kiosk in the jail lobby is free. Visits are booked at least 24 hours ahead.",
@@ -606,17 +677,7 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "King County allows up to six free video visits a week and records the ones with family and friends. Some jails, such as Clark County, Washington, have replaced in-person personal visits with video; see [how jail visits work](/guides/jail-visitation/)."
-          }
-        ]
-      },
-      {
-        id: "blocking",
-        heading: "Stopping calls you do not want",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Some phone systems let you block a jail's calls from the keypad. In Multnomah County, Oregon, pressing 6 blocks them. Where a jail's page describes no such option, ask the jail how to have your number blocked."
+            text: "King County allows up to six free video visits a week and records the ones with family and friends. In Clark County, video is the only kind of personal visit, one of the arrangements described in [how jail visits work](/guides/jail-visitation/)."
           }
         ]
       }
@@ -625,13 +686,13 @@ export const guideArticlesB: readonly Guide[] = [
     sources: [
       cfr646030,
       fr2025,
-      fcc2024Caps,
-      fcc2025Waiver,
-      fcc2025Order,
-      fcc2026Waiver,
       cfr646020,
       cfr646080,
       fccGuide,
+      washingtonArFaq,
+      anokaPhone,
+      fultonPhoneFlyer,
+      washingtonMn,
       jeffcoMailPhone,
       multnomahJails,
       clarkVisitors,
@@ -652,12 +713,11 @@ export const guideArticlesB: readonly Guide[] = [
     description:
       "What to check before visiting someone in jail: whether visits are in person or by video, how to get on the schedule, ID and dress rules, and children.",
     summary:
-      "Visiting rules are written by each jail, and they differ on the basics: whether you sit across a window or in front of a screen, whether you book ahead or line up, and how many visits a week are allowed. Read the jail's visiting page the day before you go, because one missed rule can mean being turned away at the door.",
+      "Before a visit, find out from the jail's visiting page whether visits are in person or by video, whether you book ahead or line up, and what ID it wants. The five jails whose visiting pages were read for this guide answer each of those questions differently, and Columbia County, Oregon, does not admit a visitor who arrives late.",
     keyPoints: [
-      "Some jails offer only video visits. Check before assuming you can see the person face to face.",
-      "Bring government photo ID. A photo of your ID on a phone may not be accepted.",
-      "New arrivals may not be allowed visits for the first days in custody.",
-      "Lawyers visit under separate, wider rules than family."
+      "Clark County, Washington, and Jefferson County, Colorado, offer only video visits. Check before assuming you can see the person face to face.",
+      "Bring government photo ID. Jefferson County does not accept digital ID.",
+      "Clark County allows no visits during a person's first 72 hours in custody."
     ],
     sections: [
       {
@@ -666,7 +726,7 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "There are three arrangements in use: in person through a window, video from a terminal in the jail lobby, and video from your own phone or computer. A jail may offer one, two, or all three."
+            text: "The jails read for this guide use three arrangements: in-person visits, video from a terminal in the jail lobby, and video from your own phone or computer."
           },
           {
             type: "example",
@@ -682,7 +742,7 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "Jefferson County, Colorado, is also video-only: visits take place from terminals at the jail or, for a fee, from home."
+            text: "Jefferson County, Colorado, is also video-only: visits take place from terminals at the jail or, for a fee, from home. A flyer published by the Fulton County, Georgia, Sheriff says visits are subject to monitoring and recording, except those of registered attorneys."
           }
         ]
       },
@@ -691,13 +751,9 @@ export const guideArticlesB: readonly Guide[] = [
         heading: "Getting on the schedule",
         blocks: [
           {
-            type: "paragraph",
-            text: "Who makes the booking depends on the jail. In some it is the visitor, through a vendor's website. In others it is the person in custody."
-          },
-          {
             type: "example",
             place: "Columbia County, Oregon",
-            text: "Each person keeps an approved visiting list of up to five people and signs visitors up, which requires the visitor's full name and date of birth. One visit a week is allowed. People serving 72 hours or less do not receive public visits.",
+            text: "The person in custody does the booking. Each keeps an approved visiting list of up to five people and signs visitors up, which requires the visitor's full name and date of birth. One visit a week is allowed. People serving 72 hours or less do not receive public visits.",
             source: columbiaVisit
           },
           {
@@ -708,7 +764,7 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "If the jail asks visitors to book, do it as early as the system allows. Jefferson County requires remote video visits to be scheduled 24 hours ahead and allows one to three on-site visits a week, depending on the person's classification. King County's Kent jail stops processing visitors after 8:30 p.m."
+            text: "Jefferson County requires remote video visits to be scheduled 24 hours ahead and allows one to three on-site visits a week, depending on the person's classification. King County's Kent jail stops processing visitors after 8:30 p.m."
           }
         ]
       },
@@ -717,47 +773,26 @@ export const guideArticlesB: readonly Guide[] = [
         heading: "At the door: ID, clothing, and what to leave in the car",
         blocks: [
           {
-            type: "list",
-            items: [
-              "Photo ID. King County asks for valid government-issued photo ID. Jefferson County requires it of visitors 18 and older and does not accept digital ID.",
-              "Clothing. King County and Tarrant County both publish dress codes; read the jail's list before you go.",
-              "Belongings. Columbia County has visitors leave their things in a vehicle or a lobby locker.",
-              "Timing. Columbia County asks visitors to arrive 10 to 15 minutes early and does not admit late arrivals."
-            ]
+            type: "paragraph",
+            text: "King County asks for valid government-issued photo ID. Jefferson County requires photo ID of visitors 18 and older and does not accept digital ID. King County and Tarrant County both publish dress codes."
           },
           {
             type: "paragraph",
-            text: "Some jails bar recent inmates from visiting. Tarrant County turns away anyone who was held in its jail during the past six months."
+            text: "Columbia County has visitors leave their belongings in a vehicle or a lobby locker, asks them to arrive 10 to 15 minutes early, and does not admit late arrivals. If you are turned away there, or your visits are suspended, the county accepts a written appeal within 72 hours."
           }
         ]
       },
       {
-        id: "children",
-        heading: "Bringing children",
+        id: "who",
+        heading: "Children, former inmates, and lawyers",
         blocks: [
           {
             type: "paragraph",
-            text: "Children are generally admitted with an adult, under limits each jail sets. King County requires anyone under 18 to be directly supervised by an adult. Tarrant County requires children 17 and under to be with an adult and allows two children per visit."
-          }
-        ]
-      },
-      {
-        id: "lawyers",
-        heading: "Lawyer visits",
-        blocks: [
+            text: "King County requires anyone under 18 to be directly supervised by an adult. Tarrant County requires children 17 and under to be with an adult and allows two children per visit. Tarrant County also turns away any visitor who was held in its jail during the past six months."
+          },
           {
             type: "paragraph",
-            text: "Attorney visits are outside the family schedule. King County places no restrictions on professional visitors, and Tarrant County says attorneys may visit whenever needed."
-          }
-        ]
-      },
-      {
-        id: "denied",
-        heading: "If a visit is refused",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "If you are turned away or your visits are suspended, ask whether the jail has an appeal. Columbia County accepts a written appeal within 72 hours. When a visit is not possible, [mail](/guides/mail-to-someone-in-jail/) still is."
+            text: "Lawyers are outside the family schedule in the two counties that address them. King County places no restrictions on professional visitors, and Tarrant County says attorneys may visit whenever needed."
           }
         ]
       }
@@ -767,6 +802,7 @@ export const guideArticlesB: readonly Guide[] = [
       clarkVisitors,
       kingVisit,
       jeffcoVisit,
+      fultonPhoneFlyer,
       columbiaVisit,
       columbiaVisitRules,
       tarrantVisit
@@ -841,7 +877,7 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Publications follow a separate rule at nearly every jail that publishes one: they must arrive from the seller, not from you. The details of which sellers count are where jails disagree."
+            text: "At the jails read for this guide, publications must arrive from the seller, not from you. The details of which sellers count are where jails disagree."
           },
           {
             type: "example",
@@ -903,14 +939,13 @@ export const guideArticlesB: readonly Guide[] = [
     title: "How to find a court date and case record for someone in jail",
     metaTitle: "How to Find a Court Date for Someone in Jail",
     description:
-      "Where court dates are kept, how to get from a jail roster entry to the right court, how four states' case searches work, and what federal records cost on PACER.",
+      "Where court dates are kept, how to get from a jail roster entry to the right court, how case searches work in six states, and what federal records cost.",
     summary:
-      "The jail holds the person; the court holds the schedule. The court's own record is the one that counts, and it is searched by the person's name or by a case number that is different from the booking number. Figure out which court has the case, then use that court's search or call its clerk.",
+      "Court dates are kept by the court. King County, Washington, says plainly that its jail does not have information about court cases or hearings. Work out which court has the case, then use that court's online search or call its clerk.",
     keyPoints: [
-      "A booking number identifies a jail stay. A case number identifies a court case. Court searches want the second.",
-      "Iowa's statewide docket search is free; Hawaii charges for documents online.",
-      "Federal cases are on PACER, which charges 12 cents a page and waives small quarterly totals.",
-      "When the online record and the roster disagree, the court clerk's office has the current answer."
+      "Search the court's record by the person's name or by the court case number. The jail's booking number is a separate number.",
+      "Iowa's statewide docket search needs no registration or subscription, and Minnesota's court records site charges nothing for documents.",
+      "Tennessee's courts send people with a question about a court date to the court clerk of the county where the case began."
     ],
     sections: [
       {
@@ -919,7 +954,7 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Start with what the roster gives you, such as the name, booking date, and charges. [How to read a jail roster](/guides/how-to-read-a-jail-roster/) explains those lines. A county can have several courts, and a person with more than one charge can have cases in more than one of them."
+            text: "Start with what the roster gives you: the name, the booking date, and the charges. A roster may give the date itself. Washington County, Arkansas, says a list of each detainee's charges, bond amounts, and court dates is on its website."
           },
           {
             type: "example",
@@ -929,7 +964,7 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "Where the roster names no court, JailAtlas county pages list the courts that hear cases from that jail when the county or state publishes them. For the deadlines on the first hearing, see [what happens after an arrest](/guides/what-happens-after-an-arrest/)."
+            text: "Where the roster names no court, JailAtlas county pages list the courts that hear cases from that jail when the county or state publishes them."
           }
         ]
       },
@@ -939,20 +974,22 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "A court's public record of a case is its docket, which the federal courts define as a log of the case's history in brief chronological entries. How much of it is online, and at what price, is a state decision."
+            text: "A court's public record of a case is its docket, which the federal courts define as a log of the case's history in brief chronological entries. What a person can search online depends on the state."
           },
           {
             type: "list",
             items: [
-              "Iowa: anyone can view the public docket on Iowa Courts Online without registering or subscribing. Documents are read at courthouse public terminals.",
-              "Washington: the state courts' search covers municipal, district, superior, and appellate cases and includes a Find My Court Date tool for district and municipal courts.",
-              "Colorado: the Judicial Branch's docket search finds hearings by county or court, date range, case number, or the name of a party or attorney.",
-              "Hawaii: documents of up to 30 pages cost a flat $3 online, and courthouse terminals show them at no charge."
+              "Iowa: anyone can view the public docket on Iowa Courts Online without registering or subscribing. The Judicial Branch says to click Case Search under Trial Court. Documents are read at courthouse public terminals.",
+              "Minnesota: Minnesota Court Records Online has a Hearing Search that finds scheduled hearings by person name, case number, judicial officer, or attorney. There is no charge for documents downloaded through it.",
+              "South Carolina: the Judicial Branch's Case Records Search is a list of counties, each with its own View Case Records link. The browser has to allow cookies and JavaScript.",
+              "Tennessee: the state courts' page offers no statewide search of trial courts. It tells people with a question about a court date, a warrant, or an arrest to contact the court clerk for the county in which the case originated.",
+              "Kansas: the Judicial Branch home page links to a Search Public Case Records site. That site was not read for this guide.",
+              "Texas: there is no single statewide database of court records, according to the State Law Library."
             ]
           },
           {
             type: "paragraph",
-            text: "For the states JailAtlas covers, each state page under [coverage](/coverage/) links the official court search where one exists. Search by full legal name and check the date of birth or case details before relying on a match, because common names return several people."
+            text: "For the other states JailAtlas covers, each state page under [coverage](/coverage/) links the official court search where one exists."
           }
         ]
       },
@@ -962,11 +999,15 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Some case types are left out by design. The District of Columbia's Superior Court, for example, does not put criminal citation cases in its online search and sends people to the police district for the court date."
+            text: "Minnesota's courts spell out the gaps in theirs. Access to documents filed before July 1, 2015, is limited. Documents in several case types, domestic abuse and harassment cases among them, cannot be opened online. The courts say courthouse public access terminals give the most complete access."
           },
           {
             type: "paragraph",
-            text: "The systems also carry their own cautions. Washington's search warns that some data may be inaccurate and points users to the court of record. If a hearing matters, confirm the date, time, and courtroom with the clerk's office the day before, or with the defense lawyer."
+            text: "South Carolina says some municipal court records are available in its public index, and that since January 1, 2026, the index no longer displays home addresses."
+          },
+          {
+            type: "paragraph",
+            text: "If a hearing matters, confirm the date, time, and courtroom with the clerk's office or with the defense lawyer."
           }
         ]
       },
@@ -976,25 +1017,11 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "A person arrested on federal charges may sit in a county jail, but the case is in a U.S. district court and will not appear in a state search. Federal case files are available through PACER, the federal courts' online system, or at the clerk's office where the case was filed."
+            text: "Federal case files are available through PACER, the federal courts' online system, or at the clerk's office where the case was filed."
           },
           {
             type: "paragraph",
-            text: "PACER charges 12 cents a page, with a cap of $3.60 for a single document, and waives the bill for anyone who spends $40 or less in a quarter. Those figures took effect on January 1, 2027, when the per-page fee rose from 10 cents. Court opinions are free, and so is viewing records at a federal courthouse. The PACER Service Center answers account questions at 1-800-676-6856."
-          }
-        ]
-      },
-      {
-        id: "numbers",
-        heading: "Keep the two numbers apart",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Jail numbers are explained in [how to read a jail roster](/guides/how-to-read-a-jail-roster/); none of them will find a case in a court search."
-          },
-          {
-            type: "paragraph",
-            text: "Write both down once you have them: the jail number for calls, mail, and deposits, and the court case number for hearings and for anything you ask the clerk."
+            text: "PACER charges 12 cents a page, with a cap of $3.60 for a single document, and waives the bill for anyone who spends $40 or less in a quarter. Court opinions are free, and so is viewing records at a federal courthouse."
           }
         ]
       }
@@ -1002,12 +1029,16 @@ export const guideArticlesB: readonly Guide[] = [
     related: ["what-happens-after-an-arrest", "how-to-read-a-jail-roster", "bail-vs-bond"],
     sources: [
       kingCourt,
+      washingtonArFaq,
       glossary,
       iowaCourtsOnline,
-      washingtonSearch,
-      coloradoDockets,
-      hawaiiRecords,
-      dcCases,
+      iowaCriminalFaq,
+      mnMcro,
+      mnAccessRecords,
+      scCaseRecords,
+      tnCourtClerk,
+      ksCourts,
+      texasLawLibrary,
       courtRecords,
       pacerFees
     ],
@@ -1022,12 +1053,12 @@ export const guideArticlesB: readonly Guide[] = [
     description:
       "What has to happen before a jail releases someone, how long it can take after bail is paid, what happens to property, and where a person goes on transfer.",
     summary:
-      "A person leaves jail in one of a few ways: bail is paid, a court orders release, the sentence ends, or another agency takes custody. Release is a process with its own paperwork, and Clark County, Washington, for one, tells families to expect hours. A transfer is not a release.",
+      "Expect release to take hours. Clark County, Washington, gives two to four hours after bail is paid as a guideline, and Washington County, Minnesota, says it could take up to four to six hours to receive court updates, process, and release a person. If the person was moved to another agency instead, the property left behind has a pickup deadline in the counties that publish one.",
     keyPoints: [
-      "Bail has to be paid on every charge, and a charge with no bail set keeps the person in until court.",
-      "One jail that publishes a timetable, Clark County, Washington, gives two to four hours after bail is paid, as a guideline only.",
-      "Property and account balances are returned at release. After a transfer there is a deadline to collect them.",
-      "In Washington, anyone can sign up for VINE release notices at no cost; other states run their own services."
+      "In Clark County, Washington, bail has to be paid on every charge, and a charge marked no bail keeps the person in until a court appearance.",
+      "Published estimates run to hours: two to four after bail is paid in Clark County, and up to four to six in Washington County, Minnesota.",
+      "The jails in these examples release property to someone else only with the inmate's authorization. After a transfer, Tarrant County, Texas, allows 30 days to claim it and Clark County 60.",
+      "Washington State's VINE service does not provide advance release notifications, Clark County's page says."
     ],
     sections: [
       {
@@ -1042,7 +1073,7 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "A hold from another agency is a separate matter; [holds and detainers](/guides/jail-holds-and-detainers/) explains the kinds. For the ways a court can order release without money, see [bail and bond](/guides/bail-vs-bond/)."
+            text: "Another county, another state, or a probation office may also want the person, and [holds and detainers](/guides/jail-holds-and-detainers/) sets out what state law says in each case."
           }
         ]
       },
@@ -1065,11 +1096,11 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "Those hours are one county's, and another jail's may be longer or shorter. They do show the pattern: a court order in the morning does not mean a release in the morning. How bail is paid can add time; see [paying bail at the jail](/guides/bail-vs-bond/)."
+            text: "Washington County, Minnesota, says it could take up to four to six hours to receive court updates, process, and release people from its jail, and that people who are sentenced are generally released after 8:30 a.m. The Olmsted County, Minnesota, Sheriff says only that the wait for a detainee can sometimes be long."
           },
           {
             type: "paragraph",
-            text: "A sentence end date can move. Clark County notes that good time or worker time adjusts it, so ask the jail for the current date instead of counting days yourself."
+            text: "A sentence end date can move. Clark County notes that good time or worker time adjusts it."
           }
         ]
       },
@@ -1079,51 +1110,34 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Personal property taken at booking is returned when the person is released. Getting it out earlier, or after a transfer, takes the inmate's authorization and has a deadline."
+            text: "Clark County says personal property taken at booking is returned when the person is released. Getting it out earlier, or after a transfer, takes the inmate's say-so in each of these jails:"
           },
           {
             type: "list",
             items: [
               "Clark County, Washington: during the first 72 hours, small items can be released to a person the inmate authorizes, who must show photo ID. After a transfer, property not collected within 60 days may be disposed of or donated.",
-              "Tarrant County, Texas: a person sentenced to state prison names someone to collect their property, and that person has 30 days from the transfer date to claim it.",
-              "Columbia County, Oregon: property is released by appointment, after the inmate submits a request naming the person, who needs a driver's license or state ID."
+              "Tarrant County, Texas: only people sentenced to the state prison system may release property. The person they name has 30 days from the transfer date to claim it.",
+              "Washington County, Arkansas: with the detainee's authorization, personal items are released to a person who comes to the detention center with photo ID.",
+              "Washington County, Minnesota: single keys and money may be released if the inmate asks in writing. All other items have to be released at the same time."
             ]
           },
           {
             type: "paragraph",
-            text: "Money left on the jail account is returned as well, by a method the jail chooses; [sending money](/guides/send-money-to-someone-in-jail/) covers what the jails in these examples do."
+            text: "Manitowoc County, Wisconsin, says people released from custody receive the balance of any funds remaining in their account."
           }
         ]
       },
       {
         id: "transfers",
-        heading: "When the person is moved instead of released",
+        heading: "If the person was moved, and how to be told",
         blocks: [
           {
             type: "paragraph",
-            text: "A roster entry can disappear because the person was handed to another agency. The common destinations are another county with a warrant, the state prison system after sentencing, federal custody, and immigration authorities. Each keeps its own records; [how to find someone in jail](/guides/find-someone-in-jail/) lists where to search."
+            text: "A roster entry can disappear because the person was handed to another agency. They may have gone to another county, the state prison system, federal custody, or immigration authorities, and [how to find someone in jail](/guides/find-someone-in-jail/) lists the search for each."
           },
           {
             type: "paragraph",
-            text: "Federal moves are hard to follow from outside. The U.S. Marshals Service says that after conviction it generally delivers prisoners to the Bureau of Prisons institution they are designated to. The Bureau alone chooses that institution, tries to place a person within 500 driving miles of where they will live on release, and does not give out the designation or the transfer date ahead of time."
-          },
-          {
-            type: "paragraph",
-            text: "Immigration detainers are explained in [holds and detainers](/guides/jail-holds-and-detainers/)."
-          }
-        ]
-      },
-      {
-        id: "notice",
-        heading: "Getting told when it happens",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "VINE is a notification service people register with to be told when a person's custody status changes. Washington's, for example, is run by the state's association of sheriffs and police chiefs, is open to anyone at no cost, and covers all city and county jails and the state prison system. It notifies after the change; Clark County's page states that it does not provide advance release notifications."
-          },
-          {
-            type: "paragraph",
-            text: "Federal cases use a separate system. The Justice Department's Victim Notification System is free and gives registered victims of federal crimes the court events and the custody status of the offender. Using it requires a Victim ID and PIN. For everyone else, check the county roster, note [when it was last updated](/guides/how-often-jail-rosters-update/), and call the jail to confirm."
+            text: "VINE is a notification service that the federal Office for Victims of Crime describes as giving custody status by phone, email, text, or app. Washington State's is run by the state's association of sheriffs and police chiefs, is open to anyone at no cost, and covers all city and county jails and the state prison system. Clark County's page states that it does not provide advance release notifications."
           }
         ]
       }
@@ -1131,13 +1145,14 @@ export const guideArticlesB: readonly Guide[] = [
     related: ["bail-vs-bond", "jail-holds-and-detainers", "county-jail-vs-state-prison"],
     sources: [
       clarkRelease,
+      washingtonMn,
+      olmstedBail,
       clarkProperty,
       tarrantProperty,
-      columbiaServices,
-      marshalsPrisoners,
-      bopDesignations,
-      clarkVine,
-      dojVns
+      washingtonArFaq,
+      manitowocMoney,
+      ovcVine,
+      clarkVine
     ],
     publishedOn: READ,
     reviewedOn: READ
