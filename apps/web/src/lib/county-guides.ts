@@ -3963,7 +3963,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "498 Chattin Drive, Canton, GA 30115",
     phone: "678-493-4200",
     operatedBy: "Cherokee Sheriff's Office",
-    reviewedAt: "November 29, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Cherokee Sheriff's Office runs the Adult Detention Center at 498 Chattin Drive in Canton, the same address as its headquarters and visitation center. The main number is 678-493-4200.",
     contactSourceLabel: "Official Sheriff's contact page",
@@ -3992,6 +3992,30 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Cash bonds are paid in cash or by cashier's check at the Adult Detention Center, plus a separate $20 state bond fee in exact cash; bonds can also be paid online through Bail.cash. Approved bonding companies charge a non-refundable fee of 15% or at least $50 per charge, and property bonds need the deed, a paid tax receipt, and a current mortgage statement. The Bond Administrator answers at 678-493-4164.",
         sourceLabel: "Official bond page",
         sourceUrl: "https://sheriff.cherokeecountyga.gov/jail/bond.php"
+      },
+      {
+        title: "Criminal clerk lines and Woodstock annex",
+        body: "The Cherokee County Clerk of Courts lists a direct line for each division: Superior Court Criminal at 678-493-6508, State Court Criminal/Traffic at 678-493-6550, and Magistrate Court at 678-493-6431. The clerk also keeps an annex at 155 Towne Lake Pkwy, Second Floor, Woodstock GA 30188, with its own phone, 770-501-8904.",
+        sourceLabel: "Cherokee County Clerk of Courts: Contact",
+        sourceUrl: "https://www.cherokeecourtclerk.com/contact"
+      },
+      {
+        title: "Looking up a court case",
+        body: "The clerk's online Docket Feature finds a case by case number or party name and shows its parties, court dates, and judge assignment. The clerk says the search does not take the place of the court file. The complete record can be requested Monday-Friday 8:30am-5:00pm at the Frank C. Mills III Justice Center, 90 North Street, Canton, GA 30114. For problems with the search site, the page gives 678.714.8778.",
+        sourceLabel: "Cherokee County Clerk of Courts: Case Search",
+        sourceUrl: "https://www.cherokeecourtclerk.com/case-search"
+      },
+      {
+        title: "Superior Court indictments and forms",
+        body: "The Superior Court Clerk's Office page posts a list of indictments for each month, the year's Superior Court calendar, and criminal forms that include a fillable Waiver of Arraignment. Court sessions may be held in person or by Zoom, as the judge directs.",
+        sourceLabel: "Cherokee County Clerk of Courts: Superior Court Clerk's Office",
+        sourceUrl: "https://www.cherokeecourtclerk.com/superior-court-clerks-office"
+      },
+      {
+        title: "Public defender",
+        body: "Cherokee County runs its own public defender office, independent of the state circuit system. The Georgia Public Defender Council's directory data lists the office at 90 North St Ste 200, Canton, GA 30114, phone 678-493-6190, fax 678-493-6199.",
+        sourceLabel: "Georgia Public Defender Council: Find Your Public Defender",
+        sourceUrl: "https://gapubdef.org/find-defender"
       }
     ],
     faq: [
@@ -4022,7 +4046,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "8470 Earl D. Lee Blvd., Douglasville, GA 30134",
     phone: "770-942-2121",
     operatedBy: "Douglas County Sheriff's Office",
-    reviewedAt: "December 15, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Douglas County Sheriff's Office runs the Douglas County Jail on Earl D. Lee Boulevard in Douglasville. The Sheriff's Office main number is 770-942-2121, and visitation answers at 770-920-4917.",
     contactSourceLabel: "Official jail information page",
@@ -4030,27 +4054,51 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Every visit, at home by video or in person at the jail, must be registered online at least 24 hours ahead; visits without registration are no longer allowed, and the last visits start by 7:40 p.m. The dress code rules out low-cut shirts, short shorts, spandex or form-fitting clothes, and clothing with obscene images or words, and pants must be worn at the waist. For help, call 678-486-1273 or 770-920-4917.",
+        body: "Every visit, at home by video or in person at the jail, must be registered online at least 24 hours ahead; visits without registration are no longer allowed, and the last visits start by 7:40 p.m. The dress code rules out low-cut shirts, short shorts, spandex or form-fitting clothes, and clothing with obscene images or words, and pants must be worn at the waist. For help, call 678-486-1273 or 770-920-4917. The jail also offers online visits for attorneys, medical visitors, and clergy. An attorney must register online before a virtual or in-person visit and provide proof of a bar license. In-person professional visits are scheduled only from 8:00am to 5:00pm until further notice.",
         sourceLabel: "Official jail information page",
         sourceUrl: "https://sheriff.douglas.ga.us/jail-division/jail-information/"
       },
       {
         title: "Money and commissary",
-        body: "Deposits for trust and commissary can be made at gettingout.com or by phone at 866-516-0115, available around the clock. By mail the jail accepts only money orders, sent to the inmate's name, Douglas County Jail, 8472 Earl D. Lee Blvd., Douglasville, GA 30134. Commissary deposits can take up to 72 hours to post. For commissary questions, call 770-920-4972 on weekdays from 8 a.m. to 5 p.m.",
+        body: "Deposits for trust and commissary can be made at gettingout.com or by phone at 866-516-0115, available around the clock. By mail the jail accepts only money orders, addressed on four lines: the inmate's name, Douglas County Jail, Unit # with the inmate's unit number, and 8470 Earl D. Lee Blvd., Douglasville, GA 30134. Commissary deposits can take up to 72 hours to post. For commissary questions, call 770-920-4972 on weekdays from 8 a.m. to 5 p.m. Friends & Family and Inmate Account deposits are available immediately. Monday commissary orders are capped at $75.00 for food and beverage and $55.00 for hygiene and clothing, and must be in by Thursday. The Thursday store sells only soup, snack, and hygiene packs, ordered by Tuesday. A gift pack from JailATM.com can cost up to $40.00, is delivered on Monday, and is limited to one per inmate per week. Money in a Friends & Family communication account cannot be transferred to an inmate's Trust & Commissary account.",
         sourceLabel: "Official jail information page",
         sourceUrl: "https://sheriff.douglas.ga.us/jail-division/jail-information/"
       },
       {
         title: "Phone and mail",
-        body: "Personal letters are scanned and delivered to the inmate's tablet. Send them to Douglas County, GA, inmate name and booking number, P.O. Box 247, Phoenix, MD 21131, with your full name and street address in the top left corner. Legal mail and books go to the jail itself. Only inmates can place calls, through GettingOut; you can leave a voicemail of up to three minutes at 866-516-0115. Mail questions go to 770-920-4974.",
+        body: "Personal letters are scanned and delivered to the inmate's tablet. Send them to Douglas County, GA, inmate name and booking number, P.O. Box 247, Phoenix, MD 21131, with your full name and street address in the top left corner. Legal mail and books go to the jail itself, addressed to the inmate's name, Douglas County Jail, Unit # with the inmate's unit number, 8470 Earl D. Lee Blvd., Douglasville, GA 30134. Books and magazines must come directly from the publisher or a bookstore with a verifiable return address, must be soft cover, and are limited to three per inmate in a thirty-day period. Only inmates can place calls, through GettingOut; you can leave a voicemail of up to three minutes at 866-516-0115 for $1.25. Mail questions go to 770-920-4974. Reading scanned mail on the tablet costs the inmate nothing. When an inmate with no funds calls you for the first time, the call is free for a brief period, often less than a minute, before you are offered ways to pay. GettingOut messages can be up to 300 characters, and each one is held until the facility approves it. To block inmate calls to your number, call 1-866-516-0115 from that phone.",
         sourceLabel: "Official jail information page",
         sourceUrl: "https://sheriff.douglas.ga.us/jail-division/jail-information/"
       },
       {
         title: "Bail and court records",
-        body: "The jail portal lists each charge or warrant with its bond. Bond hearings are held at the Douglas County Courthouse, 8700 Hospital Dr., Courtroom 2, at 9 a.m. on Monday, Wednesday, and Friday and 8:30 a.m. on Tuesday and Thursday. A property bond needs the deed, a current tax statement, and the latest mortgage statement; printouts from the internet are not accepted. Probation violations have no bond.",
+        body: "The jail portal lists each charge or warrant with its bond. The Sheriff's jail FAQ says bond hearings are held on the third floor of the Douglas County Courthouse (Courtroom #2), 8700 Hospital Dr., beginning at 9:00 a.m. on Monday, Wednesday, and Friday and at 8:30 on Tuesday and Thursday. The county Magistrate Court posts different start times, given in this guide under Bond hearings at Magistrate Court. A property bond needs the deed, a current tax statement, and the latest mortgage statement; printouts from the internet are not accepted. Probation violations have no bond. The page links to CashBondOnline and lists four bonding companies: Best Bonding (770-942-2000), Free at Last Bail Bonds (770-942-2633), AAA Bonding (770-920-2600), and A-1 Bonding (770-949-1580). It does not say how a cash bond is paid at the jail. The Sheriff's Office does not accept payments for citations and refers them to the Douglas County State Court Clerk's Office at 770-489-5232. To prove that someone was in jail during a certain period, request a Proof of Incarceration form in person at the Sheriff's Office Records Division. The jail does not disclose when an inmate will be transported to another facility.",
         sourceLabel: "Official jail information page",
         sourceUrl: "https://sheriff.douglas.ga.us/jail-division/jail-information/"
+      },
+      {
+        title: "Bond hearings at Magistrate Court",
+        body: "Douglas County Magistrate Court says criminal bond hearings are held in its courtroom in the Douglas County Courthouse at 8:45 a.m. on Monday and at 8:30 a.m. Tuesday through Friday. The Sheriff's jail page lists different start times for these hearings. A person who is arrested appears at a bond hearing unless already released on a pre-set bond, which exists for a few misdemeanor offenses. Someone who is in jail and unable to make bond is entitled to a preliminary hearing if the case has not yet been presented to the Grand Jury and no accusation has been drawn; preliminary hearings are held every Thursday at 1:30 p.m. in the Magistrate Court, third floor of the courthouse. The Magistrate Court Clerk's Office answers at 770-920-7540, Monday through Friday, 8:00 a.m. to 5:00 p.m.",
+        sourceLabel: "Douglas County: Magistrate Court",
+        sourceUrl: "https://douglascountyga.gov/217/Magistrate-Court"
+      },
+      {
+        title: "Public defender",
+        body: "The Douglas County Public Defender's Office represents people prosecuted in the State and Superior Courts of Douglas County. It is on the second floor of the Douglas County Courthouse, 8700 Hospital Drive, Douglasville, GA 30134, phone 770-949-1096, open Monday through Friday, 8 am to 5 pm. To apply, a person completes a financial affidavit in person at the office and must meet the Federal Poverty Guidelines. The $50 application fee can be paid only by cashier's check, cash, or money order. If the applicant is in jail and cannot come in, the office says to call for instructions on how to apply.",
+        sourceLabel: "Douglas County: Public Defender",
+        sourceUrl: "https://douglascountyga.gov/229/Public-Defender"
+      },
+      {
+        title: "Victim services",
+        body: "The District Attorney's Victim-Witness Assistance Program serves crime victims and their families at no cost. Its services include information about the status of the case, notification of upcoming hearings, an advocate to accompany victims to court, and help with crime victims compensation applications and restitution requests. The office is at 8700 Hospital Drive, 2nd Floor, Douglasville, GA 30134, phone 770-920-7292.",
+        sourceLabel: "Douglas County: Victim / Witness Services",
+        sourceUrl: "https://douglascountyga.gov/209/Victim-Witness-Services"
+      },
+      {
+        title: "Sheriff's records",
+        body: "The Sheriff's Office Records Division operates Monday through Friday, from 8:00 am until 5:00 p.m., and accepts no payments after 4:30pm. Open records requests go to records@sheriff.douglas.ga.us or 770-942-2121; the first 15 minutes are free, and after that the cost is $20.21 per hour and $.10 per page copy. A background check costs $20.00 and must be requested before 4:30pm. Card payments are taken in person only, with a $2.00 convenience fee, on Visa, MasterCard, or Discover.",
+        sourceLabel: "Douglas County Sheriff's Office: Records Division",
+        sourceUrl: "https://sheriff.douglas.ga.us/records-division/"
       }
     ],
     faq: [
@@ -4062,7 +4110,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "Where do I send a letter to a Douglas County inmate?",
         answer:
-          "Douglas County, GA, inmate name and booking number, P.O. Box 247, Phoenix, MD 21131. Legal mail and books go to the jail at 8472 Earl D. Lee Blvd., Douglasville, GA 30134."
+          "Douglas County, GA, inmate name and booking number, P.O. Box 247, Phoenix, MD 21131. Legal mail and books go to the jail: inmate's name, Douglas County Jail, Unit # with the inmate's unit number, 8470 Earl D. Lee Blvd., Douglasville, GA 30134."
       },
       {
         question: "How do I put money on a Douglas County inmate's account?",
@@ -4072,7 +4120,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "When are bond hearings in Douglas County?",
         answer:
-          "At the Douglas County Courthouse, Courtroom 2: 9 a.m. on Monday, Wednesday, and Friday, and 8:30 a.m. on Tuesday and Thursday."
+          "The county Magistrate Court page says 8:45 a.m. on Monday and 8:30 a.m. Tuesday through Friday, in the Magistrate Court Courtroom at the Douglas County Courthouse. The Sheriff's jail page gives 9:00 a.m. on Monday, Wednesday, and Friday and 8:30 on Tuesday and Thursday, in Courtroom #2 on the third floor."
       }
     ]
   },
@@ -4081,7 +4129,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "3015 Lexington Rd, Athens, GA 30605",
     phone: "706-613-3270",
     operatedBy: "Clarke County Sheriff's Office",
-    reviewedAt: "December 15, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Clarke County Sheriff's Office runs the Clarke County Jail at 3015 Lexington Road in Athens. The jail answers at 706-613-3270. The county's online listing shows each person's first charge only, and new bookings appear after a 24-hour delay.",
     contactSourceLabel: "Official inmate mail and telephone page",
@@ -4110,6 +4158,12 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The county's listing shows each person's first charge only, so someone may face other charges too. First appearance hearings, where bond is considered, are held every day: on weekdays usually at 8:30 a.m. at the Clarke County Courthouse, and on weekends and holidays at the jail. The county site does not explain how to pay a bond; call the jail at 706-613-3270.",
         sourceLabel: "Official current list of inmates page",
         sourceUrl: "https://www.accgov.com/1299/Current-List-of-Inmates-Clarke-County-Ja"
+      },
+      {
+        title: "Public defender",
+        body: "Clarke County is in the Western Judicial Circuit, which it shares with Oconee County. The Georgia Public Defender Council's directory data lists the Western Circuit Public Defender at 440 College Avenue, Suite 220, Athens, GA 30601, phone 706-369-6440.",
+        sourceLabel: "Georgia Public Defender Council: Find Your Public Defender",
+        sourceUrl: "https://gapubdef.org/find-defender"
       }
     ],
     faq: [
@@ -4140,7 +4194,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "Sheriff's Office: 201 Perry Parkway, Perry, GA 31069",
     phone: "478-218-4900",
     operatedBy: "Houston County Sheriff's Office",
-    reviewedAt: "November 29, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Houston County Sheriff's Office runs the Houston County Detention Center, which opened in 2002 and holds up to 665 men and women aged 17 and older. The Detention Center answers at 478-218-4900.",
     contactSourceLabel: "Official Sheriff page",
@@ -4148,7 +4202,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Visits are by video through PayTel. Visitors set up an account at paytel.com and submit a photo and a readable photo ID before they are approved. Inmates can take remote video visits of 20 minutes from their housing units, currently at 30 cents a minute. The lobby video kiosks are out of service for now. Every visit is monitored, and posting pictures or video of a visit ends a visitor's privileges for good.",
+        body: "Visits are by video through PayTel. Visitors set up an account at paytel.com and submit a photo and a readable photo ID before they are approved. Inmates can take remote video visits of 20 minutes from their housing units, currently at 30 cents a minute. The lobby video kiosks are out of service for now. Every visit is monitored, and posting pictures or video of a visit ends a visitor's privileges for good. Attorneys and other court personnel visit in person Monday - Friday, 8:00 am to 11:30 am and 1:00 pm to 4:30 pm; any other time needs prior approval. When the lobby kiosks return to service, a lobby visit will be one 30-minute visit per week on the jail's visitation schedule. Inmates and visitors who break the conduct rules can lose visitation for no less than 30 days.",
         sourceLabel: "Official Detention Center page",
         sourceUrl: "https://www.houstoncountyga.gov/government/detention-center.cms"
       },
@@ -4169,6 +4223,30 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The jail portal lists each charge or warrant with its bond, but the county site does not explain how to post bond. Call the Detention Center at 478-218-4900 to ask.",
         sourceLabel: "Official Sheriff page",
         sourceUrl: "https://www.houstoncountyga.gov/government/sheriff.cms"
+      },
+      {
+        title: "Bond payment by phone",
+        body: "The Houston County Sheriff's Office does not accept bond payments over the phone, and an inmate cannot be bonded out by phone. The county's inmate search page warns that if someone calls asking for payment to release an inmate, you should not give them money or card information.",
+        sourceLabel: "Houston County: Inmate Search",
+        sourceUrl: "https://www.houstoncountyga.gov/online-services/inmatesearcheu.cms"
+      },
+      {
+        title: "Public defender",
+        body: "Houston County has two public defender offices for adults who cannot afford a lawyer. The State Court office handles misdemeanor and traffic offenses in State Court and check cases in Magistrate Court; call (478) 218-4876 to find out whether you qualify. The Superior Court office handles felony charges and answers at (478) 218-4870, and the Indigent Defense Coordinator at (478) 218-4846 is the contact for finding out whether you qualify in Superior Court. Applicants must meet income guidelines, and neither office gives legal advice by telephone.",
+        sourceLabel: "Houston County: Public Defender",
+        sourceUrl: "https://www.houstoncountyga.gov/government/public-defender.cms"
+      },
+      {
+        title: "State Court arraignments and filing",
+        body: "Houston County State Court posts its arraignment dates by year, with a separate list headed Jail Arraignment Dates. Lists for 2027 and 2028 are on the page, and the court says dates may change for holidays and conferences. Since November 12, 2025, all criminal and civil documents in Superior Court and State Court must be submitted electronically through the Benchmark system at court.houstoncountyga.org/BenchmarkWeb. Incarcerated defendants and pro se defendants may file on paper if they lack access to a computer, and each clerk's office has a public access terminal.",
+        sourceLabel: "Houston County: State Court",
+        sourceUrl: "https://www.houstoncountyga.gov/government/state-court.cms"
+      },
+      {
+        title: "Medical unit and sentenced inmates",
+        body: "The Detention Center has a 24-hour medical unit staffed by full-time nursing personnel, physician's assistants, and dentists, and Correct Health provides mental health services. People sentenced on misdemeanor charges can serve up to one year at the Detention Center. People sentenced to the Georgia Department of Corrections for felonies are held until GDC can receive them.",
+        sourceLabel: "Houston County: Detention Center",
+        sourceUrl: "https://www.houstoncountyga.gov/government/detention-center.cms"
       }
     ],
     faq: [
@@ -4194,7 +4272,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "5842 Highway 41, Ringgold, GA 30736",
     phone: "706-935-2424",
     operatedBy: "Catoosa County Sheriff's Office",
-    reviewedAt: "December 1, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Catoosa County Sheriff's Office runs the Catoosa County Jail next to its office at 5842 Highway 41 in Ringgold. The jail opened in 2002, holds up to 248 men and women, and takes arrests from across the county, including Fort Oglethorpe and Ringgold. The jail lobby is staffed from 8:30 a.m. to 5 p.m. on weekdays; after hours, an intercom under the reception counter reaches the jail control room.",
     contactSourceLabel: "Official jail general information page",
@@ -4214,15 +4292,39 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Letters and envelopes are not delivered; only postcards up to 5 by 7 inches are accepted. Inmates can also get paid electronic messages through the jail kiosk, set up at inmatesales.com with a valid email address. Phones in each dorm are on from after breakfast until dinner and again after dinner until 9:30 p.m.; calls are collect or paid from a phone account set up at inmatesales.com.",
+        body: "Letters and envelopes are not delivered; only postcards up to 5 by 7 inches are accepted. Inmates can also get paid electronic messages through the jail kiosk, set up at inmatesales.com with a valid email address. Phones in each dorm are on from after breakfast until dinner and again after dinner until 9:30 p.m.; calls are collect or paid from a phone account set up at inmatesales.com. Inmates on disciplinary separation get the phone for one hour per day, at a time set daily.",
         sourceLabel: "Official jail general information page",
         sourceUrl: "https://www.catoosacountysheriff.com/general-information/"
       },
       {
         title: "Bail and court records",
-        body: "Bonds and bond conditions are set at First Appearance Hearings, held by video with the Magistrate Judge at 1 p.m. on weekdays and at other times the judge sets; many people cannot bond out before that hearing. Bonds can be posted as a property bond (Georgia property only), through a bonding company approved by the Sheriff, or in cash with exact change; checks and cards are not accepted. Every bond also needs a $20 state fee paid in cash.",
+        body: "Bonds and bond conditions are set at First Appearance Hearings, held by video with the Magistrate Judge. The Sheriff's First Appearance Hearings page gives the time as 1:00 p.m. Monday through Friday, and on weekends or other times the judge sets; the jail's general information FAQ says most hearings are at 1:30 pm. Many people cannot bond out before that hearing, and the public can watch it at the Magistrate Courtroom in the Catoosa County Courthouse. Bonds can be posted as a property bond (Georgia property only), through a bonding company approved by the Sheriff, or in cash with exact change; checks and cards are not accepted. Every bond also needs a $20 state fee paid in cash. For a property bond on Catoosa County property, the net worth must be double the bond amount and the taxes paid up to date, and the Sheriff's Office checks the value itself. Georgia property in another county is handled at that county's Sheriff's Office. After a bond is posted there is no set time for release. Someone who signed a property bond can surrender the defendant only if that person is in the Catoosa jail or is brought there; the jail has a bond surrender form. When a bonding company surrenders a bond, the person who paid gets no money back unless the company agrees. The jail does not set or give out court dates: for state or county charges they come from the District Attorney's office at (706) 965-9055 or the State Solicitor at (706) 965-4477, and for an arrest by a city officer from that city's court.",
         sourceLabel: "Official jail general information and First Appearance Hearings pages",
         sourceUrl: "https://www.catoosacountysheriff.com/general-information/"
+      },
+      {
+        title: "Medication and property",
+        body: "Medication for an inmate must be dropped off to medical staff between 7 am and 7 pm, in the prescribed bottle with the inmate's name on it. Medication older than 30 days, or a prescription that has not been filled, is refused. Items an inmate had at arrest are released only when keeping them causes a hardship for the family, and the inmate must request that exception through the kiosk. When an inmate is sent to another facility, only the person the inmate designates may collect the property left behind, and property not collected after thirty (30) days is destroyed.",
+        sourceLabel: "Catoosa County Sheriff's Office: Jail General Information",
+        sourceUrl: "https://www.catoosacountysheriff.com/general-information/"
+      },
+      {
+        title: "Power of attorney, furloughs, and impounded vehicles",
+        body: "The jail notarizes a power of attorney for an inmate only for care of children and guardianship. It does not authorize furloughs; a request must go through the inmate's attorney. To find an impounded vehicle, call the Dispatch center at (706) 935-2323. Jail records are requested through the Open Records Request link on the Sheriff's website, under Submit a Request and the Sheriff's Office Records tab.",
+        sourceLabel: "Catoosa County Sheriff's Office: Jail General Information",
+        sourceUrl: "https://www.catoosacountysheriff.com/general-information/"
+      },
+      {
+        title: "Court clerk",
+        body: "The Clerk of Superior Court for Catoosa County manages the Superior, State, and Juvenile courts from 875 Lafayette Street, Ringgold, GA 30736. The office answers at (706) 935-4231 and is open Monday through Friday 8:30am - 5:00pm, excluding legal holidays and mandatory training hours.",
+        sourceLabel: "GSCCCA clerk directory: Catoosa County",
+        sourceUrl: "https://www.gsccca.org/clerks/clerk-results?cid=23"
+      },
+      {
+        title: "Public defender",
+        body: "Catoosa County is in the Lookout Mountain Judicial Circuit. The Georgia Public Defender Council's directory data lists the circuit's Catoosa County office at 875 LaFayette Street, Ringgold, GA 30736, phone 706-935-3400, and the main circuit office at 101 Napier Street, LaFayette, GA 30739, phone 706-638-3290.",
+        sourceLabel: "Georgia Public Defender Council: Find Your Public Defender",
+        sourceUrl: "https://gapubdef.org/find-defender"
       }
     ],
     faq: [
@@ -4248,7 +4350,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "357 N.W. Broad St, Lyons, GA 30436",
     phone: "912-526-1002, ext. 24",
     operatedBy: "Toombs County Sheriff's Office",
-    reviewedAt: "December 1, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Toombs County Sheriff's Office runs the Charles Durst Detention Center, a 220-bed jail in the Sheriff's Office complex at 357 N.W. Broad Street in Lyons. It holds people arrested by the Sheriff's Office, the Lyons and Vidalia police, and state agencies in the county. Detention Center administration answers at 912-526-1002, ext. 24, and non-emergency dispatch at 912-526-9292.",
     contactSourceLabel: "Official Sheriff's contact page",
@@ -4256,7 +4358,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Visits are by video through Jail ATM and are started by the visitor; the inmate needs your email address to reach you. Remote visits from a phone or computer are allowed any day from 7 a.m. to 11 p.m. while the inmate's kiosk is free. Free on-site visits from the lobby kiosks are on Tuesday and Friday from 3 to 5 p.m. and Wednesday from 9 to 11 a.m., must be booked a day ahead by calling Correct Solutions, and are cancelled for court conflicts and holidays.",
+        body: "Visits are by video through Jail ATM and are started by the visitor; the inmate needs your email address to reach you. Remote visits from a phone or computer are allowed any day from 7 a.m. to 11 p.m. while the inmate's kiosk is free. Free on-site visits from the lobby kiosks are on Tuesday and Friday from 3 to 5 p.m. and Wednesday from 9 to 11 a.m., must be booked a day ahead by calling Correct Solutions at 1-877-618-3516, and are cancelled for court conflicts and holidays. Special religious or legal visits are set up by emailing the jail through the Send us a message link on the Helpful Information page.",
         sourceLabel: "Official Detention Center helpful information page",
         sourceUrl: "https://www.toombscosheriff.org/divisions/detention-center/helpful-information/"
       },
@@ -4278,6 +4380,62 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The jail portal lists each charge or warrant with its bond, and the Sheriff's site keeps a list of approved bonding companies. For how to post bond, call the Detention Center at 912-526-1002, ext. 24.",
         sourceLabel: "Official Detention Center helpful information page",
         sourceUrl: "https://www.toombscosheriff.org/divisions/detention-center/helpful-information/"
+      },
+      {
+        title: "Front office, kiosks, and property",
+        body: "The Detention Center's family resource guide gives the Front Office hours as Monday to Friday, 8am-5pm. On the general assistance line, 912-526-1002, option 1 is the Front Office and option 3 is Records. The Front Office Lobby kiosk takes deposits 8a-5p Monday - Friday. The after-hours lobby, inside the secured door at the front of the facility, is open 7 days a week outside business hours, and you ring the buzzer for entry. The jail does not accept drop-offs at the front office; inmates buy underclothes on store call. An inmate can release personal property within 8 business days of intake by filling out a Property Release on the kiosk in the cell. The person collecting it needs proper identification, and clothing is not released.",
+        sourceLabel:
+          "Toombs County Sheriff: Detention Center Inmate Family & Friend Resource Guide (brochure as of 2-14-25)",
+        sourceUrl:
+          "https://www.toombscosheriff.org/wp-content/uploads/2025/02/TCDC-Brochure-as-of-2-14-25.docx"
+      },
+      {
+        title: "Messages through Inmate Inbox",
+        body: "Inmate Inbox, at inmateinbox.com, carries emails and photos between an inmate and family. The jail's guide puts the cost of a message at approximately the cost of a stamp, with photos at an added fee. Correct Solutions, the phone and video visitation provider, handles call quality problems directly at 1-877-618-3516.",
+        sourceLabel:
+          "Toombs County Sheriff: Detention Center Inmate Family & Friend Resource Guide (brochure as of 2-14-25)",
+        sourceUrl:
+          "https://www.toombscosheriff.org/wp-content/uploads/2025/02/TCDC-Brochure-as-of-2-14-25.docx"
+      },
+      {
+        title: "Bonding companies and bonds over $15,000",
+        body: "Bonds over $15,000, transfer bonds included, must be approved during business hours. To start the approval, contact the front office Monday-Friday, 9am to 4pm, with the property address, verification of ownership, and willingness to sign a lien on the property for the amount of the bond. The approved bonding companies, on a list updated 10-09-2024, are All Out Bail Bonds (912-403-3050), Georgia Girl Bail Bonds at 334 NW Broad St in Lyons (912-526-3733), Gonzalez Bonding (912-557-4712), and Jail Break Bonding (912-237-1299).",
+        sourceLabel:
+          "Toombs County Sheriff: Detention Center Inmate Family & Friend Resource Guide (brochure as of 2-14-25)",
+        sourceUrl:
+          "https://www.toombscosheriff.org/wp-content/uploads/2025/02/TCDC-Brochure-as-of-2-14-25.docx"
+      },
+      {
+        title: "After release",
+        body: "Someone released after hours collects the money left on their jail account at the front office during business hours, and it is paid as a debit card. A store-call order already placed cannot be cancelled; it can be picked up the following Wednesday or Monday at the Front Office during business hours. A person released on felony charges gets the court date by mail and should update their address with the Clerk of Court if it differs from the bond paperwork.",
+        sourceLabel: "Toombs County Sheriff: What Happens After My Family Member Gets Out Of Jail?",
+        sourceUrl:
+          "https://www.toombscosheriff.org/divisions/detention-center/what-happens-after-my-family-member-gets-out-of-jail/"
+      },
+      {
+        title: "Victim notification",
+        body: "The Toombs County Detention Center uses Georgia VINE to report offender custody status. Registration is free, confidential, and open to anyone at vinelink.com, and the VINE mobile app sends a notification when an inmate is released or transferred. VINE support answers at (833) 216-6670.",
+        sourceLabel: "Toombs County Sheriff: VINE - Victim Notification System",
+        sourceUrl: "https://www.toombscosheriff.org/vine-victim-notification-system/"
+      },
+      {
+        title: "Court clerk",
+        body: "The Clerk of Superior Court for Toombs County manages the Superior, State, Juvenile, and Magistrate courts at 100 Courthouse Sq., Lyons, GA 30436. The office answers at (912) 526-3501 and is open 8:30am - 5:00pm, Monday - Friday.",
+        sourceLabel: "GSCCCA clerk directory: Toombs County",
+        sourceUrl: "https://www.gsccca.org/clerks/clerk-results?cid=138"
+      },
+      {
+        title: "State Court, Magistrate, and probation numbers",
+        body: "The Detention Center's agency list gives Toombs County State Court at 912-526-3803 and the Magistrate at 912-526-8984. For probation or parole, it lists DCS at 478-289-2409.",
+        sourceLabel: "Toombs County Sheriff: Other Agency Resources",
+        sourceUrl:
+          "https://www.toombscosheriff.org/divisions/detention-center/other-agency-resources/"
+      },
+      {
+        title: "Public defender",
+        body: "Toombs County is in the Middle Judicial Circuit. The Georgia Public Defender Council's directory data lists the circuit's Toombs County office at 360 Bulldog Road, Suite A, Lyons, GA 30436, phone 912-526-9405, and the main office at 120 North Main Street, Swainsboro, GA 30401, phone 478-237-9014.",
+        sourceLabel: "Georgia Public Defender Council: Find Your Public Defender",
+        sourceUrl: "https://gapubdef.org/find-defender"
       }
     ],
     faq: [
@@ -4302,35 +4460,59 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "1009 David Lee Coffee Place, Anderson, SC 29625",
     phone: "864-260-4201",
     operatedBy: "Anderson County Sheriff's Office",
-    reviewedAt: "December 15, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
-      "The Anderson County Sheriff's Office Detention Division runs the county detention center, which holds about 400 people on an average day and takes in about 4,500 new arrests a year. The division also handles courthouse security and transport. For general information about the detention center, call 864-260-4201.",
+      "The Anderson County Sheriff's Office Detention Division runs the county detention center, which holds about 400 people on an average day and takes in about 4,500 new arrests a year. The division also handles courthouse security and transport. For general information about the detention center, call 864-260-4201 or email DetentionCenterInfo@andersonsheriff.com.",
     contactSourceLabel: "Official Detention Bureau page",
     contactSourceUrl: "https://www.andersonsheriff.org/copy-of-detention-bureau",
     sections: [
       {
         title: "Visitation",
-        body: "Each inmate gets one 30-minute visit a week, so visits have to be arranged between the inmate and family. Only the up to ten people on the inmate's visitation list, set at intake and changeable every 90 days, can visit, and a visitor who arrives after the slot has passed is turned away. Adults need photo ID and can be searched; bags, phones, cameras, and weapons are not allowed, and revealing clothing ends the visit. For visitation problems, call 864-260-4363.",
+        body: "Each inmate gets one 30-minute visit a week, so visits have to be arranged between the inmate and family. Only the up to ten people on the inmate's visitation list, set at intake and changeable every 90 days, can visit, and a visitor who arrives after the slot has passed is turned away. Adults need photo ID and can be searched; bags, phones, cameras, and weapons are not allowed, and revealing clothing ends the visit. For visitation problems, call 864-260-4363. Visitors entering the facility can be pat-down searched; a visitor may refuse, but refusing ends visiting privileges for that day. Children must be kept under supervision during the visit.",
         sourceLabel: "Official visitor information page",
         sourceUrl: "https://www.andersonsheriff.org/visitor-info"
       },
       {
         title: "Money and commissary",
-        body: "Money for an inmate's commissary account can be added online through McDaniel Supply Company with the inmate's name and ID number, for a fee from $3.95 (up to $25) to $10.95 (up to $300). Money orders mailed to the detention center on the inmate's behalf are also accepted.",
+        body: "Money for an inmate's commissary account can be added online through McDaniel Supply Company with the inmate's name and ID number, for a fee from $3.95 (up to $25) to $10.95 (up to $300). Money orders mailed to the detention center on the inmate's behalf are also accepted. The online fee is $3.95 for $10.00-$25.00, $6.95 for $25.01-$100.00, $8.95 for $100.01-$200.00, and $10.95 for $200.01-$300.00. A money order goes directly to the detention center with no other correspondence in the envelope; the Greensboro mail processing center does not take money orders, cash, or personal checks.",
         sourceLabel: "Official visitor information page",
         sourceUrl: "https://www.andersonsheriff.org/visitor-info"
       },
       {
         title: "Phone and mail",
-        body: "Personal mail is scanned and must be sent to Anderson County Sheriff's Office Detention Center, SC, PO Box 18247, Greensboro, NC 27419, with Facility ID 5005, the detainee's name and ID number, and a full return address; personal mail sent to the jail itself is returned. Calls and messages are the fastest way to reach a detainee and are set up at paytelconnect.com.",
+        body: "Personal mail is scanned and must be sent to Anderson County Sheriff's Office Detention Center, SC, PO Box 18247, Greensboro, NC 27419, with Facility ID 5005, the detainee's name and ID number, and a full return address; personal mail sent to the jail itself is returned. Calls and messages are the fastest way to reach a detainee and are set up at paytelconnect.com. Each envelope can hold 10 pages or less, no larger than 8.5 by 11 inches, and may include photos, drawings, or greeting cards; Polaroid photos, glitter, glue, and tape are not allowed. The paper mail is destroyed after scanning, so originals of important documents should not be sent. Legal mail is the only mail accepted at the jail: mark the envelope Legal Mail and address it to Anderson County Sheriff's Office Detention Center, the detainee's full name, 1009 David Lee Coffee Place, Anderson, SC 29625. Books, magazines, and newspapers are not accepted at the mail processing center. A photo sent through the Pay Tel Connect app costs the sender $0.25 once approved. After release, a former detainee can ask for digital copies of scanned mail by emailing releasedinmatemail@andersonsheriff.com with the facility name, their name and ID number, and an email address for the download link.",
         sourceLabel: "Official visitor information page",
         sourceUrl: "https://www.andersonsheriff.org/visitor-info"
       },
       {
         title: "Bail and court records",
-        body: "The jail portal lists each charge or warrant with its bond, and Anderson County Bond Court at 2404 North Main Street holds bond hearings daily at 6:30 a.m. and 4 p.m. (864-231-3119). The county does not explain how to pay a bond, so call the detention center at 864-260-4201 to ask.",
+        body: "The jail portal lists each charge or warrant with its bond. The county does not explain how to pay a bond, so call the detention center at 864-260-4201 to ask. Bond Court times and contacts are in this guide under Bond Court.",
         sourceLabel: "Official Detention Bureau page",
         sourceUrl: "https://www.andersonsheriff.org/copy-of-detention-bureau"
+      },
+      {
+        title: "Bond Court",
+        body: "Anderson County Bond Court is at 2404 North Main Street, Anderson, SC 29621, phone 864.231.3119. The county lists its bonding hours as daily at 6:30 am and 4:00 pm. The Summary Court at that address lists a criminal bond court on Tuesday at 9 am. Three outlying summary courts list their own: Belton on Tuesday at 9:00 am, Williamston on Wednesday at 10:00 am, and Powdersville-Piedmont on Tuesday or Wednesday at 2:00 pm. The Honea Path Magistrate's office is closed until further notice, and the county says its cases will be rescheduled and notifications sent.",
+        sourceLabel: "Anderson County: Magistrates",
+        sourceUrl: "https://www.andersoncountysc.org/departments-a-z/magistrates/"
+      },
+      {
+        title: "Public defender",
+        body: "The 10th Judicial Circuit Public Defender serves Anderson and Oconee counties from 500 S. McDuffie St., Anderson SC 29624, phone (864) 260-4048, Monday to Friday, 8:30 a.m. to 5:00 p.m. For someone in jail, the office's jail coordinator usually visits within 48 hours of arrest to ask whether they want an attorney appointed. Someone out on bond with pending charges applies in person at the Clerk of Court office in the main courthouse, 100 South Main St, Anderson, with copies of all warrants, tickets, and citations and proof of income. The Clerk's office charges a non-refundable $40 fee to apply.",
+        sourceLabel: "Anderson County: Public Defender",
+        sourceUrl: "https://www.andersoncountysc.org/departments-a-z/public-defender/"
+      },
+      {
+        title: "Clerk of Court",
+        body: "The state court directory lists the Anderson County Clerk of Court at Post Office Box 8002, Anderson, SC 29622, office (864) 260-4053. The Anderson County Courthouse is at 100 South Main Street, Anderson, SC 29624, in the 10th Judicial Circuit.",
+        sourceLabel: "South Carolina Judicial Branch: Courthouse Search - Anderson County",
+        sourceUrl: "https://www.sccourts.org/courts/courthouse-search/anderson/"
+      },
+      {
+        title: "Victim services",
+        body: "Sheriff's Office Victim Services is at 1019 David Lee Coffee Place, Anderson, SC 29625, phone (864) 260-1067. The same page lists the 10th Judicial Circuit Solicitor's Office at 100 South Main Street, (864) 260-4046, and Summary Court for restraining orders at 2404 North Main Street, (864) 260-4055.",
+        sourceLabel: "Anderson County Sheriff's Office: Victim Services",
+        sourceUrl: "https://www.andersonsheriff.org/victim-services"
       }
     ],
     faq: [
@@ -4356,7 +4538,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "701 South Catherine Street, Pickens, SC 29671",
     phone: "864-898-5500",
     operatedBy: "Pickens County Sheriff's Office",
-    reviewedAt: "December 3, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Pickens County Sheriff's Office runs the Pickens County Detention Center at 701 South Catherine Street in Pickens, which opened in 2019 and holds up to 363 people. It holds people arrested by the Sheriff's Office, the police in Central, Clemson, Easley, Liberty, and Pickens, Clemson University police, the Highway Patrol, SLED, and SCDNR. The Sheriff's Office non-emergency line is 864-898-5500.",
     contactSourceLabel: "Official Detention and Judicial Services page",
@@ -4390,6 +4572,12 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         sourceLabel: "Official detention FAQ page",
         sourceUrl:
           "https://pickenssheriff.com/divisions/detention__judicial_services_division/faq.php"
+      },
+      {
+        title: "Bond Court, clerk, and city courts",
+        body: "The state court directory lists Pickens County Bond Court at 310 West Main Street, Liberty, SC 29657-1022, office (864) 898-5551, the address and phone it also gives for the Liberty Summary Court. It lists the Pickens County Clerk of Court at PO Box 215, Pickens, SC 29671-0215, office (864) 898-5857, and the Pickens County Courthouse at 214 E. Main Street, Pickens, SC 29671, in the 13th Judicial Circuit. Its municipal court listings are Central, 1067 West Main Street, (864) 639-6381; Clemson, 1250 Tiger Boulevard, Suite 3, (864) 653-2045; Clemson University, 191 Old Greenville Highway, (864) 656-5258; and Easley, 220 North West Main Street, (864) 855-7915.",
+        sourceLabel: "South Carolina Judicial Branch: Courthouse Search - Pickens County",
+        sourceUrl: "https://www.sccourts.org/courts/courthouse-search/pickens/"
       }
     ],
     faq: [
@@ -4414,7 +4602,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "300 South Church St, Walhalla, SC 29691",
     phone: "864-638-4228",
     operatedBy: "Oconee County Sheriff's Office",
-    reviewedAt: "December 4, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Oconee County Sheriff's Office runs the Oconee County Detention Center at 300 South Church Street in Walhalla, the same address as the Sheriff's Office. The detention center answers at 864-638-4228, and its administrative office at 864-638-4105.",
     contactSourceLabel: "Official Sheriff's contact page",
@@ -4443,6 +4631,24 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The jail portal lists each charge or warrant with its bond, but the Sheriff's site does not explain how to post bond. Call the detention center at 864-638-4228 to ask.",
         sourceLabel: "Official Sheriff's contact page",
         sourceUrl: "https://www.oconeelaw.com/contactus"
+      },
+      {
+        title: "Bond Court and magistrates",
+        body: "The state court directory lists Oconee County Bond Court at the Oconee Detention Center, 300 South Church Street, Walhalla, SC 29691-2126, office (864) 638-4633, with a mailing address of 208 Booker Drive, Walhalla, SC 29691-2278. The county's magistrates are in Walhalla at 208 Booker Drive, (864) 638-4125; in Seneca at 207 East North 1st Street, Suite A, (864) 888-1460; and in Westminster at 1606 East Main Street, (864) 647-5998.",
+        sourceLabel: "South Carolina Judicial Branch: Courthouse Search - Oconee County",
+        sourceUrl: "https://www.sccourts.org/courts/courthouse-search/oconee/"
+      },
+      {
+        title: "Clerk of Court",
+        body: "The Oconee County Clerk of Court is at 205 W Main St., Walhalla, SC 29691, open Monday - Friday, 8:30AM - 5:00PM. The office phone is 864-638-4280.",
+        sourceLabel: "Oconee County: Clerk of Court",
+        sourceUrl: "https://oconeesc.com/departments/clerk-of-court"
+      },
+      {
+        title: "Public defender",
+        body: "Oconee County shares the 10th Judicial Circuit Public Defender with Anderson County; the office phone is (864) 260-4048. The office says it is not appointed to cases in any municipality in Oconee County at this time. A person charged in a city court there should appear at the hearing and ask that court to appoint an attorney.",
+        sourceLabel: "Anderson County: Public Defender (10th Judicial Circuit)",
+        sourceUrl: "https://www.andersoncountysc.org/departments-a-z/public-defender/"
       }
     ],
     faq: [
@@ -4467,7 +4673,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "154 Templeton Rd, Laurens, SC 29360",
     phone: "864-683-4055",
     operatedBy: "Laurens County Sheriff's Office",
-    reviewedAt: "December 4, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Laurens County Sheriff's Office runs the Johnson Detention Center at 154 Templeton Road in Laurens. The detention center answers at 864-683-4055, booking at 864-683-4783, and the visitation office at 864-683-4785.",
     contactSourceLabel: "Official jail information page",
@@ -4475,7 +4681,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Visits are by video, either from home or on a kiosk at the detention center, from 8 to 10:30 a.m. and 1 to 3:30 p.m., during the inmate's recreation time. Every visit must be set up at least 24 hours ahead through Combined Public Communications at 1-877-570-4268, the Inmate Sales app, or cpcjail.com. Visits are monitored and recorded; inmates on disciplinary status cannot visit, and people listed as victims cannot visit. For questions, call 864-683-4785.",
+        body: "Visits are by video, either from home or on a kiosk at the detention center, from 8 to 10:30 a.m. and 1 to 3:30 p.m., during the inmate's recreation time. Every visit must be set up at least 24 hours ahead through Combined Public Communications at 1-877-570-4268, the Inmate Sales app, or cpcjail.com. Visits are monitored and recorded; inmates on disciplinary status cannot visit, and people listed as victims cannot visit. For questions, call 864-683-4785. An off-site visit needs a smartphone or a personal computer with video capability.",
         sourceLabel: "Official jail information page",
         sourceUrl: "https://www.laurenscountysheriff.org/jail-info"
       },
@@ -4496,6 +4702,12 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The jail portal lists each charge or warrant with its bond. On weekends and county holidays, bond court is held at 9 a.m. only. For bond questions, call the detention center at 864-683-4055.",
         sourceLabel: "Official jail information page",
         sourceUrl: "https://www.laurenscountysheriff.org/jail-info"
+      },
+      {
+        title: "Bond Court, magistrate, and clerk",
+        body: "The state court directory lists Laurens County Bond Court at 154 Templeton Road, Laurens, SC 29360-4002, the detention center's street address, office (864) 683-4485. Clinton has a municipal bond court of its own at 211 North Broad Street, Clinton, SC 29325-2303, office (864) 833-7500. The Laurens Township Magistrate is at 100 Hillcrest Square, Laurens, SC 29360-2340, office (864) 681-5689. The Clerk of Court is listed at PO Box 287, Laurens, SC 29360-0287, office (864) 984-3538, and the Laurens County Courthouse at 100 Hillcrest Square, Suite B, Laurens, SC 29360, in the 8th Judicial Circuit.",
+        sourceLabel: "South Carolina Judicial Branch: Courthouse Search - Laurens County",
+        sourceUrl: "https://www.sccourts.org/courts/courthouse-search/laurens/"
       }
     ],
     faq: [
@@ -4520,7 +4732,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "1657 Jonesville Highway, Union, SC 29379",
     phone: "864-429-2818",
     operatedBy: "Union County Detention Center",
-    reviewedAt: "December 5, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "Union County runs the Union County Detention Center at 1657 Jonesville Highway in Union. Its pretrial and work camp divisions hold about 100 people on average: people awaiting trial, people serving sentences of 90 days or less from the Summary and General Sessions courts, Family Court sentences, and up to 20 state inmates who work while serving their sentence. The detention center director answers at 864-429-2818.",
     contactSourceLabel: "Official Detention Center page",
@@ -4549,6 +4761,12 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The jail portal lists each charge or warrant with its bond, but the county page does not explain how to post bond. Call the detention center at 864-429-2818 to ask.",
         sourceLabel: "Official Detention Center page",
         sourceUrl: "https://gearupunionsc.com/departments/detention-center"
+      },
+      {
+        title: "Bond Court, magistrate, and clerk",
+        body: "The state court directory lists Union County Bond Court and the Union Magistrate at the Union County Courthouse, 210 West Main Street, Union, SC 29379-2215, office (864) 429-1648. It lists the Union County Clerk of Court at PO Box 703, Union, SC 29379-0703, office (864) 429-1630. City charges go to municipal courts: the City of Union's at 215 Thompson Blvd., Union, SC 29379-2266, office (864) 429-1713, and Jonesville's at 131 North Main Street, office (864) 674-5746. Union County is in the 16th Judicial Circuit.",
+        sourceLabel: "South Carolina Judicial Branch: Courthouse Search - Union County",
+        sourceUrl: "https://www.sccourts.org/courts/courthouse-search/union/"
       }
     ],
     faq: [
@@ -4573,7 +4791,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "22 Klein St., Walterboro, SC 29488",
     phone: "843-549-5742",
     operatedBy: "Colleton County Sheriff's Office",
-    reviewedAt: "December 5, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Colleton County Sheriff's Office runs the county detention center at 22 Klein Street in Walterboro. The detention center answers at 843-549-5742.",
     contactSourceLabel: "Official Sheriff's divisions page",
@@ -4581,7 +4799,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Family and friends visit by video, scheduled through the video visitation link on the Sheriff's divisions page; the detention center's rules and procedures are posted there too. Attorneys schedule visits through SmartCommunications or by calling 843-549-5742.",
+        body: "Family and friends visit by video, scheduled through the video visitation link on the Sheriff's divisions page, which opens the vendor site smartjailmail.com. The page's link labelled CCSO Detention Center rules and procedures opens that vendor site too, and the county page itself carries no rules text. Attorneys schedule visits through SmartCommunications or by calling 843-549-5742.",
         sourceLabel: "Official Sheriff's divisions page",
         sourceUrl: "https://www.colletoncounty.org/sheriffs-office/sheriffs-divisions"
       },
@@ -4602,6 +4820,18 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The jail portal lists each charge or warrant with its bond, but the Sheriff's page does not explain how to post bond. Call the detention center at 843-549-5742 to ask.",
         sourceLabel: "Official Sheriff's divisions page",
         sourceUrl: "https://www.colletoncounty.org/sheriffs-office/sheriffs-divisions"
+      },
+      {
+        title: "Bond hearings",
+        body: "Colleton County Magistrate's Court holds bond hearings twice a day: in the morning between 9:00 am and 10:30 am and in the afternoon between 3:00 pm and 4:30 pm. Hearings at other times happen only in rare circumstances. The court says to contact the Detention Center at (843) 549-5742 to verify bond hearing times. The Magistrate's Court is at 40 Klein Street, in the Jessie D. Padgett Building, open Monday - Friday 8AM - 5PM, and its Criminal/Traffic Jail Bond Clerk is at 843-549-1140, extension 6953. Cases can be looked up on the SC Judicial Department's Public Index by choosing Colleton County.",
+        sourceLabel: "Colleton County: Magistrate",
+        sourceUrl: "https://www.colletoncounty.org/magistrate"
+      },
+      {
+        title: "Clerk of Court and General Sessions",
+        body: "The Colleton County Clerk of Court's office keeps the records of criminal cases heard in General Sessions court, including sentence sheets, arrest warrants, bonds, and indictments. The office is at 101 Hampton Street, Walterboro, SC 29488, open Monday - Friday 8:00AM-5:00PM, phone 843-549-5791. General Sessions fines are paid there in cash or by money order; personal checks are not accepted. Scheduling of General Sessions Court is handled by the Solicitor's Office.",
+        sourceLabel: "Colleton County: Clerk of Court",
+        sourceUrl: "https://www.colletoncounty.org/clerk-court"
       }
     ],
     faq: [
