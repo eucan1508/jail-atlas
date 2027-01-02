@@ -1,0 +1,990 @@
+{
+ "iowa/dallas-county": {
+  "rereadPages": [
+   "https://www.dallascountyiowa.gov/364/Jail-Division",
+   "https://www.dallascountyiowa.gov/367/Bond-Information",
+   "https://www.dallascountyiowa.gov/368/Inmate-Visitation"
+  ],
+  "edits": [
+   {
+    "find": "A magistrate determines bond. Dallas County lists jail, Clerk of Court, online, and bonding-company options, depending on the bond type. The Clerk of Court phone listed by the jail is 515-993-7018.",
+    "replace": "Dallas County gives three ways to post a cash bond. At the Clerk of Court in the Dallas County Courthouse in Adel, during regular business hours, only cash, cashier's checks, or money orders are accepted, made payable to the Dallas County Clerk of Court; the Clerk hands you a certificate of payment to present to a jailer at the jail. At the jail in Adel, the Jail Teller in the lobby takes cash or credit card. Payment can also be made online through the link on the county's bond page. A bonding company sets its own terms, and Sheriff's staff cannot recommend one.",
+    "why": "unsupported",
+    "sourceUrl": "https://www.dallascountyiowa.gov/367/Bond-Information"
+   }
+  ],
+  "addSections": [
+   {
+    "title": "First court appearance and pretrial release",
+    "body": "On a new charge, a person sees the magistrate judge within 24 hours. The magistrate sets the time, tells the person the charges and, if appropriate, sets a bond amount. Someone arrested on a District Court warrant for failure to appear sees a judge the following Tuesday, Thursday, or Friday, depending on the degree of the crime; if that judge does not release them, the final court appearance could be up to 90 days away. A person who cannot post bond may apply for pretrial release through the 5th Judicial District Department of Correctional Services, and those who meet its criteria are released on their own recognizance. The jail lists Pretrial Release Information at 515-993-2136 and the Public Defenders Office at 515-725-1825.",
+    "sourceLabel": "Dallas County Sheriff: Jail Division",
+    "sourceUrl": "https://www.dallascountyiowa.gov/364/Jail-Division"
+   },
+   {
+    "title": "Medical costs",
+    "body": "The jail contracts with Advanced Correctional Healthcare for its nurse and doctor, and an inmate who is ill fills out a request for medical attention. The jail does not pay for health care: doctor, hospital, ambulance, medication, and dental costs are charged to the inmate's commissary account. When a charge is larger than the balance, the account goes into deficit, and new deposits are applied to the deficit until it is paid.",
+    "sourceLabel": "Dallas County Sheriff: Jail Division",
+    "sourceUrl": "https://www.dallascountyiowa.gov/364/Jail-Division"
+   }
+  ],
+  "appendToSection": [
+   {
+    "title": "Mail",
+    "text": "Mail is delivered to inmates Monday through Friday. The jail does not accept mail from anyone who was held in the Dallas County Jail within the previous six months. Paperback books are allowed and hardbacks are not; books brought in become jail property when the inmate is released.",
+    "sourceUrl": "https://www.dallascountyiowa.gov/368/Inmate-Visitation"
+   }
+  ],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Room and board is paid through a county Pay Room & Board link; no daily rate is posted",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Jail fax, Sheriff's main line and administrative hours",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Clerk of Court email, District 5 case scheduling, ADA coordinators, courthouse parking",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Unauthorized mailed items go to the property room or are disposed of",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Dallas County Attorneys Office 515-993-5060",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "Weekly visiting schedule (the Inmate Visitation page posts none).",
+   "Daily room and board rate (the Jail Division page links a payment site but states no rate).",
+   "Clerk of Court business hours for posting a cash bond."
+  ]
+ },
+ "iowa/cedar-county": {
+  "rereadPages": [
+   "https://cedarcounty.iowa.gov/sheriff/inmate_visitation/",
+   "https://www.cedarcounty.iowa.gov/courts/"
+  ],
+  "edits": [
+   {
+    "find": "Housing-unit times and restrictions can change, so review the official schedule before traveling.",
+    "replace": "The Sheriff's page does not post visit times: it makes the inmate responsible for telling family and friends when their visiting time is, including after a move to another unit or bunk. Inmates under disciplinary sanction do not get general visits. Anyone under 18 has to stay in the lobby, out of sight of the visiting area, with an adult. A person who was held in the Cedar County Jail within 30 days of the visiting day cannot visit until 30 days have passed since release. Purses, wallets, and cell phones stay in your vehicle or in the lockers in the vestibule, and a visit ends if any electronic device is used.",
+    "why": "unsupported",
+    "sourceUrl": "https://cedarcounty.iowa.gov/sheriff/inmate_visitation/"
+   }
+  ],
+  "addSections": [],
+  "appendToSection": [
+   {
+    "title": "Bail and court records",
+    "text": "The county lists the Clerk of Court's hours as Monday through Friday, 8:00 a.m. to 4:30 p.m.",
+    "sourceUrl": "https://www.cedarcounty.iowa.gov/courts/"
+   }
+  ],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Sheriff's visitation page links vinelink.com for victim notification",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Clerk of Court fax, email, case scheduling and ADA coordinator",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Cedar County Attorney address, phone and hours",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Report copies cost $5.00; records office hours",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Sheriff's Office fax; Second Deputy listed as jail administrator",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "Visit times for each housing unit on Wednesday and Sunday (not posted; the inmate is expected to tell visitors).",
+   "Inmate mailing address and mail rules.",
+   "How and where bond is posted."
+  ]
+ },
+ "iowa/polk-county": {
+  "rereadPages": [
+   "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/polk",
+   "https://spd.iowa.gov/locations/des-moines-adult-0"
+  ],
+  "edits": [
+   {
+    "find": "court dates, times, and rooms come from the Clerk of Court at 515-286-3765",
+    "replace": "the Iowa Judicial Branch lists the Polk County Clerk of Court at 515-561-5718",
+    "why": "contradiction",
+    "sourceUrl": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/polk"
+   },
+   {
+    "find": "Call the Clerk of Court at 515-286-3765 for court dates, times, and rooms, and Pretrial Release at 515-875-5750.",
+    "replace": "The Iowa Judicial Branch lists the Polk County Clerk of Court at 515-561-5718. Pretrial Release is at 515-875-5750.",
+    "why": "contradiction",
+    "sourceUrl": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/polk"
+   }
+  ],
+  "addSections": [
+   {
+    "title": "Criminal Courts Building",
+    "body": "The Polk County Criminal Courts Building is at 110 6th Avenue in Des Moines, directly across 6th Avenue from the Historic Courthouse at 5th and Mulberry. Everyone entering the courthouses passes through a metal detector. The Iowa Judicial Branch lists a Polk County felony case coordinator at 515-561-5914 and a misdemeanor case coordinator at 515-561-5931.",
+    "sourceLabel": "Iowa Judicial Branch: Polk County (Judicial District 5)",
+    "sourceUrl": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-5/district/5/county/polk"
+   },
+   {
+    "title": "Public defender",
+    "body": "The State Public Defender's Des Moines Adult office is at 505 Fifth Avenue, Suite 506, Des Moines, IA 50309, phone (515) 207-2840. It is open Monday through Friday, 8:00 am to 4:30 pm.",
+    "sourceLabel": "Iowa State Public Defender: Des Moines Adult office",
+    "sourceUrl": "https://spd.iowa.gov/locations/des-moines-adult-0"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Inmate Room & Board page; billing only after sentencing",
+    "reason": "S only"
+   },
+   {
+    "fact": "Clerk of Court fax and email; District 5 ADA coordinators",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Jury parking ramps and validation",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "515-286-3765 was sourced to the Sheriff's jail how-do-I page, which returned HTTP 403 again on the second reading, so it could not be checked. Both places in the guide now carry the Iowa Judicial Branch number, 515-561-5718. Confirm by phone whether 515-286-3765 still reaches the Clerk.",
+   "All polkcountyiowa.gov pages refuse automated reading (403), so the visiting, money, mail and bail text could not be re-checked.",
+   "Whether the Des Moines Adult public defender office is the one appointed in Polk County cases (its page lists no counties).",
+   "Bail posting steps and the jail court schedule."
+  ]
+ },
+ "iowa/black-hawk-county": {
+  "rereadPages": [
+   "https://www.bhcso.org/resources/inmates-families",
+   "https://www.bhcso.org/resources/requested-phone-numbers",
+   "https://spd.iowa.gov/locations/waterloo-adult-0"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Posting bond",
+    "body": "A cash bond is paid in cash at the Clerk of Court during its normal business hours, and the Clerk gives you documentation to take to the jail showing the bond is posted. Outside those hours the Sheriff's Office may accept cash bonds of no more than $5,000. If the bond order reads \"May post 10 percent cash with the Clerk of Court,\" the Sheriff's Office will not take the cash and it has to be paid to the Clerk during business hours. Bonding agents are allowed into a secure area of the jail to speak with inmates and post bail.",
+    "sourceLabel": "Black Hawk County Sheriff: Inmates & Families",
+    "sourceUrl": "https://www.bhcso.org/resources/inmates-families"
+   },
+   {
+    "title": "Booking and room and board fees",
+    "body": "The jail charges a $25.00 booking fee and $70.00 per day for room and board. Payments can be brought or mailed to the Sheriff's Office or made online through AllPaid with Payment Location Code 4359. For the balance due, a copy of a payment plan, or credits, call 319-291-5029 during normal business hours.",
+    "sourceLabel": "Black Hawk County Sheriff: Inmates & Families",
+    "sourceUrl": "https://www.bhcso.org/resources/inmates-families"
+   },
+   {
+    "title": "Property and court clothing",
+    "body": "When an inmate is taken to prison, a person they designate can pick up their property after they have left, and property not picked up within 5 days of notification is destroyed. In other cases an inmate can ask the housing sergeant to release property to a named person outside the jail; if the sergeant approves, the Sheriff's Office contacts that person to arrange a time. Court clothing has to be dropped off by the inmate's attorney, no earlier than two days before the court date and no later than 8:30 a.m. that day. Clothing is not accepted for initial appearances.",
+    "sourceLabel": "Black Hawk County Sheriff: Inmates & Families",
+    "sourceUrl": "https://www.bhcso.org/resources/inmates-families"
+   },
+   {
+    "title": "Public defender",
+    "body": "The Sheriff's phone list gives the Black Hawk County Public Defender's Office as 319-291-2535. That is the number of the State Public Defender's Waterloo Adult office at 3254 Kimball Avenue, Suite 2, Waterloo, IA 50702, which is open Monday through Friday from 8:00 am to 4:30 pm.",
+    "sourceLabel": "Iowa State Public Defender: Waterloo Adult office",
+    "sourceUrl": "https://spd.iowa.gov/locations/waterloo-adult-0"
+   }
+  ],
+  "appendToSection": [
+   {
+    "title": "Visitation",
+    "text": "Posted hours outside the B through F pods: A1, Monday through Friday, 9:30 to 11:00 AM; A2, Wednesday, 8:00 to 11:00 AM and 12:00 to 2:30 PM; A3 lower tier, Monday through Friday, 8:00 to 9:00 AM; A3 upper tier, Monday through Friday, 1:30 to 2:30 PM; F-Pod administrative segregation, Wednesday only, 7:30 AM to 2:30 PM. Maximum security inmates are allowed two visits a week and Special Housing Unit inmates one. Visitors must be at least 18 with a non-expired government-issued photo ID, and no one under 18 may come along or wait in the visitation area. The person who scheduled an on-site visit has to be the one who attends. Visitors may not park in the front lot during business hours.",
+    "sourceUrl": "https://www.bhcso.org/resources/inmates-families"
+   },
+   {
+    "title": "Phone and mail",
+    "text": "Letters and drawings must be typed or written in pen or pencil; colored pencils, crayons, markers, and paper with stickers, tape, perfume, or glitter are not accepted. Stamps and envelopes cannot be sent in. Books must be religious, educational, or legal, approved beforehand by the Jail Administrator, and sent directly from a publisher or an approved source such as Amazon.com. Mail for someone no longer in the jail is returned to the sender and is not forwarded.",
+    "sourceUrl": "https://www.bhcso.org/resources/inmates-families"
+   }
+  ],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "CIDNET took over phone service on March 26, 2023; GTL refund line",
+    "reason": "not useful"
+   },
+   {
+    "fact": "NaphCare Friends and Family Line (number not in page text)",
+    "reason": "not useful"
+   },
+   {
+    "fact": "County Attorney, Probation/Parole, Residential Facility, records and fax numbers",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Clerk of Court fax, email, case scheduling; courthouse meter parking",
+    "reason": "not useful"
+   },
+   {
+    "fact": "CIDNET accounts cannot be created at the Sheriff's Office; CIDNET support 888-231-3393",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "Visiting times for F-Pod maximum security (the page says to call).",
+   "Clerk of Court business hours for cash bonds."
+  ]
+ },
+ "iowa/cerro-gordo-county": {
+  "rereadPages": [
+   "https://cerrogordo.gov/sheriff/jail/",
+   "https://spd.iowa.gov/locations/mason-city-0"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Public defender",
+    "body": "The jail's contact list gives the Public Defender as 641-423-4181. The State Public Defender's Mason City office uses that number and is at 103 E. State Street, Suite 210, Mason City, IA 50401; its hours are 8:00 am to 4:30 pm, Monday through Friday.",
+    "sourceLabel": "Iowa State Public Defender: Mason City office",
+    "sourceUrl": "https://spd.iowa.gov/locations/mason-city-0"
+   }
+  ],
+  "appendToSection": [
+   {
+    "title": "Visitation",
+    "text": "An inmate can see no more than four people in a day. A wallet and car keys are the only personal items allowed in the visitation room. A visit missed because of court or an attorney visit is not rescheduled; the inmate waits for the next visiting day. Attorneys may visit during the Sheriff's Department's normal working hours, 8:00 a.m. to 5:00 p.m. For help registering for video visits, the page gives 866-700-4545 x7.",
+    "sourceUrl": "https://cerrogordo.gov/sheriff/jail/"
+   },
+   {
+    "title": "Money and commissary",
+    "text": "An inmate can sign a release form to give commissary money or personal property to family, friends, an attorney, or a bondsman. Property left behind is kept for 30 days after release and then destroyed.",
+    "sourceUrl": "https://cerrogordo.gov/sheriff/jail/"
+   },
+   {
+    "title": "Phone and mail",
+    "text": "Calls to an inmate's attorney are free, except calls made at booking. Mail is processed the day it arrives, or the next business day on weekends and holidays.",
+    "sourceUrl": "https://cerrogordo.gov/sheriff/jail/"
+   }
+  ],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Incoming mail is opened and inspected, except mail from attorneys and certain officials",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Report copies cost $5; warrant information is not given by phone",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Ticket fines, Clerk fax and email, case scheduling, courthouse parking",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "The jail page prints two different numbers for North Iowa Bail Bonds (641-420-4541 and 641-430-4541); neither is published in the guide.",
+   "Room and board or booking fees (none posted)."
+  ]
+ },
+ "iowa/johnson-county": {
+  "rereadPages": [
+   "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-6/district/6/county/johnson",
+   "https://spd.iowa.gov/locations/iowa-city-0"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Courthouse entrance and parking",
+    "body": "The secure entrance to the Johnson County Courthouse is immediately behind the building on the northwest side, and it has a metal detector. Metered spaces line the streets around the Courthouse, but the Federal Building spaces directly across the street and the Federal Building lot are excluded. The other option the court lists is the parking ramp at the corner of Harrison and Dubuque Streets.",
+    "sourceLabel": "Iowa Judicial Branch: Johnson County (Judicial District 6)",
+    "sourceUrl": "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-6/district/6/county/johnson"
+   },
+   {
+    "title": "Public defender",
+    "body": "In Iowa City, the State Public Defender keeps an office at 725 S. Clinton Street, Iowa City, IA 52240. It answers at (319) 535-0311 on weekdays between 8:00 am and 4:30 pm.",
+    "sourceLabel": "Iowa State Public Defender: Iowa City office",
+    "sourceUrl": "https://spd.iowa.gov/locations/iowa-city-0"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Clerk of Court fax, email, case scheduling and ADA coordinator",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "johnsoncountyiowa.gov returned 403 to the researcher, so the jail pages behind the existing text could not be re-checked.",
+   "Bond posting location and hours; accommodation fee amount.",
+   "Whether the Iowa City public defender office is the one appointed in Johnson County cases (its page lists no counties)."
+  ]
+ },
+ "iowa/woodbury-county": {
+  "rereadPages": [
+   "https://spd.iowa.gov/locations/sioux-city-adult-0",
+   "https://www.iowacourts.gov/iowa-courts/district-court/judicial-district-3/district/3/county/woodbury"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Public defender",
+    "body": "Sioux City has a State Public Defender adult office at 507 7th Street, Suite 300, Sioux City, IA 51101, phone (712) 279-0202. Its posted hours are Monday through Friday, 8:00 am to 4:30 pm.",
+    "sourceLabel": "Iowa State Public Defender: Sioux City Adult office",
+    "sourceUrl": "https://spd.iowa.gov/locations/sioux-city-adult-0"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Cash bonds with the Clerk during working hours and the jail after hours; property no longer accepted (search snippet)",
+    "reason": "S only"
+   },
+   {
+    "fact": "Clerk of Court fax, email, case scheduling, ADA coordinator",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Courthouse street parking: 2-hour meters at $.25 per 20 minutes",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "woodburycountyiowa.gov failed with a certificate error for the researcher, so the jail page behind the existing text could not be re-checked.",
+   "Whether the Sioux City Adult public defender office is the one appointed in Woodbury County cases (its page lists no counties)."
+  ]
+ },
+ "iowa/clinton-county": {
+  "rereadPages": [
+   "https://www.clintoncounty-ia.gov/sheriff/jail/",
+   "https://www.clintoncounty-ia.gov/sheriff/visitation/"
+  ],
+  "edits": [
+   {
+    "find": " Besides people arrested in the county, it holds people for other agencies, such as neighboring sheriff's offices.",
+    "replace": "",
+    "why": "unsupported",
+    "sourceUrl": "https://www.clintoncounty-ia.gov/sheriff/jail/"
+   }
+  ],
+  "addSections": [],
+  "appendToSection": [
+   {
+    "title": "Visitation",
+    "text": "Anyone 17 or younger counts as a child visitor and needs no ID. The dress code bars muscle shirts, halter tops, bare midriffs, dresses, skirts, bathing suits, and shorts that end more than 3 inches above the knee.",
+    "sourceUrl": "https://www.clintoncounty-ia.gov/sheriff/visitation/"
+   }
+  ],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Inmate money is released only for five purposes",
+    "reason": "already published"
+   },
+   {
+    "fact": "Sheriff's toll-free number, fax and email",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Evidence or recovered property pickup: call 563-242-9211",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Clerk of Court fax, email, case scheduling; Law Center parking",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "The jail and visitation pages carry a \"Schedule a Visit\" link to reliancetelephone.com, while the visitation text says visitors create an account on inmatecanteen.com and visits are first come, first served. Ask which system is in use.",
+   "Where and when bond is paid.",
+   "Kiosk fee amount; room and board fees."
+  ]
+ },
+ "iowa/marshall-county": {
+  "rereadPages": [
+   "https://www.marshallcountysheriff.com/jail/",
+   "https://www.marshallcountysheriff.com/faq/",
+   "https://www.marshallcountysheriff.com/faq/jail/",
+   "https://spd.iowa.gov/locations/marshalltown-0"
+  ],
+  "edits": [
+   {
+    "find": " Besides people arrested in the county, it holds people for other agencies, such as neighboring sheriff's offices and federal authorities.",
+    "replace": "",
+    "why": "unsupported",
+    "sourceUrl": "https://www.marshallcountysheriff.com/jail/"
+   },
+   {
+    "find": "The Sheriff's business office is open 8 a.m. to 4:30 p.m., Monday through Friday.",
+    "replace": "The Sheriff's business office opens at 8 a.m., Monday through Friday. The site gives two closing times: 4:30 in the page footer and 4:20 p.m. in its FAQ.",
+    "why": "contradiction",
+    "sourceUrl": "https://www.marshallcountysheriff.com/faq/"
+   },
+   {
+    "find": "Call the jail at 641-754-6380 to confirm the mailing address and any mail rules before you send anything.",
+    "replace": "The Sheriff's site lists its address as 2369 Jessup Ave., Marshalltown, Iowa 50158. It does not label a separate address for inmate mail or post mail rules.",
+    "why": "gap answered",
+    "sourceUrl": "https://www.marshallcountysheriff.com/faq/"
+   },
+   {
+    "find": "Call 641-754-6380 to confirm the address first.",
+    "replace": "The only address on the Sheriff's site is 2369 Jessup Ave., Marshalltown, Iowa 50158; no inmate mail rules are posted.",
+    "why": "gap answered",
+    "sourceUrl": "https://www.marshallcountysheriff.com/faq/"
+   }
+  ],
+  "addSections": [
+   {
+    "title": "Public defender",
+    "body": "For the State Public Defender in Marshalltown, call (641) 752-0083 or go to 202 W. State Street, Marshalltown, IA 50158. The office is open 8:00 am to 4:30 pm, Monday through Friday.",
+    "sourceLabel": "Iowa State Public Defender: Marshalltown office",
+    "sourceUrl": "https://spd.iowa.gov/locations/marshalltown-0"
+   }
+  ],
+  "appendToSection": [
+   {
+    "title": "Visitation",
+    "text": "A visitor aged 16 to 18 must be approved by their parent or legal guardian. A visitor may see only one inmate per visit. Visitors and anything they bring into the lobby can be searched, and refusing a search means being turned away.",
+    "sourceUrl": "https://www.marshallcountysheriff.com/jail/"
+   },
+   {
+    "title": "Phone and mail",
+    "text": "While the person is in custody, the link to the VINE notification system is on their record in the jail portal.",
+    "sourceUrl": "https://www.marshallcountysheriff.com/faq/"
+   }
+  ],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Fine payment plans through the County Attorney; where ticket payments are mailed",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Recovered property or evidence is picked up by appointment with Evidence Support Staff",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Report copies by mail with $5.00",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Dispatch and fax numbers",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Clerk of Court fax, email, case scheduling; courthouse parking",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "Inmate mail: the jail page has no labeled mailing address. 2369 Jessup Ave. appears only as the Sheriff's address in the page footer. Confirm the address format and mail rules by phone.",
+   "Business office closing time: footer says 4:30, FAQ says 4:20 p.m.",
+   "How and where bond is posted.",
+   "Whether the Marshalltown public defender office is the one appointed in Marshall County cases (its page lists no counties)."
+  ]
+ },
+ "iowa/wapello-county": {
+  "rereadPages": [
+   "https://www.wapellocounty.org/sheriff_and_jail/",
+   "https://www.wapellocounty.org/sheriff_and_jail/jail/",
+   "https://www.wapellocounty.org/sheriff_and_jail/faq/",
+   "https://www.wapellocounty.org/sheriff_and_jail/inmates/",
+   "https://spd.iowa.gov/locations/ottumwa-0"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Victim notification",
+    "body": "The Sheriff's inmate page lists the VINE line at 1-888-742-8463, an automated system available 24 hours a day, seven days a week. Have the offender's name or offender number ready. Registered victims are called when the offender's status changes, every half hour for 24 hours or until the victim enters their PIN.",
+    "sourceLabel": "Wapello County Sheriff: Inmates & VINE",
+    "sourceUrl": "https://www.wapellocounty.org/sheriff_and_jail/inmates/"
+   },
+   {
+    "title": "Getting property back",
+    "body": "Recovered property or evidence is returned by appointment only. Call 641-684-4350 and ask to speak with someone about property return; some property needs a court order before it can be released.",
+    "sourceLabel": "Wapello County Sheriff and Jail: FAQ",
+    "sourceUrl": "https://www.wapellocounty.org/sheriff_and_jail/faq/"
+   },
+   {
+    "title": "Public defender",
+    "body": "The State Public Defender's Ottumwa office is at 109 S. Court Street, Ottumwa, IA 52501. Its phone is (641) 682-0203, and its hours are 8:00 am to 4:30 pm on weekdays.",
+    "sourceLabel": "Iowa State Public Defender: Ottumwa office",
+    "sourceUrl": "https://spd.iowa.gov/locations/ottumwa-0"
+   }
+  ],
+  "appendToSection": [
+   {
+    "title": "Visitation",
+    "text": "Children under 3 do not have to be on the inmate's visitation list. For a remote video visit the inmate places the call; the other person gets a text message or an email with a link and has 2 minutes to join. The lobby ATM is open during regular business hours.",
+    "sourceUrl": "https://www.wapellocounty.org/sheriff_and_jail/jail/"
+   }
+  ],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Jail rated for 148 inmates; opened November 2000",
+    "reason": "already published"
+   },
+   {
+    "fact": "Inmates can call at any time except during lockdown",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Incident or accident reports through the records custodian",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Clerk of Court fax, email, case scheduling; courthouse parking and hours",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Sheriff's second number and office hours",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "How to post bond (not on the county site).",
+   "Inmate mailing address and mail rules.",
+   "Whether the Ottumwa public defender office is the one appointed in Wapello County cases (its page lists no counties)."
+  ]
+ },
+ "iowa/ida-county": {
+  "rereadPages": [],
+  "edits": [],
+  "addSections": [],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Clerk of Court fax, email, case scheduling and ADA coordinator",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Ida County Attorney phone, fax and hours (search snippet)",
+    "reason": "S only"
+   }
+  ],
+  "open": [
+   "idacountysheriff.us timed out again on the second reading, so nothing on the Sheriff's site could be re-checked.",
+   "How and where bond is posted."
+  ]
+ },
+ "illinois/menard-county": {
+  "rereadPages": [
+   "https://menardcountyil.com/elected-officials/sh/",
+   "https://menardcountyil.gov/elected-officials/circuit-court-clerk",
+   "https://menardcountyil.gov/departments/public-defender/",
+   "https://www.illinoiscourts.gov/courts-directory/103/Menard-County-Courthouse/court/",
+   "https://www.illinoiscourts.gov/courts/additional-resources/pretrial-resources/",
+   "https://www.illinoiscourts.gov/courts/additional-resources/pretrial-resources/additional-pretrial-resources"
+  ],
+  "edits": [
+   {
+    "find": "Cash and card payments, bonds included, go in the lobby kiosk, and bonds can also be posted online through JailATM.",
+    "replace": "The Sheriff's page says cash and credit card payments for inmates, including for bonds, go in the lobby kiosk, and that online bonding is done through JailATM. It does not describe current pretrial release practice.",
+    "why": "unsupported",
+    "sourceUrl": "https://menardcountyil.com/elected-officials/sh/"
+   }
+  ],
+  "addSections": [
+   {
+    "title": "Pretrial release",
+    "body": "Illinois Courts states that the Pretrial Fairness Act took effect on Sept. 18, 2023, after the Illinois Supreme Court found it constitutional on July 18, 2023, and that the Supreme Court established an Office of Statewide Pretrial Services as part of new pretrial release processes. The Menard County Sheriff's page, which still speaks of bonds, does not say how this applies to someone held in Petersburg.",
+    "sourceLabel": "Illinois Courts: Additional Pretrial Resources",
+    "sourceUrl": "https://www.illinoiscourts.gov/courts/additional-resources/pretrial-resources/additional-pretrial-resources"
+   },
+   {
+    "title": "Circuit Clerk",
+    "body": "The Menard County Circuit Clerk files all new court cases, criminal cases included. The office is on the 2nd floor of the Menard County Courthouse, 102 South Seventh Street, Petersburg, Illinois 62675, and is open Monday through Friday, 8:00 a.m. to 4:00 p.m. Its phone is (217) 632-2615 and its fax is (217) 632-4124.",
+    "sourceLabel": "Menard County: Circuit Court Clerk",
+    "sourceUrl": "https://menardcountyil.gov/elected-officials/circuit-court-clerk"
+   },
+   {
+    "title": "Public defender",
+    "body": "The Menard County Public Defender represents people charged with a criminal offense that can bring incarceration who are unable to retain a private attorney. The county says a public defender should be available at the first court appearance. The office lists P.O. Box 471, Petersburg, IL 62675, phone 217/622-8951, with hours by appointment.",
+    "sourceLabel": "Menard County: Public Defender",
+    "sourceUrl": "https://menardcountyil.gov/departments/public-defender/"
+   },
+   {
+    "title": "At the courthouse",
+    "body": "Illinois Courts lists free parking in the lot on the north side of the Menard County Courthouse and on the streets around the square. The waiting room is in the third-floor lobby. Anyone who needs an interpreter is told to notify the Circuit Clerk's office, the court bailiffs, or the judge.",
+    "sourceLabel": "Illinois Courts: Menard County Courthouse",
+    "sourceUrl": "https://www.illinoiscourts.gov/courts-directory/103/Menard-County-Courthouse/court/"
+   }
+  ],
+  "appendToSection": [
+   {
+    "title": "Visitation",
+    "text": "Attorneys may visit at any time, and clergy at any time that does not disrupt jail operations. No one is let into the lobby before the 30-minute sign-in period.",
+    "sourceUrl": "https://menardcountyil.com/elected-officials/sh/"
+   },
+   {
+    "title": "Money and commissary",
+    "text": "Prescription medication may be left with the jail staff.",
+    "sourceUrl": "https://menardcountyil.com/elected-officials/sh/"
+   },
+   {
+    "title": "Bail and court records",
+    "text": "Court security officers screen people at the north entrance of the courthouse, and cell phones are not allowed in the courtroom.",
+    "sourceUrl": "https://menardcountyil.com/elected-officials/sh/"
+   }
+  ],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "State's Attorney office, phone and hours",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Probation Department contact and SMS reminders",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Sheriff's Office (not jail) phone, fax and hours",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Inmate health care is provided by Advanced Correctional Healthcare of Peoria",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Judici court code and online fine payment form; records back to 1994",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Court Disability Coordinator name and phone",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "Current pretrial release practice at this jail. The Sheriff's page still describes paying bonds at the kiosk and online; no official Menard County page explains practice under the Pretrial Fairness Act. The Illinois Courts page read says only that the Act took effect Sept. 18, 2023; it does not itself describe what changed, so the guide states nothing about the law's content.",
+   "Circuit Clerk phone: the county's own page gives (217) 632-2615 (published); the Illinois Courts directory gives (217) 632-2415.",
+   "Public Defender phone is printed as 217/622-8951 (prefix 622, while other county offices use 632); published as printed.",
+   "Inmate mailing address and mail rules."
+  ]
+ },
+ "wisconsin/dunn-county": {
+  "rereadPages": [
+   "https://dunncountywi.gov/huber",
+   "https://dunncountywi.gov/criminal_cases",
+   "https://dunncountywi.gov/clerkofcourts",
+   "https://dunncountywi.gov/paymentsoffines",
+   "https://dunncountywi.gov/jail",
+   "https://dunncountywi.gov/index.asp?SEC={DE929EA4-77AC-44AA-9363-9447F8087AD0}"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Huber work release and jail fees",
+    "body": "The court may give a person sentenced to the Dunn County Jail Huber (work release) privileges. The county's posted costs are $105 a week for a sentenced inmate, $140 a week for in-county Huber, and $175 a week for out-of-county Huber, plus a $30 Huber processing fee and an electronic monitor processing fee of $35 in county or $100 out of county. Every sentenced inmate pays a $25.00 deposit when reporting to the jail. Huber payments are made weekly and the bill has to stay current for the privilege to continue; inmates released for childcare or school are billed the same as those who work. Since January 1, 2024, an inmate with Huber work release must have an electronic monitoring unit when the conditions in the jail's memo apply.",
+    "sourceLabel": "Dunn County: Huber/Work Release",
+    "sourceUrl": "https://dunncountywi.gov/huber"
+   },
+   {
+    "title": "Clerk of Courts and court dates",
+    "body": "The Clerk of Circuit Courts is at the jail's street address, 615 Stokke Parkway, in Suite 1500, open Monday through Friday from 8:00am to 4:30pm; phone (715) 232-2611, fax (715) 232-6888. Court dates are shown on each case at wcca.wicourts.gov, and the Clerk's office can be called if you cannot find the case number. The criminal lines are 715-231-6630 for Branch I, 715-231-6624 for Branch II, and 715-231-6623 for Branch III. People who turn in the Clerk's reminder form get a text message at 6:00 p.m. two days before a scheduled hearing.",
+    "sourceLabel": "Dunn County: Clerk of Courts",
+    "sourceUrl": "https://dunncountywi.gov/clerkofcourts"
+   },
+   {
+    "title": "Public defender and warrants",
+    "body": "Dunn County sends people who cannot afford a lawyer to the State Public Defender's Hudson office, 2100 O'Neil Rd, Suite 400, Hudson, WI 54016, phone 715-650-9777. Representation is not automatic: you meet with the office and complete a financial application. If the Public Defender is unable to appoint a lawyer, form GF-152A asks the court for one, and it is filed with the Dunn County Clerk of Courts in person, by mail, by fax at 715-232-6888, or by eFiling. About a Dunn County warrant, call the Clerk of Courts at 715-232-2611 and press 0, Monday through Friday from 8:00 a.m. to 4:30 p.m.; after hours the county says to contact the jail at 715-232-2220 to turn yourself in.",
+    "sourceLabel": "Dunn County: Criminal Cases",
+    "sourceUrl": "https://dunncountywi.gov/criminal_cases"
+   },
+   {
+    "title": "Programs in the jail",
+    "body": "Education classes meet Monday and Wednesday, 10 to 11:45 for women and 12:30 to 2pm for men, and are open to inmates 21 and older preparing for the GED. Alcoholics Anonymous meets every other Wednesday at 6:00 p.m. for men and once a month for women. The Jail Substance Use Program offers free recovery services. Alcohol and drug assessments ordered by a court or by probation and parole are done at the jail by Arbor Place, and the inmate pays Arbor Place in advance.",
+    "sourceLabel": "Dunn County: Jail Programs",
+    "sourceUrl": "https://dunncountywi.gov/index.asp?SEC={DE929EA4-77AC-44AA-9363-9447F8087AD0}"
+   }
+  ],
+  "appendToSection": [
+   {
+    "title": "Visits",
+    "text": "Attorneys can also schedule video visits online after registering with NCIC; those visits are free and not recorded, between 5 a.m. and 10:15 p.m.",
+    "sourceUrl": "https://dunncountywi.gov/jail"
+   }
+  ],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Fine payment methods, AllPaid Pay Location Code 2030, payment plans from $30.00 a month",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Jail Captain and sergeant direct lines",
+    "reason": "not useful"
+   },
+   {
+    "fact": "NCIC account URLs; communications notice \"Starting February 9, 2026\" (details in an image)",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Mental health counseling by ACH; reading programs for parents",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Huber forms linked on the page",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "The jail page announces inmate communications changes \"Starting February 9, 2026\" in an image that could not be read; confirm the published NCIC phone, video and message rates still apply.",
+   "How bail is paid at the Clerk of Courts; initial appearance schedule.",
+   "Mail rules for letters; property pickup; medical co-pay."
+  ]
+ },
+ "indiana/jefferson-county": {
+  "rereadPages": [
+   "https://www.jeffersoncounty.in.gov/273/Inmate-Information-Roster",
+   "https://www.jeffersoncounty.in.gov/312/Visitation",
+   "https://jeffersoncounty.in.gov/537/Circuit-Superior-Courts",
+   "https://jeffersoncounty.in.gov/158/Clerk",
+   "https://jeffersoncounty.in.gov/613/Public-Defenders-Office",
+   "https://jeffersoncounty.in.gov/369/Court-Services"
+  ],
+  "edits": [
+   {
+    "find": ", a facility that opened in 2023",
+    "replace": "",
+    "why": "unsupported",
+    "sourceUrl": "https://www.jeffersoncounty.in.gov/273/Inmate-Information-Roster"
+   },
+   {
+    "find": "Before the first hearing, or when the Clerk's Office is closed, bond can be paid at the Sheriff's Office at any hour, by debit or credit card at the jail. After the first hearing, bond is paid at the Clerk's Office with a $5 fee, and any bond over $10,000 goes to the Clerk. Bonds cannot be split, and photo ID is required.",
+    "replace": "Before the initial hearing, and whenever the Clerk's Office is closed, the county says bond can be paid with cash at the Sheriff's Office 24/7. The same page also says a bond paid at the Jefferson County Jail must be paid with a debit or credit card, and it does not reconcile the two statements. After the initial hearing, bond can be paid at the Clerk's Office, which charges a $5.00 fee on all bonds; the receipt is brought to the Sheriff's Office Jail Division, where jail staff verify it before the release. Any bond over $10,000 is paid at the Clerk's Office. A bond cannot be split between cash and a card, and photo ID is required.",
+    "why": "contradiction",
+    "sourceUrl": "https://www.jeffersoncounty.in.gov/273/Inmate-Information-Roster"
+   }
+  ],
+  "addSections": [
+   {
+    "title": "Medical co-pays",
+    "body": "Quality Correctional Care provides medical services at the jail, with medical personnel available 24 hours a day. Inmates are charged co-pays: $15 for a doctor or nurse visit, $15 for a dentist visit, $15 for a new prescription, $15 for monthly refills, and $7.50 for over-the-counter medication.",
+    "sourceLabel": "Jefferson County Sheriff: Inmate Information & Roster",
+    "sourceUrl": "https://www.jeffersoncounty.in.gov/273/Inmate-Information-Roster"
+   },
+   {
+    "title": "Which court hears the case",
+    "body": "Jefferson Circuit Court handles murder and Level 1 to 4 felony cases. Its office is at 300 E Main Street, Room 300, Madison, IN 47250, phone 812-265-8930. Jefferson Superior Court handles misdemeanors and Level 5 and 6 felonies from Room 205 of the same building, phone 812-265-8914. The county notes there are occasional exceptions.",
+    "sourceLabel": "Jefferson County: Circuit & Superior Courts",
+    "sourceUrl": "https://jeffersoncounty.in.gov/537/Circuit-Superior-Courts"
+   },
+   {
+    "title": "Clerk's Office",
+    "body": "The Clerk of the Circuit and Superior Courts is at 300 E Main Street, Room 203, Madison, IN 47250. The county lists the office hours as 8 a.m. to 4 p.m., the phone as 812-265-8922, and the fax as (812)273-5428. The Clerk asks people to verify the cause number and payment amount with the office before paying.",
+    "sourceLabel": "Jefferson County: Clerk",
+    "sourceUrl": "https://jeffersoncounty.in.gov/158/Clerk"
+   },
+   {
+    "title": "Public defender",
+    "body": "The Jefferson County Public Defender's Office is at 307 Jefferson Street, Madison, IN 47250, phone 812-801-2090, fax 812-801-2089. It represents indigent people in criminal, juvenile, and civil appointments.",
+    "sourceLabel": "Jefferson County: Public Defender's Office",
+    "sourceUrl": "https://jeffersoncounty.in.gov/613/Public-Defenders-Office"
+   }
+  ],
+  "appendToSection": [
+   {
+    "title": "Visitation",
+    "text": "An inmate may have 3 visitors per session. Every adult, 18 or older, needs their own scheduled visit, and up to 3 children may visit with a registered adult; children under 18 must be with a parent or guardian and present an ID card. The inmate decides who gets the one free visit each week. Jail staff do not tell an inmate about a scheduled visit, and a visit missed because the inmate is at court is canceled or rescheduled.",
+    "sourceUrl": "https://www.jeffersoncounty.in.gov/312/Visitation"
+   },
+   {
+    "title": "Money and commissary",
+    "text": "Glasses and medication are the only items that can be dropped off at the jail. No reading material may be brought in; inmates have access to books inside the jail once a week.",
+    "sourceUrl": "https://www.jeffersoncounty.in.gov/273/Inmate-Information-Roster"
+   },
+   {
+    "title": "Phone and mail",
+    "text": "Mail with no return address is placed in the inmate's property until release, and other mail that breaks the rules is returned to the sender. Nothing may be written on the envelope besides the sender's and the inmate's information. Staff do not pass messages to inmates, apart from emergencies approved by the Jail Commander.",
+    "sourceUrl": "https://www.jeffersoncounty.in.gov/273/Inmate-Information-Roster"
+   }
+  ],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Court Services address, phone and hours (the cited page now redirects to a staff directory)",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Hygiene packs; permitted jewelry; laundry",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Legal mail is exempt from inspection",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Fines can be paid online from the Clerk's page",
+    "reason": "not on page at second reading"
+   }
+  ],
+  "open": [
+   "Inmate mail address: the county page gives 317 Walnut Street, Madison, while the jail is listed at 1150 JA Berry Lane. The page does not explain the difference; confirm before relying on the published mail address.",
+   "Bond at the Sheriff's Office: the page says both \"can be paid with cash at the Jefferson County Sheriff's Office 24/7\" and \"must be paid with a debit/credit card if paying at the Jefferson County Jail.\" Ask which forms of payment are taken before and after the initial hearing.",
+   "Days of the week the Clerk's Office is open (the page gives only 8 a.m. to 4 p.m.).",
+   "Year the jail opened (removed from the overview; no cited page states it)."
+  ]
+ },
+ "indiana/wayne-county": {
+  "rereadPages": [
+   "https://www.sheriff.co.wayne.in.us/visitation",
+   "https://www.sheriff.co.wayne.in.us/inmateMoney",
+   "https://www.sheriff.co.wayne.in.us/commissary",
+   "https://www.sheriff.co.wayne.in.us/inmatePhones",
+   "https://www.sheriff.co.wayne.in.us/bonding"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Indigent commissary and missing items",
+    "body": "An inmate with less than $1.00 on their account for a week or longer is treated as indigent and can order from an indigent list at no cost. Turn Key Corrections does not refund money for missing or damaged items; it replaces them the following week, and the inmate has to report the problem to commissary staff before going back to the housing unit. Items that family and friends buy on inmatecanteen.com are added to the inmate's order for that week.",
+    "sourceLabel": "Wayne County Sheriff: Commissary Information",
+    "sourceUrl": "https://www.sheriff.co.wayne.in.us/commissary"
+   }
+  ],
+  "appendToSection": [
+   {
+    "title": "Visitation",
+    "text": "Video visits, on site and remote, run every day from 7:00 a.m. to 12:45 p.m., 1:30 to 5:45 p.m., and 6:30 to 10:45 p.m.; a block from 11:30 p.m. to 2:30 a.m. is for lockdown visitation only. Each visit runs 15 minutes, and an off-site visit is charged at $.39 per minute. On site, no more than 4 visitors may see an inmate, children included, and a general population inmate is allowed one visit every six hours. Visitors 18 and older show a driver's license or state identification card; those 17 and younger are signed in by name and date of birth. Bags, purses, cell phones, strollers, car seats, food, and drinks cannot be brought in. A visit can be denied when the visitor is a known victim in the inmate's case, when a no-contact, restraining, or protective order exists between the two, or when the visitor was a victim of domestic violence involving the inmate within the last six months.",
+    "sourceUrl": "https://www.sheriff.co.wayne.in.us/visitation"
+   },
+   {
+    "title": "Money and commissary",
+    "text": "A second lobby kiosk, run by Combined Public Communications, takes deposits to an inmate's phone PIN debit account at any hour and does give a receipt; problems with it go to 1-877-570-4268.",
+    "sourceUrl": "https://www.sheriff.co.wayne.in.us/inmateMoney"
+   },
+   {
+    "title": "Phone and messages",
+    "text": "Each inmate is given a PIN for the phone system at admission, and with money on the PIN debit account can call cell phones. Call blocks and refunds are handled by CPC at 1-877-570-4268.",
+    "sourceUrl": "https://www.sheriff.co.wayne.in.us/inmatePhones"
+   },
+   {
+    "title": "Bail and court records",
+    "text": "The amount, type of bond, and charges can also be checked in person at the jail information window. The Sheriff's Office says the inmate is released as soon as possible after the bond is paid.",
+    "sourceUrl": "https://www.sheriff.co.wayne.in.us/bonding"
+   }
+  ],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Wayne County Clerk office address, phone and hours (search snippet)",
+    "reason": "S only"
+   },
+   {
+    "fact": "Wayne County Public Defender phone and hours (search snippet)",
+    "reason": "S only"
+   },
+   {
+    "fact": "Jail opened in 2004; average daily population",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Classification levels",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "Clerk and Public Defender contacts: the county site (waynecounty.in.gov, co.wayne.in.us) was blocked or timed out for the researcher, so nothing was published.",
+   "Postal mailing address for inmates and a street address for the jail separate from 200 E Main Street.",
+   "Which forms of payment the bond kiosk takes (the page says only that credit card and remote bonds are not accepted).",
+   "Court that holds initial hearings and its schedule."
+  ]
+ },
+ "kentucky/grayson-county": {
+  "rereadPages": [
+   "https://gcdetention.com/posting-bonds/",
+   "https://gcdetention.com/grayson-county-detention-centers-allowable-items/",
+   "https://gcdetention.com/jail-programs/",
+   "https://dpa.ky.gov/kentucky-department-of-public-advocacy/findhelp/find-a-dpa-office/elizabethtown-trial-office/"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Fees charged to inmates",
+    "body": "The jail's posted fees are $35.00 per weekend for weekenders, $85.00 for the first weekend of work release (drug test included), $27.50 per day for work release with housing, and a $10.00 nurse fee. Anyone on work release has to provide an approved work schedule before booking. Inmates are subject to $20 drug testing at any time and pay their own doctor, hospital, dentist, optometrist, and pharmacy fees. Up to 50% of any money deposited on an inmate's account is taken for previous debt.",
+    "sourceLabel": "Grayson County Detention Center: Services",
+    "sourceUrl": "https://gcdetention.com/posting-bonds/"
+   },
+   {
+    "title": "Property",
+    "body": "Property is accepted by mail or at the bonding window only for the first 14 days of confinement; after that, items are bought from the commissary. Drop-off at the bonding window is Monday to Friday between 8:00 a.m. and 3:00 p.m. (CST), and nothing is taken at the visitation desk. The permitted items are 1 plain wedding band, 10 photos no larger than 5x7 (no photocopies or Polaroids), 3 white T-shirts without pockets, 5 pairs of white socks, 5 pairs of white underwear, and 2 pairs of white long john thermals. A mailed package needs a verifiable name and address, and packages from third-party vendors such as Amazon or Walmart.com are returned unopened. After release, property has to be picked up or mailed out within 30 days or it is destroyed. The jail's Services page separately lists photos as not allowed in the mail.",
+    "sourceLabel": "Grayson County Detention Center: Property",
+    "sourceUrl": "https://gcdetention.com/grayson-county-detention-centers-allowable-items/"
+   },
+   {
+    "title": "Attorney visits",
+    "body": "Attorneys can visit clients any day of the week. Attorney video conferences are booked by email to video@gcdetention.com; a first-time user sends a driver's license, bar card, and affiliated agency, and same-day video conferences are not authorized.",
+    "sourceLabel": "Grayson County Detention Center: Services",
+    "sourceUrl": "https://gcdetention.com/posting-bonds/"
+   },
+   {
+    "title": "Public defender",
+    "body": "Public defenders for Grayson County come from the Department of Public Advocacy's Elizabethtown Trial Office, 226 S Mulberry St., Elizabethtown, KY 42701, phone 833-385-6056. The same office serves Breckinridge, Hardin, LaRue, and Meade Counties.",
+    "sourceLabel": "Kentucky Department of Public Advocacy: Elizabethtown Trial Office",
+    "sourceUrl": "https://dpa.ky.gov/kentucky-department-of-public-advocacy/findhelp/find-a-dpa-office/elizabethtown-trial-office/"
+   }
+  ],
+  "appendToSection": [
+   {
+    "title": "Bail and court records",
+    "text": "After regular business hours and on weekends, the jail may contact the Circuit Clerk for approval of Circuit surety and partially secured bonds, and the final decision rests with the Clerk. The jail posts the local court days: Grayson County Circuit Court on the 1st and 3rd Tuesday of every month, and District Court every Thursday.",
+    "sourceUrl": "https://gcdetention.com/posting-bonds/"
+   },
+   {
+    "title": "Phone and mail",
+    "text": "A newly admitted person is allowed calls to an attorney or a family member, generally within one hour of arrival, until one call is completed. People in isolation are taken to a phone at least once a week for a call of at least five minutes.",
+    "sourceUrl": "https://gcdetention.com/posting-bonds/"
+   }
+  ],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Grayson Circuit Court Clerk address, phone and hours (search snippet)",
+    "reason": "S only"
+   },
+   {
+    "fact": "Kentucky DOC weekly jail report population and bed count (snippet)",
+    "reason": "S only"
+   },
+   {
+    "fact": "Daily GED classes, WorkKeys, religious programs",
+    "reason": "not useful"
+   },
+   {
+    "fact": "All calls may be monitored and recorded",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "Photos: the Services page says \"No Photos Allowed\" in mail, while the Property page allows 10 photos (5x7 or smaller) by mail or at the bonding window in the first 14 days. The guide's existing mail text says photos are not allowed; the new Property section states both. Ask the jail which rule applies.",
+   "Circuit Clerk contact and hours (kycourts.gov returned 403 to the researcher; not published).",
+   "Inmate mailing address format; release hours; how to apply for work release."
+  ]
+ }
+}
