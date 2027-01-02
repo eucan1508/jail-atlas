@@ -110,9 +110,17 @@ const iowa9034 = {
   label: "Iowa Code 903.4",
   href: "https://www.legis.iowa.gov/docs/code/903.4.pdf"
 };
-const wisconsin97302 = {
-  label: "Wisconsin Statutes 973.02",
-  href: "https://docs.legis.wisconsin.gov/statutes/statutes/973/02"
+const sc243 = {
+  label: "South Carolina Code of Laws, Title 24, Chapter 3",
+  href: "https://www.scstatehouse.gov/code/t24c003.php"
+};
+const texasPenal12 = {
+  label: "Texas Penal Code, chapter 12",
+  href: "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.12.htm"
+};
+const illinoisCashBail = {
+  label: "Illinois Courts: preparations for the end of cash bail",
+  href: "https://www.illinoiscourts.gov/News/1279/Illinois-Supreme-Courts-comprehensive-preparations-for-the-end-of-cash-bail/news-detail/"
 };
 
 export const guideArticlesA: readonly Guide[] = [
@@ -124,7 +132,7 @@ export const guideArticlesA: readonly Guide[] = [
     description:
       "Where to search for a person in custody: the county roster, the state prison search, and the federal and ICE locators, and why a name may be missing.",
     summary:
-      "Start with the jail in the county where the arrest happened, because a person arrested by local police or deputies is almost always booked there first. If the name is not on that roster, the person may not be booked yet, may already be out, or may be held by someone else. Each of those has its own place to check.",
+      "Start with the jail in the county where the arrest happened, because county jails are where people are held while they wait for court, according to the Bureau of Justice Statistics. If the name is not on that roster, the person may not be booked yet, may already be out, or may be held by someone else. Each of those has its own place to check.",
     keyPoints: [
       "Search the roster for the county of arrest first, then neighboring counties. Open a county from the [coverage list](/coverage/) or go to that sheriff's website.",
       "A roster usually lists only people in custody right now. Someone released this morning may already be gone from it.",
@@ -138,11 +146,11 @@ export const guideArticlesA: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "The Bureau of Justice Statistics describes jails as locally run, short-term facilities that hold people awaiting trial or sentencing and people serving short sentences. That is where an arrest leads first, so the county's own roster is the first search to run."
+            text: "Open the roster for the county where the arrest happened. The Bureau of Justice Statistics describes jails as locally run facilities that hold people awaiting trial or sentencing."
           },
           {
             type: "paragraph",
-            text: "Search by last name only to begin with. Rosters match what the booking officer typed, so a middle name, a hyphen, or a nickname can hide a record that a shorter search would find."
+            text: "Search by last name only to begin with. A shorter search leaves less to mistype; Alameda County's advice below is to recheck what you entered."
           },
           {
             type: "example",
@@ -155,7 +163,7 @@ export const guideArticlesA: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "If you are not sure which county made the arrest, try the counties next to it. An arrest by a city police department still usually ends at the county jail, but the county is the one where the arrest took place, not the one where the person lives."
+            text: "Search the county where the arrest took place, not the county where the person lives. If you are not sure which county made the arrest, try the counties next to it."
           }
         ]
       },
@@ -166,15 +174,15 @@ export const guideArticlesA: readonly Guide[] = [
           {
             type: "list",
             items: [
-              "The list shows current custody only. Ottawa County, Michigan, and Yavapai County, Arizona, both say their searches return only people in custody at that moment, so a released person drops off.",
-              "The person is held somewhere else. King County, Washington, tells searchers that someone who is not found may be in another facility and points them to other jails in the region and to the state prison system.",
+              "The list shows current custody only. Ottawa County, Michigan, says its lookup returns only people in custody at that moment, so a released person drops off.",
+              "The person is held somewhere else. King County, Washington, tells searchers that someone who is not found may be in another facility.",
               "The person is under 18. King County's lookup covers adults only and gives a phone number for youth detention.",
-              "The roster has not caught up. Some rosters refresh every few minutes and others once a day; see [how often jail rosters are updated](/guides/how-often-jail-rosters-update/)."
+              "The roster has not caught up; see [how often jail rosters are updated](/guides/how-often-jail-rosters-update/)."
             ]
           },
           {
             type: "paragraph",
-            text: "Some counties also show people who left recently. Thurston County, Washington, splits its roster into In Custody and Recently Released, which answers the question of whether someone got out without a phone call."
+            text: "Some counties also show people who left recently. Thurston County, Washington, splits its roster into In Custody and Recently Released, so you can see that someone was released without calling the jail."
           }
         ]
       },
@@ -184,19 +192,19 @@ export const guideArticlesA: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "A county roster stops at the county line and at the jail door. Three other systems keep their own lists."
+            text: "A county roster covers only that county's jail. State prisons, federal prisons, and immigration detention each keep a separate list."
           },
           {
             type: "list",
             items: [
               "State prison. Each state's corrections department runs an offender search for people serving state sentences. The state pages on this site link the official one, for example [Texas](/coverage/texas/) or [Iowa](/coverage/iowa/).",
-              "Federal prison. The Bureau of Prisons locator finds federal inmates held from 1982 to the present, by name or by register number. A result of Released or Not in BOP Custody means the bureau no longer holds the person.",
+              "Federal prison. The Bureau of Prisons locator finds federal inmates held from 1982 to the present, by Bureau of Prisons register number or by DCDC, FBI, or INS number. A result of Released or Not in BOP Custody means the bureau no longer holds the person.",
               "Immigration detention. ICE's Online Detainee Locator System searches by A-number and country of birth, or by name and country of birth. ICE says it covers people now in its custody or released in the last 60 days, that people under 18 do not appear, and that someone newly detained may not show up right away."
             ]
           },
           {
             type: "paragraph",
-            text: "A person facing federal charges can still be sitting in a county jail. The U.S. Marshals Service does not run its own detention facilities; it houses people awaiting federal trial in state and local jails under agreements with them. Whether such a person appears on the county's public roster is up to that jail."
+            text: "A person facing federal charges can still be in a county jail, held for the U.S. Marshals; see [who holds whom](/guides/county-jail-vs-state-prison/)."
           }
         ]
       },
@@ -206,11 +214,11 @@ export const guideArticlesA: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "A roster is a convenience copy of the jail's records, and the jails say so themselves. Union County, New Jersey, warns that its lookup may not reflect a person's true current location or status. When it matters, call the jail's booking or records line and ask whether the person is in custody."
+            text: "A jail's own roster can be out of date: Union County, New Jersey, warns that its lookup may not reflect a person's current location or status. When it matters, call the jail's booking or records line and ask whether the person is in custody."
           },
           {
             type: "paragraph",
-            text: "Victim notification services are another route. The federal Office for Victims of Crime describes VINE as a way to get an offender's custody status around the clock by phone, email, text, or app. Which jails feed it varies by state, so treat a blank result as unknown, not as proof of release."
+            text: "Victim notification services are another route. The federal Office for Victims of Crime describes VINE as a way to get an offender's custody status by phone, email, text, or app. Not every jail may take part, so treat a blank result as unknown, not as proof of release."
           },
           {
             type: "paragraph",
@@ -231,7 +239,6 @@ export const guideArticlesA: readonly Guide[] = [
         href: "https://www.alamedacountyca.gov/sheriff_app/inmateQuestion.do"
       },
       ottawa,
-      yavapai,
       kingCounty,
       thurston,
       bopLocator,
@@ -257,7 +264,7 @@ export const guideArticlesA: readonly Guide[] = [
       "Charges on a roster are booking charges. They can change, and a roster entry is not a conviction.",
       "A booking number belongs to the jail. A court case number belongs to the court. They are not interchangeable.",
       "Bond on a roster is the amount recorded at the jail when the list was made; the court can change it.",
-      "A line that says hold, detainer, or warrant may mean the person cannot be released even if bond is paid."
+      "Before paying bond, ask the jail whether the person has a hold from another jurisdiction."
     ],
     sections: [
       {
@@ -266,7 +273,7 @@ export const guideArticlesA: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "There is no national format. Each sheriff or county decides what to publish, and the software vendor decides how it looks. A small county may post a plain list; a large one may offer a search with a page for each person."
+            text: "There is no national format. What a roster shows differs from county to county. A small county may post a plain list; a large one may offer a search with a page for each person."
           },
           {
             type: "example",
@@ -276,7 +283,7 @@ export const guideArticlesA: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "Behind that public list is a fuller booking record. An Orange County, California, sheriff's policy describes what its booking record holds: a photograph, the booking number, true and alias names, charges, a physical description, fingerprints, and itemized receipts for cash and property. Only part of that is shown to the public, and this site leaves out photographs, birth dates, and home addresses even where the source publishes them."
+            text: "Behind that public list is a fuller booking record; [what happens after an arrest](/guides/what-happens-after-an-arrest/) shows one county's. This site leaves out photographs, birth dates, and home addresses even where the source publishes them."
           }
         ]
       },
@@ -286,15 +293,15 @@ export const guideArticlesA: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "The charge line records why the jail accepted the person. A prosecutor decides later what to file, and that can be more, less, or different. Yavapai County, Arizona, says it directly on its inmate search: the people listed may be sentenced, held for another jurisdiction, or accused and not convicted, and the charges shown may not be the ones a person is eventually convicted of."
+            text: "The charge line shows what the person was booked on. Yavapai County, Arizona, says on its inmate search that the people listed may be sentenced, held for another jurisdiction, or accused and not convicted, and that the charges shown may not be the ones a person is eventually convicted of."
           },
           {
             type: "paragraph",
-            text: "Rosters also compress. A booking system has a short field for each charge, so offenses are abbreviated and often start with a statute number. The [charge terms glossary](/charge-terms/) decodes the common shorthand, and each state's page explains its offense classes."
+            text: "Roster charges are often abbreviated. The [charge terms glossary](/charge-terms/) decodes the common shorthand, and each state's page explains its offense classes."
           },
           {
             type: "paragraph",
-            text: "Ottawa County, Michigan, adds two cautions worth keeping in mind everywhere: an arrest does not establish a conviction, and a name match is not an identification, because only fingerprints confirm who a person is. Two people can share a name and a county."
+            text: "Ottawa County, Michigan, adds two cautions: an arrest does not establish a conviction, and a name match is not an identification, because only fingerprints confirm who a person is. Two people can share a name and a county."
           }
         ]
       },
@@ -304,11 +311,11 @@ export const guideArticlesA: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "The booking number is the jail's reference for one stay in custody. King County, Washington, notes that its lookup gives the booking number, which it says is sometimes called a Book of Arrest or B/A number, and that you may need it to contact the person or send money."
+            text: "King County, Washington, notes that its lookup gives the booking number, which it says is sometimes called a Book of Arrest or B/A number, and that you may need it to contact the person or send money."
           },
           {
             type: "paragraph",
-            text: "It is not a court case number. King County's jail department says plainly that it has no information about court cases or hearings and sends people to the court for that. To follow the case, see [how to find a court date](/guides/find-a-court-date/)."
+            text: "It is not a court case number. King County's jail department says that it has no information about court cases or hearings and sends people to the court for that. To follow the case, see [how to find a court date](/guides/find-a-court-date/)."
           },
           {
             type: "paragraph",
@@ -322,11 +329,11 @@ export const guideArticlesA: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Where a roster shows a bond amount, it is a snapshot. A judge can raise it, lower it, or release the person without payment at the first hearing, and the roster may lag behind the courtroom. Some states do not use money bond at all; [Illinois](/coverage/illinois/) rosters show none. The terms are explained in [bail and bond](/guides/bail-vs-bond/)."
+            text: "Where a roster shows a bond amount, it is a snapshot. The Lassen County, California, Superior Court notes that a judge can set, raise, or lower bail at arraignment, so the roster figure may be out of date. Illinois ended cash bail on September 18, 2023, its courts say. The terms are explained in [bail and bond](/guides/bail-vs-bond/)."
           },
           {
             type: "paragraph",
-            text: "A hold means another authority has a claim on the person: another county, a parole office, a federal agency. Paying bond on the local charge does not release someone who has a hold. [What a hold means](/guides/jail-holds-and-detainers/) goes through the kinds."
+            text: "A roster can also list people held for other jurisdictions, as Yavapai County's disclaimer notes. Before paying bond, ask the jail whether the person has a hold; [what a hold means](/guides/jail-holds-and-detainers/) goes through the kinds."
           }
         ]
       },
@@ -340,13 +347,13 @@ export const guideArticlesA: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "Then read the limits. Union County, New Jersey, notes that work release and furlough are not necessarily reflected on its lookup and that a record is not updated after release. A roster answers one question well, whether the jail listed this person when the list was made, and leaves the rest to the jail and the court."
+            text: "Rosters also have stated limits; see [how often jail rosters are updated](/guides/how-often-jail-rosters-update/). A roster answers one question well, whether the jail listed this person when the list was made, and leaves the rest to the jail and the court."
           }
         ]
       }
     ],
     related: ["jail-holds-and-detainers", "how-often-jail-rosters-update", "find-a-court-date"],
-    sources: [keokuk, orangeBooking, yavapai, ottawa, kingCounty, bopLocator, unionNj],
+    sources: [keokuk, yavapai, ottawa, kingCounty, bopLocator, lassen, illinoisCashBail],
     publishedOn: READ,
     reviewedOn: READ
   },
@@ -362,7 +369,7 @@ export const guideArticlesA: readonly Guide[] = [
     keyPoints: [
       "At midyear 2023, 70 percent of people in local jails had not been convicted, according to the Bureau of Justice Statistics.",
       "The usual dividing line is a one-year sentence, but states draw it in different places.",
-      "People with state or federal cases are often held in county jails, so the building does not tell you whose prisoner someone is.",
+      "People with federal cases can be held in county jails, so the building does not tell you whose prisoner someone is.",
       "Six states run jails and prisons as one state system."
     ],
     sections: [
@@ -376,7 +383,7 @@ export const guideArticlesA: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "Prisons, in the bureau's description, confine people after conviction, typically on sentences of more than a year, under a state department of corrections or the Federal Bureau of Prisons. The bureau adds that the definitions vary by state, which is the part that trips people up."
+            text: "Prisons, in the bureau's description, confine people after conviction, typically on sentences of more than a year, under a state department of corrections or the Federal Bureau of Prisons. The bureau adds that the definitions vary by state."
           },
           {
             type: "paragraph",
@@ -386,11 +393,11 @@ export const guideArticlesA: readonly Guide[] = [
       },
       {
         id: "who",
-        heading: "Who is actually in a county jail",
+        heading: "Who is held in a county jail",
         blocks: [
           {
             type: "paragraph",
-            text: "Mostly people who have not been tried. The bureau's Jail Inmates in 2023 report counted 664,200 people in local jails at midyear 2023. Seventy percent, about 467,600, were unconvicted; the other 30 percent were serving a sentence or waiting to be sentenced."
+            text: "Mostly people who have not been tried. The bureau's Jail Inmates in 2023 report counted 664,200 people in local jails at midyear 2023. Seventy percent, about 467,600, were unconvicted; the other 30 percent had been convicted."
           },
           {
             type: "paragraph",
@@ -414,9 +421,9 @@ export const guideArticlesA: readonly Guide[] = [
           },
           {
             type: "example",
-            place: "Wisconsin",
-            text: "Less than a year is served in the county jail and more than a year in state prison, while a sentence of exactly one year may be served in either.",
-            source: wisconsin97302
+            place: "South Carolina",
+            text: "The line sits lower. A sentence of more than three months goes to the state Department of Corrections, and one of three months or less is served locally where the county has facilities.",
+            source: sc243
           },
           {
             type: "example",
@@ -426,7 +433,7 @@ export const guideArticlesA: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "Other states add a third kind of place. Texas has state jails for its lowest felony level, and Kentucky houses many lower-level state inmates in county jails. The state pages on this site, such as [Texas](/coverage/texas/) and [Kentucky](/coverage/kentucky/), describe those arrangements with the statutes behind them."
+            text: "Texas adds a third kind of place. It sends people convicted of a state jail felony to a state jail for 180 days to 2 years; the [Texas](/coverage/texas/) page on this site has more."
           }
         ]
       },
@@ -440,10 +447,6 @@ export const guideArticlesA: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "States do the same. Someone sentenced to state prison may wait in the county jail for transfer, and some states pay counties to house state inmates for the whole sentence. On a roster, that person looks like any other entry."
-          },
-          {
-            type: "paragraph",
             text: "Six states skip the distinction. Alaska, Connecticut, Delaware, Hawaii, Rhode Island, and Vermont run combined jail and prison systems under the state, so the bureau's jail surveys cover local jails in the other 45 and leave those six out."
           }
         ]
@@ -453,23 +456,14 @@ export const guideArticlesA: readonly Guide[] = [
         heading: "What this means for a search",
         blocks: [
           {
-            type: "list",
-            items: [
-              "Arrested recently or awaiting trial: the county roster.",
-              "Sentenced to state prison: the state corrections department's search, though the person may stay on the county roster until moved.",
-              "Federal sentence: the Bureau of Prisons locator.",
-              "Federal charges, not yet sentenced: possibly a county jail, held for the Marshals."
-            ]
-          },
-          {
             type: "paragraph",
-            text: "[How to find someone in jail](/guides/find-someone-in-jail/) walks through those searches in order, and [release and transfers](/guides/jail-release-and-transfers/) covers the move from one system to the next."
+            text: "Which system holds a person decides where to search; [how to find someone in jail](/guides/find-someone-in-jail/) lists each search. For a move from one system to the next, see [release and transfers](/guides/jail-release-and-transfers/)."
           }
         ]
       }
     ],
     related: ["find-someone-in-jail", "jail-release-and-transfers", "what-happens-after-an-arrest"],
-    sources: [bjsInstitutions, bjsJail2023, iowa9034, wisconsin97302, pa9762, marshals],
+    sources: [bjsInstitutions, bjsJail2023, iowa9034, sc243, pa9762, texasPenal12, marshals],
     publishedOn: READ,
     reviewedOn: READ
   },
@@ -481,11 +475,11 @@ export const guideArticlesA: readonly Guide[] = [
     description:
       "The steps after an arrest, in order: booking at the jail, the first court appearance and its deadlines, the release decision, and when a lawyer is appointed.",
     summary:
-      "After an arrest a person is booked into jail, brought before a judge, told the charges and their rights, and either released under conditions or held. The Constitution and each state's rules put a clock on the first steps. The timing is set by law, but the details depend on the state and the court.",
+      "After an arrest a person is booked into jail, brought before a judge, told the charges and their rights, and either released under conditions or held. The Constitution and each state's rules put a clock on the first steps.",
     keyPoints: [
       "After an arrest without a warrant, a judge must decide whether there was probable cause within 48 hours, under a 1991 Supreme Court ruling.",
       "The first appearance is where charges are read, rights are explained, and release is decided.",
-      "A person who cannot afford a lawyer is entitled to an appointed one, and that right attaches at the first appearance.",
+      "The Sixth Amendment right to counsel attaches at the first appearance before a magistrate (Rothgery v. Gillespie County), and the federal rules provide an appointed lawyer from that hearing on.",
       "A roster may show the booking hours before any of this has happened."
     ],
     sections: [
@@ -500,12 +494,12 @@ export const guideArticlesA: readonly Guide[] = [
           {
             type: "example",
             place: "Orange County, California",
-            text: "The sheriff's records policy lists what a booking record contains: photograph, booking number, names and aliases, charges, physical description, fingerprints, and itemized receipts for cash and property. Everyone booked is photographed. People who are not approved for a quick release go on to classification, which decides where they are housed.",
+            text: "The sheriff's records policy lists what a booking record contains: photograph, booking number, names, charges, physical description, fingerprints, and property receipts. People who are not approved for a quick release go on to classification, which decides where they are housed.",
             source: orangeBooking
           },
           {
             type: "paragraph",
-            text: "How long booking takes is not something official sources put a number on, and it varies with how busy the jail is. A person can be in the building for a while before the public roster shows them."
+            text: "We found no official source that says how long booking takes. A person can be in the building for a while before the public roster shows them."
           }
         ]
       },
@@ -530,7 +524,7 @@ export const guideArticlesA: readonly Guide[] = [
           {
             type: "example",
             place: "California",
-            text: "The Lassen County Superior Court explains that a defendant in custody must be arraigned within 48 hours of arrest under Penal Code 825, not counting Sundays and court holidays.",
+            text: "The Lassen County Superior Court explains that a defendant in custody must be arraigned within 48 hours of arrest under Penal Code 825, not counting Sundays and court holidays. At that hearing, the court says, the judge can set, raise, or lower bail.",
             source: lassen
           },
           {
@@ -545,11 +539,11 @@ export const guideArticlesA: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "The names differ, first appearance, initial appearance, magistration, arraignment, and in some courts two of these are combined. The federal rule gives a fair picture of the content. In a felony case the judge must tell the defendant what the complaint says, that they may hire a lawyer or ask for one to be appointed, how release before trial may be secured, whether they have a right to a preliminary hearing, and that they need not make a statement."
+            text: "Courts call this hearing a first appearance, an initial appearance, or an arraignment. The federal rule gives a fair picture of the content. In a felony case the judge must tell the defendant what the complaint says, that they may hire a lawyer or ask for one to be appointed, how release before trial may be secured, whether they have a right to a preliminary hearing, and that they need not make a statement."
           },
           {
             type: "paragraph",
-            text: "An arraignment, under the federal rules, is the hearing in open court where the defendant receives the formal charge and is asked to plead. A preliminary hearing, where one is held, must take place within 14 days of the initial appearance if the person is in custody and 21 days if not."
+            text: "Arraignment is a separate step under federal Rule 10. A preliminary hearing, where one is held, must take place within 14 days of the initial appearance if the person is in custody and 21 days if not."
           }
         ]
       },
@@ -573,11 +567,11 @@ export const guideArticlesA: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "At or soon after the first appearance, the judge decides whether the person goes home while the case is pending and on what terms. In federal court a pretrial services officer looks into the person's residence, family ties, employment, and record, and recommends release or detention without discussing guilt. Conditions can include drug testing, location monitoring, a curfew, travel limits, and orders not to contact certain people."
+            text: "At or soon after the first appearance, the judge decides whether the person goes home while the case is pending and on what terms. In federal court a pretrial services officer investigates the person's background and recommends release or detention. Conditions can include drug testing, location monitoring, a curfew, travel limits, and orders not to contact certain people."
           },
           {
             type: "paragraph",
-            text: "State courts use money bond, release on a promise to appear, supervised release, or detention, in proportions that depend on the state. [Bail and bond](/guides/bail-vs-bond/) explains the terms, and [how to find a court date](/guides/find-a-court-date/) covers following the case from there."
+            text: "State courts have their own release rules; [bail and bond](/guides/bail-vs-bond/) explains the terms. To follow the case from there, see [how to find a court date](/guides/find-a-court-date/)."
           }
         ]
       }
@@ -604,11 +598,11 @@ export const guideArticlesA: readonly Guide[] = [
     description:
       "A hold on a jail roster means another authority wants the person: another county or state, a parole office, federal marshals, or ICE. What each kind means.",
     summary:
-      "A hold, sometimes written as a detainer, means an authority other than the local court has asked the jail to keep a person or to hand them over. It is why someone can post bond on a local charge and still not walk out. The word covers several different things, and the rules for each are different.",
+      "A hold, sometimes written as a detainer, means an authority other than the local court has asked the jail to keep a person or to hand them over. Bond posted on a local charge does not cancel it. The word covers several different things, and the rules for each are different.",
     keyPoints: [
       "A hold is not a new charge. It is a claim on the person by another agency or court.",
       "An ICE detainer is a request, and ICE says it asks a jail to hold a person for no more than 48 hours past their release time.",
-      "A hold for another state with untried charges runs under the Interstate Agreement on Detainers, which sets trial deadlines.",
+      "When a person already serving a sentence has untried charges in another state, the Interstate Agreement on Detainers sets trial deadlines.",
       "Only the jail or the agency that placed the hold can say whether it is still active."
     ],
     sections: [
@@ -618,11 +612,7 @@ export const guideArticlesA: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Jails use hold for almost any reason to keep a person that does not come from the local case. Official rosters rarely explain it. Yavapai County, Arizona, notes only that people on its list may be held for other jurisdictions."
-          },
-          {
-            type: "paragraph",
-            text: "On a roster the hold may appear as its own line, as a charge such as hold for another agency, or as a note beside the bond. It may name the agency or give only an abbreviation. The [charge terms glossary](/charge-terms/) lists the common ones."
+            text: "Rosters often show the word hold without explaining it. Yavapai County, Arizona, notes only that people on its list may be held for other jurisdictions. The [charge terms glossary](/charge-terms/) lists common roster abbreviations."
           }
         ]
       },
@@ -632,7 +622,7 @@ export const guideArticlesA: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "The plainest kind is a warrant from somewhere else. A person arrested in one county who is wanted in another is held until the second county collects them or lifts its warrant. Between counties of the same state this is usually a matter of days and transport."
+            text: "The plainest kind is a warrant from another county or state."
           },
           {
             type: "paragraph",
@@ -646,7 +636,7 @@ export const guideArticlesA: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "A person on supervision who is arrested, or accused of breaking a condition, can be held at the request of the supervising agency. How that works is set by each state."
+            text: "Rules for parole and probation holds are set by each state."
           },
           {
             type: "example",
@@ -656,7 +646,7 @@ export const guideArticlesA: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "No official source we found describes probation holds in one place for the whole country, so this guide does not generalize. The probation or parole office named on the roster is the one to ask."
+            text: "No official source we found describes probation holds for the whole country. The person's probation or parole office is the one to ask."
           }
         ]
       },
@@ -666,7 +656,7 @@ export const guideArticlesA: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "A hold for the U.S. Marshals means the person has a federal case. The Marshals Service keeps people who are awaiting federal trial and, having no jails of its own, places them in state and local ones under agreements. A county jail may therefore hold someone who has no local charge at all."
+            text: "A person held for the U.S. Marshals is in federal custody, even in a county jail; [who holds whom](/guides/county-jail-vs-state-prison/) explains the arrangement."
           },
           {
             type: "paragraph",
@@ -674,7 +664,7 @@ export const guideArticlesA: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "Whether a given jail honors those requests is decided by state law and local policy, which this guide does not try to summarize. Someone taken into ICE custody no longer appears on the county roster; see [how to find someone in jail](/guides/find-someone-in-jail/) for the ICE locator."
+            text: "Whether a given jail honors those requests is decided by state law and local policy. To look for someone in ICE custody, see [how to find someone in jail](/guides/find-someone-in-jail/) for the ICE locator."
           }
         ]
       },
@@ -684,11 +674,11 @@ export const guideArticlesA: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Bond applies to the case it was set in. Paying it satisfies the local court and nothing else, so a person with an active hold stays in custody, or is handed to the other agency, after the local bond is posted."
+            text: "Bond applies to the case it was set in. Posting bond on the local charge does not cancel another agency's request. ICE, for example, asks jails to hold a person up to 48 hours past the time they would otherwise be released."
           },
           {
             type: "paragraph",
-            text: "Before paying anything, ask the jail two questions: is there any hold, and is it still active. Rosters lag, and a hold that was lifted yesterday may still be printed today. [Bail and bond](/guides/bail-vs-bond/) covers the money side, and [release and transfers](/guides/jail-release-and-transfers/) covers what happens when another agency takes custody."
+            text: "Before paying anything, ask the jail two questions: is there any hold, and is it still active. Rosters lag, and a hold that was lifted yesterday may still be printed today. [Release and transfers](/guides/jail-release-and-transfers/) covers what happens when another agency takes custody."
           }
         ]
       }
@@ -704,9 +694,9 @@ export const guideArticlesA: readonly Guide[] = [
     title: "How often jail rosters are updated",
     metaTitle: "How Often Are Jail Rosters Updated?",
     description:
-      "Jail rosters refresh on very different schedules, from every 15 minutes to once a day. How to tell how old a roster is and what to do when timing matters.",
+      "Jail rosters refresh on very different schedules, from continuously to once a day. How to tell how old a roster is and what to do when timing matters.",
     summary:
-      "There is no standard schedule. Official rosters range from lists that refresh every few minutes to lists posted once or twice a day, and a copy on any other website is older still. The safe habit is to find the time printed on the page and assume nothing after it is shown.",
+      "There is no standard schedule. Official rosters range from continuously updated lists to lists posted once a day, and a copy on any other website is older still. The safe habit is to find the time printed on the page and assume nothing after it is shown.",
     keyPoints: [
       "Look for a last-updated time. If a roster does not print one, assume it may be a day old.",
       "A refresh shows what the jail's system held at that moment; it can still trail a booking or release in progress.",
@@ -720,12 +710,12 @@ export const guideArticlesA: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "The schedule is chosen by each sheriff's office and its software. These official pages state theirs."
+            text: "These official pages state their schedules."
           },
           {
             type: "example",
             place: "Deschutes County, Oregon",
-            text: "The sheriff's office describes its inmate list as updated continuously and available at all hours.",
+            text: "The sheriff's office describes its inmate list as updated continuously.",
             source: deschutes
           },
           {
@@ -737,7 +727,7 @@ export const guideArticlesA: readonly Guide[] = [
           {
             type: "example",
             place: "Union County, New Jersey",
-            text: "The inmate lookup is updated daily, with a warning that information may change quickly and may not reflect a person's current status.",
+            text: "The inmate lookup is updated daily, with a warning that it may not reflect a person's current location or status.",
             source: unionNj
           },
           {
@@ -752,11 +742,11 @@ export const guideArticlesA: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "A roster publishes what has been entered into the jail's records system. A person still being booked is not in it yet, and a person being released stays on it until staff close the record. A list that refreshes every few minutes shortens the gap but cannot remove it."
+            text: "A roster publishes what has been entered into the jail's records system, so it can trail a booking or a release that is still in progress. A list that refreshes often shortens the gap but cannot remove it."
           },
           {
             type: "paragraph",
-            text: "Some changes never reach the page. Union County notes that work release and furlough are not necessarily reflected, and that its records are not updated after a person is released."
+            text: "Some changes never reach the page. Union County notes that work release is not necessarily reflected, and that its records are not updated after a person is released."
           }
         ]
       },
@@ -766,7 +756,7 @@ export const guideArticlesA: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Any site that republishes a roster, this one included, shows a copy taken at some earlier moment. JailAtlas reads each official source twice a day and prints the capture time at the top of the county page. If a source cannot be read, the page says the roster is paused and stops showing the old list; it does not keep presenting yesterday's names as current. The [methodology page](/methodology/) describes those checks."
+            text: "Any site that republishes a roster, this one included, shows a copy taken at some earlier moment. JailAtlas reads each official source twice a day and prints the capture time at the top of the county page. When a source cannot be read and the last copy is more than 30 hours old, the county page stops showing the list and says so. The [methodology page](/methodology/) has the rest."
           },
           {
             type: "paragraph",
@@ -783,7 +773,7 @@ export const guideArticlesA: readonly Guide[] = [
             items: [
               "Waiting for someone to be released: call the jail. Release processing happens off the roster; see [release and transfers](/guides/jail-release-and-transfers/).",
               "Checking whether someone was just arrested: look again in a few hours, then call. Booking comes before the roster entry.",
-              "Safety concerns about a release: register with the victim notification service your state uses. The federal Office for Victims of Crime describes VINE as giving custody status by phone, email, text, or app at any hour."
+              "Safety concerns about a release: register with the victim notification service your state uses. The federal Office for Victims of Crime describes VINE as giving custody status by phone, email, text, or app."
             ]
           },
           {

@@ -279,7 +279,8 @@ export default async function HomePage() {
               <p className="eyebrow">Guides</p>
               <h2 id="home-guides-heading">Featured guides</h2>
               <p className="section-lede">
-                What to do after someone is arrested, written from official sources and dated.
+                What to do after someone is arrested, written from official sources, with the date
+                the sources were read.
               </p>
             </div>
             <Link className="section-link" href="/guides/">
@@ -364,8 +365,8 @@ export default async function HomePage() {
             <p className="eyebrow">Roster terminology</p>
             <h2 id="terminology-heading">Understanding jail records</h2>
             <p className="section-lede">
-              Labels and available information vary by county system. These terms describe different
-              kinds of custody information. For the lines on a single entry, see{" "}
+              Counties label their lists differently. Here is what the common labels mean. For the
+              lines on a single entry, see{" "}
               <Link href="/guides/how-to-read-a-jail-roster/">how to read a jail roster</Link> and
               the <Link href="/charge-terms/">charge terms glossary</Link>.
             </p>
@@ -434,9 +435,9 @@ export default async function HomePage() {
               <p className="eyebrow">How confidence is earned</p>
               <h2>How JailAtlas verifies information</h2>
               <p className="section-lede">
-                Rosters and written guides are checked in different ways. The{" "}
-                <Link href="/methodology/">methodology</Link> covers the data and the{" "}
-                <Link href="/editorial-policy/">editorial policy</Link> covers the text.
+                Rosters are checked by the three steps below, set out in the{" "}
+                <Link href="/methodology/">methodology</Link>; written guides follow the{" "}
+                <Link href="/editorial-policy/">editorial policy</Link>.
               </p>
             </div>
           </div>

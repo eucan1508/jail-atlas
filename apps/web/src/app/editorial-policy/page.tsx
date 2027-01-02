@@ -20,7 +20,7 @@ export default function EditorialPolicyPage() {
           heading: "Two kinds of content, two kinds of dates",
           paragraphs: [
             "A roster is data. It is read from the sheriff's or county's own source on a schedule, and every roster page shows when that copy was captured. Nobody edits it by hand.",
-            "A guide is text: the notes about a jail's visiting, phone, and mail rules, the state pages, the charge glossaries, and the articles under Guides. Each one shows the date its sources were last read. That date changes only when the sources are actually read again, not when a page is rebuilt or a roster refreshes."
+            "A guide is text: the notes about a jail's visiting, phone, and mail rules, the state pages, the charge glossaries, and the articles under Guides. Each one shows the date its sources were last read. That date changes only when the sources are read again, not when a page is rebuilt or a roster refreshes."
           ]
         },
         {
@@ -33,13 +33,13 @@ export default function EditorialPolicyPage() {
         {
           heading: "Local rules stay local",
           paragraphs: [
-            "Jail procedures differ from one county to the next. When a guide describes how something works in practice, it names the county or state and links that jurisdiction's own page. An example from one jail is never presented as the rule everywhere."
+            "Jail procedures differ from one county to the next. When a guide describes how something works in practice, it names the county or state and links that jurisdiction's own page. An example from one jail is not meant as the rule everywhere."
           ]
         },
         {
           heading: "How text is written and reviewed",
           paragraphs: [
-            "Guides are drafted with the help of AI writing tools from notes taken on official pages. Every draft then goes through three separate checks: each claim against its source, a read for plain and accurate wording, and a comparison with the rest of the site so that pages do not repeat one another.",
+            "Guides are drafted by AI writing tools from notes taken on official pages. Every draft then goes through three separate AI-assisted checks: each claim against its source, a read for plain and accurate wording, and a comparison with the rest of the site so that pages do not repeat one another.",
             "Automated tests run on every change. They reject stock phrases, sentences copied between states or counties with the names swapped, links to unofficial sources, and review dates in the future.",
             "The site does not claim expert authorship it does not have. Guides carry no individual byline, and nothing here is reviewed by an attorney."
           ]
@@ -47,7 +47,7 @@ export default function EditorialPolicyPage() {
         {
           heading: "What the guides do not do",
           paragraphs: [
-            "They do not give legal advice, predict the outcome of a case, or recommend a bail bond company, attorney, or paid service. A roster entry is a record of a booking, not a finding of guilt, and the guides say so wherever charges are discussed."
+            "They do not give legal advice, predict the outcome of a case, or recommend a bail bond company, attorney, or paid service. A roster entry is a record of a booking, not a finding of guilt, and county pages carry that notice."
           ]
         },
         {

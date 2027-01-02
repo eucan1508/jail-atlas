@@ -31,6 +31,10 @@ const florida903286 = {
   label: "Florida Statutes 903.286",
   href: "https://www.flsenate.gov/Laws/Statutes/2024/903.286"
 };
+const justice101 = {
+  label: "U.S. Department of Justice: Justice 101, initial hearing",
+  href: "https://www.justice.gov/usao/justice-101/initial-hearing"
+};
 const kingBail = {
   label: "King County, Washington: pay bail",
   href: `${kingBase}/pay-bail`
@@ -42,10 +46,6 @@ const tarrantBond = {
 const kingMoney = {
   label: "King County, Washington: send money",
   href: `${kingBase}/send-money`
-};
-const tarrantMoney = {
-  label: "Tarrant County, Texas, Sheriff: inmate money deposits",
-  href: `${tarrantBase}/inmate-money-deposits.html`
 };
 const jeffcoMoney = {
   label: "Jefferson County, Colorado, Sheriff: send money",
@@ -87,8 +87,25 @@ const fr2025 = {
   label: "Federal Register, Dec. 5, 2025: incarcerated people's communications services",
   href: "https://www.govinfo.gov/content/pkg/FR-2025-12-05/html/2025-22125.htm"
 };
+const fcc2024Caps = {
+  label: "FCC: July 18, 2024, news release on incarcerated people's communications rates",
+  href: "https://docs.fcc.gov/public/attachments/DOC-404087A1.txt"
+};
+const fcc2025Waiver = {
+  label: "FCC Wireline Competition Bureau: June 30, 2025, order waiving the 2024 deadlines",
+  href: "https://docs.fcc.gov/public/attachments/DA-25-565A1.txt"
+};
+const fcc2025Order = {
+  label:
+    "FCC: October 28, 2025, action on incarcerated people's communications rate caps (FCC 25-75)",
+  href: "https://docs.fcc.gov/public/attachments/DOC-415141A1.pdf"
+};
+const fcc2026Waiver = {
+  label: "FCC: April 3, 2026, waiver of video per-minute pricing rules for one provider",
+  href: "https://docs.fcc.gov/public/attachments/DA-26-319A1.txt"
+};
 const fccGuide = {
-  label: "FCC: telephone service for incarcerated individuals",
+  label: "FCC consumer guide (complaint line only; its rate table predates the current caps)",
   href: "https://www.fcc.gov/consumers/guides/telephone-service-incarcerated-individuals"
 };
 const kingPhone = {
@@ -203,10 +220,6 @@ const kingCourt = {
   label: "King County, Washington: court information for people in jail",
   href: `${kingBase}/court`
 };
-const kingLocate = {
-  label: "King County, Washington: locate a person in jail",
-  href: `${kingBase}/locate-person-jail`
-};
 const clarkRelease = {
   label: "Clark County, Washington: inmate release information",
   href: "https://clark.wa.gov/jail-services/inmate-release-information"
@@ -227,10 +240,6 @@ const bopDesignations = {
   label: "Federal Bureau of Prisons: designations",
   href: "https://www.bop.gov/inmates/custody_and_care/designations.jsp"
 };
-const iceDetainers = {
-  label: "ICE: immigration detainers",
-  href: "https://www.ice.gov/immigration-detainers"
-};
 const clarkVine = {
   label: "Clark County, Washington: VINE notifications",
   href: "https://clark.wa.gov/jail-services/vine-victim-information-and-inmate-status-notifications"
@@ -244,8 +253,8 @@ export const guideArticlesB: readonly Guide[] = [
   {
     slug: "bail-vs-bond",
     topic: "court",
-    title: "Bail and bond: what the words mean and who gets the money back",
-    metaTitle: "Bail vs. Bond: What Each Means and Who Gets Refunded",
+    title: "Bail and bond: what the words mean and how cash bail is refunded",
+    metaTitle: "Bail vs. Bond: What Each Means and How Cash Bail Is Refunded",
     description:
       "What bail is, how a bond differs, the kinds of release a court can order, and who refunds cash bail when the case is over. With rules from named courts.",
     summary:
@@ -253,7 +262,7 @@ export const guideArticlesB: readonly Guide[] = [
     keyPoints: [
       "A bond amount on a roster is what the court or jail has recorded for that charge. It can change at the next hearing.",
       "Release does not always cost money. Courts also release people on a signed promise to return.",
-      "Cash paid in full to the court can come back when the case ends, sometimes with court costs taken out. A bonding company's fee is a private charge.",
+      "Cash paid in full to the court can come back when the case ends, sometimes with court costs taken out. Ask a bonding company in writing what its fee covers and whether any of it is returned.",
       "Ask the jail how and when it accepts payment before you go. Hours and accepted forms of payment differ."
     ],
     sections: [
@@ -273,7 +282,7 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "On a roster the two words are often used for the same line. What matters to a family is the type of release written next to the amount, covered below, and whether a [hold](/guides/jail-holds-and-detainers/) would keep the person in custody even after the amount is paid."
+            text: "On a roster the two words are often used for the same line. What matters to a family is the type of release the court ordered, covered below, and whether a [hold](/guides/jail-holds-and-detainers/) would keep the person in custody even after the amount is paid."
           }
         ]
       },
@@ -296,7 +305,7 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "In federal court the law starts from release without money. A federal judge must order release on personal recognizance or an unsecured appearance bond unless that will not reasonably assure the person's appearance or the safety of others, and the statute says a judge may not set a financial condition that results in the person's detention."
+            text: "In federal court the law starts from release without money. A federal judge must order release on personal recognizance or an unsecured appearance bond unless that will not reasonably assure the person's appearance or the safety of others, and the statute says a judge may not set a financial condition that results in the person's detention. The Justice Department says a federal defendant who cannot post bail may be held by the U.S. Marshals until trial."
           },
           {
             type: "paragraph",
@@ -316,7 +325,7 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "Where bonding companies do operate, they are private businesses. King County, Washington, says so directly on its bail page: bail bond agencies are privately run and separate from the jail. JailAtlas does not list or recommend bonding companies."
+            text: "King County, Washington, says on its bail page that bail bond agencies are privately run and separate from the jail. JailAtlas does not list or recommend bonding companies."
           }
         ]
       },
@@ -326,7 +335,7 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Jails often take bail on the court's behalf, each on its own terms. Two published examples show how far those terms differ."
+            text: "King County's jail accepts bail on behalf of the courts; other jails set their own terms."
           },
           {
             type: "example",
@@ -358,7 +367,7 @@ export const guideArticlesB: readonly Guide[] = [
             type: "list",
             items: [
               "Who issues the refund. King County says the courts, not the jail, are responsible for refunding cash or check payments after a case is resolved.",
-              "What can be taken out first. Florida law requires the clerk to withhold unpaid court fees, costs, and criminal penalties from a cash bond before returning it, and requires the bond form to say so, regardless of who posted the funds."
+              "What can be taken out first. Florida law requires the clerk to withhold unpaid costs of prosecution, court fees and costs, and criminal penalties from a cash bond before returning it, unless a licensed bail bond agent posted it, and requires cash bond forms to carry that warning."
             ]
           },
           {
@@ -374,6 +383,7 @@ export const guideArticlesB: readonly Guide[] = [
       washingtonTerms,
       delawareBail,
       usc3142,
+      justice101,
       illinoisCashBail,
       kingBail,
       tarrantBond,
@@ -395,7 +405,7 @@ export const guideArticlesB: readonly Guide[] = [
       "Common routes are a vendor's website or app, a phone line, a kiosk in the jail lobby, and in some places a mailed money order.",
       "Deposits usually carry a processing fee set by the vendor. The fee should be shown before you confirm.",
       "Money on the account may go to the jail's own charges first, and it belongs to the person in custody once deposited.",
-      "Jail staff do not phone families to ask for money for release. Treat such a call as a scam."
+      "King County and Jefferson County, Colorado, both warn that jail staff will not call asking for money for release. Treat such a call as a scam."
     ],
     sections: [
       {
@@ -404,7 +414,7 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Deposits are matched to a person by name and by the jail's own ID number. The number has different names in different places. King County, Washington, calls it the booking or B/A number; Clark County, Washington, uses a CFN; Multnomah County, Oregon, uses a SWIS ID. It is printed on the roster entry or given by the jail over the phone. [How to read a jail roster](/guides/how-to-read-a-jail-roster/) shows where to find it."
+            text: "Deposits are matched to a person by name and by the jail's own ID number. The number has different names in different places. King County, Washington, calls it the booking or B/A number; Clark County, Washington, uses a CFN; Multnomah County, Oregon, uses a SWIS ID. The jail's lookup or staff can give it to you. [How to read a jail roster](/guides/how-to-read-a-jail-roster/) explains booking numbers."
           },
           {
             type: "paragraph",
@@ -419,7 +429,7 @@ export const guideArticlesB: readonly Guide[] = [
           {
             type: "list",
             items: [
-              "Online or by app, through the company the jail has hired. Tarrant County, Texas, says these carry its lowest handling charge.",
+              "Online or by app, through the company the jail has hired.",
               "By phone, through the same company.",
               "At a kiosk in the jail lobby. Some take cash only, as in Clark County, Washington; others also take cards.",
               "By mail, with a money order or cashier's check, where the jail allows it.",
@@ -440,7 +450,7 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "Those two counties sit in neighboring states and have opposite rules on money orders. Columbia County, Oregon, also refuses money orders and cash by mail, and Cattaraugus County, New York, accepts money orders but holds them 10 days before the deposit posts. A money order mailed to a jail that does not take them can be lost time when someone needs funds for a phone call."
+            text: "Those two counties sit in neighboring states and have opposite rules on money orders. Columbia County, Oregon, also refuses money orders and cash by mail, and Cattaraugus County, New York, accepts money orders but holds them 10 days before the deposit posts. Mailing a money order to a jail that does not take them costs days when someone needs money for a phone call."
           }
         ]
       },
@@ -450,7 +460,7 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "The fee is charged by the deposit company, not posted as one national rate. King County says the vendor will notify you of potential fees before the payment is final. Compare the fee across methods on that screen; a kiosk, the website, and the phone line can be priced differently."
+            text: "The deposit company sets the fee. King County says the vendor will notify you of potential fees before the payment is final. Compare the fee across methods on that screen."
           },
           {
             type: "example",
@@ -470,11 +480,11 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "The balance leaves with the person, in a form the jail chooses. Multnomah County says people receive the balance of their account on release. Clark County, Washington, says all remaining funds are received on a debit card, and that cash a person was carrying at booking is placed in the same account."
+            text: "The balance leaves with the person, in a form the jail chooses. Multnomah County says people receive the balance of their account on release. Clark County, Washington, says all remaining funds are received on a debit card, and that cash a person was carrying at booking is placed in the same account. In Multnomah County, a person still in custody can also release funds to someone outside, up to $500 twice in 30 days."
           },
           {
             type: "paragraph",
-            text: "State and federal prisons run separate systems. The Federal Bureau of Prisons, for example, lists MoneyGram, Western Union, and mail through the Postal Service for people in its facilities. A deposit account at a county jail does not follow a person to prison; see [county jail, state prison, and federal custody](/guides/county-jail-vs-state-prison/)."
+            text: "State and federal prisons run separate systems. The Federal Bureau of Prisons, for example, lists MoneyGram, Western Union, and mail through the Postal Service for people in its facilities. For the difference between the systems, see [county jail, state prison, and federal custody](/guides/county-jail-vs-state-prison/)."
           }
         ]
       },
@@ -484,7 +494,7 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "King County and Jefferson County both post the same warning: no one from the jail will call you asking for money to release someone or to pay for electronic monitoring. If you get that call, hang up and phone the jail at the number on its official website."
+            text: "King County and Jefferson County both post the same warning: no one from the jail will call you asking for money to release someone or to pay for electronic monitoring. If you get that call, hang up and call the jail at the number on its official website."
           }
         ]
       }
@@ -492,11 +502,11 @@ export const guideArticlesB: readonly Guide[] = [
     related: ["jail-phone-calls", "mail-to-someone-in-jail", "how-to-read-a-jail-roster"],
     sources: [
       kingMoney,
-      tarrantMoney,
       multnomahJails,
       columbiaServices,
       cattaraugusMail,
       clarkMoney,
+      clarkMail,
       jeffcoMoney,
       bopCommunications
     ],
@@ -509,11 +519,11 @@ export const guideArticlesB: readonly Guide[] = [
     title: "How phone and video calls from jail work, and what they can cost",
     metaTitle: "Jail Phone Calls: How They Work and What They Cost",
     description:
-      "Why you cannot call into a jail, how calls out are paid for, the federal per-minute caps in effect since April 2026, and what is recorded.",
+      "Why you cannot call into a jail, how calls out are paid for, the federal per-minute caps providers have had to meet since April 6, 2026, and what is recorded.",
     summary:
       "Calls go one way: the person in custody calls you. They are placed through a company the jail has hired, paid by the minute, and recorded unless the call is to a lawyer whose number the jail has exempted. Federal rules cap the per-minute price, and the cap depends on the size of the jail.",
     keyPoints: [
-      "You cannot phone a person in jail. To pass on an urgent message, call the jail's main number and ask what it allows.",
+      "You cannot call a person in jail. To pass on an urgent message, call the jail's main number and ask what it allows.",
       "Federal caps on audio calls from jails run from 8 to 17 cents a minute by jail size, plus up to 2 cents for facility costs.",
       "Providers may not add a connection charge or separate service fees on top of the per-minute rate.",
       "Personal calls are recorded. Do not discuss the case on a jail phone."
@@ -525,11 +535,11 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Jails that publish phone rules say the same thing in different words. Jefferson County, Colorado: all calls are collect and inmates cannot receive incoming calls. Multnomah County, Oregon: the public cannot call in. Clark County, Washington, adds one exception of its own, a three-minute voicemail that can be left for a fee."
+            text: "Jails that publish phone rules say the same thing in different words. Jefferson County, Colorado: all calls are collect and inmates cannot receive incoming calls. Multnomah County, Oregon: the public cannot call in. Clark County, Washington, adds one exception of its own, a three-minute voicemail that can be left for a fee. Calls are also timed; Jefferson, Multnomah, and Clark counties each cap a call at 15 minutes."
           },
           {
             type: "paragraph",
-            text: "The first call often comes during booking. Tarrant County, Texas, gives free local calls from the holding cells at that stage, so a person can arrange bail or reach family or a lawyer; after that its calls are collect. If you have not heard from someone, the [arrest timeline](/guides/what-happens-after-an-arrest/) explains where in the process they may be."
+            text: "Tarrant County, Texas, gives free local calls from the holding cells during booking, so a person can arrange bail or reach family or a lawyer; after that its calls are collect. If you have not heard from someone, the [arrest timeline](/guides/what-happens-after-an-arrest/) explains where in the process they may be."
           }
         ]
       },
@@ -557,11 +567,11 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "The same rules bar providers from charging per call or per connection and from adding ancillary service charges, the deposit and statement fees that used to sit on top of the rate. A jail may charge less than the cap. King County, Washington, gives two free calls a week and charges 5 cents a minute after that."
+            text: "The same rules bar providers from charging per call or per connection and from adding ancillary service charges. A jail may charge less than the cap. King County, Washington, gives two free calls a week and charges 5 cents a minute after that."
           },
           {
             type: "paragraph",
-            text: "These rules have changed three times since 2024, and the FCC has granted individual providers temporary waivers. Treat the numbers above as the rule on the day the sources were read. To report a rate above the cap, the FCC's consumer line is 1-888-225-5322."
+            text: "The FCC adopted caps in July 2024, delayed them in June 2025, and replaced them in October 2025, and in April 2026 it gave one provider a temporary waiver on video pricing. Treat the numbers above as the rule on the day the sources were read. To report a rate above the cap, the FCC's consumer line is 1-888-225-5322."
           }
         ]
       },
@@ -591,7 +601,7 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Video calls are priced and rationed jail by jail, within the federal caps."
+            text: "Each jail sets its own video prices, within the federal caps, and its own limits on how many visits a person gets."
           },
           {
             type: "example",
@@ -601,7 +611,7 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "King County allows up to six free video visits a week and records the ones with family and friends. Where a jail has replaced in-person visits with video, its visiting page says so; see [how jail visits work](/guides/jail-visitation/)."
+            text: "King County allows up to six free video visits a week and records the ones with family and friends. Some jails, such as Clark County, Washington, have replaced in-person personal visits with video; see [how jail visits work](/guides/jail-visitation/)."
           }
         ]
       },
@@ -620,6 +630,10 @@ export const guideArticlesB: readonly Guide[] = [
     sources: [
       cfr646030,
       fr2025,
+      fcc2024Caps,
+      fcc2025Waiver,
+      fcc2025Order,
+      fcc2026Waiver,
       cfr646020,
       cfr646080,
       fccGuide,
@@ -673,7 +687,7 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "Jefferson County, Colorado, sits between the two: visits are by video, free from terminals at the jail and paid from home. Remote video is priced by the minute under the federal caps described in [how jail phone calls work](/guides/jail-phone-calls/)."
+            text: "Jefferson County, Colorado, is also video-only: visits take place from terminals at the jail or, for a fee, from home."
           }
         ]
       },
@@ -699,7 +713,7 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "If the jail asks visitors to book, do it as early as the system allows. Jefferson County requires remote video visits to be scheduled 24 hours ahead."
+            text: "If the jail asks visitors to book, do it as early as the system allows. Jefferson County requires remote video visits to be scheduled 24 hours ahead and allows one to three on-site visits a week, depending on the person's classification. King County's Kent jail stops processing visitors after 8:30 p.m."
           }
         ]
       },
@@ -711,7 +725,7 @@ export const guideArticlesB: readonly Guide[] = [
             type: "list",
             items: [
               "Photo ID. King County asks for valid government-issued photo ID. Jefferson County requires it of visitors 18 and older and does not accept digital ID.",
-              "Clothing. Dress codes are enforced at check-in. King County lists miniskirts, low-cut necklines, and bare midriffs; Tarrant County also bars sleeveless tops and hats.",
+              "Clothing. King County and Tarrant County both publish dress codes; read the jail's list before you go.",
               "Belongings. Columbia County has visitors leave their things in a vehicle or a lobby locker.",
               "Timing. Columbia County asks visitors to arrive 10 to 15 minutes early and does not admit late arrivals."
             ]
@@ -728,18 +742,24 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Children are generally admitted with an adult, under limits each jail sets. King County requires anyone under 18 to be directly supervised by an adult. Tarrant County requires children 17 and under to be with an adult, counts them toward a limit of two children per visit, and accepts a school photo ID for a minor. Ask ahead if the child is visiting a parent and the adult bringing them is not a relative."
+            text: "Children are generally admitted with an adult, under limits each jail sets. King County requires anyone under 18 to be directly supervised by an adult. Tarrant County requires children 17 and under to be with an adult and allows two children per visit."
+          }
+        ]
+      },
+      {
+        id: "lawyers",
+        heading: "Lawyer visits",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Attorney visits are outside the family schedule. King County places no restrictions on professional visitors, and Tarrant County says attorneys may visit whenever needed."
           }
         ]
       },
       {
         id: "denied",
-        heading: "Lawyers, and visits that are refused",
+        heading: "If a visit is refused",
         blocks: [
-          {
-            type: "paragraph",
-            text: "Attorney visits are outside the family schedule. King County places no restrictions on professional visitors, and Tarrant County says attorneys may visit whenever needed. A visit with a lawyer does not use up a family visit."
-          },
           {
             type: "paragraph",
             text: "If you are turned away or your visits are suspended, ask whether the jail has an appeal. Columbia County accepts a written appeal within 72 hours. When a visit is not possible, [mail](/guides/mail-to-someone-in-jail/) still is."
@@ -765,23 +785,23 @@ export const guideArticlesB: readonly Guide[] = [
     title: "How to write to someone in jail without the letter coming back",
     metaTitle: "How to Send Mail to Someone in Jail",
     description:
-      "How to address a letter to a person in jail, why many jails now scan mail at an outside address, what gets rejected, and how books and legal mail differ.",
+      "How to address a letter to a person in jail, the outside addresses where some jails have mail scanned, what gets rejected, and how books and legal mail differ.",
     summary:
-      "A letter reaches a person in jail only if it goes to the address the jail has chosen and carries the details the jail requires. A growing number of jails no longer hand over paper at all: letters go to a scanning company and are read on a tablet. The address on the jail's mail page, not the street address of the building, is the one to use.",
+      "A letter reaches a person in jail only if it goes to the address the jail has chosen and carries the details the jail requires. Some jails no longer hand over paper at all: letters go to a scanning company and are read on a tablet. The address on the jail's mail page, not the street address of the building, is the one to use.",
     keyPoints: [
       "Check the jail's mail page for the address. It may be a post office box in another state.",
       "Put the person's full booked name, their jail ID number, and your own name and return address on the envelope.",
-      "Plain paper and ink are safe everywhere. Stickers, crayon, and extras get mail rejected.",
-      "Books usually have to come straight from a publisher or bookseller. Legal mail goes to the jail itself."
+      "Plain white paper and blue or black ink are the safest choice where letters are allowed. Stickers, crayon, and extras get mail rejected.",
+      "Books usually have to come straight from a publisher or bookseller. Legal mail has its own address and rules."
     ],
     sections: [
       {
         id: "address",
-        heading: "Where the letter actually goes",
+        heading: "Where the letter goes",
         blocks: [
           {
             type: "paragraph",
-            text: "The Postal Service delivers mail addressed to an inmate to the institution's authorities, not to the person, and the institution decides what happens next. In many jails the next step is now a scanner. The Texas Commission on Jail Standards wrote in 2023 that mail scanning was becoming a common practice in that state's county jails."
+            text: "The Postal Service delivers mail addressed to an inmate to the institution's authorities, not to the person, and the institution decides what happens next. In some jails the next step is a scanner. The Texas Commission on Jail Standards wrote in 2023 that mail scanning was becoming a common practice in that state's county jails."
           },
           {
             type: "example",
@@ -846,7 +866,7 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Mail between a person and their lawyer does not go to the scanning address. King County, Clark County, Jefferson County, Tarrant County, and Cattaraugus County all direct legal mail to the facility itself, and Jefferson County requires it to be marked as legal mail with the attorney's name, bar number, and firm address. Maricopa County and Multnomah County open legal mail only in the recipient's presence. In Texas, the jail standards commission has told jails that privileged mail may not be scanned off site."
+            text: "Mail between a person and their lawyer does not go to the scanning address. King County warns that legal mail sent to the scanning box will be opened and processed. King County, Jefferson County, Tarrant County, and Cattaraugus County direct legal mail to the facility itself, and Clark County sends it to a separate local P.O. box. Jefferson County requires it to be marked as legal mail with the attorney's name, bar number, and firm address. Maricopa County and Multnomah County open legal mail only in the recipient's presence. In Texas, the jail standards commission has told jails that privileged mail may not be scanned off site."
           }
         ]
       },
@@ -888,33 +908,33 @@ export const guideArticlesB: readonly Guide[] = [
     title: "How to find a court date and case record for someone in jail",
     metaTitle: "How to Find a Court Date for Someone in Jail",
     description:
-      "Where court dates are kept, how to get from a jail roster entry to the right court, which state case searches are free, and what federal records cost on PACER.",
+      "Where court dates are kept, how to get from a jail roster entry to the right court, how four states' case searches work, and what federal records cost on PACER.",
     summary:
-      "The jail holds the person; the court holds the schedule. A roster may show a next court date, but the court's own record is the one that counts, and it is searched by the person's name or by a case number that is different from the booking number. Work out which court has the case, then use that court's search or call its clerk.",
+      "The jail holds the person; the court holds the schedule. The court's own record is the one that counts, and it is searched by the person's name or by a case number that is different from the booking number. Figure out which court has the case, then use that court's search or call its clerk.",
     keyPoints: [
       "A booking number identifies a jail stay. A case number identifies a court case. Court searches want the second.",
-      "Many states run a free statewide case search. Some charge for documents.",
+      "Iowa's statewide docket search is free; Hawaii charges for documents online.",
       "Federal cases are on PACER, which charges 12 cents a page and waives small quarterly totals.",
       "When the online record and the roster disagree, the court clerk's office has the current answer."
     ],
     sections: [
       {
         id: "which-court",
-        heading: "Work out which court has the case",
+        heading: "Find out which court has the case",
         blocks: [
           {
             type: "paragraph",
-            text: "Start with what the roster gives you: the charges, the arresting agency, and sometimes a court name or case number. [How to read a jail roster](/guides/how-to-read-a-jail-roster/) explains those lines. A county can have several courts, and a person with more than one charge can have cases in more than one of them."
+            text: "Start with what the roster gives you, such as the name, booking date, and charges. [How to read a jail roster](/guides/how-to-read-a-jail-roster/) explains those lines. A county can have several courts, and a person with more than one charge can have cases in more than one of them."
           },
           {
             type: "example",
             place: "King County, Washington",
-            text: "The county says plainly that the jail does not have information about court cases or hearings. It tells families to find the person in the jail lookup, open the record, and select the court cases link to see which court has the case, then contact that court.",
+            text: "The county says the jail does not have information about court cases or hearings. It tells families to find the person in the jail lookup, open the record, and select the court cases link to see which court has the case, then contact that court.",
             source: kingCourt
           },
           {
             type: "paragraph",
-            text: "Where the roster names no court, JailAtlas county pages list the courts that hear cases from that jail when the county or state publishes them. The first hearing usually comes quickly; see [what happens after an arrest](/guides/what-happens-after-an-arrest/) for the deadlines."
+            text: "Where the roster names no court, JailAtlas county pages list the courts that hear cases from that jail when the county or state publishes them. For the deadlines on the first hearing, see [what happens after an arrest](/guides/what-happens-after-an-arrest/)."
           }
         ]
       },
@@ -924,7 +944,7 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "A court's public record of a case is its docket, which the federal courts define as a log of the case's history in brief chronological entries. Hearings already held and hearings scheduled both appear there. How much of it is online, and at what price, is a state decision."
+            text: "A court's public record of a case is its docket, which the federal courts define as a log of the case's history in brief chronological entries. How much of it is online, and at what price, is a state decision."
           },
           {
             type: "list",
@@ -947,7 +967,7 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "A new case may not be online on the day of arrest, and some case types are left out by design. The District of Columbia's Superior Court, for example, does not put criminal citation cases in its online search and sends people to the police district for the court date."
+            text: "Some case types are left out by design. The District of Columbia's Superior Court, for example, does not put criminal citation cases in its online search and sends people to the police district for the court date."
           },
           {
             type: "paragraph",
@@ -975,7 +995,7 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "King County describes its booking number, sometimes called a Book of Arrest or B/A number, as what you need to contact the person or send money. That is a jail number. Other jails give theirs other names, such as Clark County's CFN and Multnomah County's SWIS ID. None of them will find a case in a court search."
+            text: "Jail numbers are explained in [how to read a jail roster](/guides/how-to-read-a-jail-roster/); none of them will find a case in a court search."
           },
           {
             type: "paragraph",
@@ -994,10 +1014,7 @@ export const guideArticlesB: readonly Guide[] = [
       hawaiiRecords,
       dcCases,
       courtRecords,
-      pacerFees,
-      kingLocate,
-      clarkMail,
-      multnomahJails
+      pacerFees
     ],
     publishedOn: READ,
     reviewedOn: READ
@@ -1010,12 +1027,12 @@ export const guideArticlesB: readonly Guide[] = [
     description:
       "What has to happen before a jail releases someone, how long it can take after bail is paid, what happens to property, and where a person goes on transfer.",
     summary:
-      "A person leaves jail in one of a few ways: bail is paid, a court orders release, the sentence ends, or another agency takes custody. Release is a process with its own paperwork, so it comes hours after the event that allows it, not minutes. A transfer is not a release, and the roster may show the two the same way.",
+      "A person leaves jail in one of a few ways: bail is paid, a court orders release, the sentence ends, or another agency takes custody. Release is a process with its own paperwork, and Clark County, Washington, for one, tells families to expect hours. A transfer is not a release.",
     keyPoints: [
       "Bail has to be paid on every charge, and a charge with no bail set keeps the person in until court.",
-      "Expect a wait of hours between payment or a court order and the person walking out.",
+      "One jail that publishes a timetable, Clark County, Washington, gives two to four hours after bail is paid, as a guideline only.",
       "Property and account balances are returned at release. After a transfer there is a deadline to collect them.",
-      "Anyone can sign up for release notices through the state's VINE service where the jail takes part."
+      "In Washington, anyone can sign up for VINE release notices at no cost; other states run their own services."
     ],
     sections: [
       {
@@ -1030,7 +1047,7 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "Even with every charge cleared, a hold from another agency can keep the person in custody. A warrant from another county, a probation matter, or an immigration detainer each works this way; [holds and detainers](/guides/jail-holds-and-detainers/) explains them. For the ways a court can order release without money, see [bail and bond](/guides/bail-vs-bond/)."
+            text: "A hold from another agency is a separate matter; [holds and detainers](/guides/jail-holds-and-detainers/) explains the kinds. For the ways a court can order release without money, see [bail and bond](/guides/bail-vs-bond/)."
           }
         ]
       },
@@ -1040,7 +1057,7 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Few jails publish a timetable. Clark County does, and labels it as guidelines only, with delays possible:"
+            text: "Clark County publishes a timetable and labels it as guidelines only:"
           },
           {
             type: "list",
@@ -1053,7 +1070,7 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "Those hours are one county's, and another jail's may be longer or shorter. They do show the pattern: a court order in the morning does not mean a release in the morning. How bail is paid can add time as well. King County, Washington, says checks and money orders have to be verified, which may delay release."
+            text: "Those hours are one county's, and another jail's may be longer or shorter. They do show the pattern: a court order in the morning does not mean a release in the morning. How bail is paid can add time; see [paying bail at the jail](/guides/bail-vs-bond/)."
           },
           {
             type: "paragraph",
@@ -1072,7 +1089,7 @@ export const guideArticlesB: readonly Guide[] = [
           {
             type: "list",
             items: [
-              "Clark County, Washington: during the first 72 hours, small items such as keys, a wallet, or jewelry can be released to a person the inmate authorizes, who must show photo ID. After a transfer, property not collected within 60 days may be disposed of or donated.",
+              "Clark County, Washington: during the first 72 hours, small items can be released to a person the inmate authorizes, who must show photo ID. After a transfer, property not collected within 60 days may be disposed of or donated.",
               "Tarrant County, Texas: a person sentenced to state prison names someone to collect their property, and that person has 30 days from the transfer date to claim it.",
               "Columbia County, Oregon: property is released by appointment, after the inmate submits a request naming the person, who needs a driver's license or state ID."
             ]
@@ -1089,15 +1106,15 @@ export const guideArticlesB: readonly Guide[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "A roster entry can disappear because the person was handed to another agency. The common destinations are another county with a warrant, the state prison system after sentencing, federal custody, and immigration authorities. Each keeps its own records, listed in [county jail, state prison, and federal custody](/guides/county-jail-vs-state-prison/)."
+            text: "A roster entry can disappear because the person was handed to another agency. The common destinations are another county with a warrant, the state prison system after sentencing, federal custody, and immigration authorities. Each keeps its own records; [how to find someone in jail](/guides/find-someone-in-jail/) lists where to search."
           },
           {
             type: "paragraph",
-            text: "Federal moves are hard to follow from outside. The U.S. Marshals Service says that after conviction it generally delivers prisoners to the Bureau of Prisons institution they are designated to. The Bureau alone chooses that institution, tries to place a person within 500 driving miles of where they will live on release, and does not give out the designation or the transfer date ahead of time. The person appears in the Bureau's inmate search after arrival."
+            text: "Federal moves are hard to follow from outside. The U.S. Marshals Service says that after conviction it generally delivers prisoners to the Bureau of Prisons institution they are designated to. The Bureau alone chooses that institution, tries to place a person within 500 driving miles of where they will live on release, and does not give out the designation or the transfer date ahead of time."
           },
           {
             type: "paragraph",
-            text: "An immigration detainer asks the jail to notify ICE before release and to hold the person for up to 48 hours past the time they would otherwise leave. Local law can limit this: King County, Washington, says state law and county code restrict its cooperation with civil immigration enforcement."
+            text: "Immigration detainers are explained in [holds and detainers](/guides/jail-holds-and-detainers/)."
           }
         ]
       },
@@ -1111,7 +1128,7 @@ export const guideArticlesB: readonly Guide[] = [
           },
           {
             type: "paragraph",
-            text: "Federal cases use a separate system. The Justice Department's Victim Notification System is free and gives registered victims of federal crimes the court events and the custody status of the offender. For everyone else, the practical route is the one this site is built around: check the county roster, note [when it was last updated](/guides/how-often-jail-rosters-update/), and call the jail to confirm."
+            text: "Federal cases use a separate system. The Justice Department's Victim Notification System is free and gives registered victims of federal crimes the court events and the custody status of the offender. Using it requires a Victim ID and PIN. For everyone else, check the county roster, note [when it was last updated](/guides/how-often-jail-rosters-update/), and call the jail to confirm."
           }
         ]
       }
@@ -1119,14 +1136,11 @@ export const guideArticlesB: readonly Guide[] = [
     related: ["bail-vs-bond", "jail-holds-and-detainers", "county-jail-vs-state-prison"],
     sources: [
       clarkRelease,
-      kingBail,
       clarkProperty,
       tarrantProperty,
       columbiaServices,
       marshalsPrisoners,
       bopDesignations,
-      iceDetainers,
-      kingVisit,
       clarkVine,
       dojVns
     ],

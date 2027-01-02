@@ -27,7 +27,8 @@ export async function generateMetadata({
   return createPageMetadata({
     path: guidePath(guide.slug),
     title: guide.metaTitle,
-    description: guide.description
+    description: guide.description,
+    article: { publishedTime: guide.publishedOn, modifiedTime: guide.reviewedOn }
   });
 }
 

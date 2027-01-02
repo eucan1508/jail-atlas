@@ -166,10 +166,10 @@ Done on the branch:
 
 Still to do, in order:
 
-1. Seven more guides in `src/lib/guide-articles-b.ts` (bail-vs-bond,
-   send-money-to-someone-in-jail, jail-phone-calls, jail-visitation, mail-to-someone-in-jail,
-   find-a-court-date, jail-release-and-transfers) from `research/guides-b-family-tasks.md`, then
-   add them to `guide-articles.ts`. Until then two tests in `guides.test.ts` fail by design.
+1. Seven more guides in `src/lib/guide-articles-b.ts` (bail-vs-bond, send-money-to-someone-in-jail,
+   jail-phone-calls, jail-visitation, mail-to-someone-in-jail, find-a-court-date,
+   jail-release-and-transfers) from `research/guides-b-family-tasks.md`, then add them to
+   `guide-articles.ts`. Until then two tests in `guides.test.ts` fail by design.
 2. Independent three-pass review of the guides, the editorial policy, and the rewritten county FAQ
    answers; apply fixes; add the results to `EDITORIAL_REVIEW.md`.
 3. `corepack pnpm check`, PR, merge after checks pass, then run "External link check".

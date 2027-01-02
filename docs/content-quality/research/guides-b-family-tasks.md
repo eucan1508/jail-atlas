@@ -14,8 +14,9 @@ the connection this research was done from; nothing was done to get around a ref
 - [D] 18 U.S.C. 3142(a)-(b): a federal judicial officer must order release on personal recognizance
   or an unsecured appearance bond unless that will not reasonably assure appearance or safety; other
   options are release on conditions, temporary detention, or detention. 3142(c) lists conditions
-  including an agreement to forfeit property and "a bail bond with solvent sureties"; 3142(c)(2): the
-  judge "may not impose a financial condition that results in the pretrial detention of the person."
+  including an agreement to forfeit property and "a bail bond with solvent sureties"; 3142(c)(2):
+  the judge "may not impose a financial condition that results in the pretrial detention of the
+  person."
   https://www.govinfo.gov/content/pkg/USCODE-2023-title18/html/USCODE-2023-title18-partII-chap207-sec3142.htm
 - [D] U.S. Courts pretrial services: the Bail Reform Act of 1984 requires courts to consider the
   least restrictive conditions needed to ensure appearance and community safety; a person may be
@@ -103,8 +104,9 @@ the connection this research was done from; nothing was done to get around a ref
   2024 release, in-state calls. https://docs.fcc.gov/public/attachments/DOC-404087A1.txt
 - [D] July 18, 2024: FCC adopted lower audio caps, first interim video caps, a ban on site
   commissions, and an end to separate ancillary fees. (same)
-- [D] June 30, 2025: the Wireline Competition Bureau waived the 2024 order's deadlines until April 1,
-  2027 or another date the Commission sets. https://docs.fcc.gov/public/attachments/DA-25-565A1.txt
+- [D] June 30, 2025: the Wireline Competition Bureau waived the 2024 order's deadlines until April
+  1, 2027 or another date the Commission sets.
+  https://docs.fcc.gov/public/attachments/DA-25-565A1.txt
 - [D] Oct. 28, 2025 (FCC 25-75): the FCC voted to replace the 2024 cap calculations with new interim
   caps, a tier for extremely small jails, and a facility-cost additive of $0.02 a minute.
   https://docs.fcc.gov/public/attachments/DOC-415141A1.pdf
@@ -129,9 +131,9 @@ the connection this research was done from; nothing was done to get around a ref
   number is registered on the "Do Not Record" list; no incoming calls; 2 free calls a week, more at
   5 cents a minute.
   https://kingcounty.gov/en/dept/dajd/courts-jails-legal-system/information-services-jail-detention/contact-visit-adult/phone
-- [D] Jefferson County, CO: "All calls are collect — inmates cannot receive incoming calls"; 15-minute
-  limit; monitored and recorded; "Calls to attorneys are subject to monitoring unless an exemption is
-  filed." https://www.jeffcosheriffco.gov/jail/mail-phone
+- [D] Jefferson County, CO: "All calls are collect — inmates cannot receive incoming calls";
+  15-minute limit; monitored and recorded; "Calls to attorneys are subject to monitoring unless an
+  exemption is filed." https://www.jeffcosheriffco.gov/jail/mail-phone
 - [D] Columbia County, OR: all calls are recorded unless an attorney's request to exempt a number is
   approved; entry can take up to 5 days and calls are recorded until the attorney is notified.
   https://sheriff.columbiacountyor.gov/departments/Corrections/attorney-phone-calls
@@ -158,16 +160,16 @@ the connection this research was done from; nothing was done to get around a ref
 
 - [D] King County, WA: government photo ID; dress code; under-18s supervised by an adult. Seattle
   jail: one 1-hour visit period a week, first come first served, up to 4 visitors. Kent jail: 2
-  window visits a week, no advance scheduling, up to 3 visitors, no processing after 8:30 p.m. "There
-  are no restrictions on professional visitors."
+  window visits a week, no advance scheduling, up to 3 visitors, no processing after 8:30 p.m.
+  "There are no restrictions on professional visitors."
   https://kingcounty.gov/en/dept/dajd/courts-jails-legal-system/information-services-jail-detention/contact-visit-adult/visit
 - [D] Clark County, WA: "All personal inmate visiting is limited to online" (lobby kiosk or from
   home); account required, prearranged, "may have a fee per visit"; no visiting in the first 72
   hours. https://clark.wa.gov/jail-services/personal-visitors
 - [D] Tarrant County, TX: schedule split by inmate last name (A to L, M to Z); one 30-minute visit a
-  day, at most three a week; two adults and two children; children 17 and under with an adult; people
-  jailed there in the past six months cannot visit; visitors from more than 150 miles away get 40
-  minutes; dress code; adults need photo ID; attorneys "may visit whenever needed."
+  day, at most three a week; two adults and two children; children 17 and under with an adult;
+  people jailed there in the past six months cannot visit; visitors from more than 150 miles away
+  get 40 minutes; dress code; adults need photo ID; attorneys "may visit whenever needed."
   https://www.tarrantcountytx.gov/en/sheriff/detention-bureau/visitation.html
 - [D] Jefferson County, CO: video visits, remote (paid, 30 minutes, schedule 24 hours ahead) or
   on-site terminals; photo ID for visitors 18 and older, digital ID not accepted; at most 3 visitors
@@ -175,9 +177,9 @@ the connection this research was done from; nothing was done to get around a ref
   bondsmen non-contact. https://www.jeffcosheriffco.gov/jail/visitation
 - [D] Columbia County, OR: approved visiting list of up to five people; one visit a week; the inmate
   signs visitors up (full name and date of birth); people serving 72 hours or less get no public
-  visits. https://sheriff.columbiacountyor.gov/departments/Corrections/inmatevisitation
-  Arrive 10 to 15 minutes early (late arrivals not admitted); belongings stay in vehicles or lobby
-  lockers; a denial or suspension can be appealed in writing within 72 hours.
+  visits. https://sheriff.columbiacountyor.gov/departments/Corrections/inmatevisitation Arrive 10 to
+  15 minutes early (late arrivals not admitted); belongings stay in vehicles or lobby lockers; a
+  denial or suspension can be appealed in writing within 72 hours.
   https://sheriff.columbiacountyor.gov/departments/Corrections/RulesForAllJailVisitors
 - [D] National Institute of Corrections, "Video Visiting in Corrections" (Dec. 2014): "Traditional,
   in-person visiting is a best practice that should continue in all correctional settings when
@@ -197,12 +199,12 @@ the connection this research was done from; nothing was done to get around a ref
   in postcard form" unless approved; at most 4.25 by 6 inches; rejected if defaced, wrapped, or
   marked with paint, crayon, marker, or stickers; legal mail opened only in the inmate's presence.
   https://mcso.org/Documents/DetentionPoliciesandProcedures/DK-1.pdf
-- [D] King County, WA: personal letters go to a vendor P.O. box and are scanned to a tablet or kiosk;
-  the full 10-digit booking number must be on the envelope or it is returned; white paper, blue or
-  black ink, white envelope with return address; paper destroyed 60 days after scanning. Legal mail
-  and publications go to the facility; legal mail sent to the scanning box "will be opened and
-  processed"; paperbacks and magazines from a publisher, distributor, or online bookseller by USPS;
-  no hardcovers.
+- [D] King County, WA: personal letters go to a vendor P.O. box and are scanned to a tablet or
+  kiosk; the full 10-digit booking number must be on the envelope or it is returned; white paper,
+  blue or black ink, white envelope with return address; paper destroyed 60 days after scanning.
+  Legal mail and publications go to the facility; legal mail sent to the scanning box "will be
+  opened and processed"; paperbacks and magazines from a publisher, distributor, or online
+  bookseller by USPS; no hardcovers.
   https://kingcounty.gov/en/dept/dajd/courts-jails-legal-system/information-services-jail-detention/contact-visit-adult/mail
 - [D] Clark County, WA: personal mail sent to the jail is returned; it goes to the scanning vendor
   with inmate name and CFN (jail ID) number and the sender's full name and return address; legal
@@ -277,8 +279,8 @@ the connection this research was done from; nothing was done to get around a ref
 - [D] Clark County, WA: release depends on charges, available bail, court release, or sentence
   completion; full bail on all charges must be paid first; "no bail" charges mean no release before
   court. Guidelines only: bail posted or fines paid, 2 to 4 hours after payment; released by the
-  court between 8 a.m. and noon, late afternoon; noon to 5 p.m., early evening; sentence complete,
-  7 to 8 a.m. Good time or worker time adjusts a sentence date.
+  court between 8 a.m. and noon, late afternoon; noon to 5 p.m., early evening; sentence complete, 7
+  to 8 a.m. Good time or worker time adjusts a sentence date.
   https://clark.wa.gov/jail-services/inmate-release-information
 - [D] Clark County property: returned at release; in the first 72 hours small items can go to a
   person the inmate authorizes, with photo ID; after a transfer, property not collected within 60
@@ -306,14 +308,15 @@ the connection this research was done from; nothing was done to get around a ref
 - [D] King County VINE: phone or email notice when someone is released, transferred, or escapes.
   https://kingcounty.gov/en/dept/dajd/courts-jails-legal-system/information-services-jail-detention/vine-victim-notification
 - [D] DOJ Victim Notification System: free, automated; federal crime victims get court events and
-  the offender's custody status; a Victim ID and PIN are required. https://www.justice.gov/criminal/vns
+  the offender's custody status; a Victim ID and PIN are required.
+  https://www.justice.gov/criminal/vns
 
 ## Not confirmed (left out of the guides)
 
-- State bail rules for Kentucky, Wisconsin, Oregon, Nebraska, and New Jersey (official pages
-  refused the connection). Which states ban commercial bail bonding, beyond Illinois.
-- Court challenges to the FCC's 2024 and 2025 orders: petitions exist; no decision or stay found.
-  No current FCC consumer page states today's caps; figures are from the eCFR and Federal Register.
+- State bail rules for Kentucky, Wisconsin, Oregon, Nebraska, and New Jersey (official pages refused
+  the connection). Which states ban commercial bail bonding, beyond Illinois.
+- Court challenges to the FCC's 2024 and 2025 orders: petitions exist; no decision or stay found. No
+  current FCC consumer page states today's caps; figures are from the eCFR and Federal Register.
 - CFPB material on release cards and transfer fees.
 - An official definition of "released to another agency", "time served", or "charges dismissed" as
   roster release reasons.

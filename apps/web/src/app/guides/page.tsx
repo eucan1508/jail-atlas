@@ -60,9 +60,9 @@ export default function GuidesIndexPage() {
         <h2 id="guides-about-heading">How these guides are written</h2>
         <p>
           Jail rules are local. A visiting schedule, a phone vendor, or a mail rule that holds in
-          one county is wrong in the next, so these guides explain how each process works and use
-          named counties and states as examples, each linked to its official page. For the rules at
-          one jail, open that county from the <Link href="/coverage/">coverage list</Link>. How
+          one county may not hold in the next, so these guides explain how each process works and
+          use named counties and states as examples, each linked to its official page. For the rules
+          at one jail, open that county from the <Link href="/coverage/">coverage list</Link>. How
           sources are chosen and checked is set out in the{" "}
           <Link href="/editorial-policy/">editorial policy</Link>.
         </p>

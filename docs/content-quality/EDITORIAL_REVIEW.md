@@ -78,3 +78,66 @@ was opened and read. None removed.
 4. **Links added from memory** (Arkansas inmate search, Kansas VINE page, Florida VINE page,
    Kentucky CourtNet page, Indiana MyCase help, Wisconsin offender page, Ohio community sanctions,
    OSCN). Each must pass the "External link check" workflow before the site is updated.
+
+## Guides, editorial policy, home page, and county FAQ answers (2027-01-02)
+
+Scope: the 13 guides under `/guides/`, the editorial policy, the guides index, the new home page
+sections, and the 61 county FAQ answers rewritten in this phase.
+
+Who did what: the text was drafted with an AI writing tool from the research notes in `research/`. A
+separate AI reviewer, given only the files and the notes, read everything in three passes and was
+told not to edit. A third AI pass applied the findings. **No person has reviewed this text.** The
+owner should read the guides before relying on them.
+
+First-round result: 147 findings. No guide passed the fact pass or the originality pass on the first
+reading. Every finding, with the exact text, the problem, and what was done, is in
+`review/guides-2027-01-02.json`.
+
+| File or page                    | Pass 1: facts | Pass 2: editing | Pass 3: originality |
+| ------------------------------- | ------------- | --------------- | ------------------- |
+| `find-someone-in-jail`          | 9             | 3               | 2                   |
+| `how-to-read-a-jail-roster`     | 8             | 3               | 3                   |
+| `county-jail-vs-state-prison`   | 4             | 2               | 2                   |
+| `what-happens-after-an-arrest`  | 7             | 2               | 1                   |
+| `jail-holds-and-detainers`      | 8             | 2               | 1                   |
+| `how-often-jail-rosters-update` | 7             | 0               | 1                   |
+| `bail-vs-bond`                  | 4             | 2               | 2                   |
+| `send-money-to-someone-in-jail` | 6             | 3               | 2                   |
+| `jail-phone-calls`              | 6             | 1               | 1                   |
+| `jail-visitation`               | 5             | 2               | 2                   |
+| `mail-to-someone-in-jail`       | 3             | 1               | 2                   |
+| `find-a-court-date`             | 4             | 2               | 2                   |
+| `jail-release-and-transfers`    | 6             | 1               | 3                   |
+| Editorial policy                | 4             | 2               | 0                   |
+| Guides index and home page      | 0             | 4               | 0                   |
+| County FAQ answers (12 of 61)   | 4             | 8               | 0                   |
+
+What was done with them: 105 applied as written, 17 applied with changes, 24 sentences or clauses
+removed, 1 not applied (a suggested addition whose source address is not in the notes).
+
+The main kinds of problem found and fixed:
+
+- Two facts read only in a search view (Wisconsin and Kentucky sentence rules) had reached a guide.
+  Both are gone; a South Carolina rule that was read on the official page replaces them.
+- Details attached to a named county that the notes do not contain (dress code items, a school ID
+  rule, "free" video terminals, furlough). Removed.
+- One county's practice written as a rule for all jails ("jail staff do not phone families", release
+  "comes hours after"). Rewritten as that county's statement.
+- Law and money stated loosely: the Florida refund rule, the Interstate Agreement on Detainers
+  condition, the date the FCC caps took effect, "many states run a free search". Corrected or cut.
+- The same fact retold in two or three guides. Each now lives in one guide and the others link to
+  it.
+- Repeated phrasing across guides ("says plainly", one closing formula) and two usages an American
+  reader would not write. Rewritten.
+- Statements on the editorial policy that were stronger than the guides could support. Softened, and
+  the three checks are now described as AI-assisted.
+
+Still open:
+
+- The fixes have not had a second independent reading.
+- The guides use a small set of counties (King, Clark, Tarrant, Jefferson, Columbia, Multnomah) for
+  most examples, because those were the official pages that could be opened. Wider examples need
+  sources read from a connection inside the United States.
+- The FCC rate figures come from the eCFR and the Federal Register. Court challenges to the rule
+  were pending with no decision found. The phone guide needs a re-read whenever the FCC acts.
+- PACER fees changed on 2027-01-01; the figures are from the PACER page read the next day.

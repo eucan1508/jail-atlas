@@ -2000,7 +2000,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "How do I set up phone calls with a Robertson County inmate?",
         answer:
-          "Phone accounts are set up through NCIC Inmate Communications. Messages and photos can be sent to an inmate through NCIC as well. With other jail questions, the Sheriff's Office answers 979-828-3299 around the clock."
+          "Phone accounts are set up through NCIC Inmate Communications. Messages and photos can be sent to an inmate through NCIC as well."
       }
     ]
   },
@@ -2177,7 +2177,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "How do I find out about bond in Polk County?",
         answer:
-          "The Sheriff's site has no instructions for posting bond, so the only route is to ask by phone. The Sheriff's Office answers 417-777-9020 around the clock, and its administrative hours are 8 a.m. to 4 p.m. on weekdays."
+          "The Sheriff's site has no instructions for posting bond, so call to ask. The Sheriff's Office answers 417-777-9020 around the clock, and its administrative hours are 8 a.m. to 4 p.m. on weekdays."
       }
     ]
   },
@@ -2577,7 +2577,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "What is the Labette County Sheriff's Office phone number?",
         answer:
-          "The Sheriff's non-emergency line is 620-795-2565, and it is answered 24 hours a day. Jail staff can confirm a person's charges and bond amount. Phone and video calls with an inmate are handled separately by NCIC Correctional Services at (800) 943-2189."
+          "The Sheriff's non-emergency line is 620-795-2565, and it is answered 24 hours a day. Jail staff can confirm a person's charges and bond amount. To reach an inmate by phone or video, use NCIC Correctional Services at (800) 943-2189."
       }
     ]
   },
@@ -2751,7 +2751,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "How do I post bond in Nemaha County?",
         answer:
-          "You will need to ask the Sheriff's Office directly, because its site does not explain how bond is posted. The office is open 24 hours a day at 785-336-2311 and can tell you the bond amount and how to pay it."
+          "You will need to ask the Sheriff's Office directly, because its site does not explain how bond is posted. The office is open 24 hours a day at 785-336-2311; call to ask about the bond amount and how to pay it."
       }
     ]
   },
@@ -3331,7 +3331,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "What is the Cherokee County Detention Center phone number?",
         answer:
-          "The Detention Center's number is 256-927-6435. Officers cannot schedule visits, so for a video visit appointment or phone funds call 1-877-998-5678 instead. The Circuit Clerk's Office, where fines are paid, is at 256-927-3637."
+          "The Detention Center's number is 256-927-6435. Officers cannot schedule visits, so for a video visit appointment or phone funds call 1-877-998-5678 instead."
       }
     ]
   },
@@ -4166,7 +4166,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "How do I reach the Colleton County Detention Center?",
         answer:
-          "Phone the detention center at 843-549-5742; it is at 22 Klein St. in Walterboro. Use that number before sending mail or to ask about bond, since the Sheriff's page covers neither. Attorneys can call it to schedule visits."
+          "Call the detention center at 843-549-5742; it is at 22 Klein St. in Walterboro. Use that number before sending mail or to ask about bond, since the Sheriff's page covers neither. Attorneys can call it to schedule visits."
       }
     ]
   },
@@ -4706,7 +4706,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "How do I visit someone at the Fayette County, TN jail?",
         answer:
-          "Visits are arranged through GTL (ViaPath), not at the jail. The Sheriff's page lists no visiting hours, so check with the Sheriff's Office at 901-465-3456 or booking at 901-465-5247 before making plans."
+          "Visits are arranged through GTL (ViaPath). The Sheriff's page lists no visiting hours, so check with the Sheriff's Office at 901-465-3456 or booking at 901-465-5247 before making plans."
       },
       {
         question: "Where do I send mail to a Fayette County, TN inmate?",
@@ -5541,7 +5541,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "How do I put money on a Lewis County inmate's account?",
         answer:
-          "Commissary at this jail is run by Tiger Commissary, and family and friends can order items for an inmate through it. For any other question about an inmate's account, call the Sheriff's Office at 573-767-5287, which is open around the clock."
+          "Family and friends can order commissary items for an inmate through Tiger Commissary. For any other question about an inmate's account, call the Sheriff's Office at 573-767-5287, which is open around the clock."
       },
       {
         question: "Where is the Lewis County Sheriff's Office?",
@@ -5725,7 +5725,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "What is the Callaway County Sheriff's Office number?",
         answer:
-          "Dial 573-642-7291, which is answered around the clock; the administrative office is open 8:00 a.m. to 5:00 p.m. Jail staff cannot pass messages to inmates, so that line will not get word to someone in custody."
+          "Call 573-642-7291, which is answered around the clock; the administrative office is open 8:00 a.m. to 5:00 p.m. Jail staff cannot pass messages to inmates, so that line will not get word to someone in custody."
       }
     ]
   },
@@ -5901,7 +5901,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "What is the Caldwell County Detention Center phone number?",
         answer:
-          "The Detention Center is at 816-586-5245. Use it for bond information and before planning a visit or sending mail, because the Sheriff's site has not published those rules. Questions about inmate banking can go to Stellar Services at (870) 627-5476."
+          "The Detention Center is at 816-586-5245. Use it for bond information, and before planning a visit or sending mail, because the Sheriff's site has not published visiting or mail rules. Questions about inmate banking can go to Stellar Services at (870) 627-5476."
       }
     ]
   },
@@ -6190,11 +6190,6 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "What is the Mayes County jail phone number?",
         answer: "918-825-6500. The Sheriff's Office 24-hour line is 918-825-3535."
-      },
-      {
-        question: "Where is the Mayes County Sheriff's Office?",
-        answer:
-          "Look for it in Pryor at 1 Court Place, Suite 150, Pryor, OK 74361. It can be reached around the clock at 918-825-3535. For the jail itself, call 918-825-6500."
       }
     ]
   },
@@ -9122,7 +9117,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "When is the Sheriff's administrative office open?",
         answer:
-          "Administrative hours are Monday through Friday, 8 a.m. to 2 p.m. Visiting hours for the jail are not posted on the Sheriff's site, so call 870-446-5124 before you plan a visit."
+          "Administrative hours are Monday through Friday, 8 a.m. to 2 p.m. The office can be reached at 870-446-5124."
       },
       {
         question: "How do I visit someone at the Newton County Jail?",

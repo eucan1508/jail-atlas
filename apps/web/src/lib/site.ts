@@ -59,7 +59,8 @@ export function createPageMetadata({
   index = true,
   follow,
   path,
-  title
+  title,
+  article
 }: {
   description: string;
   index?: boolean;
@@ -67,6 +68,8 @@ export function createPageMetadata({
   follow?: boolean;
   path: string;
   title: string;
+  /** Set for dated editorial articles so they are shared as articles, with real dates. */
+  article?: { publishedTime: string; modifiedTime: string };
 }): Metadata {
   const environment = readEnvironment();
   const allowIndex = index && !shouldNoIndex(environment);
@@ -77,7 +80,13 @@ export function createPageMetadata({
     description,
     alternates: { canonical: absoluteUrl(path) },
     openGraph: {
-      type: "website",
+      ...(article
+        ? {
+            type: "article" as const,
+            publishedTime: article.publishedTime,
+            modifiedTime: article.modifiedTime
+          }
+        : { type: "website" as const }),
       title,
       description,
       url: absoluteUrl(path),
