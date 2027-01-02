@@ -172,6 +172,10 @@ export function CountyGuide({
           </div>
         </div>
         <p>{profile.overview}</p>
+        <p className="county-guide__not-conviction">
+          A listing is a record of a booking, not a finding of guilt. Charges shown are the ones
+          recorded at booking and can change in court.
+        </p>
         <table className="county-facts">
           <caption className="ui-visually-hidden">{facility} facts</caption>
           <tbody>
