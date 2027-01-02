@@ -1,5 +1,6 @@
 import { Breadcrumbs } from "./breadcrumbs";
 import { PageIntro } from "./page-intro";
+import { withContactEmail } from "./contact-email";
 
 export interface TrustSection {
   bullets?: string[];
@@ -29,12 +30,12 @@ export function TrustPage({
           <section className="content-section" key={section.heading}>
             <h2>{section.heading}</h2>
             {section.paragraphs.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
+              <p key={paragraph}>{withContactEmail(paragraph)}</p>
             ))}
             {section.bullets ? (
               <ul>
                 {section.bullets.map((bullet) => (
-                  <li key={bullet}>{bullet}</li>
+                  <li key={bullet}>{withContactEmail(bullet)}</li>
                 ))}
               </ul>
             ) : null}
