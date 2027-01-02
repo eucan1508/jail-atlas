@@ -5,9 +5,9 @@ import { createPageMetadata } from "@/lib/site";
 
 export const metadata = createPageMetadata({
   path: "/about/",
-  title: "About Jail Atlas",
+  title: "About JailAtlas",
   description:
-    "Learn about Jail Atlas, an independent county jail roster directory, how it uses official public sources, and the limits of the custody information it shows."
+    "Learn about JailAtlas, an independent county jail roster directory, how it uses official public sources, and the limits of the custody information it shows."
 });
 
 export default function AboutPage() {
@@ -17,7 +17,7 @@ export default function AboutPage() {
     <TrustPage
       eyebrow="Independent public information"
       path="/about/"
-      title="About Jail Atlas"
+      title="About JailAtlas"
       summary={`${BRAND_NAME} is an independently operated information product built to help people verify county custody information without obscuring its official source or age.`}
       sections={[
         {
@@ -59,7 +59,7 @@ export default function AboutPage() {
         {
           heading: "What is left out",
           paragraphs: [
-            "Rosters often carry more than a visitor needs. Jail Atlas does not keep or show dates of birth, home addresses, photos, physical descriptions, or internal ID numbers, even when the official source prints them. Case and warrant numbers are dropped from charge text where they can be separated cleanly.",
+            "Rosters often carry more than a visitor needs. JailAtlas does not keep or show dates of birth, home addresses, photos, physical descriptions, or internal ID numbers, even when the official source prints them. Case and warrant numbers are dropped from charge text where they can be separated cleanly.",
             "Only current custody is kept. When someone no longer appears on the official roster, they leave the page with the next refresh. Older copies of a roster are deleted automatically; only the two most recent complete copies of each source are kept."
           ]
         },

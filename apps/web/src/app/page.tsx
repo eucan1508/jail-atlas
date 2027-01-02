@@ -29,7 +29,7 @@ const homeFaqItems: readonly FaqItem[] = [
   {
     question: "Does JailAtlas include every U.S. county?",
     answer:
-      "No. JailAtlas publishes only county pages whose official source, parser behavior, freshness rules, and public display have passed review."
+      "No. JailAtlas publishes a county only after its official source has been confirmed and automated checks on the copy have passed."
   },
   {
     question: "What is the difference between a current jail roster and recent bookings?",
@@ -156,7 +156,7 @@ export default async function HomePage() {
     <main id="main-content">
       <section className="home-hero site-shell">
         <div className="home-hero__copy">
-          <p className="eyebrow">Evidence before coverage</p>
+          <p className="eyebrow">County jail rosters</p>
           <h1>County jail rosters, clearly sourced.</h1>
           <p>
             Find a county, search its custody records, and see when the information was captured.
@@ -241,8 +241,8 @@ export default async function HomePage() {
               <p className="eyebrow">New in the directory</p>
               <h2 id="recently-added-heading">Recently added county pages</h2>
               <p className="section-lede">
-                Explore the newest reviewed county pages. These dates show when a page joined the
-                directory, not routine roster updates.
+                The newest county pages. These dates show when a page joined the directory, not
+                routine roster updates.
               </p>
             </div>
           </div>
@@ -343,7 +343,7 @@ export default async function HomePage() {
               <p>Search the latest approved current-custody snapshot from the official source.</p>
             </article>
             <article>
-              <h3>Verified local guidance</h3>
+              <h3>Local guidance from official pages</h3>
               <p>
                 Review source-backed contact, visitation, money, communication, and court guidance
                 when it has been published officially.
@@ -432,7 +432,7 @@ export default async function HomePage() {
         <div className="site-shell">
           <div className="section-heading-row">
             <div>
-              <p className="eyebrow">How confidence is earned</p>
+              <p className="eyebrow">Checks</p>
               <h2>How JailAtlas verifies information</h2>
               <p className="section-lede">
                 Rosters are checked by the three steps below, set out in the{" "}
@@ -472,7 +472,7 @@ export default async function HomePage() {
 
       <section className="home-section site-shell action-pair" aria-labelledby="trust-heading">
         <div>
-          <p className="eyebrow">Traceable by design</p>
+          <p className="eyebrow">Method and corrections</p>
           <h2 id="trust-heading">Inspect the method or flag a concern</h2>
           <p>
             Read the publication gates, freshness rules, automation boundaries, and correction

@@ -11,7 +11,7 @@ export const metadata: Metadata = createPageMetadata({
   path: "/find/",
   title: "Find a County Jail Roster",
   description:
-    "Search Jail Atlas by state, county, or city to find an available jail roster. Open a county page to review custody records and the latest capture time.",
+    "Search JailAtlas by state, county, or city to find an available jail roster. Open a county page to review custody records and the latest capture time.",
   index: false
 });
 

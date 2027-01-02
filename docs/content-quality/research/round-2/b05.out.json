@@ -1,1297 +1,1297 @@
 {
-  "arkansas/jefferson-county": {
-    "reachability": [
-      {
-        "url": "https://www.jeffcoso.org/jail",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.jeffcoso.org/faq",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.jeffcoso.org/pay-tickets",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://jeffersoncountyar.gov/government/circuit-clerk",
-        "status": "blocked",
-        "note": "HTTP 403; also 403 on /government/district-courts, /government/prosecuting-attorney, /government/sheriff-s-office, /government/circuit-clerk/obtain-court-records"
-      },
-      {
-        "url": "https://arcourts.gov/directories/circuit-clerks",
-        "status": "timeout",
-        "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
-      }
-    ],
-    "contradictions": [
-      {
-        "published": "The Sheriff's Office accepts a cash bond or a surety bond from a licensed bail bonding company, and generally does not accept a release on recognizance or a property bond.",
-        "official": "As read through the fetch tool's summary of the FAQ: accepted bond methods are cash bonds, surety bonds through a licensed bail bond company, 'and other court-authorized forms'; release on recognizance and property bonds are described as requiring legal requirements and judicial authorization (not as 'generally not accepted'). Wording appears to have been revised; re-read the FAQ bond answer before keeping the published sentence.",
-        "url": "https://www.jeffcoso.org/faq",
-        "level": "D"
-      },
-      {
-        "published": "address: 300 East 2nd Avenue, Pine Bluff, AR 71601 (facility address)",
-        "official": "The jail page gives no street address for the detention center; its footer lists the Sheriff's Office at 410 E. 2nd Avenue, Pine Bluff, AR 71601 (mailing P.O. Box 7837). 300 East 2nd Avenue appears on the FAQ only as the money-order mailing address. Not a direct contradiction, but the jail page does not itself confirm 300 East 2nd Avenue as the facility address.",
-        "url": "https://www.jeffcoso.org/jail",
-        "level": "D"
-      }
-    ],
-    "confirmedCount": 14,
-    "newFacts": [
-      {
-        "topic": "capacity-inspection",
-        "fact": "The Sheriff's Office says the detention center 'successfully completed its 18th consecutive jail inspection' in November 2026 (the page does not name the inspecting body).",
-        "sourceLabel": "Jefferson County Sheriff's Office: Jail",
-        "url": "https://www.jeffcoso.org/jail",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "contact",
-        "fact": "Sheriff's Office main line, answered 24 hours: 870-541-5351. Jail administration fax 870-541-4624; booking fax 870-541-9625. Administrative office hours are Monday-Friday 8am-5pm.",
-        "sourceLabel": "Jefferson County Sheriff's Office: Jail",
-        "url": "https://www.jeffcoso.org/jail",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "programs",
-        "fact": "The Sheriff's Office partners with Exodus.Life to connect eligible detainees who have substance use disorders with recovery and reentry resources; the page does not say how to apply.",
-        "sourceLabel": "Jefferson County Sheriff's Office: Jail",
-        "url": "https://www.jeffcoso.org/jail",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "other",
-        "fact": "The detention center has an on-site medical unit, and chaplains are available to meet with detainees on request and can help contact a detainee's own clergy.",
-        "sourceLabel": "Jefferson County Sheriff's Office: Jail",
-        "url": "https://www.jeffcoso.org/jail",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "visiting",
-        "fact": "Clergy visits are limited to 30 minutes and family members may not accompany clergy; attorney and pretrial-services visits have no standard time limit. Special visits are decided case by case by the sheriff.",
-        "sourceLabel": "Jefferson County Sheriff's Office: FAQ",
-        "url": "https://www.jeffcoso.org/faq",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "bond",
-        "fact": "The Sheriff's Office ticket page says that to post bond you speak with the person in Dispatch. Tickets written in Jefferson County by the Sheriff's Office, Arkansas State Police, Game and Fish or Highway Police can be paid online by credit card at Jeffersoncotix.com.",
-        "sourceLabel": "Jefferson County Sheriff's Office: Pay Tickets Online",
-        "url": "https://www.jeffcoso.org/pay-tickets",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "records",
-        "fact": "Jail and other Sheriff's Office records can be requested under the Arkansas FOIA in person, by phone, mail, fax or email during business hours; inspection is generally free, copy fees cannot exceed actual cost, and the FOIA form is optional.",
-        "sourceLabel": "Jefferson County Sheriff's Office: FAQ",
-        "url": "https://www.jeffcoso.org/faq",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "other",
-        "fact": "Juveniles are held separately at the Jack Jones Juvenile Justice Center (up to 87 detainees); juvenile jail administration is 870-541-8502. Juvenile visits are Saturday (non-contact) and Sunday (contact) 2-4 p.m., 20 minutes per session, none in the first 24 hours.",
-        "sourceLabel": "Jefferson County Sheriff's Office: Jail",
-        "url": "https://www.jeffcoso.org/jail",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "victim-notification",
-        "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
-        "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
-        "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "District Court in Pine Bluff: Division 1 870-541-4646 (PO Box 8747, Pine Bluff 71611); Division 2 at 223 East 3rd Ave., 870-850-7584. Circuit Clerk: 101 West Barraque, Suite 104, Pine Bluff, 870-541-5306.",
-        "sourceLabel": "Search snippets of jeffersoncountyar.gov / arcourts.gov (pages not openable)",
-        "url": "https://www.jeffersoncountyar.gov/government/district-courts",
-        "level": "S",
-        "readOn": "2027-01-02"
-      }
-    ],
-    "notFound": [
-      "letter/mail rules (FAQ 'How to Send Mail' entry covers video visits only)",
-      "inmate phone provider and rates",
-      "property pickup and release hours",
-      "medical co-pay or booking fees",
-      "public defender office (only third-party listings found)",
-      "court first-appearance schedule (county site returns 403)",
-      "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
-      "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
-      "VINE: State page covers all county jails generically; it does not name this county."
-    ]
-  },
-  "arkansas/logan-county": {
-    "reachability": [
-      {
-        "url": "https://www.loganso.com/detention-center-inmate-information",
-        "status": "timeout",
-        "note": "no data within 30s, tried twice"
-      },
-      {
-        "url": "https://www.loganso.com/court-information",
-        "status": "timeout",
-        "note": ""
-      },
-      {
-        "url": "https://www.loganso.com/logan-county-government",
-        "status": "timeout",
-        "note": ""
-      },
-      {
-        "url": "https://arcourts.gov/directories/circuit-clerks",
-        "status": "timeout",
-        "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
-      }
-    ],
-    "contradictions": [],
-    "confirmedCount": 0,
-    "newFacts": [
-      {
-        "topic": "victim-notification",
-        "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
-        "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
-        "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Paris (Northern District) District Court clerk is on the second floor of the Paris courthouse, 25 West Walnut Street, 479-963-3792.",
-        "sourceLabel": "Search snippet of loganso.com court information / arcourts.gov district court directory (pages timed out)",
-        "url": "https://www.loganso.com/court-information",
-        "level": "S",
-        "readOn": "2027-01-02"
-      }
-    ],
-    "notFound": [
-      "everything on loganso.com (site timed out)",
-      "public defender office for Logan County on any official page (only a third-party listing: 111 East Walnut Street, Paris, 479-963-0010, not usable)",
-      "separate county-government website (county pages live on loganso.com)",
-      "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
-      "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
-      "VINE: State page covers all county jails generically; it does not name this county."
-    ]
-  },
-  "arkansas/greene-county": {
-    "reachability": [
-      {
-        "url": "https://www.greenesoar.gov/detention-center",
-        "status": "blocked",
-        "note": "HTTP 403"
-      },
-      {
-        "url": "https://www.greenesoar.gov/faqs",
-        "status": "blocked",
-        "note": "HTTP 403"
-      },
-      {
-        "url": "https://greenecounty.arkansas.gov/circuit-clerk/",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://greenecounty.arkansas.gov/district-clerk/",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://greenecounty.arkansas.gov/public-defender/",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://greenecounty.arkansas.gov/prosecuting-attorney/",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://greenecounty.arkansas.gov/directory",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://greenecounty.arkansas.gov/courts",
-        "status": "not-found",
-        "note": "404"
-      },
-      {
-        "url": "https://www.arcourts.gov/sites/default/files/Greene-County-District-Court_0.pdf",
-        "status": "timeout",
-        "note": ""
-      },
-      {
-        "url": "https://arcourts.gov/directories/circuit-clerks",
-        "status": "timeout",
-        "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
-      }
-    ],
-    "contradictions": [],
-    "confirmedCount": 3,
-    "newFacts": [
-      {
-        "topic": "court",
-        "fact": "Greene County District Court clerk's office (misdemeanors, traffic citations, ordinance violations, civil and small claims): 320 West Court St, Paragould, AR 72450, phone 870-239-7507, fax 870-239-7506, Monday-Friday 8:00 AM-4:30 PM.",
-        "sourceLabel": "Greene County, Arkansas: District Clerk",
-        "url": "https://greenecounty.arkansas.gov/district-clerk/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "fees",
-        "fact": "District Court fines are paid by money order, cashier's check or debit card (4.7% processing fee), online at www.myfinepayment.com, or by phone at 877-591-8768. The office does not currently accept cash or personal checks.",
-        "sourceLabel": "Greene County, Arkansas: District Clerk",
-        "url": "https://greenecounty.arkansas.gov/district-clerk/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Circuit Clerk (keeps the criminal, civil, domestic relations and juvenile case records): 320 West Court St., Paragould, phone 870-239-6330, fax 870-239-3550; open Monday-Friday, with land recording until 4:00 p.m. and other services until 4:30 p.m. Some criminal records can be looked up online through AOC CourtConnect (caseinfo.arcourts.gov).",
-        "sourceLabel": "Greene County, Arkansas: Circuit Clerk",
-        "url": "https://greenecounty.arkansas.gov/circuit-clerk/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "records",
-        "fact": "Circuit Clerk copy fees: certified copy $5, office copies $0.20 per page, faxes $1 per page. Juvenile records are closed to the public.",
-        "sourceLabel": "Greene County, Arkansas: Circuit Clerk",
-        "url": "https://greenecounty.arkansas.gov/circuit-clerk/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "public-defender",
-        "fact": "Greene County Public Defender's Office: 320 West Court St, Paragould, AR 72450, office hours Monday-Friday 8:00 a.m.-2:00 p.m. The page text shows phone 870-565-1805 while its phone link dials 870-239-6379; confirm the number before publishing one.",
-        "sourceLabel": "Greene County, Arkansas: Public Defender's Office",
-        "url": "https://greenecounty.arkansas.gov/public-defender/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "contact",
-        "fact": "Prosecuting Attorney's office: 320 West Court St, Paragould, 870-239-9598, Monday-Friday 8:00 AM-4:30 PM; it has a Victim/Witness Coordinator and a Hot Check Division.",
-        "sourceLabel": "Greene County, Arkansas: Prosecuting Attorney",
-        "url": "https://greenecounty.arkansas.gov/prosecuting-attorney/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "contact",
-        "fact": "The county directory lists the Detention (Jail) line as 870-239-6334 and the Sheriff as 870-239-6343; courthouse main line 870-239-6300.",
-        "sourceLabel": "Greene County, Arkansas: Our Directory",
-        "url": "https://greenecounty.arkansas.gov/directory",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "victim-notification",
-        "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
-        "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
-        "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      }
-    ],
-    "notFound": [
-      "sheriff's own pages (403), so visiting, mail, money, bond facts could not be re-verified",
-      "district court arraignment days/times",
-      "how to apply for a public defender (page FAQ says 'More Info Coming Soon')",
-      "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
-      "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
-      "VINE: State page covers all county jails generically; it does not name this county."
-    ]
-  },
-  "arkansas/cleburne-county": {
-    "reachability": [
-      {
-        "url": "https://www.cleburnearso.gov/detention-center",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.cleburnearso.gov/faqs",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://cleburnecountyar.com/circuit-clerk",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.cleburnecountyar.com/district-judge",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.cleburnecountyar.com/circuit-judges",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.cleburnecountyar.com/sheriff",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.cleburnecountydistrictcourt.com",
-        "status": "not-found",
-        "note": "404; linked from the county district judge page"
-      },
-      {
-        "url": "https://www.arcourts.gov/sites/default/files/Cleburne-County-District-Court_1.pdf",
-        "status": "timeout",
-        "note": ""
-      },
-      {
-        "url": "https://arcourts.gov/directories/circuit-clerks",
-        "status": "timeout",
-        "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
-      }
-    ],
-    "contradictions": [
-      {
-        "published": "There are no in-person visits. Family and friends visit by video, seven days a week from 7 a.m. to 10 p.m.",
-        "official": "The detention center page confirms this, but the same site's FAQ page still says jail visitation is Saturday and Sunday, 9 AM to 4 PM, visitors must be on the inmate's list with ID, 20-minute visits, A-M arranged by Thursday for Saturday and N-Z by Friday for Sunday. The two official pages disagree; the FAQ looks like the older rule.",
-        "url": "https://www.cleburnearso.gov/faqs",
-        "level": "D"
-      },
-      {
-        "published": "Cash can be left at the front counter for an inmate's commissary account",
-        "official": "FAQ page says 'cash or money orders' can be left at the front counter for the commissary account (published text omits money orders; detention page says cash or lobby kiosk).",
-        "url": "https://www.cleburnearso.gov/faqs",
-        "level": "D"
-      }
-    ],
-    "confirmedCount": 15,
-    "newFacts": [
-      {
-        "topic": "fees",
-        "fact": "Inmates are charged co-pays for doctor, nurse and dentist visits and must pay for their own medication and prescriptions.",
-        "sourceLabel": "Cleburne County Sheriff's Office: Detention Center",
-        "url": "https://www.cleburnearso.gov/detention-center",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "property",
-        "fact": "Medication can be brought to the jail for an inmate in its original bottle with a non-expired prescription. The jail's fax number is 501-250-0923.",
-        "sourceLabel": "Cleburne County Sheriff's Office: Detention Center",
-        "url": "https://www.cleburnearso.gov/detention-center",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "programs",
-        "fact": "Some inmates on work release work for the City of Heber Springs and Cleburne County to help pay off fines and court costs.",
-        "sourceLabel": "Cleburne County Sheriff's Office: Detention Center",
-        "url": "https://www.cleburnearso.gov/detention-center",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "bond",
-        "fact": "Besides cash and surety bonds, the FAQ lists release on own recognizance (rare, minor offenses) and Rule 5.2 pretrial release: for misdemeanors at the Sheriff's discretion, for felonies only on the Prosecuting Attorney's recommendation. Bonding-company fees are not refunded and are not applied to fines, costs or restitution.",
-        "sourceLabel": "Cleburne County Sheriff's Office: FAQs",
-        "url": "https://www.cleburnearso.gov/faqs",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "records",
-        "fact": "Jail booking records, warrant records and incident reports are available under the Arkansas FOIA for a nominal copy fee; an FOI request form is required. Fingerprinting for jobs or concealed-carry licenses is done at the jail, subject to staff availability.",
-        "sourceLabel": "Cleburne County Sheriff's Office: FAQs",
-        "url": "https://www.cleburnearso.gov/faqs",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Cleburne County District Court (Judge Lance Wright) is at 922 S 9th Street, Heber Springs, AR 72543; phone 501-362-6585, fax 501-362-4661, office hours Monday-Friday 8:30 am-4:30 pm.",
-        "sourceLabel": "Cleburne County, Arkansas: District Judge",
-        "url": "https://www.cleburnecountyar.com/district-judge",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Circuit Clerk: Cleburne County Courthouse, 301 West Main Street, Heber Springs, (501) 362-8149, Monday-Friday 8:30 am-4:30 pm; circuit case information is looked up at caseinfo.arcourts.gov.",
-        "sourceLabel": "Cleburne County, Arkansas: Circuit Clerk",
-        "url": "https://cleburnecountyar.com/circuit-clerk",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "contact",
-        "fact": "Sheriff's administrative office: 914 South 9th Street, Heber Springs, (501) 362-8143, Monday-Friday 8:30 am-4:30 pm.",
-        "sourceLabel": "Cleburne County, Arkansas: County Sheriff",
-        "url": "https://www.cleburnecountyar.com/sheriff",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "victim-notification",
-        "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
-        "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
-        "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      }
-    ],
-    "notFound": [
-      "public defender office for Cleburne County (sharpcounty.arkansas.gov 16th District defender page now redirects to a state portal page)",
-      "district court arraignment days (calendar is a PDF not opened; court's own site 404)",
-      "inmate phone provider and rates",
-      "release/property pickup hours",
-      "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
-      "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
-      "VINE: State page covers all county jails generically; it does not name this county."
-    ]
-  },
-  "arkansas/faulkner-county": {
-    "reachability": [
-      {
-        "url": "https://www.fcso.ar.gov/jail",
-        "status": "timeout",
-        "note": "no data within 30s on repeated attempts"
-      },
-      {
-        "url": "https://www.fcso.ar.gov/faq",
-        "status": "timeout",
-        "note": "no data within 30s on repeated attempts"
-      },
-      {
-        "url": "https://www.faulknercountyar.gov/government/departments/circuit-clerk/",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.faulknercountyar.gov/government/departments-2/public-defender",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.faulknercountyar.gov/government/departments-2/sheriff",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.faulknercountyar.gov/government/departments-2/prosecuting-attorney",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.faulknercountyar.gov/government/courts/1st-div-circuit",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.conwayarkansas.gov/court",
-        "status": "ok",
-        "note": ""
-      }
-    ],
-    "contradictions": [],
-    "confirmedCount": 5,
-    "newFacts": [
-      {
-        "topic": "public-defender",
-        "fact": "Public defender for Faulkner County: Arkansas Public Defender Commission, Trial Public Defender Division, Twentieth Judicial District (Faulkner, Van Buren and Searcy counties), 1270 Bruce St, Conway, AR 72034, phone 501-450-4975, fax 501-450-4976. Representation is for people a court has found indigent; it is free except for a user fee of up to $400.00 assessed at the start of a case, and an attorney fee may be assessed at the end.",
-        "sourceLabel": "Faulkner County, Arkansas: Public Defender",
-        "url": "https://www.faulknercountyar.gov/government/departments-2/public-defender",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Faulkner County District Court, 810 Parkway St, Conway, AR 72034, phone 501-450-6112, handles misdemeanor and traffic cases for both the City of Conway and Faulkner County. Open Monday-Friday 8:15 a.m.-4:15 p.m.; the building closes for lunch 12:00-1:00 p.m. Monday, Wednesday and Friday and 11:30 a.m.-12:30 p.m. Tuesday and Thursday.",
-        "sourceLabel": "City of Conway: District Court",
-        "url": "https://www.conwayarkansas.gov/court",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "District Court tickets can be paid online at pay.arcourts.gov, and cases can be looked up on CourtConnect (caseinfo.arcourts.gov); both are linked from the court's page.",
-        "sourceLabel": "City of Conway: District Court",
-        "url": "https://www.conwayarkansas.gov/court",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Circuit Clerk deputy clerks for the courts work both at 724 Locust Ave. and at the Justice Building, 510 S. German Lane, Conway, AR 72034; the clerk's page links to caseinfo.arcourts.gov for case searches. Phone 501-450-4911.",
-        "sourceLabel": "Faulkner County, Arkansas: Circuit Clerk",
-        "url": "https://www.faulknercountyar.gov/government/departments/circuit-clerk/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "contact",
-        "fact": "The county lists two 24/7 jail lines: Detention Facility Unit 1 at 501-450-4995 and Unit 2 at 501-328-4160. Sheriff's non-emergency line 501-328-5906; Sheriff's Office at 801 Locust Ave., Conway, open 8:00 AM-4:30 PM Monday-Friday.",
-        "sourceLabel": "Faulkner County, Arkansas: Sheriff",
-        "url": "https://www.faulknercountyar.gov/government/departments-2/sheriff",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "contact",
-        "fact": "Prosecuting Attorney, Twentieth Judicial District: 510 S. German Lane, Conway, AR 72034 (mail PO Box 550, Conway, AR 72033), phone 501-450-4927, 8:00 AM-4:30 PM Monday-Friday; the page links to a Victim Services section.",
-        "sourceLabel": "Faulkner County, Arkansas: Prosecuting Attorney",
-        "url": "https://www.faulknercountyar.gov/government/departments-2/prosecuting-attorney",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Circuit Court First Division (Judge Susan K. Weaver) sits at 510 S. German Lane, Conway; office phone 501-450-4904, 8:00 AM-4:30 PM Monday-Friday.",
-        "sourceLabel": "Faulkner County, Arkansas: 1st Division Circuit",
-        "url": "https://www.faulknercountyar.gov/government/courts/1st-div-circuit",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "victim-notification",
-        "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
-        "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
-        "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      }
-    ],
-    "notFound": [
-      "sheriff's own pages (timed out), so published jail facts could not be re-verified",
-      "which circuit divisions hear criminal cases and first-appearance schedule",
-      "district court arraignment days",
-      "note: published FAQ says Unit One is reached via 501-450-4914 then press 3; county page gives a direct Unit 1 line 501-450-4995 (not a contradiction of the sheriff page, which was unreachable, but worth adding)",
-      "search results indicate a second county page (faulknercountyar.gov/?p=407) with different public defender details; not opened",
-      "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
-      "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
-      "VINE: State page covers all county jails generically; it does not name this county."
-    ]
-  },
-  "arkansas/hot-spring-county": {
-    "reachability": [
-      {
-        "url": "https://www.hotspringcountysoar.gov/jail",
-        "status": "timeout",
-        "note": "no data within 30s on repeated attempts"
-      },
-      {
-        "url": "https://www.hotspringcountysoar.gov/faq",
-        "status": "timeout",
-        "note": "no data within 30s on repeated attempts"
-      },
-      {
-        "url": "https://www.hotspringcountysoar.gov/fines",
-        "status": "timeout",
-        "note": ""
-      },
-      {
-        "url": "https://hotspringcounty.org/circuit-clerk/",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://hotspringcounty.org/county-sheriff/",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://hotspringcounty.org/circuit-judge/",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://doc.arkansas.gov/locations/malvern-drug-court/",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://arcourts.gov/directories/circuit-clerks",
-        "status": "timeout",
-        "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
-      }
-    ],
-    "contradictions": [],
-    "confirmedCount": 3,
-    "newFacts": [
-      {
-        "topic": "court",
-        "fact": "Hot Spring County is in the 7th Judicial District with Grant County. Circuit Judge Division 1 (Hon. Margaret Dobson) is at 210 Locust St., Malvern, AR 72104, (501) 337-7651; Division 2 (Hon. Stephen Shirron) is at 101 West Center Street, Room 109, Sheridan, AR 72150, (870) 942-7818.",
-        "sourceLabel": "Hot Spring County, Arkansas: Circuit Judge",
-        "url": "https://hotspringcounty.org/circuit-judge/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Circuit Clerk (clerk of the Circuit and Juvenile Courts; keeps circuit case files and dockets): 210 Locust St., Malvern, AR 72104, (501) 332-2281.",
-        "sourceLabel": "Hot Spring County, Arkansas: Circuit Clerk",
-        "url": "https://hotspringcounty.org/circuit-clerk/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "contact",
-        "fact": "Sheriff's administrative office (where 30CR felony fines are paid): 215 East Highland Ave., Suite 119, Malvern, AR 72104, (501) 332-3671, Monday-Friday 8:00 AM-4:30 PM.",
-        "sourceLabel": "Hot Spring County, Arkansas: County Sheriff",
-        "url": "https://hotspringcounty.org/county-sheriff/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "programs",
-        "fact": "The state Division of Community Correction's Malvern Office and Drug Court is at 127 W Page, Malvern, AR 72104, (501) 337-7973; hours 8:00 am-4:30 pm Tuesday-Friday and 7:00 am-7:00 pm Mondays.",
-        "sourceLabel": "Arkansas Department of Corrections: Malvern Office and Drug Court",
-        "url": "https://doc.arkansas.gov/locations/malvern-drug-court/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "victim-notification",
-        "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
-        "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
-        "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "fees",
-        "fact": "District Court (misdemeanor/traffic) fines can be paid in person with cash, cashier's check or money order at the District Court building, 305 Locust St. Ste #3, Malvern, or online by card at https://pay.arcourts.gov/pay.",
-        "sourceLabel": "Search snippet of Hot Spring County Sheriff's Office FAQ (page timed out)",
-        "url": "https://www.hotspringcountysoar.gov/faq",
-        "level": "S",
-        "readOn": "2027-01-02"
-      }
-    ],
-    "notFound": [
-      "visiting days/hours and rules",
-      "mail rules and inmate phone provider",
-      "how bond is paid",
-      "jail capacity",
-      "public defender office on an official page",
-      "district court session days",
-      "circuit clerk hours",
-      "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
-      "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
-      "VINE: State page covers all county jails generically; it does not name this county."
-    ]
-  },
-  "arkansas/baxter-county": {
-    "reachability": [
-      {
-        "url": "https://www.baxtercountysheriff.com/jail",
-        "status": "blocked",
-        "note": "HTTP 403"
-      },
-      {
-        "url": "https://www.baxtercountysheriff.com/faq",
-        "status": "blocked",
-        "note": "HTTP 403"
-      },
-      {
-        "url": "https://www.baxtercountysheriff.com/contact-us",
-        "status": "blocked",
-        "note": "HTTP 403"
-      },
-      {
-        "url": "https://www.baxtercountyar.gov/contact_us.php",
-        "status": "timeout",
-        "note": "also baxtercountyar.gov home and judicial_judges.php; no data within 30s on repeated attempts"
-      },
-      {
-        "url": "https://www.mountainhomear.gov/district-court",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://marioncounty.arkansas.gov/court",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://arcourts.gov/directories/circuit-clerks",
-        "status": "timeout",
-        "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
-      }
-    ],
-    "contradictions": [],
-    "confirmedCount": 0,
-    "newFacts": [
-      {
-        "topic": "public-defender",
-        "fact": "The public defender office for the Fourteenth Judicial District (Baxter, Boone, Marion and Newton counties) is at 301 East 6th Street, Ste 182, Mountain Home, Arkansas 72653, phone 870-424-2907. After arraignment the defendant must call that office to set up a meeting with the attorney; the page warns a judge may revoke bond if the defendant does not meet with the attorney.",
-        "sourceLabel": "Marion County, Arkansas: General Court Information (Fourteenth Judicial District)",
-        "url": "https://marioncounty.arkansas.gov/court",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "District Court in Mountain Home (District Judge Jodi Carney): 301 East 6th St., Suite 130, Mountain Home, AR 72653, office 870.425.3140, fax 870.425.8470. The city page describes it as handling traffic offenses and criminal misdemeanors, civil cases up to $25,000 and small claims up to $5,000.",
-        "sourceLabel": "City of Mountain Home: District Court",
-        "url": "https://www.mountainhomear.gov/district-court",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "victim-notification",
-        "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
-        "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
-        "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Circuit/County Clerk: 1 East 7th Street, Suite 103, Mountain Home, 870-425-3475.",
-        "sourceLabel": "Search snippet of baxtercountyar.gov clerk page (site timed out)",
-        "url": "https://www.baxtercountyar.gov/clerk.php",
-        "level": "S",
-        "readOn": "2027-01-02"
-      }
-    ],
-    "notFound": [
-      "sheriff's pages (403), so no published statement could be re-verified",
-      "mail rules and inmate phone instructions",
-      "jail capacity from an official source",
-      "district court clerk hours and court days",
-      "how fines are paid at district court",
-      "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
-      "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
-      "VINE: State page covers all county jails generically; it does not name this county."
-    ]
-  },
-  "arkansas/st-francis-county": {
-    "reachability": [
-      {
-        "url": "https://www.stfranciscountysheriff.org/detention-center",
-        "status": "timeout",
-        "note": "no data within 30s on repeated attempts"
-      },
-      {
-        "url": "https://www.stfranciscountysheriff.org/faq",
-        "status": "timeout",
-        "note": "no data within 30s on repeated attempts"
-      },
-      {
-        "url": "https://stfranciscountyar.gov/?p=71",
-        "status": "ok",
-        "note": "Circuit Clerk page"
-      },
-      {
-        "url": "https://stfranciscountyar.gov/departments/district-court/",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://stfranciscountyar.gov/departments/sheriff/",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://arcourts.gov/directories/circuit-clerks",
-        "status": "timeout",
-        "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
-      }
-    ],
-    "contradictions": [],
-    "confirmedCount": 4,
-    "newFacts": [
-      {
-        "topic": "court",
-        "fact": "St. Francis County District Court is in the District Court Building behind the county courthouse, 615 East Cross, Forrest City, AR 72335, phone (870) 261-1410. Office hours: Monday-Thursday 8:00 a.m.-4:00 p.m., Friday 8:00 a.m.-3:00 p.m.",
-        "sourceLabel": "St. Francis County, Arkansas: District Court",
-        "url": "https://stfranciscountyar.gov/departments/district-court/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "District Court schedule: plea and arraignment on Fridays at 9:00 a.m.; trials on Mondays and Wednesdays at 1:00 p.m.",
-        "sourceLabel": "St. Francis County, Arkansas: District Court",
-        "url": "https://stfranciscountyar.gov/departments/district-court/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "fees",
-        "fact": "District Court fines can be paid online at www.myfinepayment.com or by mail to District Court, 615 East Cross, Forrest City, AR 72335, with a money order or cashier's check payable to DISTRICT COURT; no personal checks.",
-        "sourceLabel": "St. Francis County, Arkansas: District Court",
-        "url": "https://stfranciscountyar.gov/departments/district-court/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Circuit Clerk: phone (870) 261-1715, fax (870) 261-1723, Monday-Friday 8:00 a.m.-4:30 p.m.; mailing address P.O. Box 1775, Forrest City, AR 72336-2924 (courthouse at 313 S Izard St). The office cannot give legal advice and refers people to Legal Aid of Arkansas at 1-800-952-9243.",
-        "sourceLabel": "St. Francis County, Arkansas: Circuit Clerk",
-        "url": "https://stfranciscountyar.gov/?p=71",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "contact",
-        "fact": "The county lists the jail at 870-633-2611 and the Sheriff's administrative office at 870-261-1795 (313 South Izard Ste. 10, Forrest City, AR 72336), open Monday-Friday 8:00 a.m.-4:30 p.m.",
-        "sourceLabel": "St. Francis County, Arkansas: Sheriff",
-        "url": "https://stfranciscountyar.gov/departments/sheriff/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "victim-notification",
-        "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
-        "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
-        "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      }
-    ],
-    "notFound": [
-      "sheriff's own pages (timed out), so visiting, mail and capacity statements could not be re-verified",
-      "online commissary deposit service",
-      "inmate phone provider and letter rules",
-      "public defender office on an official page",
-      "note: the county Circuit Clerk page labels 870-633-2611 as 'Main Courthouse' while the county Sheriff page labels it the jail",
-      "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
-      "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
-      "VINE: State page covers all county jails generically; it does not name this county."
-    ]
-  },
-  "arkansas/mississippi-county": {
-    "reachability": [
-      {
-        "url": "https://www.mississippicountysheriffar.org/faqs",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.mississippicountysheriffar.org/detention-center",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.mississippicountyar.org/circuit-clerk",
-        "status": "timeout",
-        "note": "mississippicountyar.org pages (circuit-clerk, county-clerk, mopages.php?id=90, upages.php?id=59): no data within 30s on repeated attempts"
-      },
-      {
-        "url": "https://www.cityofblytheville.gov/government/district-court",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://arcourts.gov/directories/circuit-clerks",
-        "status": "timeout",
-        "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
-      }
-    ],
-    "contradictions": [
-      {
-        "published": "The Sheriff's Office charges a $20 fee, set by state law, for taking and entering each bail bond, and accepts cash, money orders, and credit or debit cards (cards carry a 2.49% fee).",
-        "official": "Figures match, but on the FAQ the $20.00 'taking and entering every bail or delivery bond' line sits in the statutory sheriff's fee list (ACA 21-6-307), and the cash/money order/card with 2.49% convenience fee sentence describes how the office's fees and services are paid. The page does not say bond amounts themselves can be paid by card. Reword so it does not imply bail can be posted by card.",
-        "url": "https://www.mississippicountysheriffar.org/faqs",
-        "level": "D"
-      },
-      {
-        "published": "Send them through Smart Inmate",
-        "official": "FAQ text names smartinmate.com but the link on the page points to smartjailmail.com; confirm which address to publish.",
-        "url": "https://www.mississippicountysheriffar.org/faqs",
-        "level": "D"
-      }
-    ],
-    "confirmedCount": 22,
-    "newFacts": [
-      {
-        "topic": "property",
-        "fact": "Property is picked up at the reception desk in the administrative offices. To check whether the jail is holding property for you, call 870-658-2242 or 870-762-2243, Monday-Friday 8:00 AM-4:00 PM.",
-        "sourceLabel": "Mississippi County Sheriff's Office: FAQs",
-        "url": "https://www.mississippicountysheriffar.org/faqs",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "other",
-        "fact": "Medical care in the jail is provided by a contracted medical service that handles nurse calls and medications, and a doctor visits weekly. Detainees have access to TVs, phones, church services, visitation, a law library and yard call.",
-        "sourceLabel": "Mississippi County Sheriff's Office: Detention Center",
-        "url": "https://www.mississippicountysheriffar.org/detention-center",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "fees",
-        "fact": "Sheriff's Office service fees: incident report $3.00, accident report $10.00, in-house background check $5.00, fingerprints $15.00 (Fridays only, during business hours). Serving a warrant or order of arrest carries a $50.00 statutory fee.",
-        "sourceLabel": "Mississippi County Sheriff's Office: FAQs",
-        "url": "https://www.mississippicountysheriffar.org/faqs",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "contact",
-        "fact": "Sheriff's administrative office hours are Monday-Friday 8:00 AM-4:00 PM. Jury recorder lines: Blytheville 870-762-2352, Osceola 870-563-6471.",
-        "sourceLabel": "Mississippi County Sheriff's Office: FAQs",
-        "url": "https://www.mississippicountysheriffar.org/faqs",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Mississippi County District Court in Blytheville (Hon. Shannon Langston): 121 N 2nd St, Blytheville, AR 72315, phone 870-763-7513, fax 870-762-0433. Court is held Monday through Thursday, and felony probable cause hearings are held daily. Its posted city dockets do not include people in custody.",
-        "sourceLabel": "City of Blytheville: District Court",
-        "url": "https://www.cityofblytheville.gov/government/district-court",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "victim-notification",
-        "fact": "The Sheriff's Office home page links directly to VINELink (vinelink.com) for custody notifications. Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
-        "sourceLabel": "Mississippi County Sheriff's Office: home page; ACIC Offender Tracking",
-        "url": "https://www.mississippicountysheriffar.org/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Circuit Clerk phones: Blytheville (870) 762-2332, Osceola (870) 563-2683; county offices open Monday-Friday 9:00 a.m.-4:30 p.m.",
-        "sourceLabel": "Search snippet of mississippicountyar.org directory (site timed out)",
-        "url": "https://mississippicountyar.org/mopages.php?id=90",
-        "level": "S",
-        "readOn": "2027-01-02"
-      }
-    ],
-    "notFound": [
-      "jail capacity (detention page gives only 2018 counts: high 162, low 106, average 130)",
-      "inmate phone provider and rates",
-      "how and where bail itself is paid",
-      "public defender office on an official page",
-      "Osceola district court details",
-      "note: published courts.note gives Osceola office phone 870-563-6471, which the Sheriff FAQ lists as the Osceola jury recorder line; a search snippet of the county directory gives the Osceola circuit clerk as (870) 563-2683 - needs checking once arcourts.gov/mississippicountyar.org are reachable",
-      "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
-      "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
-      "VINE: State page covers all county jails generically; it does not name this county."
-    ]
-  },
-  "arkansas/randolph-county": {
-    "reachability": [
-      {
-        "url": "https://www.randolphcountysheriff.org/faqs",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.randolphcountysheriff.org/jail-communications",
-        "status": "ok",
-        "note": "page body is two linked PDFs, both opened: plugins/show_image.php?id=350 (rates) and ?id=355 (mail guidelines)"
-      },
-      {
-        "url": "https://www.randolphcountysheriff.org/jail",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.randolphcountysheriff.org/detention-center",
-        "status": "not-found",
-        "note": "404"
-      },
-      {
-        "url": "https://arcourts.gov/directories/circuit-clerks",
-        "status": "timeout",
-        "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
-      }
-    ],
-    "contradictions": [
-      {
-        "published": "Since May 2025, inmates have used wall phones and handheld tablets from NCIC Inmate Communications for calls, video visits, messages, and education programs.",
-        "official": "The two NCIC PDFs confirm phones in each housing area, handheld tablets, calls, video visits and messaging, and a May 28, 2025 start date for the mail change. Neither PDF text mentions education programs (two NCIC images on the page were not readable).",
-        "url": "https://www.randolphcountysheriff.org/plugins/show_image.php?id=350",
-        "level": "D"
-      }
-    ],
-    "confirmedCount": 18,
-    "newFacts": [
-      {
-        "topic": "phone",
-        "fact": "Calls to Mexico and Canada cost $0.25 a minute and other international calls $0.35 a minute; there are no connection fees. Inmates get phone access once booking is complete.",
-        "sourceLabel": "Randolph County Sheriff's Office: NCIC Prepaid Communication Services (PDF)",
-        "url": "https://www.randolphcountysheriff.org/plugins/show_image.php?id=350",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "phone",
-        "fact": "Text messages to an inmate cost $0.25 each and picture or video messages $0.35 each, with no limit on how many can be sent. Accounts are created at https://account.ncic.com (Spanish: https://cuenta.ncic.com) or by calling 1-800-943-2189.",
-        "sourceLabel": "Randolph County Sheriff's Office: NCIC Prepaid Communication Services (PDF)",
-        "url": "https://www.randolphcountysheriff.org/plugins/show_image.php?id=350",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "mail",
-        "fact": "Medical mail, like legal mail, goes to the jail at 1510 Pace Rd, Pocahontas, AR 72455, not to Longview. Magazines, newspapers, books and bulk mail are also not accepted at the Longview box and must be sent to the facility under its mail guidelines. Mail over 5 pages is returned to the sender.",
-        "sourceLabel": "Randolph County Sheriff's Office: Inmate Mail Important Update (PDF)",
-        "url": "https://www.randolphcountysheriff.org/plugins/show_image.php?id=355",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "mail",
-        "fact": "The Longview mailing address took effect May 28, 2025. Mail must fit within 8.5 by 11 inches, and anything sent to PO Box 591 is destroyed after scanning and is never returned or reimbursed.",
-        "sourceLabel": "Randolph County Sheriff's Office: Inmate Mail Important Update (PDF)",
-        "url": "https://www.randolphcountysheriff.org/plugins/show_image.php?id=355",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "contact",
-        "fact": "Sheriff's administrative office hours are Monday-Friday 8:00 a.m.-4:30 p.m.; the jail page names a Jail Administrator and gives 870-892-8888 as the 24-hour line.",
-        "sourceLabel": "Randolph County Sheriff's Office: Jail",
-        "url": "https://www.randolphcountysheriff.org/jail",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "records",
-        "fact": "Jail booking records and warrant records can be requested from the Sheriff's Office under the Arkansas FOIA for a nominal fee; it cannot release ACIC/NCIC criminal histories, which come from the Arkansas State Police Identification Bureau.",
-        "sourceLabel": "Randolph County Sheriff's Office: FAQs",
-        "url": "https://www.randolphcountysheriff.org/faqs",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "bond",
-        "fact": "Body attachments (usually child-support orders) can be served anywhere in Arkansas.",
-        "sourceLabel": "Randolph County Sheriff's Office: FAQs",
-        "url": "https://www.randolphcountysheriff.org/faqs",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "victim-notification",
-        "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
-        "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
-        "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Randolph County District Court is listed at 1510 Pace Road, Pocahontas (the same address as the Sheriff's Office), phone 870-892-4033.",
-        "sourceLabel": "Search snippet of arcourts.gov district court directory (page timed out)",
-        "url": "https://www.arcourts.gov/directories/district-courts?page=16",
-        "level": "S",
-        "readOn": "2027-01-02"
-      }
-    ],
-    "notFound": [
-      "on-site visiting hours",
-      "commissary deposit method",
-      "bond payment instructions",
-      "jail capacity",
-      "public defender office on an official page",
-      "a Randolph County government website with court pages",
-      "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
-      "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
-      "VINE: State page covers all county jails generically; it does not name this county."
-    ]
-  },
-  "arkansas/hempstead-county": {
-    "reachability": [
-      {
-        "url": "https://www.hempsteadcountysheriff.org/detention-center",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.hempsteadcountysheriff.org/visitation",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.hempsteadcountysheriff.org/roster-choose",
-        "status": "not-checked",
-        "note": "roster page deliberately not opened (no individual inmate data collected); the published claim that the roster shows bond per booking is unverified"
-      },
-      {
-        "url": "https://www.hempsteadcountysheriff.org/faqs",
-        "status": "not-found",
-        "note": "404; site has no FAQ page"
-      },
-      {
-        "url": "https://hempsteadcountyar.com/circuit-clerk/",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://hempsteadcountyar.com/district-court/",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://hempsteadcountyar.com/county-sheriff/",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://arcourts.gov/directories/circuit-clerks",
-        "status": "timeout",
-        "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
-      }
-    ],
-    "contradictions": [
-      {
-        "published": "Video visits also let relatives under 18 see someone in the jail, which the old in-person rules did not allow. / FAQ: 'Yes, by video. The Sheriff's Office says video visits let family members under 18 see an inmate'",
-        "official": "The visitation page is an announcement written in the future tense: current policy bars visitors under 18 and video visitation 'will' let family members under 18 visit. It supports the published claim only as the stated intent of the system, not as a confirmed current rule.",
-        "url": "https://www.hempsteadcountysheriff.org/visitation",
-        "level": "D"
-      },
-      {
-        "published": "courts: Hempstead County Circuit Court, Circuit Clerk, address 200 E 3rd Street, Hope, AR 71801",
-        "official": "The county's own Circuit Clerk page gives only a mailing address, PO Box 1420, Hope, AR 71802, and gives 200 E 3rd, Hope as the District Court's address. A search snippet of the arcourts.gov directory shows the circuit clerk at 400 S. Washington Street. The published street address for the circuit clerk is not confirmed by the county page.",
-        "url": "https://hempsteadcountyar.com/circuit-clerk/",
-        "level": "D"
-      }
-    ],
-    "confirmedCount": 11,
-    "newFacts": [
-      {
-        "topic": "court",
-        "fact": "Hempstead County District Court: 200 E 3rd, Hope, AR 71801, phone (870) 777-2525, fax (870) 777-7830. It handles misdemeanor and traffic cases for both the City of Hope and Hempstead County, preliminary felony matters, and civil claims under $25,000.",
-        "sourceLabel": "Hempstead County, Arkansas: District Court",
-        "url": "https://hempsteadcountyar.com/district-court/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Circuit Clerk: phone (870) 777-2384, fax (870) 777-7827, mail PO Box 1420, Hope, AR 71802, open Monday-Friday 8am-4pm. The office collects circuit court fines and fees, which can be mailed, hand-delivered, or paid online at myfinepayment.com.",
-        "sourceLabel": "Hempstead County, Arkansas: Circuit Clerk",
-        "url": "https://hempsteadcountyar.com/circuit-clerk/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "other",
-        "fact": "The jail has an in-house medical area used by a staff physician and a nurse practitioner, and an in-house kitchen staffed by a cook and state Act 309 inmates.",
-        "sourceLabel": "Hempstead County Sheriff's Office: Detention Center",
-        "url": "https://www.hempsteadcountysheriff.org/detention-center",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "other",
-        "fact": "Besides pretrial detainees and county sentences, the jail holds people on parole and probation holds, people sentenced by municipal courts in the county, and people held for other agencies.",
-        "sourceLabel": "Hempstead County Sheriff's Office: Detention Center",
-        "url": "https://www.hempsteadcountysheriff.org/detention-center",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "contact",
-        "fact": "The Sheriff's Office line 870-777-6727 is answered 24 hours; administrative office hours are Monday-Friday 8:00 am-4:00 pm.",
-        "sourceLabel": "Hempstead County Sheriff's Office: Detention Center",
-        "url": "https://www.hempsteadcountysheriff.org/detention-center",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "victim-notification",
-        "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
-        "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
-        "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      }
-    ],
-    "notFound": [
-      "commissary/money deposit method",
-      "mail rules",
-      "how bonds are paid",
-      "video visit cost",
-      "public defender office (state job posting for Hope was closed and gave no office details)",
-      "district court hours and session days",
-      "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
-      "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
-      "VINE: State page covers all county jails generically; it does not name this county."
-    ]
-  },
-  "arkansas/izard-county": {
-    "reachability": [
-      {
-        "url": "https://www.izardcountysheriff.org/detention-dispatch-center",
-        "status": "timeout",
-        "note": "with and without www; no data within 30s on repeated attempts"
-      },
-      {
-        "url": "https://www.izardcountysheriff.org/roster-choose",
-        "status": "timeout",
-        "note": "same host"
-      },
-      {
-        "url": "https://www.izardcountyar.org/circuit-county-clerk",
-        "status": "timeout",
-        "note": "no data within 30s on repeated attempts"
-      },
-      {
-        "url": "https://arcourts.gov/directories/circuit-clerks",
-        "status": "timeout",
-        "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
-      }
-    ],
-    "contradictions": [],
-    "confirmedCount": 0,
-    "newFacts": [
-      {
-        "topic": "victim-notification",
-        "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
-        "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
-        "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "capacity-inspection",
-        "fact": "The detention center is described as a long-term lockup with a capacity of 34 inmates and four state 309 inmates; the Sheriff's Department and the District Clerk are in the same facility.",
-        "sourceLabel": "Search snippet of Izard County Sheriff: Detention & Dispatch Center (page timed out)",
-        "url": "https://izardcountysheriff.org/detention-dispatch-center",
-        "level": "S",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Izard County District Court in Melbourne is listed at PO Box 337, phone 870-368-4390.",
-        "sourceLabel": "Search snippet (third-party listing quoting arcourts.gov directory; official page timed out)",
-        "url": "https://arcourts.gov/directories/district-courts?page=8",
-        "level": "S",
-        "readOn": "2027-01-02"
-      }
-    ],
-    "notFound": [
-      "all sheriff and county pages (timed out), so nothing could be verified or added at [D] level",
-      "commissary deposit method",
-      "mail and phone rules",
-      "bond payment",
-      "public defender office (16th Judicial District page on sharpcounty.arkansas.gov now redirects to a state portal page)",
-      "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
-      "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
-      "VINE: State page covers all county jails generically; it does not name this county."
-    ]
-  }
+ "arkansas/jefferson-county": {
+  "reachability": [
+   {
+    "url": "https://www.jeffcoso.org/jail",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.jeffcoso.org/faq",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.jeffcoso.org/pay-tickets",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://jeffersoncountyar.gov/government/circuit-clerk",
+    "status": "blocked",
+    "note": "HTTP 403; also 403 on /government/district-courts, /government/prosecuting-attorney, /government/sheriff-s-office, /government/circuit-clerk/obtain-court-records"
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
+   }
+  ],
+  "contradictions": [
+   {
+    "published": "The Sheriff's Office accepts a cash bond or a surety bond from a licensed bail bonding company, and generally does not accept a release on recognizance or a property bond.",
+    "official": "As read through the fetch tool's summary of the FAQ: accepted bond methods are cash bonds, surety bonds through a licensed bail bond company, 'and other court-authorized forms'; release on recognizance and property bonds are described as requiring legal requirements and judicial authorization (not as 'generally not accepted'). Wording appears to have been revised; re-read the FAQ bond answer before keeping the published sentence.",
+    "url": "https://www.jeffcoso.org/faq",
+    "level": "D"
+   },
+   {
+    "published": "address: 300 East 2nd Avenue, Pine Bluff, AR 71601 (facility address)",
+    "official": "The jail page gives no street address for the detention center; its footer lists the Sheriff's Office at 410 E. 2nd Avenue, Pine Bluff, AR 71601 (mailing P.O. Box 7837). 300 East 2nd Avenue appears on the FAQ only as the money-order mailing address. Not a direct contradiction, but the jail page does not itself confirm 300 East 2nd Avenue as the facility address.",
+    "url": "https://www.jeffcoso.org/jail",
+    "level": "D"
+   }
+  ],
+  "confirmedCount": 14,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Sheriff's Office says the detention center 'successfully completed its 18th consecutive jail inspection' in November 2026 (the page does not name the inspecting body).",
+    "sourceLabel": "Jefferson County Sheriff's Office: Jail",
+    "url": "https://www.jeffcoso.org/jail",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Sheriff's Office main line, answered 24 hours: 870-541-5351. Jail administration fax 870-541-4624; booking fax 870-541-9625. Administrative office hours are Monday-Friday 8am-5pm.",
+    "sourceLabel": "Jefferson County Sheriff's Office: Jail",
+    "url": "https://www.jeffcoso.org/jail",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "programs",
+    "fact": "The Sheriff's Office partners with Exodus.Life to connect eligible detainees who have substance use disorders with recovery and reentry resources; the page does not say how to apply.",
+    "sourceLabel": "Jefferson County Sheriff's Office: Jail",
+    "url": "https://www.jeffcoso.org/jail",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "other",
+    "fact": "The detention center has an on-site medical unit, and chaplains are available to meet with detainees on request and can help contact a detainee's own clergy.",
+    "sourceLabel": "Jefferson County Sheriff's Office: Jail",
+    "url": "https://www.jeffcoso.org/jail",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "visiting",
+    "fact": "Clergy visits are limited to 30 minutes and family members may not accompany clergy; attorney and pretrial-services visits have no standard time limit. Special visits are decided case by case by the sheriff.",
+    "sourceLabel": "Jefferson County Sheriff's Office: FAQ",
+    "url": "https://www.jeffcoso.org/faq",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "The Sheriff's Office ticket page says that to post bond you speak with the person in Dispatch. Tickets written in Jefferson County by the Sheriff's Office, Arkansas State Police, Game and Fish or Highway Police can be paid online by credit card at Jeffersoncotix.com.",
+    "sourceLabel": "Jefferson County Sheriff's Office: Pay Tickets Online",
+    "url": "https://www.jeffcoso.org/pay-tickets",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Jail and other Sheriff's Office records can be requested under the Arkansas FOIA in person, by phone, mail, fax or email during business hours; inspection is generally free, copy fees cannot exceed actual cost, and the FOIA form is optional.",
+    "sourceLabel": "Jefferson County Sheriff's Office: FAQ",
+    "url": "https://www.jeffcoso.org/faq",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "other",
+    "fact": "Juveniles are held separately at the Jack Jones Juvenile Justice Center (up to 87 detainees); juvenile jail administration is 870-541-8502. Juvenile visits are Saturday (non-contact) and Sunday (contact) 2-4 p.m., 20 minutes per session, none in the first 24 hours.",
+    "sourceLabel": "Jefferson County Sheriff's Office: Jail",
+    "url": "https://www.jeffcoso.org/jail",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
+    "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
+    "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "District Court in Pine Bluff: Division 1 870-541-4646 (PO Box 8747, Pine Bluff 71611); Division 2 at 223 East 3rd Ave., 870-850-7584. Circuit Clerk: 101 West Barraque, Suite 104, Pine Bluff, 870-541-5306.",
+    "sourceLabel": "Search snippets of jeffersoncountyar.gov / arcourts.gov (pages not openable)",
+    "url": "https://www.jeffersoncountyar.gov/government/district-courts",
+    "level": "S",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "letter/mail rules (FAQ 'How to Send Mail' entry covers video visits only)",
+   "inmate phone provider and rates",
+   "property pickup and release hours",
+   "medical co-pay or booking fees",
+   "public defender office (only third-party listings found)",
+   "court first-appearance schedule (county site returns 403)",
+   "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
+   "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
+   "VINE: State page covers all county jails generically; it does not name this county."
+  ]
+ },
+ "arkansas/logan-county": {
+  "reachability": [
+   {
+    "url": "https://www.loganso.com/detention-center-inmate-information",
+    "status": "timeout",
+    "note": "no data within 30s, tried twice"
+   },
+   {
+    "url": "https://www.loganso.com/court-information",
+    "status": "timeout",
+    "note": ""
+   },
+   {
+    "url": "https://www.loganso.com/logan-county-government",
+    "status": "timeout",
+    "note": ""
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "victim-notification",
+    "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
+    "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
+    "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Paris (Northern District) District Court clerk is on the second floor of the Paris courthouse, 25 West Walnut Street, 479-963-3792.",
+    "sourceLabel": "Search snippet of loganso.com court information / arcourts.gov district court directory (pages timed out)",
+    "url": "https://www.loganso.com/court-information",
+    "level": "S",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "everything on loganso.com (site timed out)",
+   "public defender office for Logan County on any official page (only a third-party listing: 111 East Walnut Street, Paris, 479-963-0010, not usable)",
+   "separate county-government website (county pages live on loganso.com)",
+   "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
+   "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
+   "VINE: State page covers all county jails generically; it does not name this county."
+  ]
+ },
+ "arkansas/greene-county": {
+  "reachability": [
+   {
+    "url": "https://www.greenesoar.gov/detention-center",
+    "status": "blocked",
+    "note": "HTTP 403"
+   },
+   {
+    "url": "https://www.greenesoar.gov/faqs",
+    "status": "blocked",
+    "note": "HTTP 403"
+   },
+   {
+    "url": "https://greenecounty.arkansas.gov/circuit-clerk/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://greenecounty.arkansas.gov/district-clerk/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://greenecounty.arkansas.gov/public-defender/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://greenecounty.arkansas.gov/prosecuting-attorney/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://greenecounty.arkansas.gov/directory",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://greenecounty.arkansas.gov/courts",
+    "status": "not-found",
+    "note": "404"
+   },
+   {
+    "url": "https://www.arcourts.gov/sites/default/files/Greene-County-District-Court_0.pdf",
+    "status": "timeout",
+    "note": ""
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 3,
+  "newFacts": [
+   {
+    "topic": "court",
+    "fact": "Greene County District Court clerk's office (misdemeanors, traffic citations, ordinance violations, civil and small claims): 320 West Court St, Paragould, AR 72450, phone 870-239-7507, fax 870-239-7506, Monday-Friday 8:00 AM-4:30 PM.",
+    "sourceLabel": "Greene County, Arkansas: District Clerk",
+    "url": "https://greenecounty.arkansas.gov/district-clerk/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "District Court fines are paid by money order, cashier's check or debit card (4.7% processing fee), online at www.myfinepayment.com, or by phone at 877-591-8768. The office does not currently accept cash or personal checks.",
+    "sourceLabel": "Greene County, Arkansas: District Clerk",
+    "url": "https://greenecounty.arkansas.gov/district-clerk/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Circuit Clerk (keeps the criminal, civil, domestic relations and juvenile case records): 320 West Court St., Paragould, phone 870-239-6330, fax 870-239-3550; open Monday-Friday, with land recording until 4:00 p.m. and other services until 4:30 p.m. Some criminal records can be looked up online through AOC CourtConnect (caseinfo.arcourts.gov).",
+    "sourceLabel": "Greene County, Arkansas: Circuit Clerk",
+    "url": "https://greenecounty.arkansas.gov/circuit-clerk/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Circuit Clerk copy fees: certified copy $5, office copies $0.20 per page, faxes $1 per page. Juvenile records are closed to the public.",
+    "sourceLabel": "Greene County, Arkansas: Circuit Clerk",
+    "url": "https://greenecounty.arkansas.gov/circuit-clerk/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Greene County Public Defender's Office: 320 West Court St, Paragould, AR 72450, office hours Monday-Friday 8:00 a.m.-2:00 p.m. The page text shows phone 870-565-1805 while its phone link dials 870-239-6379; confirm the number before publishing one.",
+    "sourceLabel": "Greene County, Arkansas: Public Defender's Office",
+    "url": "https://greenecounty.arkansas.gov/public-defender/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Prosecuting Attorney's office: 320 West Court St, Paragould, 870-239-9598, Monday-Friday 8:00 AM-4:30 PM; it has a Victim/Witness Coordinator and a Hot Check Division.",
+    "sourceLabel": "Greene County, Arkansas: Prosecuting Attorney",
+    "url": "https://greenecounty.arkansas.gov/prosecuting-attorney/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The county directory lists the Detention (Jail) line as 870-239-6334 and the Sheriff as 870-239-6343; courthouse main line 870-239-6300.",
+    "sourceLabel": "Greene County, Arkansas: Our Directory",
+    "url": "https://greenecounty.arkansas.gov/directory",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
+    "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
+    "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "sheriff's own pages (403), so visiting, mail, money, bond facts could not be re-verified",
+   "district court arraignment days/times",
+   "how to apply for a public defender (page FAQ says 'More Info Coming Soon')",
+   "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
+   "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
+   "VINE: State page covers all county jails generically; it does not name this county."
+  ]
+ },
+ "arkansas/cleburne-county": {
+  "reachability": [
+   {
+    "url": "https://www.cleburnearso.gov/detention-center",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.cleburnearso.gov/faqs",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://cleburnecountyar.com/circuit-clerk",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.cleburnecountyar.com/district-judge",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.cleburnecountyar.com/circuit-judges",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.cleburnecountyar.com/sheriff",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.cleburnecountydistrictcourt.com",
+    "status": "not-found",
+    "note": "404; linked from the county district judge page"
+   },
+   {
+    "url": "https://www.arcourts.gov/sites/default/files/Cleburne-County-District-Court_1.pdf",
+    "status": "timeout",
+    "note": ""
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
+   }
+  ],
+  "contradictions": [
+   {
+    "published": "There are no in-person visits. Family and friends visit by video, seven days a week from 7 a.m. to 10 p.m.",
+    "official": "The detention center page confirms this, but the same site's FAQ page still says jail visitation is Saturday and Sunday, 9 AM to 4 PM, visitors must be on the inmate's list with ID, 20-minute visits, A-M arranged by Thursday for Saturday and N-Z by Friday for Sunday. The two official pages disagree; the FAQ looks like the older rule.",
+    "url": "https://www.cleburnearso.gov/faqs",
+    "level": "D"
+   },
+   {
+    "published": "Cash can be left at the front counter for an inmate's commissary account",
+    "official": "FAQ page says 'cash or money orders' can be left at the front counter for the commissary account (published text omits money orders; detention page says cash or lobby kiosk).",
+    "url": "https://www.cleburnearso.gov/faqs",
+    "level": "D"
+   }
+  ],
+  "confirmedCount": 15,
+  "newFacts": [
+   {
+    "topic": "fees",
+    "fact": "Inmates are charged co-pays for doctor, nurse and dentist visits and must pay for their own medication and prescriptions.",
+    "sourceLabel": "Cleburne County Sheriff's Office: Detention Center",
+    "url": "https://www.cleburnearso.gov/detention-center",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "property",
+    "fact": "Medication can be brought to the jail for an inmate in its original bottle with a non-expired prescription. The jail's fax number is 501-250-0923.",
+    "sourceLabel": "Cleburne County Sheriff's Office: Detention Center",
+    "url": "https://www.cleburnearso.gov/detention-center",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "programs",
+    "fact": "Some inmates on work release work for the City of Heber Springs and Cleburne County to help pay off fines and court costs.",
+    "sourceLabel": "Cleburne County Sheriff's Office: Detention Center",
+    "url": "https://www.cleburnearso.gov/detention-center",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "Besides cash and surety bonds, the FAQ lists release on own recognizance (rare, minor offenses) and Rule 5.2 pretrial release: for misdemeanors at the Sheriff's discretion, for felonies only on the Prosecuting Attorney's recommendation. Bonding-company fees are not refunded and are not applied to fines, costs or restitution.",
+    "sourceLabel": "Cleburne County Sheriff's Office: FAQs",
+    "url": "https://www.cleburnearso.gov/faqs",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Jail booking records, warrant records and incident reports are available under the Arkansas FOIA for a nominal copy fee; an FOI request form is required. Fingerprinting for jobs or concealed-carry licenses is done at the jail, subject to staff availability.",
+    "sourceLabel": "Cleburne County Sheriff's Office: FAQs",
+    "url": "https://www.cleburnearso.gov/faqs",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Cleburne County District Court (Judge Lance Wright) is at 922 S 9th Street, Heber Springs, AR 72543; phone 501-362-6585, fax 501-362-4661, office hours Monday-Friday 8:30 am-4:30 pm.",
+    "sourceLabel": "Cleburne County, Arkansas: District Judge",
+    "url": "https://www.cleburnecountyar.com/district-judge",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Circuit Clerk: Cleburne County Courthouse, 301 West Main Street, Heber Springs, (501) 362-8149, Monday-Friday 8:30 am-4:30 pm; circuit case information is looked up at caseinfo.arcourts.gov.",
+    "sourceLabel": "Cleburne County, Arkansas: Circuit Clerk",
+    "url": "https://cleburnecountyar.com/circuit-clerk",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Sheriff's administrative office: 914 South 9th Street, Heber Springs, (501) 362-8143, Monday-Friday 8:30 am-4:30 pm.",
+    "sourceLabel": "Cleburne County, Arkansas: County Sheriff",
+    "url": "https://www.cleburnecountyar.com/sheriff",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
+    "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
+    "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "public defender office for Cleburne County (sharpcounty.arkansas.gov 16th District defender page now redirects to a state portal page)",
+   "district court arraignment days (calendar is a PDF not opened; court's own site 404)",
+   "inmate phone provider and rates",
+   "release/property pickup hours",
+   "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
+   "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
+   "VINE: State page covers all county jails generically; it does not name this county."
+  ]
+ },
+ "arkansas/faulkner-county": {
+  "reachability": [
+   {
+    "url": "https://www.fcso.ar.gov/jail",
+    "status": "timeout",
+    "note": "no data within 30s on repeated attempts"
+   },
+   {
+    "url": "https://www.fcso.ar.gov/faq",
+    "status": "timeout",
+    "note": "no data within 30s on repeated attempts"
+   },
+   {
+    "url": "https://www.faulknercountyar.gov/government/departments/circuit-clerk/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.faulknercountyar.gov/government/departments-2/public-defender",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.faulknercountyar.gov/government/departments-2/sheriff",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.faulknercountyar.gov/government/departments-2/prosecuting-attorney",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.faulknercountyar.gov/government/courts/1st-div-circuit",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.conwayarkansas.gov/court",
+    "status": "ok",
+    "note": ""
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 5,
+  "newFacts": [
+   {
+    "topic": "public-defender",
+    "fact": "Public defender for Faulkner County: Arkansas Public Defender Commission, Trial Public Defender Division, Twentieth Judicial District (Faulkner, Van Buren and Searcy counties), 1270 Bruce St, Conway, AR 72034, phone 501-450-4975, fax 501-450-4976. Representation is for people a court has found indigent; it is free except for a user fee of up to $400.00 assessed at the start of a case, and an attorney fee may be assessed at the end.",
+    "sourceLabel": "Faulkner County, Arkansas: Public Defender",
+    "url": "https://www.faulknercountyar.gov/government/departments-2/public-defender",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Faulkner County District Court, 810 Parkway St, Conway, AR 72034, phone 501-450-6112, handles misdemeanor and traffic cases for both the City of Conway and Faulkner County. Open Monday-Friday 8:15 a.m.-4:15 p.m.; the building closes for lunch 12:00-1:00 p.m. Monday, Wednesday and Friday and 11:30 a.m.-12:30 p.m. Tuesday and Thursday.",
+    "sourceLabel": "City of Conway: District Court",
+    "url": "https://www.conwayarkansas.gov/court",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "District Court tickets can be paid online at pay.arcourts.gov, and cases can be looked up on CourtConnect (caseinfo.arcourts.gov); both are linked from the court's page.",
+    "sourceLabel": "City of Conway: District Court",
+    "url": "https://www.conwayarkansas.gov/court",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Circuit Clerk deputy clerks for the courts work both at 724 Locust Ave. and at the Justice Building, 510 S. German Lane, Conway, AR 72034; the clerk's page links to caseinfo.arcourts.gov for case searches. Phone 501-450-4911.",
+    "sourceLabel": "Faulkner County, Arkansas: Circuit Clerk",
+    "url": "https://www.faulknercountyar.gov/government/departments/circuit-clerk/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The county lists two 24/7 jail lines: Detention Facility Unit 1 at 501-450-4995 and Unit 2 at 501-328-4160. Sheriff's non-emergency line 501-328-5906; Sheriff's Office at 801 Locust Ave., Conway, open 8:00 AM-4:30 PM Monday-Friday.",
+    "sourceLabel": "Faulkner County, Arkansas: Sheriff",
+    "url": "https://www.faulknercountyar.gov/government/departments-2/sheriff",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Prosecuting Attorney, Twentieth Judicial District: 510 S. German Lane, Conway, AR 72034 (mail PO Box 550, Conway, AR 72033), phone 501-450-4927, 8:00 AM-4:30 PM Monday-Friday; the page links to a Victim Services section.",
+    "sourceLabel": "Faulkner County, Arkansas: Prosecuting Attorney",
+    "url": "https://www.faulknercountyar.gov/government/departments-2/prosecuting-attorney",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Circuit Court First Division (Judge Susan K. Weaver) sits at 510 S. German Lane, Conway; office phone 501-450-4904, 8:00 AM-4:30 PM Monday-Friday.",
+    "sourceLabel": "Faulkner County, Arkansas: 1st Division Circuit",
+    "url": "https://www.faulknercountyar.gov/government/courts/1st-div-circuit",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
+    "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
+    "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "sheriff's own pages (timed out), so published jail facts could not be re-verified",
+   "which circuit divisions hear criminal cases and first-appearance schedule",
+   "district court arraignment days",
+   "note: published FAQ says Unit One is reached via 501-450-4914 then press 3; county page gives a direct Unit 1 line 501-450-4995 (not a contradiction of the sheriff page, which was unreachable, but worth adding)",
+   "search results indicate a second county page (faulknercountyar.gov/?p=407) with different public defender details; not opened",
+   "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
+   "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
+   "VINE: State page covers all county jails generically; it does not name this county."
+  ]
+ },
+ "arkansas/hot-spring-county": {
+  "reachability": [
+   {
+    "url": "https://www.hotspringcountysoar.gov/jail",
+    "status": "timeout",
+    "note": "no data within 30s on repeated attempts"
+   },
+   {
+    "url": "https://www.hotspringcountysoar.gov/faq",
+    "status": "timeout",
+    "note": "no data within 30s on repeated attempts"
+   },
+   {
+    "url": "https://www.hotspringcountysoar.gov/fines",
+    "status": "timeout",
+    "note": ""
+   },
+   {
+    "url": "https://hotspringcounty.org/circuit-clerk/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://hotspringcounty.org/county-sheriff/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://hotspringcounty.org/circuit-judge/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://doc.arkansas.gov/locations/malvern-drug-court/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 3,
+  "newFacts": [
+   {
+    "topic": "court",
+    "fact": "Hot Spring County is in the 7th Judicial District with Grant County. Circuit Judge Division 1 (Hon. Margaret Dobson) is at 210 Locust St., Malvern, AR 72104, (501) 337-7651; Division 2 (Hon. Stephen Shirron) is at 101 West Center Street, Room 109, Sheridan, AR 72150, (870) 942-7818.",
+    "sourceLabel": "Hot Spring County, Arkansas: Circuit Judge",
+    "url": "https://hotspringcounty.org/circuit-judge/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Circuit Clerk (clerk of the Circuit and Juvenile Courts; keeps circuit case files and dockets): 210 Locust St., Malvern, AR 72104, (501) 332-2281.",
+    "sourceLabel": "Hot Spring County, Arkansas: Circuit Clerk",
+    "url": "https://hotspringcounty.org/circuit-clerk/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Sheriff's administrative office (where 30CR felony fines are paid): 215 East Highland Ave., Suite 119, Malvern, AR 72104, (501) 332-3671, Monday-Friday 8:00 AM-4:30 PM.",
+    "sourceLabel": "Hot Spring County, Arkansas: County Sheriff",
+    "url": "https://hotspringcounty.org/county-sheriff/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "programs",
+    "fact": "The state Division of Community Correction's Malvern Office and Drug Court is at 127 W Page, Malvern, AR 72104, (501) 337-7973; hours 8:00 am-4:30 pm Tuesday-Friday and 7:00 am-7:00 pm Mondays.",
+    "sourceLabel": "Arkansas Department of Corrections: Malvern Office and Drug Court",
+    "url": "https://doc.arkansas.gov/locations/malvern-drug-court/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
+    "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
+    "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "District Court (misdemeanor/traffic) fines can be paid in person with cash, cashier's check or money order at the District Court building, 305 Locust St. Ste #3, Malvern, or online by card at https://pay.arcourts.gov/pay.",
+    "sourceLabel": "Search snippet of Hot Spring County Sheriff's Office FAQ (page timed out)",
+    "url": "https://www.hotspringcountysoar.gov/faq",
+    "level": "S",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "visiting days/hours and rules",
+   "mail rules and inmate phone provider",
+   "how bond is paid",
+   "jail capacity",
+   "public defender office on an official page",
+   "district court session days",
+   "circuit clerk hours",
+   "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
+   "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
+   "VINE: State page covers all county jails generically; it does not name this county."
+  ]
+ },
+ "arkansas/baxter-county": {
+  "reachability": [
+   {
+    "url": "https://www.baxtercountysheriff.com/jail",
+    "status": "blocked",
+    "note": "HTTP 403"
+   },
+   {
+    "url": "https://www.baxtercountysheriff.com/faq",
+    "status": "blocked",
+    "note": "HTTP 403"
+   },
+   {
+    "url": "https://www.baxtercountysheriff.com/contact-us",
+    "status": "blocked",
+    "note": "HTTP 403"
+   },
+   {
+    "url": "https://www.baxtercountyar.gov/contact_us.php",
+    "status": "timeout",
+    "note": "also baxtercountyar.gov home and judicial_judges.php; no data within 30s on repeated attempts"
+   },
+   {
+    "url": "https://www.mountainhomear.gov/district-court",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://marioncounty.arkansas.gov/court",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "public-defender",
+    "fact": "The public defender office for the Fourteenth Judicial District (Baxter, Boone, Marion and Newton counties) is at 301 East 6th Street, Ste 182, Mountain Home, Arkansas 72653, phone 870-424-2907. After arraignment the defendant must call that office to set up a meeting with the attorney; the page warns a judge may revoke bond if the defendant does not meet with the attorney.",
+    "sourceLabel": "Marion County, Arkansas: General Court Information (Fourteenth Judicial District)",
+    "url": "https://marioncounty.arkansas.gov/court",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "District Court in Mountain Home (District Judge Jodi Carney): 301 East 6th St., Suite 130, Mountain Home, AR 72653, office 870.425.3140, fax 870.425.8470. The city page describes it as handling traffic offenses and criminal misdemeanors, civil cases up to $25,000 and small claims up to $5,000.",
+    "sourceLabel": "City of Mountain Home: District Court",
+    "url": "https://www.mountainhomear.gov/district-court",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
+    "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
+    "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Circuit/County Clerk: 1 East 7th Street, Suite 103, Mountain Home, 870-425-3475.",
+    "sourceLabel": "Search snippet of baxtercountyar.gov clerk page (site timed out)",
+    "url": "https://www.baxtercountyar.gov/clerk.php",
+    "level": "S",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "sheriff's pages (403), so no published statement could be re-verified",
+   "mail rules and inmate phone instructions",
+   "jail capacity from an official source",
+   "district court clerk hours and court days",
+   "how fines are paid at district court",
+   "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
+   "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
+   "VINE: State page covers all county jails generically; it does not name this county."
+  ]
+ },
+ "arkansas/st-francis-county": {
+  "reachability": [
+   {
+    "url": "https://www.stfranciscountysheriff.org/detention-center",
+    "status": "timeout",
+    "note": "no data within 30s on repeated attempts"
+   },
+   {
+    "url": "https://www.stfranciscountysheriff.org/faq",
+    "status": "timeout",
+    "note": "no data within 30s on repeated attempts"
+   },
+   {
+    "url": "https://stfranciscountyar.gov/?p=71",
+    "status": "ok",
+    "note": "Circuit Clerk page"
+   },
+   {
+    "url": "https://stfranciscountyar.gov/departments/district-court/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://stfranciscountyar.gov/departments/sheriff/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 4,
+  "newFacts": [
+   {
+    "topic": "court",
+    "fact": "St. Francis County District Court is in the District Court Building behind the county courthouse, 615 East Cross, Forrest City, AR 72335, phone (870) 261-1410. Office hours: Monday-Thursday 8:00 a.m.-4:00 p.m., Friday 8:00 a.m.-3:00 p.m.",
+    "sourceLabel": "St. Francis County, Arkansas: District Court",
+    "url": "https://stfranciscountyar.gov/departments/district-court/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "District Court schedule: plea and arraignment on Fridays at 9:00 a.m.; trials on Mondays and Wednesdays at 1:00 p.m.",
+    "sourceLabel": "St. Francis County, Arkansas: District Court",
+    "url": "https://stfranciscountyar.gov/departments/district-court/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "District Court fines can be paid online at www.myfinepayment.com or by mail to District Court, 615 East Cross, Forrest City, AR 72335, with a money order or cashier's check payable to DISTRICT COURT; no personal checks.",
+    "sourceLabel": "St. Francis County, Arkansas: District Court",
+    "url": "https://stfranciscountyar.gov/departments/district-court/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Circuit Clerk: phone (870) 261-1715, fax (870) 261-1723, Monday-Friday 8:00 a.m.-4:30 p.m.; mailing address P.O. Box 1775, Forrest City, AR 72336-2924 (courthouse at 313 S Izard St). The office cannot give legal advice and refers people to Legal Aid of Arkansas at 1-800-952-9243.",
+    "sourceLabel": "St. Francis County, Arkansas: Circuit Clerk",
+    "url": "https://stfranciscountyar.gov/?p=71",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The county lists the jail at 870-633-2611 and the Sheriff's administrative office at 870-261-1795 (313 South Izard Ste. 10, Forrest City, AR 72336), open Monday-Friday 8:00 a.m.-4:30 p.m.",
+    "sourceLabel": "St. Francis County, Arkansas: Sheriff",
+    "url": "https://stfranciscountyar.gov/departments/sheriff/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
+    "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
+    "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "sheriff's own pages (timed out), so visiting, mail and capacity statements could not be re-verified",
+   "online commissary deposit service",
+   "inmate phone provider and letter rules",
+   "public defender office on an official page",
+   "note: the county Circuit Clerk page labels 870-633-2611 as 'Main Courthouse' while the county Sheriff page labels it the jail",
+   "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
+   "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
+   "VINE: State page covers all county jails generically; it does not name this county."
+  ]
+ },
+ "arkansas/mississippi-county": {
+  "reachability": [
+   {
+    "url": "https://www.mississippicountysheriffar.org/faqs",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.mississippicountysheriffar.org/detention-center",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.mississippicountyar.org/circuit-clerk",
+    "status": "timeout",
+    "note": "mississippicountyar.org pages (circuit-clerk, county-clerk, mopages.php?id=90, upages.php?id=59): no data within 30s on repeated attempts"
+   },
+   {
+    "url": "https://www.cityofblytheville.gov/government/district-court",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
+   }
+  ],
+  "contradictions": [
+   {
+    "published": "The Sheriff's Office charges a $20 fee, set by state law, for taking and entering each bail bond, and accepts cash, money orders, and credit or debit cards (cards carry a 2.49% fee).",
+    "official": "Figures match, but on the FAQ the $20.00 'taking and entering every bail or delivery bond' line sits in the statutory sheriff's fee list (ACA 21-6-307), and the cash/money order/card with 2.49% convenience fee sentence describes how the office's fees and services are paid. The page does not say bond amounts themselves can be paid by card. Reword so it does not imply bail can be posted by card.",
+    "url": "https://www.mississippicountysheriffar.org/faqs",
+    "level": "D"
+   },
+   {
+    "published": "Send them through Smart Inmate",
+    "official": "FAQ text names smartinmate.com but the link on the page points to smartjailmail.com; confirm which address to publish.",
+    "url": "https://www.mississippicountysheriffar.org/faqs",
+    "level": "D"
+   }
+  ],
+  "confirmedCount": 22,
+  "newFacts": [
+   {
+    "topic": "property",
+    "fact": "Property is picked up at the reception desk in the administrative offices. To check whether the jail is holding property for you, call 870-658-2242 or 870-762-2243, Monday-Friday 8:00 AM-4:00 PM.",
+    "sourceLabel": "Mississippi County Sheriff's Office: FAQs",
+    "url": "https://www.mississippicountysheriffar.org/faqs",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "other",
+    "fact": "Medical care in the jail is provided by a contracted medical service that handles nurse calls and medications, and a doctor visits weekly. Detainees have access to TVs, phones, church services, visitation, a law library and yard call.",
+    "sourceLabel": "Mississippi County Sheriff's Office: Detention Center",
+    "url": "https://www.mississippicountysheriffar.org/detention-center",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "Sheriff's Office service fees: incident report $3.00, accident report $10.00, in-house background check $5.00, fingerprints $15.00 (Fridays only, during business hours). Serving a warrant or order of arrest carries a $50.00 statutory fee.",
+    "sourceLabel": "Mississippi County Sheriff's Office: FAQs",
+    "url": "https://www.mississippicountysheriffar.org/faqs",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Sheriff's administrative office hours are Monday-Friday 8:00 AM-4:00 PM. Jury recorder lines: Blytheville 870-762-2352, Osceola 870-563-6471.",
+    "sourceLabel": "Mississippi County Sheriff's Office: FAQs",
+    "url": "https://www.mississippicountysheriffar.org/faqs",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Mississippi County District Court in Blytheville (Hon. Shannon Langston): 121 N 2nd St, Blytheville, AR 72315, phone 870-763-7513, fax 870-762-0433. Court is held Monday through Thursday, and felony probable cause hearings are held daily. Its posted city dockets do not include people in custody.",
+    "sourceLabel": "City of Blytheville: District Court",
+    "url": "https://www.cityofblytheville.gov/government/district-court",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Sheriff's Office home page links directly to VINELink (vinelink.com) for custody notifications. Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
+    "sourceLabel": "Mississippi County Sheriff's Office: home page; ACIC Offender Tracking",
+    "url": "https://www.mississippicountysheriffar.org/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Circuit Clerk phones: Blytheville (870) 762-2332, Osceola (870) 563-2683; county offices open Monday-Friday 9:00 a.m.-4:30 p.m.",
+    "sourceLabel": "Search snippet of mississippicountyar.org directory (site timed out)",
+    "url": "https://mississippicountyar.org/mopages.php?id=90",
+    "level": "S",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "jail capacity (detention page gives only 2018 counts: high 162, low 106, average 130)",
+   "inmate phone provider and rates",
+   "how and where bail itself is paid",
+   "public defender office on an official page",
+   "Osceola district court details",
+   "note: published courts.note gives Osceola office phone 870-563-6471, which the Sheriff FAQ lists as the Osceola jury recorder line; a search snippet of the county directory gives the Osceola circuit clerk as (870) 563-2683 - needs checking once arcourts.gov/mississippicountyar.org are reachable",
+   "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
+   "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
+   "VINE: State page covers all county jails generically; it does not name this county."
+  ]
+ },
+ "arkansas/randolph-county": {
+  "reachability": [
+   {
+    "url": "https://www.randolphcountysheriff.org/faqs",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.randolphcountysheriff.org/jail-communications",
+    "status": "ok",
+    "note": "page body is two linked PDFs, both opened: plugins/show_image.php?id=350 (rates) and ?id=355 (mail guidelines)"
+   },
+   {
+    "url": "https://www.randolphcountysheriff.org/jail",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.randolphcountysheriff.org/detention-center",
+    "status": "not-found",
+    "note": "404"
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
+   }
+  ],
+  "contradictions": [
+   {
+    "published": "Since May 2025, inmates have used wall phones and handheld tablets from NCIC Inmate Communications for calls, video visits, messages, and education programs.",
+    "official": "The two NCIC PDFs confirm phones in each housing area, handheld tablets, calls, video visits and messaging, and a May 28, 2025 start date for the mail change. Neither PDF text mentions education programs (two NCIC images on the page were not readable).",
+    "url": "https://www.randolphcountysheriff.org/plugins/show_image.php?id=350",
+    "level": "D"
+   }
+  ],
+  "confirmedCount": 18,
+  "newFacts": [
+   {
+    "topic": "phone",
+    "fact": "Calls to Mexico and Canada cost $0.25 a minute and other international calls $0.35 a minute; there are no connection fees. Inmates get phone access once booking is complete.",
+    "sourceLabel": "Randolph County Sheriff's Office: NCIC Prepaid Communication Services (PDF)",
+    "url": "https://www.randolphcountysheriff.org/plugins/show_image.php?id=350",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "phone",
+    "fact": "Text messages to an inmate cost $0.25 each and picture or video messages $0.35 each, with no limit on how many can be sent. Accounts are created at https://account.ncic.com (Spanish: https://cuenta.ncic.com) or by calling 1-800-943-2189.",
+    "sourceLabel": "Randolph County Sheriff's Office: NCIC Prepaid Communication Services (PDF)",
+    "url": "https://www.randolphcountysheriff.org/plugins/show_image.php?id=350",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "mail",
+    "fact": "Medical mail, like legal mail, goes to the jail at 1510 Pace Rd, Pocahontas, AR 72455, not to Longview. Magazines, newspapers, books and bulk mail are also not accepted at the Longview box and must be sent to the facility under its mail guidelines. Mail over 5 pages is returned to the sender.",
+    "sourceLabel": "Randolph County Sheriff's Office: Inmate Mail Important Update (PDF)",
+    "url": "https://www.randolphcountysheriff.org/plugins/show_image.php?id=355",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "mail",
+    "fact": "The Longview mailing address took effect May 28, 2025. Mail must fit within 8.5 by 11 inches, and anything sent to PO Box 591 is destroyed after scanning and is never returned or reimbursed.",
+    "sourceLabel": "Randolph County Sheriff's Office: Inmate Mail Important Update (PDF)",
+    "url": "https://www.randolphcountysheriff.org/plugins/show_image.php?id=355",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Sheriff's administrative office hours are Monday-Friday 8:00 a.m.-4:30 p.m.; the jail page names a Jail Administrator and gives 870-892-8888 as the 24-hour line.",
+    "sourceLabel": "Randolph County Sheriff's Office: Jail",
+    "url": "https://www.randolphcountysheriff.org/jail",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Jail booking records and warrant records can be requested from the Sheriff's Office under the Arkansas FOIA for a nominal fee; it cannot release ACIC/NCIC criminal histories, which come from the Arkansas State Police Identification Bureau.",
+    "sourceLabel": "Randolph County Sheriff's Office: FAQs",
+    "url": "https://www.randolphcountysheriff.org/faqs",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "Body attachments (usually child-support orders) can be served anywhere in Arkansas.",
+    "sourceLabel": "Randolph County Sheriff's Office: FAQs",
+    "url": "https://www.randolphcountysheriff.org/faqs",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
+    "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
+    "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Randolph County District Court is listed at 1510 Pace Road, Pocahontas (the same address as the Sheriff's Office), phone 870-892-4033.",
+    "sourceLabel": "Search snippet of arcourts.gov district court directory (page timed out)",
+    "url": "https://www.arcourts.gov/directories/district-courts?page=16",
+    "level": "S",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "on-site visiting hours",
+   "commissary deposit method",
+   "bond payment instructions",
+   "jail capacity",
+   "public defender office on an official page",
+   "a Randolph County government website with court pages",
+   "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
+   "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
+   "VINE: State page covers all county jails generically; it does not name this county."
+  ]
+ },
+ "arkansas/hempstead-county": {
+  "reachability": [
+   {
+    "url": "https://www.hempsteadcountysheriff.org/detention-center",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.hempsteadcountysheriff.org/visitation",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.hempsteadcountysheriff.org/roster-choose",
+    "status": "not-checked",
+    "note": "roster page deliberately not opened (no individual inmate data collected); the published claim that the roster shows bond per booking is unverified"
+   },
+   {
+    "url": "https://www.hempsteadcountysheriff.org/faqs",
+    "status": "not-found",
+    "note": "404; site has no FAQ page"
+   },
+   {
+    "url": "https://hempsteadcountyar.com/circuit-clerk/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://hempsteadcountyar.com/district-court/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://hempsteadcountyar.com/county-sheriff/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
+   }
+  ],
+  "contradictions": [
+   {
+    "published": "Video visits also let relatives under 18 see someone in the jail, which the old in-person rules did not allow. / FAQ: 'Yes, by video. The Sheriff's Office says video visits let family members under 18 see an inmate'",
+    "official": "The visitation page is an announcement written in the future tense: current policy bars visitors under 18 and video visitation 'will' let family members under 18 visit. It supports the published claim only as the stated intent of the system, not as a confirmed current rule.",
+    "url": "https://www.hempsteadcountysheriff.org/visitation",
+    "level": "D"
+   },
+   {
+    "published": "courts: Hempstead County Circuit Court, Circuit Clerk, address 200 E 3rd Street, Hope, AR 71801",
+    "official": "The county's own Circuit Clerk page gives only a mailing address, PO Box 1420, Hope, AR 71802, and gives 200 E 3rd, Hope as the District Court's address. A search snippet of the arcourts.gov directory shows the circuit clerk at 400 S. Washington Street. The published street address for the circuit clerk is not confirmed by the county page.",
+    "url": "https://hempsteadcountyar.com/circuit-clerk/",
+    "level": "D"
+   }
+  ],
+  "confirmedCount": 11,
+  "newFacts": [
+   {
+    "topic": "court",
+    "fact": "Hempstead County District Court: 200 E 3rd, Hope, AR 71801, phone (870) 777-2525, fax (870) 777-7830. It handles misdemeanor and traffic cases for both the City of Hope and Hempstead County, preliminary felony matters, and civil claims under $25,000.",
+    "sourceLabel": "Hempstead County, Arkansas: District Court",
+    "url": "https://hempsteadcountyar.com/district-court/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Circuit Clerk: phone (870) 777-2384, fax (870) 777-7827, mail PO Box 1420, Hope, AR 71802, open Monday-Friday 8am-4pm. The office collects circuit court fines and fees, which can be mailed, hand-delivered, or paid online at myfinepayment.com.",
+    "sourceLabel": "Hempstead County, Arkansas: Circuit Clerk",
+    "url": "https://hempsteadcountyar.com/circuit-clerk/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "other",
+    "fact": "The jail has an in-house medical area used by a staff physician and a nurse practitioner, and an in-house kitchen staffed by a cook and state Act 309 inmates.",
+    "sourceLabel": "Hempstead County Sheriff's Office: Detention Center",
+    "url": "https://www.hempsteadcountysheriff.org/detention-center",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "other",
+    "fact": "Besides pretrial detainees and county sentences, the jail holds people on parole and probation holds, people sentenced by municipal courts in the county, and people held for other agencies.",
+    "sourceLabel": "Hempstead County Sheriff's Office: Detention Center",
+    "url": "https://www.hempsteadcountysheriff.org/detention-center",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The Sheriff's Office line 870-777-6727 is answered 24 hours; administrative office hours are Monday-Friday 8:00 am-4:00 pm.",
+    "sourceLabel": "Hempstead County Sheriff's Office: Detention Center",
+    "url": "https://www.hempsteadcountysheriff.org/detention-center",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
+    "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
+    "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "commissary/money deposit method",
+   "mail rules",
+   "how bonds are paid",
+   "video visit cost",
+   "public defender office (state job posting for Hope was closed and gave no office details)",
+   "district court hours and session days",
+   "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
+   "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
+   "VINE: State page covers all county jails generically; it does not name this county."
+  ]
+ },
+ "arkansas/izard-county": {
+  "reachability": [
+   {
+    "url": "https://www.izardcountysheriff.org/detention-dispatch-center",
+    "status": "timeout",
+    "note": "with and without www; no data within 30s on repeated attempts"
+   },
+   {
+    "url": "https://www.izardcountysheriff.org/roster-choose",
+    "status": "timeout",
+    "note": "same host"
+   },
+   {
+    "url": "https://www.izardcountyar.org/circuit-county-clerk",
+    "status": "timeout",
+    "note": "no data within 30s on repeated attempts"
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": "arcourts.gov (directories and PDFs) gave no data within 30s on every attempt; courts{} entries sourced to it could not be re-verified"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "victim-notification",
+    "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'. Anyone can check custody status at 1-800-510-0415 around the clock or register for notices at www.vinelink.com.",
+    "sourceLabel": "Arkansas Crime Information Center: Offender Tracking (VINE)",
+    "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "capacity-inspection",
+    "fact": "The detention center is described as a long-term lockup with a capacity of 34 inmates and four state 309 inmates; the Sheriff's Department and the District Clerk are in the same facility.",
+    "sourceLabel": "Search snippet of Izard County Sheriff: Detention & Dispatch Center (page timed out)",
+    "url": "https://izardcountysheriff.org/detention-dispatch-center",
+    "level": "S",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Izard County District Court in Melbourne is listed at PO Box 337, phone 870-368-4390.",
+    "sourceLabel": "Search snippet (third-party listing quoting arcourts.gov directory; official page timed out)",
+    "url": "https://arcourts.gov/directories/district-courts?page=8",
+    "level": "S",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "all sheriff and county pages (timed out), so nothing could be verified or added at [D] level",
+   "commissary deposit method",
+   "mail and phone rules",
+   "bond payment",
+   "public defender office (16th Judicial District page on sharpcounty.arkansas.gov now redirects to a state portal page)",
+   "state jail-inspection report, rated capacity and inspection date (Arkansas Criminal Detention Facilities Review Committees pages on dps.arkansas.gov list only committee members, no facility data)",
+   "Arkansas Public Defender Commission office directory (apdc.arkansas.gov failed with an expired TLS certificate)",
+   "VINE: State page covers all county jails generically; it does not name this county."
+  ]
+ }
 }

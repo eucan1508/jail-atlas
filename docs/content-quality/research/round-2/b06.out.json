@@ -1,639 +1,1021 @@
 {
-  "arkansas/cross-county": {
-    "reachability": [
-      {
-        "url": "https://www.crosscountysheriff.org/jail",
-        "status": "timeout",
-        "note": "No answer from this network by fetch, curl or normal browser."
-      },
-      {
-        "url": "https://www.crosscountysheriff.org/frequently-asked-questions",
-        "status": "timeout",
-        "note": ""
-      },
-      {
-        "url": "https://arcourts.gov/directories/circuit-clerks",
-        "status": "timeout",
-        "note": ""
-      },
-      {
-        "url": "https://crosscountyar.org/circuit-clerk",
-        "status": "timeout",
-        "note": "County government site also did not answer."
-      }
-    ],
-    "contradictions": [],
-    "confirmedCount": 0,
-    "newFacts": [
-      {
-        "topic": "court",
-        "fact": "Wynne District Court sits in the Cross County District Courtroom; mailing address 205 Mississippi Street, Wynne, AR 72396; phone 870-238-9171. Judge: Honorable Howard Michael Smith. Office hours 8:00 AM-5:00 PM Monday through Thursday and 8:00 AM-12:00 PM Friday.",
-        "sourceLabel": "City of Wynne: District Court",
-        "url": "https://www.cityofwynne.gov/district-court",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "District Court is held Tuesdays at 9:00 AM and 1:00 PM and Thursdays at 9:00 AM.",
-        "sourceLabel": "City of Wynne: District Court",
-        "url": "https://www.cityofwynne.gov/district-court",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "fees",
-        "fact": "District Court fines can be paid in person, by mail to 205 Mississippi Street, by phone at 1-877-591-8768, or online at www.myfinepayment.com. If you do not pay, you must appear on the court date on the citation.",
-        "sourceLabel": "City of Wynne: District Court",
-        "url": "https://www.cityofwynne.gov/district-court",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "programs",
-        "fact": "Cross County lets people work community service in place of paying fines; the Community Service Coordinator's office is at the District Court, 205 Mississippi Street, Wynne, open Tuesdays and Thursdays 8 a.m. to 4 p.m.",
-        "sourceLabel": "Cross County Sheriff's Office: Resources (search snippet; site unreachable)",
-        "url": "https://www.crosscountysheriff.org/resources",
-        "level": "S",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "fees",
-        "fact": "The Sheriff's Office announced online payment for circuit and juvenile fines; you need the person's name and docket number, and can call 870-238-5781 for the docket number.",
-        "sourceLabel": "Cross County Sheriff's Office press release (search snippet; site unreachable)",
-        "url": "https://www.crosscountysheriff.org/press-releases/announcing-online-payment-for-circuit-fines-and-juvenile-fines",
-        "level": "S",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "contact",
-        "fact": "Sheriff's Office hours Monday-Friday 8:00 am-4:30 pm, main office 870-238-5700.",
-        "sourceLabel": "Cross County Sheriff's Office: Administration (search snippet; site unreachable)",
-        "url": "https://www.crosscountysheriff.org/administration",
-        "level": "S",
-        "readOn": "2027-01-02"
-      }
-    ],
-    "notFound": [
-      "visiting hours",
-      "mail and phone rules",
-      "jail capacity / inspection result",
-      "public defender office",
-      "circuit clerk hours",
-      "none of the published Sheriff-page statements could be re-verified because the site did not answer"
-    ]
-  },
-  "arkansas/carroll-county": {
-    "reachability": [],
-    "contradictions": [],
-    "confirmedCount": 0,
-    "newFacts": [],
-    "notFound": ["NOT YET RESEARCHED (partial save)"]
-  },
-  "arkansas/poinsett-county": {
-    "reachability": [],
-    "contradictions": [],
-    "confirmedCount": 0,
-    "newFacts": [],
-    "notFound": ["NOT YET RESEARCHED (partial save)"]
-  },
-  "arkansas/lonoke-county": {
-    "reachability": [
-      {
-        "url": "https://www.lonokeso.org/styled-2/Detention.html",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.lonokeso.org/JailLog/JailLog.html",
-        "status": "ok",
-        "note": "Page shell loads but the roster table itself did not render in the fetched text (script-loaded); bond column could not be checked."
-      },
-      {
-        "url": "https://arcourts.gov/directories/circuit-clerks",
-        "status": "timeout",
-        "note": "arcourts.gov did not answer from this network (all arcourts.gov URLs); courts block not re-verified."
-      }
-    ],
-    "contradictions": [],
-    "confirmedCount": 11,
-    "newFacts": [
-      {
-        "topic": "contact",
-        "fact": "The Sheriff's administrative office is open Monday through Friday, 8:00 am to 4:30 pm; the main line (501) 676-3001 is answered 24 hours.",
-        "sourceLabel": "Lonoke County Sheriff's Office: Detention",
-        "url": "https://www.lonokeso.org/styled-2/Detention.html",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "fees",
-        "fact": "Court fines owed through the Sheriff's Office can be paid online by credit card through the Relativity Court Payment System (https://www.myr2m.com/RPSPayment/Pages/Home.aspx?SiteID=LC1). For questions the page says to call 501-676-3002 and ask for Lezli Johnson.",
-        "sourceLabel": "Lonoke County Sheriff's Office: Fines Payments",
-        "url": "https://www.lonokeso.org/styled-5/ReportsCivil.html",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "records",
-        "fact": "Reports are available Monday through Friday, 8:00 am to 4:30 pm. A person named on a report gets one copy free; otherwise, if releasable, the fee is $10.00 per request, paid by check or money order. Photo ID is required to pick up any report.",
-        "sourceLabel": "Lonoke County Sheriff's Office: Reports / Civil Process",
-        "url": "https://www.lonokeso.org/styled-4/ReportsCivil.html",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Lonoke District Court (City of Lonoke page): 107 W. 2nd Street, Lonoke, AR 72086, 501-676-3585, open Monday-Friday 8:00am-4:30pm; District Judge Teresa M. Smith. Fines can be paid online at https://pay.arcourts.gov/pay/.",
-        "sourceLabel": "City of Lonoke: Lonoke District Court",
-        "url": "https://cityoflonokear.gov/lonoke-district-court",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "other",
-        "fact": "Arkansas Division of Community Correction (probation/parole) Lonoke Office: 104 Front Street NE, Lonoke, AR 72086, (501) 676-3378; hours 8:00 a.m.-4:30 p.m. Monday-Friday, with extended hours 7:00 a.m.-4:30 p.m. Monday and 8:00 a.m.-7:00 p.m. Tuesday. Not the jail; relevant only for people on supervision.",
-        "sourceLabel": "Arkansas Department of Corrections: Lonoke Office",
-        "url": "https://doc.arkansas.gov/?p=6702",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Circuit Clerk street location reported as the courthouse at 301 N. Center Street, Lonoke (published entry has only the P.O. Box).",
-        "sourceLabel": "search snippet (arcounties.org / directories)",
-        "url": "https://arcounties.org/counties/lonoke",
-        "level": "S",
-        "readOn": "2027-01-02"
-      }
-    ],
-    "notFound": [
-      "jail capacity / state inspection result (DPS Criminal Detention Facilities Review pages list no facility data)",
-      "how bond is paid (not on any Sheriff page)",
-      "inmate mail address format",
-      "public defender office for the 23rd Judicial District (apdc.arkansas.gov timed out)",
-      "circuit clerk hours (arcourts.gov timed out; lonokecircuitclerk.com returned only an ad/parking page, not treated as official)",
-      "county-specific VINE page (state ACIC page only says all county jails are included)"
-    ]
-  },
-  "arkansas/independence-county": {
-    "reachability": [
-      {
-        "url": "https://www.independencesheriff.org/visitationRulesAndSchedule",
-        "status": "ok",
-        "note": "JavaScript app; plain fetch returns an empty shell, content read in a normal browser."
-      },
-      {
-        "url": "https://www.independencesheriff.org/",
-        "status": "ok",
-        "note": "Read in a normal browser."
-      },
-      {
-        "url": "https://www.independencecounty.com/circuit-clerk",
-        "status": "ok",
-        "note": ""
-      }
-    ],
-    "contradictions": [],
-    "confirmedCount": 10,
-    "newFacts": [
-      {
-        "topic": "money",
-        "fact": "The Sheriff's 'Jail Info' menu links two payment sites: jailatm.com (https://deposits.jailatm.com/webdeposits/) and csgpay.com (https://csgpay.com/). The site does not say what each is for; the published entry mentions only JailATM.",
-        "sourceLabel": "Independence County Sheriff's Office: Jail Info menu",
-        "url": "https://www.independencesheriff.org/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "contact",
-        "fact": "Jail fax 870-612-6890; jail email central@independencesheriff.org; Jail Sergeant Phyllis Manganaro, jailsgt@independencesheriff.org (in addition to the Jail Administrator already published).",
-        "sourceLabel": "Independence County Sheriff's Office: Visitation Rules and Schedule",
-        "url": "https://www.independencesheriff.org/visitationRulesAndSchedule",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "contact",
-        "fact": "The Sheriff's administrative office is separate from the jail: 1750 Myers Avenue, Batesville, Arkansas 72501, 870-793-8838. The jail is at 569 W Main St., 870-612-6880.",
-        "sourceLabel": "Independence County Sheriff's Office: site footer",
-        "url": "https://www.independencesheriff.org/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "records",
-        "fact": "Traffic accident reports are obtained at the Sheriff's Office at 1750 Meyers Avenue in Batesville; there is a $10 charge to print reports. Administrative office hours are Monday through Friday, 8:00 A.M. to 4:30 P.M.",
-        "sourceLabel": "Independence County Sheriff's Office: FAQs",
-        "url": "https://www.independencesheriff.org/fAQs",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "The Sheriff's FAQ sends probation and other court questions to the District Court Clerk at 870-793-8817.",
-        "sourceLabel": "Independence County Sheriff's Office: FAQs",
-        "url": "https://www.independencesheriff.org/fAQs",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Independence County District Court: 549 W. Main, Batesville, AR 72501, phone 870-793-8817, fax 870-793-8875; office hours Monday-Friday 8:00 a.m.-4:30 p.m. District Judge Chaney Taylor; Clerk Tammy Gregory. Divisions: Traffic, Misdemeanor Criminal, Small Claims, Civil.",
-        "sourceLabel": "Independence County: District Court",
-        "url": "https://www.independencecounty.com/district-court",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "District Court sits Wednesdays at 9:00 a.m. (except holidays); DWI Court Wednesdays noon to 1:00 p.m.; criminal and traffic trials begin at 1:00 p.m.; small claims and civil trials are the last Wednesday of the month.",
-        "sourceLabel": "Independence County: District Court",
-        "url": "https://www.independencecounty.com/district-court",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "fees",
-        "fact": "Circuit Court fines and fees can be paid online 24/7 at https://payment.cisarkansas.com/IndependenceCircuit by debit or credit card; you need at least two of: last name, date of birth, case number. Payments post in real time and a receipt is emailed.",
-        "sourceLabel": "Independence County: Circuit Clerk",
-        "url": "https://www.independencecounty.com/circuit-clerk",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Circuit Clerk is Carmen Duncan, County Courthouse, 192 E. Main Street, Batesville, AR 72501, 870-793-8833. The office keeps records of circuit and juvenile court proceedings and receives fines and restitution payments.",
-        "sourceLabel": "Independence County: Circuit Clerk",
-        "url": "https://www.independencecounty.com/circuit-clerk",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Prosecuting Attorney (16th Judicial District: Cleburne, Fulton, Independence, Izard and Stone counties): Drew Smith, 368 E. Main St., Batesville, AR 72501 (mail P.O. Box 4050, Batesville 72503), 870-793-8825; Hot Check Coordinator 870-793-8894.",
-        "sourceLabel": "Independence County: Prosecuting Attorney",
-        "url": "https://www.independencecounty.com/prosecuting-attorney",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "other",
-        "fact": "The jail roster linked from the Sheriff's site is hosted at https://www.myr2m.com/IndependenceCoRoster/.",
-        "sourceLabel": "Independence County Sheriff's Office: Jail Info menu",
-        "url": "https://www.independencesheriff.org/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      }
-    ],
-    "notFound": [
-      "visiting hours or rules (the page titled 'Visitation Rules and Schedule' contains only contact and property rules)",
-      "mail and phone rules",
-      "how bond is paid",
-      "jail capacity / inspection result",
-      "public defender office (apdc.arkansas.gov timed out)",
-      "circuit clerk hours",
-      "published claim that the office covers the City of Southside and that the roster lists no bond amounts could not be checked on the pages opened"
-    ]
-  },
-  "arkansas/dallas-county": {
-    "reachability": [
-      {
-        "url": "https://www.dallascosoar.gov/jail",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://www.dallascosoar.gov/general-5",
-        "status": "ok",
-        "note": "Per-minute phone rate table is an image; rates not readable as text."
-      },
-      {
-        "url": "https://www.dallascosoar.gov/faq-s",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://arcourts.gov/directories/circuit-clerks",
-        "status": "timeout",
-        "note": ""
-      }
-    ],
-    "contradictions": [],
-    "confirmedCount": 16,
-    "newFacts": [
-      {
-        "topic": "mail",
-        "fact": "As of May 16, 2022 the jail stopped accepting inmate mail at the facility except money orders, legal mail and medical mail; personal mail goes to the Longview, TX P.O. box for scanning.",
-        "sourceLabel": "Dallas County Sheriff's Office: Jail",
-        "url": "https://www.dallascosoar.gov/jail",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "mail",
-        "fact": "Mail over 5 pages is returned unscanned; mail with writing on the back is returned; more than one photo returns the whole letter. Books, magazines, newspapers and bulk mail are returned from the P.O. box and must be sent to the facility under its mail rules.",
-        "sourceLabel": "Dallas County Sheriff's Office: Jail",
-        "url": "https://www.dallascosoar.gov/jail",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "phone",
-        "fact": "NCIC calls are billed per minute with no connection fees; three-way calls are prohibited. Text messages cost $0.25 each and picture messages $0.35 each (video visits $0.30 per minute). Accounts: account.ncic.com (Spanish: cuenta.ncic.com) or 1-800-943-2189.",
-        "sourceLabel": "Dallas County Sheriff's Office: Inmate Phone and Visitation",
-        "url": "https://www.dallascosoar.gov/general-5",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "contact",
-        "fact": "Jail Administrator is Kathren Shuler, kshuler@dallascosoar.gov. Sheriff's Office fax (870) 352-3700; email info@dallascosoar.gov.",
-        "sourceLabel": "Dallas County Sheriff's Office: Administration & Operations",
-        "url": "https://www.dallascosoar.gov/administration-operations",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "records",
-        "fact": "Only the victim who filed an incident report may get a copy, at the Sheriff's Office 8 a.m. to 4:30 p.m. Monday-Friday except state holidays, with photo ID; there is no fee.",
-        "sourceLabel": "Dallas County Sheriff's Office: FAQ's",
-        "url": "https://www.dallascosoar.gov/faq-s",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Dallas County District Court, Fordyce: Chief District Court Clerk at 206 West 3rd Street; phone listed as 870-352-2332 in one arcourts.gov listing and 870-352-7180 in another.",
-        "sourceLabel": "Arkansas Judiciary district courts directory (search snippet; arcourts.gov unreachable)",
-        "url": "https://arcourts.gov/directories/district-courts?page=6",
-        "level": "S",
-        "readOn": "2027-01-02"
-      }
-    ],
-    "notFound": [
-      "in-person visiting hours (FAQ gives none)",
-      "where women arrested in the county are housed",
-      "jail inspection result",
-      "public defender office",
-      "circuit clerk hours",
-      "district court schedule",
-      "county government website with court pages (dallascountyar.com did not answer)"
-    ]
-  },
-  "arkansas/newton-county": {
-    "reachability": [],
-    "contradictions": [],
-    "confirmedCount": 0,
-    "newFacts": [],
-    "notFound": ["NOT YET RESEARCHED (partial save)"]
-  },
-  "arkansas/searcy-county": {
-    "reachability": [],
-    "contradictions": [],
-    "confirmedCount": 0,
-    "newFacts": [],
-    "notFound": ["NOT YET RESEARCHED (partial save)"]
-  },
-  "arkansas/pulaski-county": {
-    "reachability": [
-      {
-        "url": "https://pcso.org/detention/",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://pcso.org/detention/visitation/",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://pcso.org/detention/commissary/",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://pcso.org/enforcement/judicial-division/",
-        "status": "ok",
-        "note": ""
-      },
-      {
-        "url": "https://arcourts.gov/directories/circuit-clerks",
-        "status": "timeout",
-        "note": "Clerk address/phone confirmed instead on pulaskiclerkar.gov."
-      }
-    ],
-    "contradictions": [
-      {
-        "published": "Checks, cash, photos, stamps, and writing paper are not accepted",
-        "official": "The commissary/mail page read today does not contain this statement. It says only that magazines, newspapers and books from publishers are no longer accepted and that soft-bound Bibles marked as a Bible are allowed; the only 'no cash' wording concerns lobby money-order drop-off ('No cash or other items will be accepted').",
-        "url": "https://pcso.org/detention/commissary/",
-        "level": "D"
-      },
-      {
-        "published": "address: 3201 West Roosevelt Road, Little Rock, AR 72204",
-        "official": "Not a contradiction but an inconsistency on the official site: the Detention page intro gives 3201 West Roosevelt Road, while the footer of every pcso.org page and the Circuit Clerk's contact list give the Detention Facility / Sheriff as 2900 South Woodrow, Little Rock.",
-        "url": "https://pcso.org/detention/",
-        "level": "D"
-      }
-    ],
-    "confirmedCount": 22,
-    "newFacts": [
-      {
-        "topic": "visiting",
-        "fact": "In-person visit days are set as follows: last names A-M Monday or Saturday; last names N-Z Tuesday or Sunday; A, B and W Units Wednesday or Thursday. Visits start on the hour except the 4:30 p.m. slot.",
-        "sourceLabel": "Pulaski County Sheriff's Office: Visitation",
-        "url": "https://pcso.org/detention/visitation/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "visiting",
-        "fact": "Arriving 10 or more minutes late forfeits the visit. Inmates on disciplinary status cannot have personal visits. Visits cancelled for holidays, weather or facility codes are rescheduled to the following week.",
-        "sourceLabel": "Pulaski County Sheriff's Office: Visitation",
-        "url": "https://pcso.org/detention/visitation/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "visiting",
-        "fact": "Special visits may be approved for serious family circumstances or visitors who traveled more than 100 miles one way (proof such as a driver's license address may be required). Visitors use the visitors' entrance, put belongings in lockers and pass a metal detector.",
-        "sourceLabel": "Pulaski County Sheriff's Office: Visitation",
-        "url": "https://pcso.org/detention/visitation/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "visiting",
-        "fact": "Video visitation accounts are created at https://deposits.jailatm.com/webdeposits.",
-        "sourceLabel": "Pulaski County Sheriff's Office: Visitation",
-        "url": "https://pcso.org/detention/visitation/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "money",
-        "fact": "Phone (PIN Debit) deposits: https://csgpay.com/account/login. Commissary orders: https://www.accesscatalog.com/shop/index.html?ProgramID=1257. The page notes TTO (Fresh Favorite) orders are currently suspended.",
-        "sourceLabel": "Pulaski County Sheriff's Office: Commissary",
-        "url": "https://pcso.org/detention/commissary/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Pulaski County Circuit/County Clerk: 401 West Markham Street, Little Rock, AR 72201, 501-340-8500, Monday-Friday 8:00 a.m. to 5:00 p.m. Court clerks are listed at Room 121, (501) 340-8431.",
-        "sourceLabel": "Pulaski County Circuit and County Clerk",
-        "url": "https://pulaskiclerkar.gov/about-us/contact-us/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "fees",
-        "fact": "Circuit court fines/fees are paid to the Clerk's Accounting Department, Room 122, 401 West Markham Street, Monday-Friday 8 a.m.-5:00 p.m., phone 501-340-8549, by credit card, money order, cash or check (payable to the Circuit Clerk, with full name, case number, driver's license number and phone). Online card payments: https://ar.accessgov.com/pulaski-circuit.",
-        "sourceLabel": "Pulaski County Circuit and County Clerk: Accounting",
-        "url": "https://pulaskiclerkar.gov/departments/accounting/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Court cases can be looked up at https://caseinfo.arcourts.gov/opad (linked from the Clerk's site).",
-        "sourceLabel": "Pulaski County Circuit and County Clerk",
-        "url": "https://pulaskiclerkar.gov/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "public-defender",
-        "fact": "Public Defender (David Sudduth): 201 S. Broadway, Suite 211, Little Rock, AR 72203, office 501-340-6124.",
-        "sourceLabel": "Pulaski County Circuit and County Clerk: Contact Us",
-        "url": "https://pulaskiclerkar.gov/about-us/contact-us/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Prosecuting Attorney (Will Jones): 224 S. Spring St., Little Rock, AR 72203, 501-340-8000. Juvenile court: 3001 West Roosevelt Rd., (501) 340-6767.",
-        "sourceLabel": "Pulaski County Circuit and County Clerk: Contact Us",
-        "url": "https://pulaskiclerkar.gov/about-us/contact-us/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "court",
-        "fact": "Little Rock District Court, Criminal (1st Division), Judge Jill Stewart Kamps: 600 West Markham Street, Little Rock, AR 72201, 501-371-4739, LRcriminalcourt@littlerock.gov; Monday-Friday 8:00 A.M.-3:45 P.M., doors open 8:15 A.M. Its page links the state payment site https://pay.arcourts.gov/pay/.",
-        "sourceLabel": "City of Little Rock: Criminal Court",
-        "url": "https://littlerock.gov/government/city-departments/district-courts/criminal-court/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "records",
-        "fact": "Complaints about Sheriff's Office staff (Enforcement or Detention) go to any on-duty supervisor or the Professional Standards Unit, 501-340-6710. Public records requests use the FOIA portal pulaskicountysheriff.nextrequest.com.",
-        "sourceLabel": "Pulaski County Sheriff's Office: Professional Standards Unit",
-        "url": "https://pcso.org/detention/professional-standards-unit/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "victim-notification",
-        "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'; register at www.vinelink.com or by phone, status line 1-800-510-0415. (Statewide statement; no county list is posted.)",
-        "sourceLabel": "Arkansas DPS / ACIC: Offender Tracking",
-        "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
-        "level": "D",
-        "readOn": "2027-01-02"
-      }
-    ],
-    "notFound": [
-      "surety/professional bond procedure and accepted payment forms at the jail (Judicial Division page covers only that it processes cash bonds)",
-      "exact courthouse hours for the Judicial Division",
-      "property pickup and release procedure",
-      "jail rated capacity / state inspection result",
-      "first-appearance schedule for Pulaski County District Court (pulaskicounty.net returned 429; arcourts.gov timed out)",
-      "how to apply for the public defender"
-    ]
-  },
-  "arkansas/sebastian-county": {
-    "reachability": [],
-    "contradictions": [],
-    "confirmedCount": 0,
-    "newFacts": [],
-    "notFound": ["NOT YET RESEARCHED (partial save)"]
-  },
-  "arkansas/sharp-county": {
-    "reachability": [
-      {
-        "url": "https://www.sharpcountysheriff.com/jail",
-        "status": "timeout",
-        "note": "No answer from this network."
-      },
-      {
-        "url": "https://www.sharpcountysheriff.com/faq",
-        "status": "timeout",
-        "note": ""
-      },
-      {
-        "url": "https://arcourts.gov/directories/circuit-clerks",
-        "status": "timeout",
-        "note": ""
-      }
-    ],
-    "contradictions": [
-      {
-        "published": "phone: 870-994-7329",
-        "official": "Possible discrepancy, not from the Sheriff's own page: the City of Cherokee Village phone list gives 'County Jail 870-994-3729' at 84 Anhart St. (digits transposed relative to the published number) and the Sheriff's Office as 870-994-7356. A site calling itself the official Sharp County site (sharpcountyar.com, not a .gov) lists the Detention Center as (870) 994-7329. Needs a check against the Sheriff's page when reachable.",
-        "url": "https://cherokeevillage.gov/cherokee-village-arkansas-cherokee-village-important-phone-numbers.html",
-        "level": "D"
-      }
-    ],
-    "confirmedCount": 0,
-    "newFacts": [
-      {
-        "topic": "court",
-        "fact": "Sharp County District Court: 870-994-2745, Monday-Friday 8-4, 718 Ash Flat Dr., Ash Flat 72513 (listing on the City of Cherokee Village site).",
-        "sourceLabel": "City of Cherokee Village: Important Phone Numbers",
-        "url": "https://cherokeevillage.gov/cherokee-village-arkansas-cherokee-village-important-phone-numbers.html",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "contact",
-        "fact": "Sheriff's Office (administration) is listed at 870-994-7356, Monday-Friday 8-4, 84 Anhart St., Ash Flat.",
-        "sourceLabel": "City of Cherokee Village: Important Phone Numbers",
-        "url": "https://cherokeevillage.gov/cherokee-village-arkansas-cherokee-village-important-phone-numbers.html",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "fees",
-        "fact": "District Court fines can be paid online through eCourt Pay (https://www.ecourtpay.com/); the same page links the state case search (https://caseinfo.arcourts.gov/opad). Source is sharpcountyar.com, which describes itself as the official Sharp County site but is not a .gov and looks templated; treat as unverified.",
-        "sourceLabel": "Sharp County, Arkansas (self-described official site): Resources",
-        "url": "https://sharpcountyar.com/resources",
-        "level": "D",
-        "readOn": "2027-01-02"
-      },
-      {
-        "topic": "contact",
-        "fact": "Same self-described county site lists: County/Circuit Clerk (870) 994-7361, Prosecutor's Office (870) 994-3286, County Dispatch non-emergency (870) 994-2211 (24/7), county offices at 718 Ash Flat Drive open Monday-Friday 8:00 AM-4:00 PM. Unverified source, see note.",
-        "sourceLabel": "Sharp County, Arkansas (self-described official site): Departments",
-        "url": "https://sharpcountyar.com/departments",
-        "level": "D",
-        "readOn": "2027-01-02"
-      }
-    ],
-    "notFound": [
-      "jail capacity / inspection result",
-      "public defender office",
-      "circuit clerk hours from a .gov source",
-      "district court schedule",
-      "none of the published Sheriff-page statements could be re-verified because the site did not answer"
-    ]
-  },
-  "arkansas/stone-county": {
-    "reachability": [],
-    "contradictions": [],
-    "confirmedCount": 0,
-    "newFacts": [],
-    "notFound": ["NOT YET RESEARCHED (partial save)"]
-  }
+ "arkansas/cross-county": {
+  "reachability": [
+   {
+    "url": "https://www.crosscountysheriff.org/jail",
+    "status": "timeout",
+    "note": "No answer from this network by fetch, curl or normal browser."
+   },
+   {
+    "url": "https://www.crosscountysheriff.org/frequently-asked-questions",
+    "status": "timeout",
+    "note": ""
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": ""
+   },
+   {
+    "url": "https://crosscountyar.org/circuit-clerk",
+    "status": "timeout",
+    "note": "County government site also did not answer."
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "court",
+    "fact": "Wynne District Court sits in the Cross County District Courtroom; mailing address 205 Mississippi Street, Wynne, AR 72396; phone 870-238-9171. Judge: Honorable Howard Michael Smith. Office hours 8:00 AM-5:00 PM Monday through Thursday and 8:00 AM-12:00 PM Friday.",
+    "sourceLabel": "City of Wynne: District Court",
+    "url": "https://www.cityofwynne.gov/district-court",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "District Court is held Tuesdays at 9:00 AM and 1:00 PM and Thursdays at 9:00 AM.",
+    "sourceLabel": "City of Wynne: District Court",
+    "url": "https://www.cityofwynne.gov/district-court",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "District Court fines can be paid in person, by mail to 205 Mississippi Street, by phone at 1-877-591-8768, or online at www.myfinepayment.com. If you do not pay, you must appear on the court date on the citation.",
+    "sourceLabel": "City of Wynne: District Court",
+    "url": "https://www.cityofwynne.gov/district-court",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "programs",
+    "fact": "Cross County lets people work community service in place of paying fines; the Community Service Coordinator's office is at the District Court, 205 Mississippi Street, Wynne, open Tuesdays and Thursdays 8 a.m. to 4 p.m.",
+    "sourceLabel": "Cross County Sheriff's Office: Resources (search snippet; site unreachable)",
+    "url": "https://www.crosscountysheriff.org/resources",
+    "level": "S",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "The Sheriff's Office announced online payment for circuit and juvenile fines; you need the person's name and docket number, and can call 870-238-5781 for the docket number.",
+    "sourceLabel": "Cross County Sheriff's Office press release (search snippet; site unreachable)",
+    "url": "https://www.crosscountysheriff.org/press-releases/announcing-online-payment-for-circuit-fines-and-juvenile-fines",
+    "level": "S",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Sheriff's Office hours Monday-Friday 8:00 am-4:30 pm, main office 870-238-5700.",
+    "sourceLabel": "Cross County Sheriff's Office: Administration (search snippet; site unreachable)",
+    "url": "https://www.crosscountysheriff.org/administration",
+    "level": "S",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "visiting hours",
+   "mail and phone rules",
+   "jail capacity / inspection result",
+   "public defender office",
+   "circuit clerk hours",
+   "none of the published Sheriff-page statements could be re-verified because the site did not answer"
+  ]
+ },
+ "arkansas/carroll-county": {
+  "reachability": [
+   {
+    "url": "https://www.carrollcountysheriffar.gov/frequently-asked-questions",
+    "status": "timeout",
+    "note": "No answer from this network (fetch and curl, two attempts)."
+   },
+   {
+    "url": "https://www.carrollcountysheriffar.gov/detention-center",
+    "status": "timeout",
+    "note": ""
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": "arcourts.gov did not answer from this network."
+   },
+   {
+    "url": "https://www.carrollcounty.us/",
+    "status": "timeout",
+    "note": "County government site."
+   },
+   {
+    "url": "https://eurekaspringsar.gov/District-Court",
+    "status": "blocked",
+    "note": "HTTP 403."
+   },
+   {
+    "url": "http://carrollcountyar.com/",
+    "status": "ok",
+    "note": "Not a government site (private, Eureka Springs P.O. box); ignored."
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "contact",
+    "fact": "State portal lists the Carroll County office at 210 West Church Street, Berryville, AR 72616, phone 870-423-2022 (county courthouse main line; no sheriff or court entries on the page).",
+    "sourceLabel": "Arkansas.gov: Carroll County",
+    "url": "https://portal.arkansas.gov/counties/carroll",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Carroll County District Court, Eureka Springs (Western District): Judge Dale Ramsey, Chief Clerk Jessica Perew, 479-253-8574, courthouse at 44 South Main Street.",
+    "sourceLabel": "City of Eureka Springs: District Court (search snippet; site returned 403)",
+    "url": "https://eurekaspringsar.gov/District-Court",
+    "level": "S",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Carroll County District Court, Berryville department: phone 870-423-6247; address given as 103 S. Spring St. in one listing and 210 W. Church Ave. in another.",
+    "sourceLabel": "Arkansas Judiciary district courts directory (search snippet; unreachable)",
+    "url": "https://arcourts.gov/directories/district-courts?page=2",
+    "level": "S",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "The Sheriff's roster tells bond companies to contact detention staff for the correct bail amount, since charges and bail amounts may change after court appearances and may not be current.",
+    "sourceLabel": "Carroll County Sheriff's Office: Inmate Roster (search snippet; site unreachable)",
+    "url": "https://www.carrollcountysheriffar.gov/inmate-roster",
+    "level": "S",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "jail capacity / inspection result",
+   "public defender office",
+   "circuit clerk hours",
+   "district court schedule",
+   "property and release rules",
+   "none of the published Sheriff-page statements could be re-verified because the site did not answer"
+  ]
+ },
+ "arkansas/poinsett-county": {
+  "reachability": [
+   {
+    "url": "https://www.poinsettsheriffar.gov/detention-center",
+    "status": "timeout",
+    "note": "No answer from this network (fetch and curl, two attempts)."
+   },
+   {
+    "url": "https://www.poinsettsheriffar.gov/detention-center-faqs",
+    "status": "timeout",
+    "note": ""
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": "arcourts.gov did not answer from this network."
+   },
+   {
+    "url": "https://www.poinsettcounty.us/",
+    "status": "blocked",
+    "note": "HTTP 403."
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "mail",
+    "fact": "The detention center FAQ says that effective July 1, 2024 inmate postal mail must be sent to the Smart Communications address (date not in the published entry).",
+    "sourceLabel": "Poinsett County Sheriff's Office: Detention Center FAQs (search snippet; site unreachable)",
+    "url": "https://poinsettsheriffar.gov/detention-center-faqs",
+    "level": "S",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Poinsett County District Court, Harrisburg: Chief District Court Clerk at 202 North East Street, Harrisburg, AR 72432, phone 870-578-4110, fax 870-578-4123.",
+    "sourceLabel": "Arkansas Judiciary district courts directory (search snippet; unreachable)",
+    "url": "https://www.arcourts.gov/directories/district-courts?page=14",
+    "level": "S",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "visiting rules",
+   "how bond is paid",
+   "jail capacity (only third-party figures of 120 and 136 beds, which conflict; not reported)",
+   "inspection result",
+   "public defender office",
+   "circuit clerk hours from an official page",
+   "any reachable official county or city page for Poinsett County",
+   "none of the published Sheriff-page statements could be re-verified because the site did not answer"
+  ]
+ },
+ "arkansas/lonoke-county": {
+  "reachability": [
+   {
+    "url": "https://www.lonokeso.org/styled-2/Detention.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.lonokeso.org/JailLog/JailLog.html",
+    "status": "ok",
+    "note": "Page shell loads but the roster table itself did not render in the fetched text (script-loaded); bond column could not be checked."
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": "arcourts.gov did not answer from this network (all arcourts.gov URLs); courts block not re-verified."
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 11,
+  "newFacts": [
+   {
+    "topic": "contact",
+    "fact": "The Sheriff's administrative office is open Monday through Friday, 8:00 am to 4:30 pm; the main line (501) 676-3001 is answered 24 hours.",
+    "sourceLabel": "Lonoke County Sheriff's Office: Detention",
+    "url": "https://www.lonokeso.org/styled-2/Detention.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "Court fines owed through the Sheriff's Office can be paid online by credit card through the Relativity Court Payment System (https://www.myr2m.com/RPSPayment/Pages/Home.aspx?SiteID=LC1). For questions the page says to call 501-676-3002 and ask for Lezli Johnson.",
+    "sourceLabel": "Lonoke County Sheriff's Office: Fines Payments",
+    "url": "https://www.lonokeso.org/styled-5/ReportsCivil.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Reports are available Monday through Friday, 8:00 am to 4:30 pm. A person named on a report gets one copy free; otherwise, if releasable, the fee is $10.00 per request, paid by check or money order. Photo ID is required to pick up any report.",
+    "sourceLabel": "Lonoke County Sheriff's Office: Reports / Civil Process",
+    "url": "https://www.lonokeso.org/styled-4/ReportsCivil.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Lonoke District Court (City of Lonoke page): 107 W. 2nd Street, Lonoke, AR 72086, 501-676-3585, open Monday-Friday 8:00am-4:30pm; District Judge Teresa M. Smith. Fines can be paid online at https://pay.arcourts.gov/pay/.",
+    "sourceLabel": "City of Lonoke: Lonoke District Court",
+    "url": "https://cityoflonokear.gov/lonoke-district-court",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "other",
+    "fact": "Arkansas Division of Community Correction (probation/parole) Lonoke Office: 104 Front Street NE, Lonoke, AR 72086, (501) 676-3378; hours 8:00 a.m.-4:30 p.m. Monday-Friday, with extended hours 7:00 a.m.-4:30 p.m. Monday and 8:00 a.m.-7:00 p.m. Tuesday. Not the jail; relevant only for people on supervision.",
+    "sourceLabel": "Arkansas Department of Corrections: Lonoke Office",
+    "url": "https://doc.arkansas.gov/?p=6702",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Circuit Clerk street location reported as the courthouse at 301 N. Center Street, Lonoke (published entry has only the P.O. Box).",
+    "sourceLabel": "search snippet (arcounties.org / directories)",
+    "url": "https://arcounties.org/counties/lonoke",
+    "level": "S",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "jail capacity / state inspection result (DPS Criminal Detention Facilities Review pages list no facility data)",
+   "how bond is paid (not on any Sheriff page)",
+   "inmate mail address format",
+   "public defender office for the 23rd Judicial District (apdc.arkansas.gov timed out)",
+   "circuit clerk hours (arcourts.gov timed out; lonokecircuitclerk.com returned only an ad/parking page, not treated as official)",
+   "county-specific VINE page (state ACIC page only says all county jails are included)"
+  ]
+ },
+ "arkansas/independence-county": {
+  "reachability": [
+   {
+    "url": "https://www.independencesheriff.org/visitationRulesAndSchedule",
+    "status": "ok",
+    "note": "JavaScript app; plain fetch returns an empty shell, content read in a normal browser."
+   },
+   {
+    "url": "https://www.independencesheriff.org/",
+    "status": "ok",
+    "note": "Read in a normal browser."
+   },
+   {
+    "url": "https://www.independencecounty.com/circuit-clerk",
+    "status": "ok",
+    "note": ""
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 10,
+  "newFacts": [
+   {
+    "topic": "money",
+    "fact": "The Sheriff's 'Jail Info' menu links two payment sites: jailatm.com (https://deposits.jailatm.com/webdeposits/) and csgpay.com (https://csgpay.com/). The site does not say what each is for; the published entry mentions only JailATM.",
+    "sourceLabel": "Independence County Sheriff's Office: Jail Info menu",
+    "url": "https://www.independencesheriff.org/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Jail fax 870-612-6890; jail email central@independencesheriff.org; Jail Sergeant Phyllis Manganaro, jailsgt@independencesheriff.org (in addition to the Jail Administrator already published).",
+    "sourceLabel": "Independence County Sheriff's Office: Visitation Rules and Schedule",
+    "url": "https://www.independencesheriff.org/visitationRulesAndSchedule",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The Sheriff's administrative office is separate from the jail: 1750 Myers Avenue, Batesville, Arkansas 72501, 870-793-8838. The jail is at 569 W Main St., 870-612-6880.",
+    "sourceLabel": "Independence County Sheriff's Office: site footer",
+    "url": "https://www.independencesheriff.org/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Traffic accident reports are obtained at the Sheriff's Office at 1750 Meyers Avenue in Batesville; there is a $10 charge to print reports. Administrative office hours are Monday through Friday, 8:00 A.M. to 4:30 P.M.",
+    "sourceLabel": "Independence County Sheriff's Office: FAQs",
+    "url": "https://www.independencesheriff.org/fAQs",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The Sheriff's FAQ sends probation and other court questions to the District Court Clerk at 870-793-8817.",
+    "sourceLabel": "Independence County Sheriff's Office: FAQs",
+    "url": "https://www.independencesheriff.org/fAQs",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Independence County District Court: 549 W. Main, Batesville, AR 72501, phone 870-793-8817, fax 870-793-8875; office hours Monday-Friday 8:00 a.m.-4:30 p.m. District Judge Chaney Taylor; Clerk Tammy Gregory. Divisions: Traffic, Misdemeanor Criminal, Small Claims, Civil.",
+    "sourceLabel": "Independence County: District Court",
+    "url": "https://www.independencecounty.com/district-court",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "District Court sits Wednesdays at 9:00 a.m. (except holidays); DWI Court Wednesdays noon to 1:00 p.m.; criminal and traffic trials begin at 1:00 p.m.; small claims and civil trials are the last Wednesday of the month.",
+    "sourceLabel": "Independence County: District Court",
+    "url": "https://www.independencecounty.com/district-court",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "Circuit Court fines and fees can be paid online 24/7 at https://payment.cisarkansas.com/IndependenceCircuit by debit or credit card; you need at least two of: last name, date of birth, case number. Payments post in real time and a receipt is emailed.",
+    "sourceLabel": "Independence County: Circuit Clerk",
+    "url": "https://www.independencecounty.com/circuit-clerk",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Circuit Clerk is Carmen Duncan, County Courthouse, 192 E. Main Street, Batesville, AR 72501, 870-793-8833. The office keeps records of circuit and juvenile court proceedings and receives fines and restitution payments.",
+    "sourceLabel": "Independence County: Circuit Clerk",
+    "url": "https://www.independencecounty.com/circuit-clerk",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Prosecuting Attorney (16th Judicial District: Cleburne, Fulton, Independence, Izard and Stone counties): Drew Smith, 368 E. Main St., Batesville, AR 72501 (mail P.O. Box 4050, Batesville 72503), 870-793-8825; Hot Check Coordinator 870-793-8894.",
+    "sourceLabel": "Independence County: Prosecuting Attorney",
+    "url": "https://www.independencecounty.com/prosecuting-attorney",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "other",
+    "fact": "The jail roster linked from the Sheriff's site is hosted at https://www.myr2m.com/IndependenceCoRoster/.",
+    "sourceLabel": "Independence County Sheriff's Office: Jail Info menu",
+    "url": "https://www.independencesheriff.org/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "visiting hours or rules (the page titled 'Visitation Rules and Schedule' contains only contact and property rules)",
+   "mail and phone rules",
+   "how bond is paid",
+   "jail capacity / inspection result",
+   "public defender office (apdc.arkansas.gov timed out)",
+   "circuit clerk hours",
+   "published claim that the office covers the City of Southside and that the roster lists no bond amounts could not be checked on the pages opened"
+  ]
+ },
+ "arkansas/dallas-county": {
+  "reachability": [
+   {
+    "url": "https://www.dallascosoar.gov/jail",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.dallascosoar.gov/general-5",
+    "status": "ok",
+    "note": "Per-minute phone rate table is an image; rates not readable as text."
+   },
+   {
+    "url": "https://www.dallascosoar.gov/faq-s",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": ""
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 16,
+  "newFacts": [
+   {
+    "topic": "mail",
+    "fact": "As of May 16, 2022 the jail stopped accepting inmate mail at the facility except money orders, legal mail and medical mail; personal mail goes to the Longview, TX P.O. box for scanning.",
+    "sourceLabel": "Dallas County Sheriff's Office: Jail",
+    "url": "https://www.dallascosoar.gov/jail",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "mail",
+    "fact": "Mail over 5 pages is returned unscanned; mail with writing on the back is returned; more than one photo returns the whole letter. Books, magazines, newspapers and bulk mail are returned from the P.O. box and must be sent to the facility under its mail rules.",
+    "sourceLabel": "Dallas County Sheriff's Office: Jail",
+    "url": "https://www.dallascosoar.gov/jail",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "phone",
+    "fact": "NCIC calls are billed per minute with no connection fees; three-way calls are prohibited. Text messages cost $0.25 each and picture messages $0.35 each (video visits $0.30 per minute). Accounts: account.ncic.com (Spanish: cuenta.ncic.com) or 1-800-943-2189.",
+    "sourceLabel": "Dallas County Sheriff's Office: Inmate Phone and Visitation",
+    "url": "https://www.dallascosoar.gov/general-5",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Jail Administrator is Kathren Shuler, kshuler@dallascosoar.gov. Sheriff's Office fax (870) 352-3700; email info@dallascosoar.gov.",
+    "sourceLabel": "Dallas County Sheriff's Office: Administration & Operations",
+    "url": "https://www.dallascosoar.gov/administration-operations",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Only the victim who filed an incident report may get a copy, at the Sheriff's Office 8 a.m. to 4:30 p.m. Monday-Friday except state holidays, with photo ID; there is no fee.",
+    "sourceLabel": "Dallas County Sheriff's Office: FAQ's",
+    "url": "https://www.dallascosoar.gov/faq-s",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Dallas County District Court, Fordyce: Chief District Court Clerk at 206 West 3rd Street; phone listed as 870-352-2332 in one arcourts.gov listing and 870-352-7180 in another.",
+    "sourceLabel": "Arkansas Judiciary district courts directory (search snippet; arcourts.gov unreachable)",
+    "url": "https://arcourts.gov/directories/district-courts?page=6",
+    "level": "S",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "in-person visiting hours (FAQ gives none)",
+   "where women arrested in the county are housed",
+   "jail inspection result",
+   "public defender office",
+   "circuit clerk hours",
+   "district court schedule",
+   "county government website with court pages (dallascountyar.com did not answer)"
+  ]
+ },
+ "arkansas/newton-county": {
+  "reachability": [
+   {
+    "url": "https://www.newtoncountysheriff.org/jail",
+    "status": "timeout",
+    "note": "No answer from this network (fetch and curl, two attempts)."
+   },
+   {
+    "url": "https://www.newtoncountysheriff.org/",
+    "status": "timeout",
+    "note": ""
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": "arcourts.gov did not answer from this network."
+   },
+   {
+    "url": "https://www.newtoncountyar.com/",
+    "status": "ok",
+    "note": "Newton County Historical Society, not government; ignored."
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "court",
+    "fact": "Newton County District Court, Jasper: Chief District Court Clerk Amanda Hodge, PO Box 550, Jasper, AR 72641, phone 870-446-5335, fax 870-446-2234; District Judge Hon. Wes Bradford.",
+    "sourceLabel": "Arkansas Judiciary district courts directory (search snippet; unreachable)",
+    "url": "https://arcourts.gov/directories/district-courts?page=13",
+    "level": "S",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "other",
+    "fact": "The Sheriff's site has a roster page at https://www.newtoncountysheriff.org/roster.php.",
+    "sourceLabel": "Newton County Sheriff's Office (search result listing; site unreachable)",
+    "url": "https://www.newtoncountysheriff.org/roster.php",
+    "level": "S",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "visiting, money, mail, phone and bond rules (no official page found; third-party claims of a lobby video kiosk and 32 beds not reported)",
+   "jail capacity / inspection result",
+   "public defender office",
+   "circuit clerk street address and hours",
+   "official county government website (none found that answers)",
+   "none of the published Sheriff-page statements could be re-verified because the site did not answer"
+  ]
+ },
+ "arkansas/searcy-county": {
+  "reachability": [
+   {
+    "url": "https://www.searcycountysheriff.org/jail-roster",
+    "status": "timeout",
+    "note": "No answer from this network (fetch and curl, two attempts)."
+   },
+   {
+    "url": "https://www.searcycountysheriff.org/",
+    "status": "timeout",
+    "note": ""
+   },
+   {
+    "url": "https://searcyco.org/circuit-clerk-circuit-clerk/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://searcyco.org/county-sheriff/",
+    "status": "ok",
+    "note": ""
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 4,
+  "newFacts": [
+   {
+    "topic": "contact",
+    "fact": "County site lists Sheriff Kenny Cassell, phone (870) 448-2340, fax (870) 448-2106, mailing address P.O. Box 812, Marshall, AR 72650. The page has no jail, visiting or bond information.",
+    "sourceLabel": "Searcy County: County Sheriff",
+    "url": "https://searcyco.org/county-sheriff/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "County Clerk/Circuit Clerk is Cassie Ward, phone (870) 448-3807, fax (870) 448-5005, P.O. Box 998, Marshall, AR 72650. The Circuit Clerk is clerk of the Circuit and Juvenile Courts, keeps the record of Circuit Court proceedings and pending and past case files, and issues warrants and subpoenas for the Sheriff to deliver.",
+    "sourceLabel": "Searcy County: County Clerk/Circuit Clerk",
+    "url": "https://searcyco.org/circuit-clerk-circuit-clerk/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The county site footer gives (870) 448-5411 as the county's main phone; the published entry gives the same number as the District Court office, which is worth confirming.",
+    "sourceLabel": "Searcy County: site footer",
+    "url": "https://searcyco.org/circuit-clerk-circuit-clerk/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Searcy County District Court, Marshall: Chief District Court Clerk Sandi Horton; listed at 201 N. Main, Suite 3 (mail PO Box 885), phone 870-448-5411, fax 870-448-5692.",
+    "sourceLabel": "Arkansas Judiciary district courts directory (search snippet; unreachable)",
+    "url": "https://www.arcourts.gov/directories/district-courts?page=15",
+    "level": "S",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Searcy County is in the 20th Judicial District (Faulkner, Van Buren and Searcy counties). The district Public Defender's office is at 1270 Bruce St, Conway, AR 72034, phone 501-450-4975, fax 501-450-4976. It represents people a court has found financially indigent; a user fee of up to $400 may be assessed at the start of a case.",
+    "sourceLabel": "Faulkner County: Public Defender (20th Judicial District)",
+    "url": "https://www.faulknercountyar.gov/government/departments-2/public-defender",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "visiting, money, mail and phone rules",
+   "how bond is paid",
+   "jail capacity / inspection result",
+   "circuit clerk street address and hours (county page lists neither)",
+   "published Sheriff-site statements (RPS app, 301 Factory Road, hours) could not be re-verified because searcycountysheriff.org did not answer"
+  ]
+ },
+ "arkansas/pulaski-county": {
+  "reachability": [
+   {
+    "url": "https://pcso.org/detention/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://pcso.org/detention/visitation/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://pcso.org/detention/commissary/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://pcso.org/enforcement/judicial-division/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": "Clerk address/phone confirmed instead on pulaskiclerkar.gov."
+   }
+  ],
+  "contradictions": [
+   {
+    "published": "Checks, cash, photos, stamps, and writing paper are not accepted",
+    "official": "The commissary/mail page read today does not contain this statement. It says only that magazines, newspapers and books from publishers are no longer accepted and that soft-bound Bibles marked as a Bible are allowed; the only 'no cash' wording concerns lobby money-order drop-off ('No cash or other items will be accepted').",
+    "url": "https://pcso.org/detention/commissary/",
+    "level": "D"
+   },
+   {
+    "published": "address: 3201 West Roosevelt Road, Little Rock, AR 72204",
+    "official": "Not a contradiction but an inconsistency on the official site: the Detention page intro gives 3201 West Roosevelt Road, while the footer of every pcso.org page and the Circuit Clerk's contact list give the Detention Facility / Sheriff as 2900 South Woodrow, Little Rock.",
+    "url": "https://pcso.org/detention/",
+    "level": "D"
+   }
+  ],
+  "confirmedCount": 22,
+  "newFacts": [
+   {
+    "topic": "visiting",
+    "fact": "In-person visit days are set as follows: last names A-M Monday or Saturday; last names N-Z Tuesday or Sunday; A, B and W Units Wednesday or Thursday. Visits start on the hour except the 4:30 p.m. slot.",
+    "sourceLabel": "Pulaski County Sheriff's Office: Visitation",
+    "url": "https://pcso.org/detention/visitation/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "visiting",
+    "fact": "Arriving 10 or more minutes late forfeits the visit. Inmates on disciplinary status cannot have personal visits. Visits cancelled for holidays, weather or facility codes are rescheduled to the following week.",
+    "sourceLabel": "Pulaski County Sheriff's Office: Visitation",
+    "url": "https://pcso.org/detention/visitation/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "visiting",
+    "fact": "Special visits may be approved for serious family circumstances or visitors who traveled more than 100 miles one way (proof such as a driver's license address may be required). Visitors use the visitors' entrance, put belongings in lockers and pass a metal detector.",
+    "sourceLabel": "Pulaski County Sheriff's Office: Visitation",
+    "url": "https://pcso.org/detention/visitation/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "visiting",
+    "fact": "Video visitation accounts are created at https://deposits.jailatm.com/webdeposits.",
+    "sourceLabel": "Pulaski County Sheriff's Office: Visitation",
+    "url": "https://pcso.org/detention/visitation/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "money",
+    "fact": "Phone (PIN Debit) deposits: https://csgpay.com/account/login. Commissary orders: https://www.accesscatalog.com/shop/index.html?ProgramID=1257. The page notes TTO (Fresh Favorite) orders are currently suspended.",
+    "sourceLabel": "Pulaski County Sheriff's Office: Commissary",
+    "url": "https://pcso.org/detention/commissary/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Pulaski County Circuit/County Clerk: 401 West Markham Street, Little Rock, AR 72201, 501-340-8500, Monday-Friday 8:00 a.m. to 5:00 p.m. Court clerks are listed at Room 121, (501) 340-8431.",
+    "sourceLabel": "Pulaski County Circuit and County Clerk",
+    "url": "https://pulaskiclerkar.gov/about-us/contact-us/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "Circuit court fines/fees are paid to the Clerk's Accounting Department, Room 122, 401 West Markham Street, Monday-Friday 8 a.m.-5:00 p.m., phone 501-340-8549, by credit card, money order, cash or check (payable to the Circuit Clerk, with full name, case number, driver's license number and phone). Online card payments: https://ar.accessgov.com/pulaski-circuit.",
+    "sourceLabel": "Pulaski County Circuit and County Clerk: Accounting",
+    "url": "https://pulaskiclerkar.gov/departments/accounting/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Court cases can be looked up at https://caseinfo.arcourts.gov/opad (linked from the Clerk's site).",
+    "sourceLabel": "Pulaski County Circuit and County Clerk",
+    "url": "https://pulaskiclerkar.gov/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Public Defender (David Sudduth): 201 S. Broadway, Suite 211, Little Rock, AR 72203, office 501-340-6124.",
+    "sourceLabel": "Pulaski County Circuit and County Clerk: Contact Us",
+    "url": "https://pulaskiclerkar.gov/about-us/contact-us/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Prosecuting Attorney (Will Jones): 224 S. Spring St., Little Rock, AR 72203, 501-340-8000. Juvenile court: 3001 West Roosevelt Rd., (501) 340-6767.",
+    "sourceLabel": "Pulaski County Circuit and County Clerk: Contact Us",
+    "url": "https://pulaskiclerkar.gov/about-us/contact-us/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Little Rock District Court, Criminal (1st Division), Judge Jill Stewart Kamps: 600 West Markham Street, Little Rock, AR 72201, 501-371-4739, LRcriminalcourt@littlerock.gov; Monday-Friday 8:00 A.M.-3:45 P.M., doors open 8:15 A.M. Its page links the state payment site https://pay.arcourts.gov/pay/.",
+    "sourceLabel": "City of Little Rock: Criminal Court",
+    "url": "https://littlerock.gov/government/city-departments/district-courts/criminal-court/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Complaints about Sheriff's Office staff (Enforcement or Detention) go to any on-duty supervisor or the Professional Standards Unit, 501-340-6710. Public records requests use the FOIA portal pulaskicountysheriff.nextrequest.com.",
+    "sourceLabel": "Pulaski County Sheriff's Office: Professional Standards Unit",
+    "url": "https://pcso.org/detention/professional-standards-unit/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "Arkansas VINE, run by the Arkansas Crime Information Center, 'includes data from all county jails'; register at www.vinelink.com or by phone, status line 1-800-510-0415. (Statewide statement; no county list is posted.)",
+    "sourceLabel": "Arkansas DPS / ACIC: Offender Tracking",
+    "url": "https://dps.arkansas.gov/crime-info-support/arkansas-crime-information-center/community-information/offender-tracking/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "surety/professional bond procedure and accepted payment forms at the jail (Judicial Division page covers only that it processes cash bonds)",
+   "exact courthouse hours for the Judicial Division",
+   "property pickup and release procedure",
+   "jail rated capacity / state inspection result",
+   "first-appearance schedule for Pulaski County District Court (pulaskicounty.net returned 429; arcourts.gov timed out)",
+   "how to apply for the public defender"
+  ]
+ },
+ "arkansas/sebastian-county": {
+  "reachability": [
+   {
+    "url": "https://www.sebastiancountyar.gov/Sheriff/Adult-Detention-Center/Inmate-Search",
+    "status": "timeout",
+    "note": "No answer from this network (fetch and curl, www and bare host, two attempts)."
+   },
+   {
+    "url": "https://www.sebastiancountyar.gov/Sheriff/Adult-Detention-Center/Inmate-Visitation",
+    "status": "timeout",
+    "note": ""
+   },
+   {
+    "url": "https://www.sebastiancountyar.gov/Sheriff/Adult-Detention-Center/Sending-Inmate-Money",
+    "status": "timeout",
+    "note": ""
+   },
+   {
+    "url": "https://www.sebastiancountyar.gov/Sheriff/Adult-Detention-Center/Sending-Inmate-Mail",
+    "status": "timeout",
+    "note": ""
+   },
+   {
+    "url": "https://sebastiancountyar.gov/Departments/Circuit-Clerk/Circuit-Clerk-Home",
+    "status": "timeout",
+    "note": ""
+   },
+   {
+    "url": "https://fortsmithar.gov/government/departments/district-court/criminal-traffic",
+    "status": "blocked",
+    "note": "HTTP 403."
+   },
+   {
+    "url": "https://www.ice.gov/doclib/foia/odo-compliance-inspections/sebastianCoDetCntr_FortSmithAR_06102025.pdf",
+    "status": "ok",
+    "note": "Federal ICE inspection PDF (June 2025) downloads but could not be read here (no PDF text tool); worth opening by hand for capacity and findings."
+   }
+  ],
+  "contradictions": [
+   {
+    "published": "Visitors register and schedule visits through CorrectPay",
+    "official": "UNVERIFIED (snippet only): a search-result summary of the county's Inmate Visitation page described registration and scheduling through JailATM, with the page text 'You must register at the above website to visit an inmate. Visits will be scheduled at the above website.' The snippet may be an older copy; the page itself did not answer. Check the vendor name when the site is reachable.",
+    "url": "https://sebastiancountyar.gov/Sheriff/Adult-Detention-Center/Inmate-Visitation",
+    "level": "S"
+   }
+  ],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "bond",
+    "fact": "To pay a cash bond, go to 'Booking and Information' at the jail with the exact amount of the bond in cash plus a $20.00 fee.",
+    "sourceLabel": "Sebastian County Sheriff: Adult Detention Center FAQ (search snippet; site unreachable)",
+    "url": "https://sebastiancountyar.gov/Sheriff/Adult-Detention-Center/FAQ",
+    "level": "S",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Sheriff's Adult Detention Center page says the jail has 356 beds; the original 1995 facility had bed space for 266 inmates.",
+    "sourceLabel": "Sebastian County Sheriff: Adult Detention Center (search snippet; site unreachable)",
+    "url": "https://sebastiancountyar.gov/Sheriff/Adult-Detention-Center",
+    "level": "S",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Sebastian County Public Defender's Office: 40 South 4th Street, Fort Smith, AR 72901, 479-785-2326, Monday-Friday 8 am-5 pm. To get a public defender, the Court Administration Office provides an Affidavit of Indigence to complete and present to the judge at the preliminary hearing. Criminal cases only.",
+    "sourceLabel": "Sebastian County: Public Defender and Public Defender FAQ (search snippets; site unreachable)",
+    "url": "https://www.sebastiancountyar.gov/Courts/Public-Defender",
+    "level": "S",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "Fines, court costs or public defender fees on a Circuit Court (felony) case are paid to the Prosecuting Attorney, 901 South B, #209, 479-784-1554, by money order only. In Fort Smith, misdemeanor fines are paid at the district court office downstairs in the new court building.",
+    "sourceLabel": "Sebastian County: Courts FAQ / Circuit Clerk FAQ (search snippets; site unreachable)",
+    "url": "https://sebastiancountyar.gov/Courts/FAQ",
+    "level": "S",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Fort Smith District Court: if a court date falls on a Monday, Tuesday or Thursday, the charge carries a mandatory appearance for arraignment. Court listed at 901 South B Street, Suite 103, Fort Smith, AR 72901, 479-784-2420.",
+    "sourceLabel": "City of Fort Smith: District Court Criminal/Traffic (search snippet; site returned 403)",
+    "url": "https://fortsmithar.gov/government/departments/district-court/criminal-traffic",
+    "level": "S",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "visiting hours",
+   "property pickup and release rules",
+   "state inspection result",
+   "victim/witness coordinator contact",
+   "nothing could be read directly: county site timed out and city site returned 403, so every new fact here is snippet-level and not publishable until opened",
+   "none of the published Sheriff-page statements could be re-verified because the site did not answer"
+  ]
+ },
+ "arkansas/sharp-county": {
+  "reachability": [
+   {
+    "url": "https://www.sharpcountysheriff.com/jail",
+    "status": "timeout",
+    "note": "No answer from this network."
+   },
+   {
+    "url": "https://www.sharpcountysheriff.com/faq",
+    "status": "timeout",
+    "note": ""
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": ""
+   }
+  ],
+  "contradictions": [
+   {
+    "published": "phone: 870-994-7329",
+    "official": "Possible discrepancy, not from the Sheriff's own page: the City of Cherokee Village phone list gives 'County Jail 870-994-3729' at 84 Anhart St. (digits transposed relative to the published number) and the Sheriff's Office as 870-994-7356. A site calling itself the official Sharp County site (sharpcountyar.com, not a .gov) lists the Detention Center as (870) 994-7329. Needs a check against the Sheriff's page when reachable.",
+    "url": "https://cherokeevillage.gov/cherokee-village-arkansas-cherokee-village-important-phone-numbers.html",
+    "level": "D"
+   }
+  ],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "court",
+    "fact": "Sharp County District Court: 870-994-2745, Monday-Friday 8-4, 718 Ash Flat Dr., Ash Flat 72513 (listing on the City of Cherokee Village site).",
+    "sourceLabel": "City of Cherokee Village: Important Phone Numbers",
+    "url": "https://cherokeevillage.gov/cherokee-village-arkansas-cherokee-village-important-phone-numbers.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Sheriff's Office (administration) is listed at 870-994-7356, Monday-Friday 8-4, 84 Anhart St., Ash Flat.",
+    "sourceLabel": "City of Cherokee Village: Important Phone Numbers",
+    "url": "https://cherokeevillage.gov/cherokee-village-arkansas-cherokee-village-important-phone-numbers.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "District Court fines can be paid online through eCourt Pay (https://www.ecourtpay.com/); the same page links the state case search (https://caseinfo.arcourts.gov/opad). Source is sharpcountyar.com, which describes itself as the official Sharp County site but is not a .gov and looks templated; treat as unverified.",
+    "sourceLabel": "Sharp County, Arkansas (self-described official site): Resources",
+    "url": "https://sharpcountyar.com/resources",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Same self-described county site lists: County/Circuit Clerk (870) 994-7361, Prosecutor's Office (870) 994-3286, County Dispatch non-emergency (870) 994-2211 (24/7), county offices at 718 Ash Flat Drive open Monday-Friday 8:00 AM-4:00 PM. Unverified source, see note.",
+    "sourceLabel": "Sharp County, Arkansas (self-described official site): Departments",
+    "url": "https://sharpcountyar.com/departments",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "jail capacity / inspection result",
+   "public defender office",
+   "circuit clerk hours from a .gov source",
+   "district court schedule",
+   "none of the published Sheriff-page statements could be re-verified because the site did not answer"
+  ]
+ },
+ "arkansas/stone-county": {
+  "reachability": [
+   {
+    "url": "https://www.stonecountysheriff.com/detention-center",
+    "status": "timeout",
+    "note": "No answer from this network (fetch and curl, two attempts)."
+   },
+   {
+    "url": "https://www.stonecountysheriff.com/frequently-asked-questions",
+    "status": "timeout",
+    "note": ""
+   },
+   {
+    "url": "https://arcourts.gov/directories/circuit-clerks",
+    "status": "timeout",
+    "note": "arcourts.gov did not answer from this network."
+   },
+   {
+    "url": "https://www.stonecountyar.gov/district-court",
+    "status": "timeout",
+    "note": "County government site."
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "court",
+    "fact": "Prosecuting Attorney for the 16th Judicial District, which covers Cleburne, Fulton, Independence, Izard and Stone counties: Drew Smith, 368 E. Main St., Batesville, AR 72501 (mail P.O. Box 4050, Batesville 72503), 870-793-8825. (Read on the Independence County site; it names Stone County as part of the district.)",
+    "sourceLabel": "Independence County: Prosecuting Attorney",
+    "url": "https://www.independencecounty.com/prosecuting-attorney",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Stone County District Court: 211 Blanchard Ave, Suite A, Mountain View, AR 72560, phone and fax (870) 269-3465, Monday-Friday 8:00 a.m. to 4:30 p.m.; the county page links online fine payment.",
+    "sourceLabel": "Stone County: District Court (search snippet; site unreachable)",
+    "url": "https://www.stonecountyar.gov/district-court",
+    "level": "S",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Circuit/County Clerk at 107 W. Main St., Suite D: Circuit Clerk (870) 269-3271, County Clerk (870) 269-5550, weekdays 8:00 a.m. to 4:30 p.m., email stoneclerk@yelcot.net.",
+    "sourceLabel": "Stone County: Circuit and County Clerk (search snippet; site unreachable)",
+    "url": "https://www.stonecountyar.gov/circuit-and-county-clerk",
+    "level": "S",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "other",
+    "fact": "Detention officers enter tickets from the Sheriff's Office, Arkansas State Police and Game and Fish so they are placed on the District Court docket.",
+    "sourceLabel": "Stone County Sheriff's Office (search snippet; site unreachable)",
+    "url": "https://www.stonecountysheriff.com/page.php?id=4",
+    "level": "S",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "inmate mail rules",
+   "inspection result",
+   "public defender office",
+   "district court schedule",
+   "none of the published Sheriff-page statements could be re-verified because the site did not answer"
+  ]
+ }
 }

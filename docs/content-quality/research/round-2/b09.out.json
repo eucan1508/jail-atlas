@@ -1,0 +1,384 @@
+{
+ "kansas/bourbon-county": {
+  "reachability": [],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [],
+  "notFound": []
+ },
+ "kansas/coffey-county": {
+  "reachability": [],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [],
+  "notFound": []
+ },
+ "kansas/atchison-county": {
+  "reachability": [],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [],
+  "notFound": []
+ },
+ "kansas/leavenworth-county": {
+  "reachability": [],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [],
+  "notFound": []
+ },
+ "kansas/jefferson-county": {
+  "reachability": [],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [],
+  "notFound": []
+ },
+ "kansas/woodson-county": {
+  "reachability": [],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [],
+  "notFound": []
+ },
+ "kansas/cherokee-county": {
+  "reachability": [],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [],
+  "notFound": []
+ },
+ "kansas/jackson-county": {
+  "reachability": [
+   {
+    "url": "https://www.jasoks.org/divisions/jail-division/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.jasoks.org/divisions/jail-division/information/",
+    "status": "ok",
+    "note": ""
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 13,
+  "newFacts": [
+   {
+    "topic": "visiting",
+    "fact": "The Sheriff's Information page posts 'Inmate Visitation Hours' as 9:00 am–11:20 am, 12:00 pm–3:30 pm and 6:30 pm–9:30 pm. Visits are by video and all visits may be recorded.",
+    "sourceLabel": "Jackson County Sheriff's Office: Jail Division – Information",
+    "url": "https://www.jasoks.org/divisions/jail-division/information/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "visiting",
+    "fact": "Staff will stop a video visit and may revoke future visiting privileges if the visitor or the inmate is disruptive, acts inappropriately, or the visitor is not properly dressed.",
+    "sourceLabel": "Jackson County Sheriff's Office: Jail Division – Information",
+    "url": "https://www.jasoks.org/divisions/jail-division/information/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "The Sheriff's Office posts a PDF list titled 'Jackson County approved Bonding Agents' (https://www.jasoks.org/wp-content/uploads/Bondsman-List.pdf), linked from the Bonding Procedures section. A cash bond may be forfeited if the defendant fails to appear; at final disposition it is refunded to the defendant after deduction of outstanding restitution, costs, fees, fines or child support.",
+    "sourceLabel": "Jackson County Sheriff's Office: Jail Division – Information",
+    "url": "https://www.jasoks.org/divisions/jail-division/information/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "other",
+    "fact": "The jail contracts with Holton Direct Healthcare for inmate medical services; the Jail Division is under the direction of Captain Steve Buck.",
+    "sourceLabel": "Jackson County Sheriff's Office: Jail Division",
+    "url": "https://www.jasoks.org/divisions/jail-division/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Jail Division page carries a link to VINELink (vinelink.com) for custody-status notification.",
+    "sourceLabel": "Jackson County Sheriff's Office: Jail Division",
+    "url": "https://www.jasoks.org/divisions/jail-division/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": []
+ },
+ "kansas/brown-county": {
+  "reachability": [
+   {
+    "url": "https://www.brownso.org/departments/jai/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.brownso.org/bail-bonds/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://districtcourts22jdks.com/court-clerks/",
+    "status": "ok",
+    "note": "22nd Judicial District site; confirms clerk phone 785-742-7481"
+   },
+   {
+    "url": "https://districtcourts22jdks.com/",
+    "status": "ok",
+    "note": "confirms courthouse address 601 Oregon Street"
+   },
+   {
+    "url": "https://www.kscourts.gov/About-the-Courts/District-Courts",
+    "status": "blocked",
+    "note": "HTTP 403 Cloudflare \"you have been blocked\"; Kansas Judicial Branch site not opened"
+   },
+   {
+    "url": "https://www.brcoks.org/1262/CourthouseDirectory",
+    "status": "ok",
+    "note": ""
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 13,
+  "newFacts": [
+   {
+    "topic": "phone",
+    "fact": "For help with a City Tele-Coin (CTC) account the Sheriff's jail page lists CTC Customer Service at (316)-746-1114, hours shown as '07:00 am- 11:00 am CST', email onlinesupport@citytelecoin.com. Through the CTC link families can buy calling cards, video calling, messaging and media funds and manage contacts.",
+    "sourceLabel": "Brown County Sheriff's Office: Jail Operations",
+    "url": "https://www.brownso.org/departments/jai/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The Sheriff's contact page lists separate direct lines: Jail Sergeant 785-742-3291 and Records 785-742-3188, besides the main number 785-742-7125 (fax 785.742-3058). It also lists a Victim Services Deputy on staff.",
+    "sourceLabel": "Brown County Sheriff's Office: Contact Us",
+    "url": "https://www.brownso.org/contact-us/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Copies of Sheriff's Office reports must be requested during normal business hours (Monday–Friday 8am–5pm) and can be picked up at the Sheriff's Office anytime; the cost is $5.50, exact change required.",
+    "sourceLabel": "Brown County Sheriff's Office: Copies of Reports",
+    "url": "https://www.brownso.org/services-copies-of-reports/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The Brown County District Court clerk is reached at 785-742-7481; the 22nd Judicial District posts a 'Link to Brown County Docket' on its Court Hearings page and points to casesearch.kscourts.gov to search Kansas district court records.",
+    "sourceLabel": "22nd Judicial District of Kansas: Court Clerks / Court Hearings / Helpful Links",
+    "url": "https://districtcourts22jdks.com/court-hearings-2/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Court Services (probation) officers for Brown County are at the Brown County Courthouse, 601 Oregon Street, P.O. Box 417, Hiawatha, KS 66434, phone 785-742-7818, fax 785-742-3506.",
+    "sourceLabel": "22nd Judicial District of Kansas: Courts Services",
+    "url": "https://districtcourts22jdks.com/court-hearings/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Brown County Attorney's office: phone 785-740-7401, fax 785-740-7403 (County Attorney Kevin Hill).",
+    "sourceLabel": "Brown County, KS: Courthouse Directory",
+    "url": "https://www.brcoks.org/1262/CourthouseDirectory",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "visiting hours (sheriff site posts none)",
+   "inmate mail rules",
+   "how/where bond is paid",
+   "public defender office for Brown County (BIDS pages name no office covering the 22nd District)",
+   "clerk office hours (kscourts.gov blocked)",
+   "jail inspection (no Kansas state jail-inspection page found)",
+   "VINE participation page for Brown County"
+  ]
+ },
+ "kansas/nemaha-county": {
+  "reachability": [
+   {
+    "url": "https://nemahasoks.gov/contact-us/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://nemahasoks.gov/jail/visitation-information/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://nemahasoks.gov/jail/commissary-information/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://nemahasoks.gov/jail/inmate-mail/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://nemahasoks.gov/jail/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://districtcourts22jdks.com/court-clerks/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.kscourts.gov/About-the-Courts/District-Courts",
+    "status": "blocked",
+    "note": "HTTP 403 Cloudflare"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 17,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Sheriff's Office says the current jail opened in August 2016 and can house a maximum of 32 inmates, in addition to 4 temporary holding cells.",
+    "sourceLabel": "Nemaha County Sheriff's Office: Jail",
+    "url": "https://nemahasoks.gov/jail/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "money",
+    "fact": "Cash deposits at the machine inside the north entrance of the Sheriff's Office have a $5.00 minimum and a $100.00 maximum. Online JailATM deposits take Mastercard or Visa. The jail does not accept cash, money orders or checks through the U.S. Postal Service.",
+    "sourceLabel": "Nemaha County Sheriff's Office: Commissary Information",
+    "url": "https://nemahasoks.gov/jail/commissary-information/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "mail",
+    "fact": "Mail is distributed to inmates Monday through Saturday (none on Sundays or holidays). Mail without the correct information may be placed in the inmate's property or returned; mail for people no longer in the jail is returned to the sender. Legal mail is opened in the inmate's presence.",
+    "sourceLabel": "Nemaha County Sheriff's Office: Inmate Mail",
+    "url": "https://nemahasoks.gov/jail/inmate-mail/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "visiting",
+    "fact": "Video visits are cancelled if the inmate is on restriction. The jail runs an approval process after you buy minutes and notifies you whether you are approved or denied. Questions about video visits or emails: call 785-336-2311 and ask for the Jail.",
+    "sourceLabel": "Nemaha County Sheriff's Office: Visitation Information",
+    "url": "https://nemahasoks.gov/jail/visitation-information/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Sheriff's Office has its own Kansas VINE page, describing free phone, text and e-mail notices of a change in custody status (release, transfer or escape) and directing the public to www.vinelink.com.",
+    "sourceLabel": "Nemaha County Sheriff's Office: Kansas Victim Information and Notification Everyday (VINE)",
+    "url": "https://nemahasoks.gov/jail/kansas-victim-information-and-notification-everyday-vine/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Open-records (KORA) requests go to the Sheriff at 212 N. 6th St., Seneca, KS 66538, (785) 336-2311, business hours 8:00 am–4 pm weekdays; the office must act on a request within three business days and may require advance payment of the estimated charge. Standard arrest reports are not disclosed, and only the first page of a standard offense report may be obtained.",
+    "sourceLabel": "Nemaha County Sheriff's Office: Open Records",
+    "url": "https://nemahasoks.gov/services/administration/open-records/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Sheriff's Office fax: (785) 336-2788.",
+    "sourceLabel": "Nemaha County Sheriff's Office: Contact Us",
+    "url": "https://nemahasoks.gov/contact-us/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The 22nd Judicial District posts the Nemaha County court docket on its Court Hearings page (latest posted: 'Nemaha County Docket November 20, 2026 – December 25, 2026') and links casesearch.kscourts.gov for district court records.",
+    "sourceLabel": "22nd Judicial District of Kansas: Court Hearings",
+    "url": "https://districtcourts22jdks.com/court-hearings-2/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Court Services (probation) officers for Nemaha County are at the Nemaha County Courthouse, 607 Nemaha Street, Seneca, KS 66538, phone 785-336-3502, fax 785-336-6450.",
+    "sourceLabel": "22nd Judicial District of Kansas: Courts Services",
+    "url": "https://districtcourts22jdks.com/court-hearings/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "how/where bond is paid",
+   "phone call rates",
+   "public defender office for Nemaha County",
+   "clerk office hours",
+   "county government site (domain not found)",
+   "jail inspection"
+  ]
+ },
+ "kansas/labette-county": {
+  "reachability": [],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [],
+  "notFound": []
+ },
+ "ohio/clermont-county": {
+  "reachability": [],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [],
+  "notFound": []
+ },
+ "ohio/licking-county": {
+  "reachability": [],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [],
+  "notFound": []
+ },
+ "ohio/lake-county": {
+  "reachability": [],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [],
+  "notFound": []
+ },
+ "ohio/tuscarawas-county": {
+  "reachability": [],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [],
+  "notFound": []
+ },
+ "ohio/knox-county": {
+  "reachability": [],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [],
+  "notFound": []
+ },
+ "ohio/ashland-county": {
+  "reachability": [],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [],
+  "notFound": []
+ },
+ "ohio/paulding-county": {
+  "reachability": [],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [],
+  "notFound": []
+ }
+}

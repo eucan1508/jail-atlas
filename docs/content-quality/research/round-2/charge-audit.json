@@ -1,0 +1,1271 @@
+{
+ "iowa": {
+  "claims": [
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "Iowa calls impaired driving OWI and labels misdemeanors with four-letter codes such as SRMS.",
+    "status": "CONFIRMED-D",
+    "official": "Iowa Code 2027 s.321J.2 headnote ends '(OWI)'; subsection 1: 'A person commits the offense of operating while intoxicated'. The four-letter roster codes (SRMS etc.) are roster shorthand, not statute text; only the OWI half is statute-backed.",
+    "url": "https://www.legis.iowa.gov/docs/code/321J.2.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "In 321J.2(2)(b), 321J is the chapter, 321J.2 is the section, and (2)(b) points to a subsection and paragraph inside it.",
+    "status": "CONFIRMED-D",
+    "official": "Section 321J.2 sits in chapter 321J (page header 'OPERATING WHILE INTOXICATED, s.321J.2'); 321J.2 subsection 2, paragraph b reads 'An aggravated misdemeanor for a second offense.' The Code itself calls these 'subsection' and 'paragraph'.",
+    "url": "https://www.legis.iowa.gov/docs/code/321J.2.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "Chapter 708 covers assault, chapter 124 covers controlled substances, and chapter 321J covers operating while intoxicated.",
+    "status": "CONFIRMED-D",
+    "official": "Chapter titles on legis.iowa.gov: 708 'ASSAULT', 124 'CONTROLLED SUBSTANCES', 321J 'OPERATING WHILE INTOXICATED'.",
+    "url": "https://www.legis.iowa.gov/law/iowaCode/chapters?title=XVI&year=2027",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Operating while intoxicated, Iowa's charge for impaired driving (Iowa Code 321J.2).",
+    "status": "CONFIRMED-D",
+    "official": "321J.2(1): 'A person commits the offense of operating while intoxicated if the person operates a motor vehicle in this state' while under the influence, with .08 or more, or with any amount of a controlled substance present.",
+    "url": "https://www.legis.iowa.gov/docs/code/321J.2.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Simple misdemeanor: punishable by up to 30 days in jail.",
+    "status": "CONFIRMED-D",
+    "official": "903.1(1)(a): fine of $105 to $855; 'The court may order imprisonment not to exceed thirty days in lieu of a fine or in addition to a fine.'",
+    "url": "https://www.legis.iowa.gov/docs/code/903.1.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Serious misdemeanor: punishable by up to one year in jail.",
+    "status": "CONFIRMED-D",
+    "official": "903.1(1)(b): fine of $430 to $2,560; 'the court may also order imprisonment not to exceed one year.'",
+    "url": "https://www.legis.iowa.gov/docs/code/903.1.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Aggravated misdemeanor: punishable by up to two years in prison.",
+    "status": "CONFIRMED-D",
+    "official": "903.1(2): 'the maximum penalty shall be imprisonment not to exceed two years', plus fine of $855 to $8,540.",
+    "url": "https://www.legis.iowa.gov/docs/code/903.1.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Iowa Code sections 902.1, 902.9, and 903.1",
+    "status": "CONFIRMED-D",
+    "official": "These three sections do set the class A felony sentence, the class B-D felony maximums and the misdemeanor maximums.",
+    "url": "https://www.legis.iowa.gov/docs/code/902.9.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 30 days in jail and a fine.",
+    "status": "CONFIRMED-D",
+    "official": "903.1(1)(a): fine $105-$855; imprisonment not to exceed thirty days in lieu of or in addition to a fine.",
+    "url": "https://www.legis.iowa.gov/docs/code/903.1.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to one year in jail and a fine.",
+    "status": "CONFIRMED-D",
+    "official": "903.1(1)(b): fine $430-$2,560 and imprisonment not to exceed one year.",
+    "url": "https://www.legis.iowa.gov/docs/code/903.1.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to two years in prison and a fine.",
+    "status": "CONFIRMED-D",
+    "official": "903.1(2): imprisonment not to exceed two years; fine $855-$8,540.",
+    "url": "https://www.legis.iowa.gov/docs/code/903.1.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to five years in prison and a fine.",
+    "status": "CONFIRMED-D",
+    "official": "902.9(1)(e): class D felon 'shall be confined for no more than five years' plus fine $1,025-$10,245.",
+    "url": "https://www.legis.iowa.gov/docs/code/902.9.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 10 years in prison and a fine.",
+    "status": "CONFIRMED-D",
+    "official": "902.9(1)(d): class C felon 'confined for no more than ten years' plus fine $1,370-$13,660.",
+    "url": "https://www.legis.iowa.gov/docs/code/902.9.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 25 years in prison.",
+    "status": "CONFIRMED-D",
+    "official": "902.9(1)(b): 'A class \"B\" felon shall be confined for no more than twenty-five years.' No fine listed. Applies only where the offense statute does not prescribe its own sentence.",
+    "url": "https://www.legis.iowa.gov/docs/code/902.9.pdf",
+    "fix": "",
+    "occurrences": 2,
+    "context": "Iowa block, Class B felony (same text also used for South Carolina Class B felony)"
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Life in prison.",
+    "status": "CONFIRMED-D",
+    "official": "902.1(1): court 'shall commit the defendant into the custody of the director of the Iowa department of corrections for the rest of the defendant's life'; no parole unless the governor commutes.",
+    "url": "https://www.legis.iowa.gov/docs/code/902.1.pdf",
+    "fix": "",
+    "occurrences": 2,
+    "context": "Iowa block, Class A felony (same text also used for Wisconsin Class A felony)"
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Iowa Code 2026 section titles, Iowa Legislature",
+    "status": "OUTDATED",
+    "official": "legis.iowa.gov now serves Iowa Code 2027 by default (PDF footers dated Nov 2026 read 'Iowa Code 2027'). The label states which edition the headnotes were copied from, so it is accurate only as a record of the 2026 snapshot; headnotes were not re-compared against the 2027 Code in this audit.",
+    "url": "https://www.legis.iowa.gov/law/iowaCode",
+    "fix": "Either re-pull headnotes and write 'Iowa Code 2027 section titles, Iowa Legislature', or keep 2026 and accept it is one edition behind."
+   }
+  ],
+  "links": [
+   {
+    "url": "https://www.legis.iowa.gov/law/iowaCode",
+    "status": "ok",
+    "supports": true,
+    "note": "Opens; Iowa Code landing page, default year 2027, links to titles/chapters/sections."
+   }
+  ],
+  "unreachableSites": []
+ },
+ "minnesota": {
+  "claims": [
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "Several court-order terms on them, such as DANCO and OFP, are Minnesota's own.",
+    "status": "UNVERIFIED",
+    "official": "The terms are defined in Minn. Stat. 629.75 (DANCO) and 518B.01 (order for protection), but no official source says they are unique to Minnesota; 'order for protection' is a generic phrase.",
+    "url": "https://www.revisor.mn.gov/statutes/cite/629.75",
+    "fix": "Several court-order terms on them, such as DANCO and OFP, come from Minnesota statutes."
+   },
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "That means section 609.52 (in chapter 609, the Criminal Code), subdivision 2, paragraph (a), clause (1).",
+    "status": "CONFIRMED-D",
+    "official": "609.52 'THEFT' has subd. 2(a)(1) ('intentionally and without claim of right takes, uses, transfers, conceals or retains possession'); chapter 609 is titled 'Criminal Code'.",
+    "url": "https://www.revisor.mn.gov/statutes/cite/609.52",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "Chapter 609 holds most criminal offenses, chapter 152 covers drug crimes, chapter 169A covers driving while impaired, and chapter 171 covers driver's licenses.",
+    "status": "CONFIRMED-D",
+    "official": "Chapter titles: 609 'Criminal Code'; 152 'Drugs; Controlled Substances' (152.021-152.025 controlled substance crimes); 169A 'Driving While Impaired'; 171 'Drivers' Licenses and Training Schools'.",
+    "url": "https://www.revisor.mn.gov/statutes/cite/169A",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Driving while impaired by alcohol or drugs.",
+    "status": "CONFIRMED-D",
+    "official": "169A.20 'DRIVING WHILE IMPAIRED' covers alcohol, controlled substances, intoxicating substances, cannabis.",
+    "url": "https://www.revisor.mn.gov/statutes/cite/169A.20",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "A request to end a stayed sentence because conditions, such as probation terms, were not followed.",
+    "status": "CONFIRMED-D",
+    "official": "609.14 subd. 1(a): 'When it appears that the defendant has violated any of the conditions of probation ... the court may without notice revoke the stay'. Note the site's sentence states the violation as fact; the statute says 'when it appears'.",
+    "url": "https://www.revisor.mn.gov/statutes/cite/609.14",
+    "fix": "A request to end a stayed sentence because the person is accused of not following conditions, such as probation terms."
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Gross misdemeanor: punishable by up to 364 days in jail and a $3,000 fine.",
+    "status": "CONFIRMED-D",
+    "official": "609.02 subd. 4: 'The maximum fine which may be imposed for a gross misdemeanor is $3,000'; 609.03(2) and 609.0341 subd. 1: 364 days.",
+    "url": "https://www.revisor.mn.gov/statutes/cite/609.02",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Felony: a crime punishable by a year or more in prison.",
+    "status": "CONFIRMED-D",
+    "official": "609.02 subd. 2 (2026 statutes, as amended 2023): '\"Felony\" means a crime for which a sentence of imprisonment for one year or more may be imposed.'",
+    "url": "https://www.revisor.mn.gov/statutes/cite/609.02",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Misdemeanor: punishable by up to 90 days in jail and a $1,000 fine.",
+    "status": "CONFIRMED-D",
+    "official": "609.02 subd. 3: 'a sentence of not more than 90 days or a fine of not more than $1,000, or both'.",
+    "url": "https://www.revisor.mn.gov/statutes/cite/609.02",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Petty misdemeanor: not a crime under Minnesota law; the most it can bring is a $300 fine.",
+    "status": "CONFIRMED-D",
+    "official": "609.02 subd. 4a: 'a petty offense which is prohibited by statute, which does not constitute a crime and for which a sentence of a fine of not more than $300 may be imposed.'",
+    "url": "https://www.revisor.mn.gov/statutes/cite/609.02",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Driving after cancellation of a driver's license.",
+    "status": "CONFIRMED-D",
+    "official": "171.24 subd. 3 headnote: 'Driving after cancellation; misdemeanor.'",
+    "url": "https://www.revisor.mn.gov/statutes/cite/171.24",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "The license was canceled because the driver's alcohol or drug record was found to make driving a danger to public safety.",
+    "status": "WRONG",
+    "official": "171.24 subd. 5 refers to a license 'canceled or denied under section 171.04, subdivision 1, clause (10)'. That clause reads: 'to any person when the commissioner has good cause to believe that the operation of a motor vehicle on the highways by the person would be inimical to public safety or welfare'. The statute does not limit the ground to an alcohol or drug record.",
+    "url": "https://www.revisor.mn.gov/statutes/cite/171.04",
+    "fix": "The license was canceled or denied because the state found that the person's driving would be inimical to public safety (Minn. Stat. 171.04, subd. 1(10)). Driving after that kind of cancellation is a gross misdemeanor (Minn. Stat. 171.24, subd. 5)."
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "meaning: \"Criminal sexual conduct.\"",
+    "status": "UNVERIFIED",
+    "official": "Not opened before the search/fetch quota ran out (Minn. Stat. 609.342-609.3451 are the criminal sexual conduct sections).",
+    "url": "https://www.revisor.mn.gov/statutes/cite/609.342",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Order for protection: a court order in a domestic abuse case.",
+    "status": "CONFIRMED-D",
+    "official": "518B.01 'DOMESTIC ABUSE ACT', subd. 4 'Order for protection'; subd. 14 refers to 'an order for protection issued by a judge or referee'.",
+    "url": "https://www.revisor.mn.gov/statutes/cite/518B.01",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Domestic abuse no contact order, issued by a judge in a criminal case.",
+    "status": "CONFIRMED-D",
+    "official": "629.75: 'an order issued by a court against a defendant in a criminal proceeding or a juvenile offender in a delinquency proceeding'.",
+    "url": "https://www.revisor.mn.gov/statutes/cite/629.75",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Harassment restraining order.",
+    "status": "CONFIRMED-D",
+    "official": "609.748 'HARASSMENT; RESTRAINING ORDER'; subd. 5a uses 'a harassment restraining order'.",
+    "url": "https://www.revisor.mn.gov/statutes/cite/609.748",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Minnesota Statutes sections 609.02 and 609.03",
+    "status": "CONFIRMED-D",
+    "official": "609.02 defines the levels; 609.03 gives default maximums (felony 5 years/$10,000; gross misdemeanor 364 days/$3,000; misdemeanor 90 days/$1,000).",
+    "url": "https://www.revisor.mn.gov/statutes/cite/609.03",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Not a crime. The most it can bring is a $300 fine.",
+    "status": "CONFIRMED-D",
+    "official": "609.02 subd. 4a, as above.",
+    "url": "https://www.revisor.mn.gov/statutes/cite/609.02",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 90 days in jail and a $1,000 fine.",
+    "status": "CONFIRMED-D",
+    "official": "609.02 subd. 3.",
+    "url": "https://www.revisor.mn.gov/statutes/cite/609.02",
+    "fix": "",
+    "occurrences": 2,
+    "context": "quote is not unique in the file; locate by state block"
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 364 days in jail and a $3,000 fine.",
+    "status": "CONFIRMED-D",
+    "official": "609.02 subd. 4; 609.03(2).",
+    "url": "https://www.revisor.mn.gov/statutes/cite/609.03",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "A crime that can bring a year or more in prison. The maximum depends on the offense.",
+    "status": "CONFIRMED-D",
+    "official": "609.02 subd. 2 'imprisonment for one year or more'; 609.03(1) default felony maximum is five years where the offense statute is silent.",
+    "url": "https://www.revisor.mn.gov/statutes/cite/609.02",
+    "fix": ""
+   }
+  ],
+  "links": [
+   {
+    "url": "https://www.revisor.mn.gov/statutes/",
+    "status": "ok",
+    "supports": true,
+    "note": "Opens; 2026 Minnesota Statutes table of chapters."
+   }
+  ],
+  "unreachableSites": []
+ },
+ "texas": {
+  "claims": [
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "Texas rosters abbreviate the code a charge comes from, PC for the Penal Code and HSC for the Health and Safety Code, and drug charges name a penalty group instead of a drug.",
+    "status": "CONFIRMED-D",
+    "official": "Penal Code and Health and Safety Code exist under those names; H&S Code 481.112-481.118 define offenses by penalty group ('MANUFACTURE OR DELIVERY OF SUBSTANCE IN PENALTY GROUP 1'). The abbreviations PC/HSC are roster usage, not statute text.",
+    "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.481.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "such as PC 49.04 (Penal Code section 49.04) or HSC 481.115 (Health and Safety Code section 481.115).",
+    "status": "CONFIRMED-D",
+    "official": "Penal Code 49.04 'DRIVING WHILE INTOXICATED'; H&S Code 481.115 'OFFENSE: POSSESSION OF SUBSTANCE IN PENALTY GROUP 1 OR 1-B'.",
+    "url": "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.49.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "Some Texas rosters put an eight-digit number in front of the charge. That is the state offense code that identifies the exact offense.",
+    "status": "CONFIRMED-S",
+    "official": "DPS 'Appendix K - Offense Codes' (search snippet only; dps.texas.gov timed out on open): first four digits are the NCIC classification, last four the Texas-specific identifier; DPS designates offense codes under Code of Criminal Procedure ch. 66.",
+    "url": "https://www.dps.texas.gov/section/crime-records/appendix-k-offense-codes",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Driving while intoxicated by alcohol or drugs.",
+    "status": "CONFIRMED-D",
+    "official": "Penal Code 49.04 'DRIVING WHILE INTOXICATED. (a) A person commits an offense if the person is intoxicated while operating a motor vehicle in a public place.' (Entry is shared with Arkansas and Missouri, which were out of scope.)",
+    "url": "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.49.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "State jail felony: punishable by 180 days to two years in a state jail.",
+    "status": "CONFIRMED-D",
+    "official": "12.35(a): 'confinement in a state jail for any term of not more than two years or less than 180 days.'",
+    "url": "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.12.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Motion to revoke: prosecutors asked the judge to revoke the person's probation.",
+    "status": "CONFIRMED-D",
+    "official": "Code Crim. Proc. art. 42A.751/42A.756: 'the attorney representing the state files a motion to revoke, continue, or modify community supervision'. Statute term is 'community supervision', not probation.",
+    "url": "https://statutes.capitol.texas.gov/Docs/CR/htm/CR.42A.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Motion to adjudicate: prosecutors asked the judge to find the person guilty after deferred adjudication terms were not followed.",
+    "status": "CONFIRMED-D",
+    "official": "Art. 42A.108: on violation of a condition of deferred adjudication community supervision the defendant 'is entitled to a hearing limited to a determination by the court of whether the court will proceed with an adjudication of guilt on the original charge.' The site's wording states the violation as fact; at the motion stage it is an allegation.",
+    "url": "https://statutes.capitol.texas.gov/Docs/CR/htm/CR.42A.htm",
+    "fix": "Motion to adjudicate: prosecutors asked the judge to find the person guilty, saying the terms of deferred adjudication were not followed."
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Manufacture or delivery.",
+    "status": "CONFIRMED-D",
+    "official": "H&S Code 481.112 'OFFENSE: MANUFACTURE OR DELIVERY OF SUBSTANCE IN PENALTY GROUP 1'.",
+    "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.481.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Detention, as in evading arrest or detention.",
+    "status": "CONFIRMED-D",
+    "official": "Penal Code 38.04 'EVADING ARREST OR DETENTION'.",
+    "url": "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.38.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Unauthorized use of a motor vehicle.",
+    "status": "CONFIRMED-D",
+    "official": "Penal Code 31.07 is titled 'UNAUTHORIZED USE OF A VEHICLE' (covers 'another's boat, airplane, or motor-propelled vehicle'). UUMV is roster shorthand; the statute title has no 'motor'.",
+    "url": "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.31.htm",
+    "fix": "Unauthorized use of a motor vehicle (Penal Code 31.07, Unauthorized Use of a Vehicle)."
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Unlawful carrying of a weapon.",
+    "status": "CONFIRMED-D",
+    "official": "Penal Code 46.02 'UNLAWFUL CARRYING WEAPONS'.",
+    "url": "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.46.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Texas Department of Criminal Justice, which runs the state prisons.",
+    "status": "CONFIRMED-D",
+    "official": "Penal Code 12.32-12.34: 'imprisonment in the Texas Department of Criminal Justice'. tdcj.texas.gov itself timed out.",
+    "url": "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.12.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Penalty Group 1, the Texas drug group that includes cocaine, methamphetamine, heroin, oxycodone, and hydrocodone.",
+    "status": "CONFIRMED-D",
+    "official": "481.102 lists Cocaine, Methamphetamine, Heroin, Oxycodone and 'Hydrocodone not listed in Penalty Group 3' (some low-dose hydrocodone combinations are still listed in 481.104, Penalty Group 3).",
+    "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.481.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Penalty Group 1-A, the Texas drug group for LSD and related drugs.",
+    "status": "WRONG",
+    "official": "481.1021(a): 'Penalty Group 1-A consists of: (1) lysergic acid diethylamide (LSD), including its salts, isomers, and salts of isomers; and (2) compounds structurally derived from 2,5-dimethoxyphenethylamine by substitution at the 1-amino nitrogen atom with a benzyl substituent'. Group (2) is the NBOMe family, which is not LSD-related.",
+    "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.481.htm",
+    "fix": "Penalty Group 1-A, the Texas drug group for LSD and certain synthetic hallucinogens listed in Health and Safety Code 481.1021."
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Penalty Group 1-B, the Texas drug group for fentanyl and drugs made from it.",
+    "status": "CONFIRMED-D",
+    "official": "481.1022: 'Penalty Group 1-B consists of the following opiates ...: Acetyl-alpha-methylfentanyl; Alfentanil; ... Carfentanil; Fentanyl, alpha-methylfentanyl, and any other derivative of fentanyl'. 'Related to it' would be closer than 'made from it'.",
+    "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.481.htm",
+    "fix": "Penalty Group 1-B, the Texas drug group for fentanyl and related drugs such as carfentanil."
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Penalty Group 2, the Texas drug group that includes MDMA (ecstasy) and psilocybin.",
+    "status": "CONFIRMED-D",
+    "official": "481.103 lists 3,4-methylenedioxy methamphetamine (MDMA) and Psilocybin.",
+    "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.481.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Penalty Group 2-A, the Texas drug group for synthetic cannabinoids.",
+    "status": "CONFIRMED-S",
+    "official": "481.1031(b) (opened): 'any material, compound, mixture, or preparation that contains any quantity of a natural or synthetic chemical substance ... listed by name in this subsection or contained within one of the structural classes defined in this subsection: (1) WIN-55,212-2; ...'. The section itself does not use the words 'synthetic cannabinoids'; that label appears only in a search snippet of a TDLR (state agency) workbook.",
+    "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.481.htm",
+    "fix": "Penalty Group 2-A, the Texas drug group for the synthetic chemicals listed in Health and Safety Code 481.1031, commonly called synthetic cannabinoids."
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Penalty Group 3, the Texas drug group that includes prescription drugs such as alprazolam (Xanax) and diazepam (Valium).",
+    "status": "CONFIRMED-D",
+    "official": "481.104 lists Alprazolam and Diazepam. Brand names are not in the statute.",
+    "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.481.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Penalty Group 4, the Texas drug group for medicines with small amounts of a narcotic, such as some codeine cough syrups.",
+    "status": "CONFIRMED-D",
+    "official": "481.105: 'a compound, mixture, or preparation containing limited quantities of any of the following narcotic drugs ...: not more than 200 milligrams of codeine per 100 milliliters or per 100 grams'.",
+    "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.481.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "TRC: \"Texas Transportation Code\",",
+    "status": "CONFIRMED-D",
+    "official": "statutes.capitol.texas.gov lists Penal Code, Health and Safety Code, Transportation Code, Code of Criminal Procedure, Family Code, Government Code, Alcoholic Beverage Code. The abbreviations themselves are roster usage.",
+    "url": "https://statutes.capitol.texas.gov/",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Texas Penal Code sections 12.21 to 12.35",
+    "status": "CONFIRMED-D",
+    "official": "Chapter 12 subchapters B and C, ss.12.21-12.35, set these punishments.",
+    "url": "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.12.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Fine of up to $500. No jail time.",
+    "status": "CONFIRMED-D",
+    "official": "12.23: 'shall be punished by a fine not to exceed $500.'",
+    "url": "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.12.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 180 days in jail and a $2,000 fine.",
+    "status": "CONFIRMED-D",
+    "official": "12.22: fine not to exceed $2,000; confinement not to exceed 180 days; or both.",
+    "url": "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.12.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to one year in jail and a $4,000 fine.",
+    "status": "CONFIRMED-D",
+    "official": "12.21: fine not to exceed $4,000; confinement not to exceed one year; or both.",
+    "url": "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.12.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "180 days to two years in a state jail and a fine of up to $10,000.",
+    "status": "CONFIRMED-D",
+    "official": "12.35(a),(b). 12.35(c) punishes some state jail felonies as third degree felonies.",
+    "url": "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.12.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Two to 10 years in prison and a fine of up to $10,000.",
+    "status": "CONFIRMED-D",
+    "official": "12.34.",
+    "url": "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.12.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Two to 20 years in prison and a fine of up to $10,000.",
+    "status": "CONFIRMED-D",
+    "official": "12.33.",
+    "url": "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.12.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Five to 99 years or life in prison and a fine of up to $10,000.",
+    "status": "CONFIRMED-D",
+    "official": "12.32: 'for life or for any term of not more than 99 years or less than 5 years'; fine not to exceed $10,000.",
+    "url": "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.12.htm",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Life in prison, or death if the state seeks it.",
+    "status": "CONFIRMED-D",
+    "official": "12.31(a): where the state seeks death, 'life without parole or by death'; otherwise 'life, if the individual committed the offense when younger than 18' or 'life without parole, if ... 18 years of age or older'. The site's text is not wrong but leaves out 'without parole' (the Florida entry includes it).",
+    "url": "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.12.htm",
+    "fix": "Life in prison without parole (life for someone under 18 at the time), or death if the state seeks it."
+   }
+  ],
+  "links": [
+   {
+    "url": "https://statutes.capitol.texas.gov/",
+    "status": "ok",
+    "supports": true,
+    "note": "Opens in a browser (JavaScript application; a plain HTTP fetch returns only the shell). Current through the 89th Legislature 2nd Called Session, 2025."
+   }
+  ],
+  "unreachableSites": [
+   "www.dps.texas.gov (timeout)",
+   "www.tdcj.texas.gov (timeout)"
+  ]
+ },
+ "kansas": {
+  "claims": [
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "Misdemeanors have three classes, while felony sentences come from a grid of severity levels, so a Kansas felony rarely has one simple maximum.",
+    "status": "CONFIRMED-D",
+    "official": "21-6602(a) sets classes A, B, C (plus unclassified misdemeanors, which the sentence omits); 21-6804 and 21-6805 are the sentencing grids. 'Rarely has one simple maximum' is the site's own characterization, not statute text.",
+    "url": "https://ksrevisor.gov/statutes/chapters/ch21/021_066_0002.html",
+    "fix": "Misdemeanors have three classes, while felony sentences come from a grid that crosses the severity level of the crime with the person's criminal history."
+   },
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "In 21-5414(a)(2), 21 is the chapter and 5414 the section; the letters and numbers in parentheses point to a subsection.",
+    "status": "CONFIRMED-D",
+    "official": "K.S.A. 21-5414 'Domestic battery; aggravated domestic battery'; (a)(2) is 'knowingly causing physical contact with a person ...'. Chapter 21 is 'Crimes and Punishments'.",
+    "url": "https://ksrevisor.gov/statutes/chapters/ch21/021_054_0014.html",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "Chapter 21 holds the criminal code, chapter 22 covers criminal procedure such as probation violations, and chapter 8 covers vehicles and driving.",
+    "status": "CONFIRMED-D",
+    "official": "ksrevisor.gov chapter list: 8 'Automobiles and Other Vehicles', 21 'Crimes and Punishments', 22 'Criminal Procedure'. That probation violations sit in chapter 22 (22-3716) was not opened.",
+    "url": "https://ksrevisor.gov/ksa.html",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Kansas Department of Corrections, the state prison system.",
+    "status": "UNVERIFIED",
+    "official": "doc.ks.gov timed out; not otherwise opened.",
+    "url": "https://www.doc.ks.gov/",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Kansas Statutes sections 21-6602, 21-6804, and 21-6805",
+    "status": "CONFIRMED-D",
+    "official": "21-6602 sets misdemeanor terms; 21-6804/21-6805 are the nondrug and drug grids. The level counts quoted in the table actually come from 21-6807 ('consists of 10 levels of crimes') and 21-6808 ('consists of 5 levels of crimes').",
+    "url": "https://ksrevisor.gov/statutes/chapters/ch21/021_068_0007.html",
+    "fix": "Kansas Statutes sections 21-6602, 21-6804, 21-6805, 21-6807, and 21-6808"
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to one month in the county jail.",
+    "status": "CONFIRMED-D",
+    "official": "21-6602(a)(3): 'confinement in the county jail which shall be fixed by the court and shall not exceed one month'.",
+    "url": "https://ksrevisor.gov/statutes/chapters/ch21/021_066_0002.html",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to six months in the county jail.",
+    "status": "CONFIRMED-D",
+    "official": "21-6602(a)(2): 'shall not exceed six months'.",
+    "url": "https://ksrevisor.gov/statutes/chapters/ch21/021_066_0002.html",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to one year in the county jail.",
+    "status": "CONFIRMED-D",
+    "official": "21-6602(a)(1): 'shall not exceed one year'.",
+    "url": "https://ksrevisor.gov/statutes/chapters/ch21/021_066_0002.html",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Felonies are ranked from severity level 1, the most serious, to level 10 (drug crimes from 1 to 5). The sentence comes from the state sentencing grid and the person's criminal history.",
+    "status": "CONFIRMED-D",
+    "official": "21-6807(a): nondrug scale 'consists of 10 levels of crimes'; 'Level 1 crimes are the most severe crimes'. 21-6808(a): drug scale 'consists of 5 levels of crimes'. 21-6804(d): sentence depends on 'the severity of the crime of conviction' and 'the offender's criminal history'. Off-grid crimes (e.g. first-degree murder) are not mentioned.",
+    "url": "https://ksrevisor.gov/statutes/chapters/ch21/021_068_0007.html",
+    "fix": ""
+   }
+  ],
+  "links": [
+   {
+    "url": "https://ksrevisor.gov/",
+    "status": "ok",
+    "supports": true,
+    "note": "Opens; Office of Revisor of Statutes home page with a Statutes link. Deeper link https://ksrevisor.gov/ksa.html goes straight to the chapter list."
+   }
+  ],
+  "unreachableSites": [
+   "www.doc.ks.gov (timeout)"
+  ]
+ },
+ "florida": {
+  "claims": [
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "Florida grades offenses by degree instead of by letter, and its rosters cite the Florida Statutes by chapter and section.",
+    "status": "CONFIRMED-D",
+    "official": "775.082 (2026 Florida Statutes) uses capital felony, life felony, felony of the first/second/third degree, misdemeanor of the first/second degree.",
+    "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0775/Sections/0775.082.html",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "In 812.014, 812 is the chapter and 014 the section; letters and numbers in parentheses, such as 812.014(2)(c), point to a subsection.",
+    "status": "CONFIRMED-D",
+    "official": "Online Sunshine lists Chapter 812 'THEFT, ROBBERY, AND RELATED CRIMES'; sections are numbered chapter.section. Section 812.014 itself was not opened.",
+    "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Index&Title_Request=XLVI",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "Chapter 812 covers theft, chapter 893 covers drugs, chapter 784 covers assault and battery, and chapter 316 covers traffic offenses.",
+    "status": "CONFIRMED-D",
+    "official": "Chapter titles: 812 'THEFT, ROBBERY, AND RELATED CRIMES'; 893 'DRUG ABUSE PREVENTION AND CONTROL'; 784 'ASSAULT; BATTERY; CULPABLE NEGLIGENCE'; 316 'STATE UNIFORM TRAFFIC CONTROL'.",
+    "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Index&Title_Request=XLVI",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Florida Statutes sections 775.082 and 775.083",
+    "status": "CONFIRMED-D",
+    "official": "775.082 sets imprisonment, 775.083 sets fines.",
+    "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0775/Sections/0775.082.html",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "No jail time. The most it can bring is a $500 fine.",
+    "status": "CONFIRMED-D",
+    "official": "775.082(5): a person convicted of a noncriminal violation 'may not be sentenced to a term of imprisonment', except as provided in chapter 316 or by ordinance; 775.083(1)(e): '$500, when the conviction is of a misdemeanor of the second degree or a noncriminal violation.'",
+    "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0775/Sections/0775.082.html",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 60 days in jail and a $500 fine.",
+    "status": "CONFIRMED-D",
+    "official": "775.082(4)(b): 'not exceeding 60 days'; 775.083(1)(e): $500.",
+    "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0775/Sections/0775.082.html",
+    "fix": "",
+    "occurrences": 2,
+    "context": "quote is not unique in the file; locate by state block"
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to one year in jail and a $1,000 fine.",
+    "status": "CONFIRMED-D",
+    "official": "775.082(4)(a): 'not exceeding 1 year'; 775.083(1)(d): $1,000.",
+    "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0775/Sections/0775.082.html",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to five years in prison and a $5,000 fine.",
+    "status": "CONFIRMED-D",
+    "official": "775.082(3)(e): 'not exceeding 5 years'; 775.083(1)(c): $5,000.",
+    "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0775/Sections/0775.082.html",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 15 years in prison and a $10,000 fine.",
+    "status": "CONFIRMED-D",
+    "official": "775.082(3)(d): 'not exceeding 15 years'; 775.083(1)(b): $10,000.",
+    "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0775/Sections/0775.082.html",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 30 years in prison, or life when the law says so, and a $10,000 fine.",
+    "status": "CONFIRMED-D",
+    "official": "775.082(3)(b)1.: 'not exceeding 30 years or, when specifically provided by statute, by imprisonment for a term of years not exceeding life imprisonment'; 775.083(1)(b): $10,000.",
+    "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0775/Sections/0775.082.html",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to life in prison and a $15,000 fine.",
+    "status": "CONFIRMED-D",
+    "official": "775.082(3)(a)3. (offenses on or after July 1, 1995): 'imprisonment for a term of years not exceeding life imprisonment'; 775.083(1)(a): $15,000. Some listed life felonies carry mandatory life.",
+    "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0775/Sections/0775.082.html",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Life in prison without parole, or death if a death sentence is imposed.",
+    "status": "CONFIRMED-D",
+    "official": "775.082(1)(a): death, 'otherwise such person shall be punished by life imprisonment and shall be ineligible for parole.'",
+    "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0775/Sections/0775.082.html",
+    "fix": ""
+   }
+  ],
+  "links": [
+   {
+    "url": "https://www.leg.state.fl.us/statutes/",
+    "status": "ok",
+    "supports": true,
+    "note": "Opens; Online Sunshine, 2026 Florida Statutes title index."
+   }
+  ],
+  "unreachableSites": []
+ },
+ "georgia": {
+  "claims": [
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "Georgia has no lettered classes. A charge is a misdemeanor, a misdemeanor of a high and aggravated nature, or a felony, and rosters cite the O.C.G.A.",
+    "status": "CONFIRMED-D",
+    "official": "O.C.G.A. 16-1-3 (official code volume PDF on legis.ga.gov): '(5) \"Felony\" means a crime punishable by death, by imprisonment for life, or by imprisonment for more than 12 months.' '(9) \"Misdemeanor\" and \"misdemeanor of a high and aggravated nature\" mean any crime other than a felony.' No lettered classes appear; the negative itself cannot be proven from one section.",
+    "url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t16-ch1-6-(v14)-pdf.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "In 16-13-30, 16 is the title (crimes and offenses), 13 the chapter (controlled substances), and 30 the section.",
+    "status": "CONFIRMED-D",
+    "official": "Official volume 14B: 'TITLE 16 CRIMES AND OFFENSES ... CHAPTER 13 CONTROLLED SUBSTANCES'; '16-13-30. Purchase, possession, manufacture, distribution, or sale of controlled substances or marijuana; penalties.'",
+    "url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t16-ch12-17-(v14b)-2024-pdf.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "Title 16 holds most crimes, and title 40 covers motor vehicles and traffic, such as 40-6-391 for driving under the influence.",
+    "status": "CONFIRMED-D",
+    "official": "Official Title 40 volume: 'TITLE 40 MOTOR VEHICLES AND TRAFFIC'; '40-6-391. Driving under the influence of alcohol, drugs, or other intoxicating substances; penalties; ...'.",
+    "url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t40-ch6-16-(v29)-pdf.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Georgia Code sections 16-1-3, 17-10-3, and 17-10-4",
+    "status": "UNVERIFIED",
+    "official": "16-1-3 read directly. The text of 17-10-3 and 17-10-4 is not in the free PDF volumes found on legis.ga.gov (the Title 17 PDF is a 2025 supplement with annotations only); the full code is served by LexisNexis behind a terms-of-use click-through, which was not accepted.",
+    "url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t16-ch1-6-(v14)-pdf.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 12 months in jail and a $1,000 fine.",
+    "status": "CONFIRMED-S",
+    "official": "Search snippet of the official Title 40 volume on legis.ga.gov (annotation to 40-6-1): a misdemeanor under 17-10-3 'is generally punishable by a fine not to exceed $1,000 or a sentence not to exceed 12 months'. Statute text of 17-10-3 itself not opened.",
+    "url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t40-ch6-16-(v29)-pdf.pdf",
+    "fix": "",
+    "context": "Georgia block, Misdemeanor"
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 12 months in jail and a $5,000 fine.",
+    "status": "UNVERIFIED",
+    "official": "No official page with the text of O.C.G.A. 17-10-4 could be opened. Signed bills on gov.georgia.gov confirm only that such offenses are 'punished as provided by Code Section 17-10-4'. law.georgia.gov returned 403.",
+    "url": "https://www.legis.ga.gov/",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "A crime that can bring more than 12 months in prison, life, or death. The range depends on the offense.",
+    "status": "CONFIRMED-D",
+    "official": "16-1-3(5): 'a crime punishable by death, by imprisonment for life, or by imprisonment for more than 12 months.'",
+    "url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t16-ch1-6-(v14)-pdf.pdf",
+    "fix": ""
+   }
+  ],
+  "links": [
+   {
+    "url": "https://www.legis.ga.gov/",
+    "status": "ok",
+    "supports": false,
+    "note": "Opens, but it is the General Assembly home page (JavaScript app; a plain fetch shows only 'Loading...'). It does not display code text. The state's free code is hosted by LexisNexis behind a terms click-through; official volume PDFs exist under legis.ga.gov/api/document/... but are not linked in an obvious place. The link does not directly support the penalty figures it is cited for."
+   }
+  ],
+  "unreachableSites": [
+   "law.georgia.gov (HTTP 403)",
+   "Official O.C.G.A. on LexisNexis (terms-of-use click-through, not accepted)"
+  ]
+ },
+ "south-carolina": {
+  "claims": [
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "South Carolina classes both felonies and misdemeanors by letter, and its misdemeanors can carry more time than in most states, up to three years for Class A.",
+    "status": "UNVERIFIED",
+    "official": "16-1-10(A),(B) confirm six felony classes A-F and three misdemeanor classes A-C; 16-1-20(A)(7): 'for a Class A misdemeanor, not more than three years'. The comparison 'more time than in most states' is not in any official source.",
+    "url": "https://www.scstatehouse.gov/code/t16c001.php",
+    "fix": "South Carolina classes both felonies and misdemeanors by letter. A Class A misdemeanor can carry up to three years."
+   },
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "In 16-11-311, 16 is the title (crimes and offenses), 11 the chapter (offenses against property), and 311 the section.",
+    "status": "CONFIRMED-D",
+    "official": "Title 16 'Crimes and Offenses'; Chapter 11 'OFFENSES AGAINST PROPERTY'; 16-11-311 (burglary, first degree) appears in the exempt list of 16-1-10(D).",
+    "url": "https://www.scstatehouse.gov/code/title16.php",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "Title 16 holds most crimes, title 44 covers controlled substances, and title 56 covers motor vehicles, such as 56-5-2930 for driving under the influence.",
+    "status": "WRONG",
+    "official": "Title 44 is 'Health' (the whole health code); controlled substances are its Chapter 53, 'POISONS, DRUGS, AND OTHER CONTROLLED SUBSTANCES'. Title 56 is 'Motor Vehicles'; 'SECTION 56-5-2930. Operating motor vehicle while under influence of alcohol or drugs; ...' (confirmed).",
+    "url": "https://www.scstatehouse.gov/code/title44.php",
+    "fix": "Title 16 holds most crimes, chapter 53 of title 44 (Health) covers controlled substances, and title 56 covers motor vehicles, such as 56-5-2930 for driving under the influence."
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "South Carolina Code sections 16-1-10 and 16-1-20",
+    "status": "CONFIRMED-D",
+    "official": "16-1-10 classifies; 16-1-20 sets maximum terms.",
+    "url": "https://www.scstatehouse.gov/code/t16c001.php",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to one year in prison.",
+    "status": "CONFIRMED-D",
+    "official": "16-1-20(A)(9): 'for a Class C misdemeanor, not more than one year.'",
+    "url": "https://www.scstatehouse.gov/code/t16c001.php",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to two years in prison.",
+    "status": "CONFIRMED-D",
+    "official": "16-1-20(A)(8): 'for a Class B misdemeanor, not more than two years;'",
+    "url": "https://www.scstatehouse.gov/code/t16c001.php",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to three years in prison.",
+    "status": "CONFIRMED-D",
+    "official": "16-1-20(A)(7): 'for a Class A misdemeanor, not more than three years;'",
+    "url": "https://www.scstatehouse.gov/code/t16c001.php",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to five years in prison.",
+    "status": "CONFIRMED-D",
+    "official": "16-1-20(A)(6): 'for a Class F felony, not more than five years;'",
+    "url": "https://www.scstatehouse.gov/code/t16c001.php",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 15 years in prison.",
+    "status": "CONFIRMED-D",
+    "official": "16-1-20(A)(4): 'for a Class D felony, not more than fifteen years;'",
+    "url": "https://www.scstatehouse.gov/code/t16c001.php",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 20 years in prison.",
+    "status": "CONFIRMED-D",
+    "official": "16-1-20(A)(3): 'for a Class C felony, not more than twenty years;'",
+    "url": "https://www.scstatehouse.gov/code/t16c001.php",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 30 years in prison.",
+    "status": "CONFIRMED-D",
+    "official": "16-1-20(A)(1): 'for a Class A felony, not more than thirty years;'",
+    "url": "https://www.scstatehouse.gov/code/t16c001.php",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 10 years in prison.",
+    "status": "CONFIRMED-D",
+    "official": "16-1-20(A)(5): 'for a Class E felony, not more than ten years;'",
+    "url": "https://www.scstatehouse.gov/code/t16c001.php",
+    "fix": "",
+    "context": "South Carolina block, Class E felony"
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 25 years in prison.",
+    "status": "CONFIRMED-D",
+    "official": "16-1-20(A)(2): 'for a Class B felony, not more than twenty-five years;'",
+    "url": "https://www.scstatehouse.gov/code/t16c001.php",
+    "fix": "",
+    "occurrences": 2,
+    "context": "South Carolina block, Class B felony (same text also used for Iowa Class B felony)"
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Some crimes, such as murder and many drug offenses, carry their own penalties set in the statute that creates them.",
+    "status": "CONFIRMED-D",
+    "official": "16-1-10(D): 'The following offenses are classified as exempt under subsections (A) and (B)'; list includes murder (16-3-10) and trafficking offenses under 44-53-370. 16-1-10(C) also exempts all offenses with a term under one year.",
+    "url": "https://www.scstatehouse.gov/code/t16c001.php",
+    "fix": ""
+   }
+  ],
+  "links": [
+   {
+    "url": "https://www.scstatehouse.gov/code/statmast",
+    "status": "ok",
+    "supports": true,
+    "note": "Opens and shows the Code of Laws title list. Canonical address is https://www.scstatehouse.gov/code/statmast.php."
+   }
+  ],
+  "unreachableSites": []
+ },
+ "ohio": {
+  "claims": [
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "Ohio rosters shorten offense degrees to codes such as M1 and F3 and use OVI for impaired driving.",
+    "status": "CONFIRMED-S",
+    "official": "Ohio Supreme Court / Sentencing Commission materials use F-1 ... F-5; R.C. 2903 refers to an 'OVI offense' as 'a violation of division (A) of section 4511.19' (search snippets). codes.ohio.gov did not answer (timeout by fetch, curl, and in-app browser). Based on search-result snippets of official Ohio pages only.",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-4511.19",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "In 2903.13, 2903 is the chapter (homicide and assault) and 13 the section; a letter after it, such as 2921.331B, points to a division of that section.",
+    "status": "UNVERIFIED",
+    "official": "Chapter 2903 exists on codes.ohio.gov (search result title 'Chapter 2903 - Ohio Revised Code') but its heading, 2903.13 and 2921.331(B) could not be opened. codes.ohio.gov did not answer (timeout by fetch, curl, and in-app browser). Based on search-result snippets of official Ohio pages only.",
+    "url": "https://codes.ohio.gov/ohio-revised-code/chapter-2903",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "Chapters 2901 to 2981 hold most crimes, chapter 2925 covers drug offenses, and chapter 4511 covers traffic, such as 4511.19 for operating a vehicle while impaired (OVI).",
+    "status": "UNVERIFIED",
+    "official": "Could not open the Title 29 chapter list, chapter 2925 or 4511.19. Two points to check when the site is reachable: (1) Title 29 chapters 2930-2981 are procedure, sentencing and forfeiture, not crimes; (2) the statute's own name for the offense is expected to be 'operating a vehicle under the influence of alcohol, a drug of abuse, or a combination of them', not 'while impaired'. codes.ohio.gov did not answer (timeout by fetch, curl, and in-app browser). Based on search-result snippets of official Ohio pages only.",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-4511.19",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Operating a vehicle while impaired, Ohio's impaired-driving offense (Ohio Revised Code 4511.19).",
+    "status": "UNVERIFIED",
+    "official": "4511.19 could not be opened. Search snippets confirm only that 4511.19(A) is the 'OVI offense'. The section's wording of the offense name was not read; verify before keeping 'while impaired'. codes.ohio.gov did not answer (timeout by fetch, curl, and in-app browser). Based on search-result snippets of official Ohio pages only.",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-4511.19",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Ohio Revised Code sections 2929.14 and 2929.24",
+    "status": "WRONG",
+    "official": "Incomplete as a source for the table: the $150 minor-misdemeanor fine comes from R.C. 2929.28(A)(2)(a)(v) and the murder/aggravated murder penalties from R.C. 2929.02 (search snippets of codes.ohio.gov).",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-2929.28",
+    "fix": "Ohio Revised Code sections 2929.02, 2929.14, 2929.24, and 2929.28"
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "No jail; a fine of up to $150.",
+    "status": "CONFIRMED-S",
+    "official": "2929.28 snippet: '(v) For a minor misdemeanor, not more than one hundred fifty dollars'; LSC misdemeanor table snippet: 'Minor misdemeanor: No jail term'.",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-2929.28",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 30 days in jail.",
+    "status": "CONFIRMED-S",
+    "official": "2929.24(A)(4) snippet: 'For a misdemeanor of the fourth degree, not more than thirty days'.",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-2929.24",
+    "fix": "",
+    "occurrences": 3,
+    "context": "Ohio block, Fourth-degree misdemeanor (M4)"
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 60 days in jail.",
+    "status": "CONFIRMED-S",
+    "official": "2929.24(A)(3) snippet: 'For a misdemeanor of the third degree, not more than sixty days'.",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-2929.24",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 90 days in jail.",
+    "status": "CONFIRMED-S",
+    "official": "2929.24(A)(2) snippet: 'For a misdemeanor of the second degree, not more than ninety days'.",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-2929.24",
+    "fix": "",
+    "occurrences": 2,
+    "context": "Ohio block, Second-degree misdemeanor (M2)"
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 180 days in jail.",
+    "status": "CONFIRMED-S",
+    "official": "2929.24(A)(1) snippet: 'For a misdemeanor of the first degree, not more than one hundred eighty days'.",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-2929.24",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Six to 12 months in prison.",
+    "status": "CONFIRMED-S",
+    "official": "LSC felony table snippet: 'Fifth degree felony Definite prison term of 6, 7, 8, 9, 10, 11, or 12 months'.",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-2929.14",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Six to 18 months in prison.",
+    "status": "CONFIRMED-S",
+    "official": "2929.14(A)(4) snippet: 'a definite term of six, seven, ... seventeen, or eighteen months'.",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-2929.14",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Nine to 36 months in prison, or up to 60 months for some offenses.",
+    "status": "CONFIRMED-S",
+    "official": "2929.14(A)(3)(b) snippet: 'a definite term of nine, twelve, eighteen, twenty-four, thirty, or thirty-six months' for third-degree felonies not covered by (A)(3)(a). The 60-month figure in (A)(3)(a) was not seen in a snippet.",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-2929.14",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "A minimum term of two to eight years, with a longer maximum term.",
+    "status": "CONFIRMED-S",
+    "official": "LSC snippet: F2 'Indefinite term of 2 to 8 years'; court must 'specify a maximum sentence that is 50% greater than the minimum sentence' (offenses on or after March 22, 2019).",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-2929.14",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "A minimum term of three to 11 years, with a longer maximum term.",
+    "status": "CONFIRMED-S",
+    "official": "LSC snippet: F1 'indefinite term of 3 to 11 years', maximum 50% greater than the minimum.",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-2929.14",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Carry their own penalties, up to life in prison.",
+    "status": "WRONG",
+    "official": "R.C. 2929.02(A) (codes.ohio.gov search snippet): 'Whoever is convicted of or pleads guilty to aggravated murder in violation of section 2903.01 of the Revised Code shall suffer death or be imprisoned for life'. Aggravated murder can carry a death sentence, so 'up to life' understates it. Repeal bills (e.g. H.B. 183 of 2025) were introduced; passage not confirmed. codes.ohio.gov did not answer (timeout by fetch, curl, and in-app browser). Based on search-result snippets of official Ohio pages only.",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-2929.02",
+    "fix": "Carry their own penalties under Ohio Revised Code 2929.02: life in prison, and for aggravated murder the statute also allows a death sentence."
+   }
+  ],
+  "links": [
+   {
+    "url": "https://codes.ohio.gov/ohio-revised-code",
+    "status": "blocked",
+    "supports": false,
+    "note": "Did not answer from this network: timeout with WebFetch, curl and the in-app browser (2 tries). Could not confirm that it opens. Other Ohio state hosts timed out the same way, so this looks like a network-level restriction, not a dead link."
+   }
+  ],
+  "unreachableSites": [
+   "codes.ohio.gov (timeout)",
+   "www.supremecourt.ohio.gov (timeout)",
+   "www.lsc.ohio.gov (timeout)",
+   "www.legislature.ohio.gov (timeout)"
+  ]
+ },
+ "illinois": {
+  "claims": [
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "Illinois numbers its felony classes 1 to 4, with Class X above them, and rosters cite the Illinois Compiled Statutes by chapter, act, and section.",
+    "status": "CONFIRMED-D",
+    "official": "Illinois Sentencing Policy Advisory Council (state agency) 2024 sheet lists First-degree murder, Class X, Class 1, 2, 3, 4.",
+    "url": "https://spac.illinois.gov/content/dam/soi/en/web/spac/documents/101s/2024-felony-sentence-structure.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "In 720 ILCS 5/12-3.2, 720 is the chapter (criminal offenses), 5 the act (the Criminal Code of 2012), and 12-3.2 the section; some rosters write it as 720-5/12-3.2.",
+    "status": "UNVERIFIED",
+    "official": "ilga.gov did not answer (timeout by fetch, curl and in-app browser). The chapter/act names and section 12-3.2 (domestic battery) could not be read on an official page.",
+    "url": "https://www.ilga.gov/",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-guides.ts",
+    "quote": "Chapter 720 holds most crimes, 720 ILCS 570 is the Controlled Substances Act, and 625 ILCS 5 is the Vehicle Code, such as 625 ILCS 5/11-501 for driving under the influence.",
+    "status": "UNVERIFIED",
+    "official": "ilga.gov did not answer (timeout by fetch, curl and in-app browser). Official short titles are 'Illinois Controlled Substances Act' and 'Illinois Vehicle Code'; not read on an official page in this audit.",
+    "url": "https://www.ilga.gov/",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "730 ILCS 5/5-4.5 (Unified Code of Corrections)",
+    "status": "CONFIRMED-S",
+    "official": "ilga.gov search results show 730 ILCS 5/5-4.5-25, 5-4.5-30, 5-4.5-55, 5-4.5-60, 5-4.5-75 in Article 4.5 of Chapter V of the Unified Code of Corrections. '5/5-4.5' is an article, not a section.",
+    "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/073000050K5-4.5-30.htm",
+    "fix": "730 ILCS 5/5-4.5-20 to 5-4.5-75 (Unified Code of Corrections, Article 4.5)"
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "No jail; a fine only.",
+    "status": "CONFIRMED-S",
+    "official": "ilga.gov snippet (730 ILCS 5/5-4.5-75): petty offense, 'a fine not to exceed $1,000 for each offense or the amount specified in the offense, whichever is less'; an unclassified offense with no sentence of imprisonment is a petty or business offense.",
+    "url": "https://www.ilga.gov/legislation/ilcs/ilcs4.asp?ActID=1999&SeqStart=29800000&SeqEnd=31400000",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to 30 days in jail.",
+    "status": "CONFIRMED-S",
+    "official": "ilga.gov snippet (5-4.5-65): Class C misdemeanor imprisonment capped at 30 days.",
+    "url": "https://www.ilga.gov/legislation/ilcs/ilcs4.asp?ActID=1999&SeqStart=29800000&SeqEnd=31400000",
+    "fix": "",
+    "occurrences": 3,
+    "context": "Illinois block, Class C misdemeanor"
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Up to six months in jail.",
+    "status": "CONFIRMED-S",
+    "official": "ilga.gov snippet (5-4.5-60): Class B misdemeanor, not more than 6 months.",
+    "url": "http://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=073000050K5-4.5-60",
+    "fix": "",
+    "context": "Illinois block, Class B misdemeanor"
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Less than one year in jail.",
+    "status": "CONFIRMED-S",
+    "official": "ilga.gov snippet (5-4.5-55): 'The sentence of imprisonment shall be a determinate sentence of less than one year.'",
+    "url": "https://www.ilga.gov/legislation/ILCS/details?ActID=1999&ChapterID=55&SeqStart=29600000&SeqEnd=32100000",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "One to three years in prison.",
+    "status": "CONFIRMED-D",
+    "official": "SPAC 2024: Class 4, 1-3 years (extended 3-6).",
+    "url": "https://spac.illinois.gov/content/dam/soi/en/web/spac/documents/101s/2024-felony-sentence-structure.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Two to five years in prison.",
+    "status": "CONFIRMED-D",
+    "official": "SPAC 2024: Class 3, 2-5 years (extended 5-10).",
+    "url": "https://spac.illinois.gov/content/dam/soi/en/web/spac/documents/101s/2024-felony-sentence-structure.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Three to seven years in prison.",
+    "status": "CONFIRMED-D",
+    "official": "SPAC 2024: Class 2, 3-7 years (extended 7-14).",
+    "url": "https://spac.illinois.gov/content/dam/soi/en/web/spac/documents/101s/2024-felony-sentence-structure.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Four to 15 years in prison.",
+    "status": "CONFIRMED-D",
+    "official": "SPAC 2024: Class 1, 4-15 years (extended 15-30); second-degree murder, a Class 1 felony, is 4-20.",
+    "url": "https://spac.illinois.gov/content/dam/soi/en/web/spac/documents/101s/2024-felony-sentence-structure.pdf",
+    "fix": ""
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "Six to 30 years in prison.",
+    "status": "CONFIRMED-D",
+    "official": "SPAC 2024: Class X, 6-30 years (extended 30-60). ilga.gov snippet of 5-4.5-25: 'not less than 6 years and not more than 30 years'.",
+    "url": "https://spac.illinois.gov/content/dam/soi/en/web/spac/documents/101s/2024-felony-sentence-structure.pdf",
+    "fix": "",
+    "occurrences": 2,
+    "context": "Illinois block, Class X felony (same text also used for Arkansas Class A felony)"
+   },
+   {
+    "file": "apps/web/src/lib/charge-decoder.ts",
+    "quote": "20 to 60 years in prison, or life in some cases.",
+    "status": "CONFIRMED-D",
+    "official": "SPAC 2024: First-degree murder 20-60 years; extended 60-100 years; up to life in prison.",
+    "url": "https://spac.illinois.gov/content/dam/soi/en/web/spac/documents/101s/2024-felony-sentence-structure.pdf",
+    "fix": ""
+   }
+  ],
+  "links": [
+   {
+    "url": "https://www.ilga.gov/",
+    "status": "blocked",
+    "supports": false,
+    "note": "Did not answer from this network (timeout with WebFetch, curl and the in-app browser). Could not confirm that it opens. It is the General Assembly home page, not the ILCS index; a deeper link to the ILCS listing would support the citations better once reachable."
+   }
+  ],
+  "unreachableSites": [
+   "www.ilga.gov (timeout)",
+   "cgfa.ilga.gov (timeout)"
+  ]
+ },
+ "_meta": {
+  "auditDate": "2027-01-02",
+  "method": "Official statute pages opened directly (WebFetch, plain curl, in-app browser for the Texas JavaScript site; Georgia official code volume PDFs from legis.ga.gov text-extracted locally). No proxies, caches, archives or third-party mirrors used.",
+  "limits": "WebSearch/WebFetch quota ran out before the last Ohio and Illinois citation checks; those are marked UNVERIFIED.",
+  "adviceFlags": [
+   "charge-decoder.ts FTA: 'the person missed a required court date' states an allegation as fact; suggest 'the charge says the person missed a required court date'.",
+   "charge-decoder.ts FTP: 'a fine, fee, or court cost was not paid as ordered' - same issue.",
+   "charge-decoder.ts Probable cause: 'A judge reviews the arrest soon after.' predicts procedure without a source.",
+   "charge-decoder.ts Fugitive from justice: 'The person is held while that state arranges to take them back.' predicts an outcome.",
+   "charge-decoder.ts Bond forfeiture: 'and ordered a new arrest' asserts what the court did.",
+   "charge-decoder.ts Texas MTA: '...after deferred adjudication terms were not followed' states the alleged violation as fact.",
+   "charge-decoder.ts Minnesota Revocation of stay: '...because conditions ... were not followed' states the alleged violation as fact.",
+   "charge-decoder.ts Minnesota IPS: says why the license was canceled (alcohol or drug record); the statute gives no such reason.",
+   "charge-guides.ts Kansas intro: 'so a Kansas felony rarely has one simple maximum' is the site's own legal characterization.",
+   "charge-guides.ts South Carolina intro: 'can carry more time than in most states' is an unsourced comparison.",
+   "charge-guides.ts Minnesota intro: 'are Minnesota's own' is an unsourced uniqueness claim.",
+   "All offenseLevels tables give statutory maximums only; none says that enhancements, repeat-offender rules or offense-specific statutes can change the range (e.g. Texas 12.35(c), 12.42; Iowa 902.9 'that prescribed by statute'; Florida life-felony variants; Illinois extended terms). A one-line note per table would keep the figures from reading as a prediction for a given person."
+  ]
+ }
+}

@@ -1,718 +1,718 @@
 {
-  "guides": {
-    "find-someone-in-jail": {
-      "q1": "pass",
-      "q2": "Light. One 'X, not Y' close ('treat a blank result as unknown, not as proof of release'); every section but the first ends on a cross-link; key points are four tidy imperatives.",
-      "q3": "Little. Cut 'A shorter search leaves less to mistype; Alameda County's advice below is to recheck what you entered.' The last paragraph exists only to link the roster guide.",
-      "q4": "Helps. A reader gets a workable search order (county, neighbors, state, BOP, ICE, phone). Still unknown: city police lockups and hospitals before booking, what to say on the phone, what to do if the jail will not confirm. 'Not booked yet' is promised in the summary but handed off to another guide. Nothing dangerous.",
-      "q5": "The most distinct guide in the set: the search ladder and the BOP/ICE locator details appear nowhere else. Overlaps how-often-jail-rosters-update (VINE sentence nearly verbatim, 'current custody only') and jail-release-and-transfers ('Each keeps its own records').",
-      "q6": "Mostly supported. Unsupported: 'Not every jail may take part' (VINE); 'Staff can confirm custody that a website does not show'; 'Search the county where the arrest took place, not the county where the person lives' (advice, no source). The marshals source supports only a linked aside. No [S] facts used.",
-      "verdict": "publish-after-fixes",
-      "summary": "Acceptable and useful. Three unsupported or clumsy sentences need fixing; otherwise it does its job."
-    },
-    "how-to-read-a-jail-roster": {
-      "q1": "pass",
-      "q2": "Moderate. Key point 2 is a three-beat symmetry ('belongs to the jail... belongs to the court... not interchangeable'). Final sentence is an aphorism ('A roster answers one question well...'). Four of five sections end on a cross-link.",
-      "q3": "'Illinois ended cash bail on September 18, 2023, its courts say.' is a stray fact. The 'How far to trust what you see' section repeats the update guide and could be two sentences.",
-      "q4": "Moderately. The 'not a conviction' and 'ask about holds before paying' points are worth having. But the guide is named 'how to read' a roster and explains almost no fields: nothing on release-date, charge status, 'no bond' versus blank bond, multiple bond lines. A reader still cannot decode an actual entry.",
-      "q5": "Overlaps heavily: booking number versus case number is repeated in find-a-court-date (key point and a whole section) and send-money; bond-as-snapshot repeats bail-vs-bond key point 1; holds paragraph repeats jail-holds-and-detainers; trust section repeats how-often-jail-rosters-update. Its own contribution is the Yavapai and Ottawa disclaimers.",
-      "q6": "Unsupported: 'A county booking number will not work in a state or federal search' (notes list this contrast as not confirmed); 'Bond on a roster is the amount recorded at the jail when the list was made'. illinoisCashBail and lassen support only asides. The sentence about what this site omits is a site claim with no source.",
-      "verdict": "publish-after-fixes",
-      "summary": "Thin for its title. Acceptable after cuts, but it is mostly a hub of links to other guides wrapped around two county disclaimers."
-    },
-    "county-jail-vs-state-prison": {
-      "q1": "pass",
-      "q2": "Light to moderate. 'The line sits lower.' / 'The line sits higher.' parallel openers; 'Six states skip the distinction.'; closing section is a sentence of links titled 'What this means for a search'.",
-      "q3": "The 'What this means for a search' section is one sentence of links and should be merged or cut. The 664,200 / 467,600 / 7.6 million figures are almanac material.",
-      "q4": "Partly. It reads as a civics explainer. Useful: federal detainees sit in county jails; the one-year line moves (SC, PA). A family still does not learn how to tell which system their relative is in, or what happens at sentencing. Nothing harmful.",
-      "q5": "Distinct content (BJS figures, three state statutes, unified systems). The Marshals point is repeated in find-someone-in-jail, jail-holds-and-detainers, find-a-court-date and jail-release-and-transfers.",
-      "q6": "Supported, with one arithmetic slip: 'the other 45' after naming six states makes 51. 'A roster therefore changes daily in a way a prison list does not' is inference. texasPenal12 is supported by the state-systems note. No [S] facts.",
-      "verdict": "publish-after-fixes",
-      "summary": "Accurate and adequately written, low on practical use. Fix the 45/6 sentence and drop the stub section."
-    },
-    "what-happens-after-an-arrest": {
-      "q1": "fail",
-      "q2": "Moderate. 'The federal rule gives a fair picture of the content.' announces the next sentence; 'States write their own deadlines on top of that floor.' is a bridge line; summary is a four-part list; final section ends with two cross-links.",
-      "q3": "The Rule 5.1 preliminary-hearing deadlines (14/21 days) and Rule 10 are federal detail most readers will never meet. 'We found no official source that says how long booking takes.'",
-      "q4": "Mixed, with one real risk. The 48-hour key point reads as a promise that something happens for the family within 48 hours; it is a presumptive limit on a probable-cause review. The guide is built on federal rules because those were the sources to hand, while nearly all readers have state cases. It says 'arraignment' is both a name for the first appearance and a separate step. Reader still does not know: can I attend, when will he call, how do I get the public defender.",
-      "q5": "The timeline itself is unique to this guide. Release-conditions paragraph overlaps bail-vs-bond; Lassen 'set, raise, or lower bail' is repeated in how-to-read-a-jail-roster.",
-      "q6": "Facts are supported by [D] lines. Overstated: the key-point wording of McLaughlin ('must decide... within 48 hours'). Unsupported: 'Courts call this hearing a first appearance, an initial appearance, or an arraignment'; 'Staff... take property for safekeeping' (the source lists property receipts only). No [S] facts; the Florida 24-hour rule was correctly left out.",
-      "verdict": "publish-after-fixes",
-      "summary": "Legally careful but written like a bar-review outline, and federal-heavy for a county-jail audience. Fix the 48-hour key point and the arraignment contradiction before it goes out."
-    },
-    "jail-holds-and-detainers": {
-      "q1": "pass",
-      "q2": "Moderate. 'A hold is not a new charge. It is a claim...' (not X, it is Y); one-sentence paragraphs used as scaffolding ('The plainest kind is...', 'Rules for parole and probation holds are set by each state.'); 'No official source we found...'; every section but one ends on a cross-link.",
-      "q3": "The ICE 48-hour figure is stated three times. The opening section says nothing. The Interstate Agreement on Detainers paragraph applies to people already serving a sentence, which is rarely the family reading a county roster; it is there because a source was available.",
-      "q4": "Weakly. The useful instruction (ask the jail whether a hold exists and is active before paying bond) is sound. But the commonest hold, an out-of-county warrant, gets one unsourced sentence; probation holds get 'ask the office'. A reader who sees HOLD on a record learns almost nothing specific about what happens next.",
-      "q5": "The topic is unique, but the two points that matter (ask before paying; ICE detainer) also appear in how-to-read-a-jail-roster, bail-vs-bond and jail-release-and-transfers.",
-      "q6": "Fails the house rule. No [D] line supports: the definition in the summary and key point 1; 'Bond posted on a local charge does not cancel it'; 'The plainest kind is a warrant from another county or state'; 'Whether a given jail honors those requests is decided by state law and local policy'; 'Only the jail or the agency that placed the hold can say...'; 'Rosters often show the word hold without explaining it'. ICE, IAD and California parole facts are supported.",
-      "verdict": "do-not-publish",
-      "summary": "As it stands the guide's core statements about what a hold is have no source behind them, and the sourced parts are padded or marginal. Either source the definition and the out-of-county warrant case or cut the guide down to the ICE and parole material and retitle it."
-    },
-    "how-often-jail-rosters-update": {
-      "q1": "pass",
-      "q2": "Light. 'So the order of freshness is: the jail's staff, then the official roster, then any copy.' (tidy triad); 'These official pages state their schedules.' (announcing line); colon-led list items in 'When timing matters'.",
-      "q3": "The lag section restates the key point. The guide could lose a third without loss, but nothing is egregious.",
-      "q4": "Yes, modestly. One clear habit: find the timestamp, then call. A reader still does not know how long after booking a name typically appears (the notes say this is unconfirmed, and the guide does not pretend otherwise).",
-      "q5": "The county schedule examples are unique. VINE sentence duplicates find-someone-in-jail nearly word for word; Union County caveat is repeated there too.",
-      "q6": "Supported except: 'Other pages give no interval and show a timestamp' (false for Yavapai, its own example); 'the jail's phone line is faster than any website'; 'If a roster does not print one, assume it may be a day old' (advice). The twice-a-day and 30-hour claims about this site are not on the methodology page the guide points to. Washoe County (15 minutes, [D]) was read and not used.",
-      "verdict": "publish-after-fixes",
-      "summary": "Acceptable. Small factual sloppiness and a pointer to a page that does not say what the guide says it does."
-    },
-    "bail-vs-bond": {
-      "q1": "pass",
-      "q2": "Moderate. Symmetrical definition opener ('Bail is... A bond is...'); 'ask three things' triad; section titled with a claim it barely supports ('Not every state uses cash bail or bondsmen').",
-      "q3": "The federal paragraph (18 U.S.C. 3142 plus the Marshals sentence) is off-audience and self-contradictory. The 'states' section is two unrelated facts.",
-      "q4": "Risky omission. A guide titled for refunds never says that a bondsman's fee is not bail and is not covered by any refund rule it quotes; key point 3 even asks 'whether any of it is returned'. Delaware's rule is called 'the general rule'. The Florida deduction example is a real service. Reader still does not know what a bondsman typically charges, what a co-signer is liable for, or what happens on a missed court date beyond 'may be forfeited'.",
-      "q5": "Own content: Delaware's four release types, Florida 903.286, King and Tarrant payment rules. Overlaps: Illinois sentence (how-to-read-a-jail-roster), pretrial release (what-happens-after-an-arrest), 'all charges' (jail-release-and-transfers).",
-      "q6": "Supported facts are quoted accurately. Overstated: 'the general rule' (one state). Unsupported: 'On a roster the two words are often used for the same line'; key point 1's account of what a roster bond figure is. Summary definition of a bond blends Delaware and Washington wording into something neither says. All sources are used.",
-      "verdict": "publish-after-fixes",
-      "summary": "Must not go out until the bondsman-fee gap is stated plainly. Otherwise competent and better sourced than most."
-    },
-    "send-money-to-someone-in-jail": {
-      "q1": "pass",
-      "q2": "Light. Opposites device ('One jail takes money orders by mail and the next refuses them'; 'opposite rules on money orders'). Otherwise plain.",
-      "q3": "Almost none.",
-      "q4": "Yes. The money-order contrast, 'funds go to jail debts first', 'money belongs to the inmate once sent', and the scam warning are each worth the read. Missing: any fee figures (left out as possibly outdated, which is honest), deposit limits, and what commissary money is for.",
-      "q5": "Unique among the guides. County pages on this site carry each jail's own deposit rules, so the guide's value is the comparison and the warnings. Minor overlap with jail-release-and-transfers on balances.",
-      "q6": "Supported except 'The deposit company sets the fee' / 'set by the vendor' and the generalization 'The balance leaves with the person, in a form the jail chooses'. clarkMail is listed only to support the 'CFN' label. Tarrant's money page was read and left out as dated.",
-      "verdict": "publish-after-fixes",
-      "summary": "One of the two guides that read as if written for a person with a task. Two small unsupported claims to trim."
-    },
-    "jail-phone-calls": {
-      "q1": "pass",
-      "q2": "Light to moderate. 'The practical point for families is narrower:'; 'say the same thing in different words'; 'Treat the numbers above as the rule on the day the sources were read.'",
-      "q3": "The regulatory history sentence (2024 adopted, 2025 delayed, 2025 replaced, 2026 waiver) serves the writer's sourcing, not the reader. Six FCC source links back one paragraph.",
-      "q4": "Partly. The caps table and 'do not discuss the case' are valuable. But the guide never tells a family the thing they need first: how to be able to receive the call (prepaid account with the jail's phone vendor, cell phones and collect calls). A reader finishes knowing the price ceiling and not how to pay. The lapsed April 2026 waiver is stale.",
-      "q5": "The FCC caps are unique and the strongest original material in the set. Video section overlaps jail-visitation (Clark, King).",
-      "q6": "Caps, dates and county facts match the [D] lines. Overstated: 'a call to you is never exempt'; 'Jails that publish phone rules say the same thing'; 'replaced in-person personal visits' (source says visiting 'is limited to online'). Source-list bloat: fcc2024Caps, fcc2025Waiver, fcc2025Order, fcc2026Waiver all support one history sentence.",
-      "verdict": "publish-after-fixes",
-      "summary": "Good data, incomplete service. Add how a family sets up to receive calls (from an official page) or say plainly that the jail's phone page explains it."
-    },
-    "jail-visitation": {
-      "q1": "pass",
-      "q2": "Light. Colon-labelled list ('Photo ID.' 'Clothing.' 'Belongings.' 'Timing.'); three one-paragraph stub sections at the end, each a generalization plus one county.",
-      "q3": "'Bringing children', 'Lawyer visits' and 'If a visit is refused' are stubs of one or two sentences each; merge them.",
-      "q4": "Yes, in the sense that it proves rules differ and shows what to check. It is a digest of five counties' rules, none of which is likely the reader's jail. Missing: whether visits are recorded, whether the visitor's name is checked.",
-      "q5": "Overlaps jail-phone-calls on video visits (Clark, King, Jefferson). A county page on this site with its own visiting rules is more useful than this guide for that county's readers.",
-      "q6": "County facts match the notes. Overstated: 'There are three arrangements in use' (exhaustive claim; contact visits are in the notes); 'A photo of your ID on a phone may not be accepted' (source: digital ID); 'Children are generally admitted with an adult'. All sources used.",
-      "verdict": "publish-after-fixes",
-      "summary": "Acceptable compilation. Honest about being local, but three generalizations go beyond the five counties read."
-    },
-    "mail-to-someone-in-jail": {
-      "q1": "pass",
-      "q2": "Light. 'None of this can be guessed from the outside, which is why the mail page comes first.' is a tidy closer; 'King County, by contrast,'.",
-      "q3": "The legal-mail paragraph is long for an audience that does not send legal mail; it could be three sentences.",
-      "q4": "Yes. Scanning addresses in another state, 'original is destroyed', postcard-only, books from the seller, Amazon refused in Tarrant: these are things a person gets wrong and loses days or keepsakes over. Best-targeted guide in the set.",
-      "q5": "Unique. Small overlap with send-money (money orders by mail).",
-      "q6": "Supported. Overstated only in 'nearly every jail that publishes one'. 'The roster shows that spelling' is inference. All sources used.",
-      "verdict": "publish",
-      "summary": "The one guide that reads as written by someone who knows what goes wrong. One generalization to tone down."
-    },
-    "find-a-court-date": {
-      "q1": "pass",
-      "q2": "Moderate. 'The jail holds the person; the court holds the schedule.'; key point 1 repeats the two-number symmetry; closing section 'Keep the two numbers apart' restates it a third time.",
-      "q3": "The 'Keep the two numbers apart' section. The PACER pricing paragraph is longer than the advice on state courts, where nearly all readers' cases are.",
-      "q4": "Partly. Correct core advice (find the court, search, call the clerk). But the four example states are Iowa, Washington, Colorado and Hawaii; only Iowa is among the states this site covers, and Hawaii has no county jails. The reader in Texas or Georgia gets a pointer to a state page. No mention that the jail or the public defender's office can often give the next date.",
-      "q5": "Overlaps how-to-read-a-jail-roster (booking versus case number, King County 'no information about court cases') and what-happens-after-an-arrest. PACER and the four state searches are unique.",
-      "q6": "Supported, except 'Iowa's statewide docket search is free' (note says no registration or subscription) and 'A county can have several courts, and a person with more than one charge can have cases in more than one of them' (no source). PACER figures match the note.",
-      "verdict": "publish-after-fixes",
-      "summary": "Acceptable but assembled from whichever court sites answered, not from what this site's readers need. Cut the duplicate section and fix the Iowa wording."
-    },
-    "jail-release-and-transfers": {
-      "q1": "pass",
-      "q2": "Light. Summary's four-way list; 'A transfer is not a release.'; 'Federal moves are hard to follow from outside.'",
-      "q3": "The federal designation paragraph and the federal VNS paragraph are marginal for county-jail families.",
-      "q4": "Yes on timing: 'a court order in the morning does not mean a release in the morning' is the single most useful sentence for someone waiting in a parking lot. Risk: Clark County's rules are stated as universal in the key points. Missing: where to wait, whether the jail will call, release at night.",
-      "q5": "Clark County's timetable and the property deadlines are unique. Overlaps jail-holds-and-detainers (ICE), bail-vs-bond, send-money (balances), how-often (VINE).",
-      "q6": "Clark, Tarrant, Columbia, Marshals, BOP and VINE facts match. Overgeneralized: key points 1 and 3 and 'Personal property taken at booking is returned when the person is released'. Unsupported: the list of 'common destinations'; the summary's list of ways a person leaves. Tarrant's 'only people sentenced to the state prison system' lost its 'only'.",
-      "verdict": "publish-after-fixes",
-      "summary": "Useful, but it leans on one county and says so in the body while forgetting to say so in the key points."
-    }
+ "guides": {
+  "find-someone-in-jail": {
+   "q1": "pass",
+   "q2": "Light. One 'X, not Y' close ('treat a blank result as unknown, not as proof of release'); every section but the first ends on a cross-link; key points are four tidy imperatives.",
+   "q3": "Little. Cut 'A shorter search leaves less to mistype; Alameda County's advice below is to recheck what you entered.' The last paragraph exists only to link the roster guide.",
+   "q4": "Helps. A reader gets a workable search order (county, neighbors, state, BOP, ICE, phone). Still unknown: city police lockups and hospitals before booking, what to say on the phone, what to do if the jail will not confirm. 'Not booked yet' is promised in the summary but handed off to another guide. Nothing dangerous.",
+   "q5": "The most distinct guide in the set: the search ladder and the BOP/ICE locator details appear nowhere else. Overlaps how-often-jail-rosters-update (VINE sentence nearly verbatim, 'current custody only') and jail-release-and-transfers ('Each keeps its own records').",
+   "q6": "Mostly supported. Unsupported: 'Not every jail may take part' (VINE); 'Staff can confirm custody that a website does not show'; 'Search the county where the arrest took place, not the county where the person lives' (advice, no source). The marshals source supports only a linked aside. No [S] facts used.",
+   "verdict": "publish-after-fixes",
+   "summary": "Acceptable and useful. Three unsupported or clumsy sentences need fixing; otherwise it does its job."
   },
-  "pages": {
-    "editorial-policy": {
-      "verdict": "fix-before-publish",
-      "summary": "It does disclose AI drafting, which is to its credit, but 'AI-assisted checks' and 'nothing here is reviewed by an attorney' leave room to assume a human reviewed the text. None did; the page should say so in one plain sentence. 'Where an official site does not say something, the guide does not say it either' is not true of the guides as written."
-    },
-    "methodology": {
-      "verdict": "fix-before-publish",
-      "summary": "Written as an internal engineering spec. Repeatedly refers to 'reviewers', 'a reviewer', 'the reviewer approves' and a 'public staff identity' without saying who these are; only the last paragraph admits the checks are done 'with AI assistance'. Does not state the refresh schedule or staleness cutoff that a guide attributes to it."
-    },
-    "source-policy": {
-      "verdict": "acceptable",
-      "summary": "Clear rules, stiff prose. 'Official contact information is supported and verified' and 'A publication review records the final decision' do not say who verifies or decides."
-    },
-    "privacy": {
-      "verdict": "fix-before-publish",
-      "summary": "Opens in product-requirements language ('The product collects only what an approved official source makes necessary for the current-custody task'). Retention periods are asserted to exist but never given. Says correction reports arrive by email while the cookie policy describes a correction form. States in the present tense that the site shows AdSense ads; true only if ads are live."
-    },
-    "cookies": {
-      "verdict": "fix-before-publish",
-      "summary": "'may use', 'should remain usable', 'may require': a cookie policy that does not commit to what the site sets. Headed 'Storage and consent' but offers no consent choice while declaring advertising and analytics cookies."
-    },
-    "guides-index": {
-      "verdict": "acceptable",
-      "summary": "Plain and honest. 'Each guide names the official pages it was checked against' is accurate as far as it goes; it does not say the checking was done by AI, and relies on the editorial policy for that."
-    },
-    "home": {
-      "verdict": "fix-before-publish",
-      "summary": "Slogan eyebrows ('Evidence before coverage', 'How confidence is earned', 'Traceable by design') and abstract nouns ('Fetch and interpretation', 'field provenance', 'parser behavior') read as generated brand copy. 'Verified local guidance', 'reviewed county pages', 'Publication review' and 'have passed review' assert review without saying it is automated."
-    }
+  "how-to-read-a-jail-roster": {
+   "q1": "pass",
+   "q2": "Moderate. Key point 2 is a three-beat symmetry ('belongs to the jail... belongs to the court... not interchangeable'). Final sentence is an aphorism ('A roster answers one question well...'). Four of five sections end on a cross-link.",
+   "q3": "'Illinois ended cash bail on September 18, 2023, its courts say.' is a stray fact. The 'How far to trust what you see' section repeats the update guide and could be two sentences.",
+   "q4": "Moderately. The 'not a conviction' and 'ask about holds before paying' points are worth having. But the guide is named 'how to read' a roster and explains almost no fields: nothing on release-date, charge status, 'no bond' versus blank bond, multiple bond lines. A reader still cannot decode an actual entry.",
+   "q5": "Overlaps heavily: booking number versus case number is repeated in find-a-court-date (key point and a whole section) and send-money; bond-as-snapshot repeats bail-vs-bond key point 1; holds paragraph repeats jail-holds-and-detainers; trust section repeats how-often-jail-rosters-update. Its own contribution is the Yavapai and Ottawa disclaimers.",
+   "q6": "Unsupported: 'A county booking number will not work in a state or federal search' (notes list this contrast as not confirmed); 'Bond on a roster is the amount recorded at the jail when the list was made'. illinoisCashBail and lassen support only asides. The sentence about what this site omits is a site claim with no source.",
+   "verdict": "publish-after-fixes",
+   "summary": "Thin for its title. Acceptable after cuts, but it is mostly a hub of links to other guides wrapped around two county disclaimers."
   },
-  "findings": [
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "find-someone-in-jail",
-      "question": 1,
-      "quote": "A shorter search leaves less to mistype; Alameda County's advice below is to recheck what you entered.",
-      "problem": "Clumsy sentence that points forward to its own example ('advice below') to prop up an unsourced tip. A native editor would cut it.",
-      "fix": "If nothing comes up, recheck the spelling."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "find-someone-in-jail",
-      "question": 6,
-      "quote": "Not every jail may take part, so treat a blank result as unknown, not as proof of release.",
-      "problem": "'Not every jail may take part' is not in the research notes (OVC line says only what VINE delivers). Hedged guess plus an 'X, not Y' close.",
-      "fix": "A blank result there is not proof of release; confirm with the jail."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "find-someone-in-jail",
-      "question": 6,
-      "quote": "Staff can confirm custody that a website does not show.",
-      "problem": "Unsupported promise. No [D] source says jail staff will confirm custody by phone; some jails refuse.",
-      "fix": "Ask the booking or records line whether the person is in custody."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "how-to-read-a-jail-roster",
-      "question": 3,
-      "quote": "Illinois ended cash bail on September 18, 2023, its courts say.",
-      "problem": "Non sequitur dropped into a paragraph about roster bond figures being snapshots. It does not say what an Illinois roster shows instead. Also makes illinoisCashBail a source for a throwaway line.",
-      "fix": "remove"
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "how-to-read-a-jail-roster",
-      "question": 6,
-      "quote": "A county booking number will not work in a state or federal search.",
-      "problem": "Unsupported absolute. The research notes list 'an official page contrasting booking number, case number, and state ID' under Not confirmed.",
-      "fix": "remove"
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "how-to-read-a-jail-roster",
-      "question": 2,
-      "quote": "A roster answers one question well, whether the jail listed this person when the list was made, and leaves the rest to the jail and the court.",
-      "problem": "Aphoristic wrap-up sentence; says nothing the section has not already said.",
-      "fix": "remove"
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "how-to-read-a-jail-roster",
-      "question": 2,
-      "quote": "A booking number belongs to the jail. A court case number belongs to the court. They are not interchangeable.",
-      "problem": "Three-beat symmetrical construction; the same point is made again in the body and again in find-a-court-date.",
-      "fix": "A booking number is the jail's; it is not the court case number."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "county-jail-vs-state-prison",
-      "question": 6,
-      "quote": "so the bureau's jail surveys cover local jails in the other 45 and leave those six out",
-      "problem": "Six plus 'the other 45' is 51. The note says the surveys cover 'local jails in 45 states'; the text turns that into arithmetic that does not add up.",
-      "fix": "so the bureau's jail surveys leave those six out"
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "county-jail-vs-state-prison",
-      "question": 6,
-      "quote": "A roster therefore changes daily in a way a prison list does not.",
-      "problem": "Inference presented as a consequence; nothing in the notes compares roster and prison-list turnover.",
-      "fix": "That turnover is why a jail roster changes from one day to the next."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "county-jail-vs-state-prison",
-      "question": 1,
-      "quote": "Six states skip the distinction.",
-      "problem": "Glib. States do not 'skip' a distinction.",
-      "fix": "In six states there is no separate local jail system."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "what-happens-after-an-arrest",
-      "question": 4,
-      "quote": "After an arrest without a warrant, a judge must decide whether there was probable cause within 48 hours, under a 1991 Supreme Court ruling.",
-      "problem": "A frightened relative will read this as 'he sees a judge or gets out within 48 hours'. The ruling sets a presumptive deadline for a probable-cause review, not a release or hearing guarantee, and the guide never says what happens if it is missed.",
-      "fix": "After an arrest without a warrant, a judge must review probable cause, generally within 48 hours, under a 1991 Supreme Court ruling. That is a deadline for the judge's review, not a promise of release."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "what-happens-after-an-arrest",
-      "question": 1,
-      "quote": "The Sixth Amendment right to counsel attaches at the first appearance before a magistrate (Rothgery v. Gillespie County), and the federal rules provide an appointed lawyer from that hearing on.",
-      "problem": "Law-review phrasing ('attaches') in a key point aimed at families.",
-      "fix": "The right to a lawyer begins at the first appearance before a judge (Rothgery v. Gillespie County). In federal court a defendant who cannot get a lawyer is given one from that hearing on."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "what-happens-after-an-arrest",
-      "question": "policy",
-      "quote": "We found no official source that says how long booking takes.",
-      "problem": "'We found' implies people did the research. The notes were gathered by AI tools. Also an odd thing to tell a reader mid-guide.",
-      "fix": "No official source read for this guide says how long booking takes."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "what-happens-after-an-arrest",
-      "question": 4,
-      "quote": "Arraignment is a separate step under federal Rule 10.",
-      "problem": "Contradicts the sentence two lines up ('Courts call this hearing a first appearance, an initial appearance, or an arraignment') and the California example, where the first hearing is the arraignment. The reader is left not knowing which it is.",
-      "fix": "In federal court the arraignment is a separate, later step (Rule 10). In California, as the Lassen County example shows, the first hearing is itself called the arraignment."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "what-happens-after-an-arrest",
-      "question": 3,
-      "quote": "The federal rule gives a fair picture of the content.",
-      "problem": "Transition that announces what the next sentence will do. The guide leans on federal procedure throughout although almost every reader has a state case.",
-      "fix": "In federal court, for example:"
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "jail-holds-and-detainers",
-      "question": 6,
-      "quote": "Rosters often show the word hold without explaining it.",
-      "problem": "Unsupported generalization, and the whole 'What the word covers' section (one paragraph) never says what the word covers.",
-      "fix": "remove"
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "jail-holds-and-detainers",
-      "question": 6,
-      "quote": "The plainest kind is a warrant from another county or state.",
-      "problem": "No [D] line supports this; it is a one-sentence paragraph carrying the most common real-world case with no source and no detail (extradition, how long the other county has to pick up).",
-      "fix": "remove"
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "jail-holds-and-detainers",
-      "question": 6,
-      "quote": "A hold is not a new charge. It is a claim on the person by another agency or court.",
-      "problem": "No official definition of 'hold' is in the notes. 'Not X. It is Y.' construction.",
-      "fix": "remove"
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "jail-holds-and-detainers",
-      "question": 6,
-      "quote": "Whether a given jail honors those requests is decided by state law and local policy.",
-      "problem": "Unsupported by any [D] line.",
-      "fix": "remove"
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "jail-holds-and-detainers",
-      "question": 3,
-      "quote": "ICE, for example, asks jails to hold a person up to 48 hours past the time they would otherwise be released.",
-      "problem": "Third statement of the same ICE 48-hour fact in one short guide (key point, Federal holds, here).",
-      "fix": "remove"
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "jail-holds-and-detainers",
-      "question": "policy",
-      "quote": "No official source we found describes probation holds for the whole country.",
-      "problem": "'we found' implies human researchers.",
-      "fix": "This guide has no official source that describes probation holds nationwide."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "jail-holds-and-detainers",
-      "question": 6,
-      "quote": "Only the jail or the agency that placed the hold can say whether it is still active.",
-      "problem": "Unsupported absolute.",
-      "fix": "Ask the jail, or the agency that placed the hold, whether it is still active."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "how-often-jail-rosters-update",
-      "question": 6,
-      "quote": "Other pages give no interval and show a timestamp.",
-      "problem": "The second example that follows (Yavapai) shows no timestamp, so the sentence is false for half its own evidence.",
-      "fix": "Other pages are less specific."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "how-often-jail-rosters-update",
-      "question": 6,
-      "quote": "The [methodology page](/methodology/) has the rest.",
-      "problem": "The methodology page states neither the twice-a-day schedule nor the 30-hour cutoff; it speaks only of 'a source-specific threshold'. The pointer sends readers to a page that does not back the claim.",
-      "fix": "remove"
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-a.ts",
-      "where": "how-often-jail-rosters-update",
-      "question": 6,
-      "quote": "For a release happening today, the jail's phone line is faster than any website.",
-      "problem": "Unsupported comparative claim.",
-      "fix": "For a release happening today, call the jail instead of waiting for a website to change."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "bail-vs-bond",
-      "question": 4,
-      "quote": "Ask a bonding company in writing what its fee covers and whether any of it is returned.",
-      "problem": "The guide's title promises how bail is refunded, yet it never tells the reader the one thing that costs families money: a bondsman's fee is a fee, not a deposit. This sentence implies it might come back. If no official page was read on this, say so outright.",
-      "fix": "A bonding company's fee is a different thing from bail paid to the court, and none of the refund rules below apply to it. Get the fee and any refund terms in writing before you sign."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "bail-vs-bond",
-      "question": 6,
-      "quote": "Delaware's courts state the general rule for cash paid to the court:",
-      "problem": "One state's help page is promoted to 'the general rule'. The editorial policy itself says an example from one jurisdiction is not the rule everywhere.",
-      "fix": "Delaware's courts state their rule for cash paid to the court:"
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "bail-vs-bond",
-      "question": 6,
-      "quote": "On a roster the two words are often used for the same line.",
-      "problem": "Unsupported by any [D] line.",
-      "fix": "remove"
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "bail-vs-bond",
-      "question": 5,
-      "quote": "King County, Washington, says on its bail page that bail bond agencies are privately run and separate from the jail.",
-      "problem": "Sits under the heading 'Not every state uses cash bail or bondsmen' but has nothing to do with it. The section is two unrelated facts. Move this sentence to 'Paying bail at the jail' and fold the Illinois example into the section above.",
-      "fix": "remove"
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "bail-vs-bond",
-      "question": 4,
-      "quote": "The Justice Department says a federal defendant who cannot post bail may be held by the U.S. Marshals until trial.",
-      "problem": "Directly follows a sentence saying a federal judge may not set a financial condition that results in detention. The two are left side by side with no explanation; a reader cannot reconcile them. Federal detail is marginal for this audience anyway.",
-      "fix": "remove"
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "send-money-to-someone-in-jail",
-      "question": 6,
-      "quote": "The deposit company sets the fee.",
-      "problem": "Not in the notes. King County says only that the vendor tells you of potential fees before the payment is final.",
-      "fix": "remove"
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "send-money-to-someone-in-jail",
-      "question": 6,
-      "quote": "Deposits usually carry a processing fee set by the vendor.",
-      "problem": "'set by the vendor' is unsupported.",
-      "fix": "Deposits usually carry a processing fee."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "send-money-to-someone-in-jail",
-      "question": 6,
-      "quote": "The balance leaves with the person, in a form the jail chooses.",
-      "problem": "Two counties generalized into a rule.",
-      "fix": "Two counties describe what happens to the balance."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "jail-phone-calls",
-      "question": 1,
-      "quote": "Treat the numbers above as the rule on the day the sources were read.",
-      "problem": "Awkward; no American editor would let 'the rule on the day the sources were read' stand.",
-      "fix": "The caps have changed repeatedly, so the figures above are good only as of the date this guide's sources were read."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "jail-phone-calls",
-      "question": 2,
-      "quote": "The practical point for families is narrower: a call to you is never exempt.",
-      "problem": "Inflated transition plus an absolute ('never') drawn from three counties.",
-      "fix": "A call to a family member is not exempt."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "jail-phone-calls",
-      "question": 6,
-      "quote": "Jails that publish phone rules say the same thing in different words.",
-      "problem": "Universal claim from a handful of counties.",
-      "fix": "The jails read for this guide all say the same thing."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "jail-phone-calls",
-      "question": 3,
-      "quote": "in April 2026 it gave one provider a temporary waiver on video pricing",
-      "problem": "The waiver ran through July 6, 2026 per the notes; by the guide's date it has lapsed. Regulatory history that does nothing for a family paying for calls.",
-      "fix": "remove"
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "jail-visitation",
-      "question": 6,
-      "quote": "There are three arrangements in use: in person through a window, video from a terminal in the jail lobby, and video from your own phone or computer.",
-      "problem": "Stated as an exhaustive national list. The notes themselves record contact visits (Jefferson County, attorneys) and King County's Seattle visits are not described as through a window.",
-      "fix": "The jails read for this guide use three arrangements: in person through a window, video from a terminal in the jail lobby, and video from your own phone or computer."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "jail-visitation",
-      "question": 6,
-      "quote": "A photo of your ID on a phone may not be accepted.",
-      "problem": "The source says Jefferson County does not accept 'digital ID'. That is not the same as a photo of an ID, and 'may not be' is a hedge covering the gap.",
-      "fix": "Jefferson County, Colorado, does not accept digital ID."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "jail-visitation",
-      "question": 6,
-      "quote": "Children are generally admitted with an adult, under limits each jail sets.",
-      "problem": "'generally' from two counties.",
-      "fix": "remove"
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "mail-to-someone-in-jail",
-      "question": 6,
-      "quote": "Publications follow a separate rule at nearly every jail that publishes one: they must arrive from the seller, not from you.",
-      "problem": "'nearly every jail' is a claim about the country from about six counties.",
-      "fix": "At the jails read for this guide, publications must arrive from the seller, not from you."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "find-a-court-date",
-      "question": 2,
-      "quote": "The jail holds the person; the court holds the schedule.",
-      "problem": "Balanced-semicolon aphorism as an opener.",
-      "fix": "Court dates are kept by the court, not the jail."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "find-a-court-date",
-      "question": 3,
-      "quote": "Jail numbers are explained in [how to read a jail roster](/guides/how-to-read-a-jail-roster/); none of them will find a case in a court search.",
-      "problem": "The whole 'Keep the two numbers apart' section repeats key point 1 and the roster guide; this sentence also makes an unsupported absolute claim.",
-      "fix": "remove"
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "find-a-court-date",
-      "question": 6,
-      "quote": "Iowa's statewide docket search is free; Hawaii charges for documents online.",
-      "problem": "The Iowa note says no registration or subscription is required; 'free' is an inference. The notes list whether searching Hawaii's is free as not confirmed.",
-      "fix": "Iowa's statewide docket search needs no registration or subscription; Hawaii charges for documents online."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "jail-release-and-transfers",
-      "question": 6,
-      "quote": "Bail has to be paid on every charge, and a charge with no bail set keeps the person in until court.",
-      "problem": "One county's rule (Clark County, Washington) stated as universal in a key point. 'No bail set' also changes the meaning of the source's 'marked no bail'.",
-      "fix": "In Clark County, Washington, bail has to be paid on every charge, and a charge marked no bail keeps the person in until a court appearance."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "jail-release-and-transfers",
-      "question": 6,
-      "quote": "Property and account balances are returned at release. After a transfer there is a deadline to collect them.",
-      "problem": "Three counties generalized into a rule.",
-      "fix": "The jails in these examples return property and account balances at release and set a deadline for collecting property after a transfer."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "jail-release-and-transfers",
-      "question": 6,
-      "quote": "Personal property taken at booking is returned when the person is released.",
-      "problem": "Clark County's statement presented as a general fact.",
-      "fix": "Clark County says personal property taken at booking is returned when the person is released."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "jail-release-and-transfers",
-      "question": 6,
-      "quote": "The common destinations are another county with a warrant, the state prison system after sentencing, federal custody, and immigration authorities.",
-      "problem": "'Common' is unsupported; no [D] line lists transfer destinations.",
-      "fix": "The person may have gone to another county, the state prison system, federal custody, or immigration authorities."
-    },
-    {
-      "file": "apps/web/src/lib/guide-articles-b.ts",
-      "where": "jail-release-and-transfers",
-      "question": 3,
-      "quote": "Federal moves are hard to follow from outside.",
-      "problem": "Editorial filler ahead of the facts that show it.",
-      "fix": "remove"
-    },
-    {
-      "file": "apps/web/src/app/editorial-policy/page.tsx",
-      "where": "editorial-policy",
-      "question": "policy",
-      "quote": "Every draft then goes through three separate AI-assisted checks",
-      "problem": "'AI-assisted' means a person doing the check with AI help. If no person checked the text, this overstates review. Say the checks are done by AI tools.",
-      "fix": "Every draft is then checked three times by AI tools, not by a person"
-    },
-    {
-      "file": "apps/web/src/app/editorial-policy/page.tsx",
-      "where": "editorial-policy",
-      "question": "policy",
-      "quote": "Guides carry no individual byline, and nothing here is reviewed by an attorney.",
-      "problem": "True but narrower than the truth. It lets the reader assume some non-attorney human reviewed the text. None did.",
-      "fix": "Guides carry no individual byline. No human editor and no attorney has reviewed them."
-    },
-    {
-      "file": "apps/web/src/app/editorial-policy/page.tsx",
-      "where": "editorial-policy",
-      "question": "policy",
-      "quote": "Guides are drafted by AI writing tools from notes taken on official pages.",
-      "problem": "Passive 'notes taken' hides who took them. AI tools did.",
-      "fix": "Guides are drafted by AI writing tools from notes that AI tools took on official pages."
-    },
-    {
-      "file": "apps/web/src/app/editorial-policy/page.tsx",
-      "where": "editorial-policy",
-      "question": "policy",
-      "quote": "Where an official site does not say something, the guide does not say it either; it tells you whom to call.",
-      "problem": "Overstated. The guides contain many unsourced statements (see the q6 findings): definitions of a hold, lists of transfer destinations, claims about who sets fees.",
-      "fix": "Where an official site does not say something, the guide is meant to leave it out and tell you whom to call. Practical suggestions, such as calling the jail to confirm, are the site's own."
-    },
-    {
-      "file": "apps/web/src/app/editorial-policy/page.tsx",
-      "where": "editorial-policy",
-      "question": "policy",
-      "quote": "An example from one jail is not meant as the rule everywhere.",
-      "problem": "Fine as policy, but the guides break it: bail-vs-bond calls Delaware's rule 'the general rule'; jail-release-and-transfers states Clark County's rules as key points.",
-      "fix": "An example from one jail is not the rule everywhere."
-    },
-    {
-      "file": "apps/web/src/app/methodology/page.tsx",
-      "where": "methodology",
-      "question": "policy",
-      "quote": "Reviewers store the institution record, the roster endpoint, the relationship evidence, and a plain-language description of what the evidence demonstrates.",
-      "problem": "'Reviewers' implies a staff of people. Vague about who does what.",
-      "fix": "Each source file records the institution, the roster endpoint, the relationship evidence, and a plain-language description of what the evidence demonstrates."
-    },
-    {
-      "file": "apps/web/src/app/methodology/page.tsx",
-      "where": "methodology",
-      "question": "policy",
-      "quote": "Last verified is when a reviewer reconfirmed the official relationship or factual item.",
-      "problem": "'a reviewer' is unidentified: the site owner, or an AI tool? Say which.",
-      "fix": "Last verified is when the official relationship or factual item was last rechecked, by the site owner or by an AI tool working under the owner's rules."
-    },
-    {
-      "file": "apps/web/src/app/methodology/page.tsx",
-      "where": "methodology",
-      "question": "policy",
-      "quote": "Recorded fixtures and regression tests must cover the behaviors the reviewer approves.",
-      "problem": "Same unidentified 'reviewer'.",
-      "fix": "Recorded fixtures and regression tests must cover the behaviors the source was approved for."
-    },
-    {
-      "file": "apps/web/src/app/methodology/page.tsx",
-      "where": "methodology",
-      "question": "policy",
-      "quote": "The review record identifies the decision and time without inventing a public staff identity.",
-      "problem": "Coy. Implies there is a staff whose names are merely withheld.",
-      "fix": "The review record identifies the decision and its time. The site has no editorial staff; it is run by its owner with AI tools."
-    },
-    {
-      "file": "apps/web/src/app/methodology/page.tsx",
-      "where": "methodology",
-      "question": 1,
-      "quote": "The method separates source authority, technical health, data freshness, custody scope, field provenance, and publication review so one signal cannot stand in for all the others.",
-      "problem": "Engineering-spec prose as the page summary. No family member, and no ad reviewer, can tell what this means.",
-      "fix": "Before a county roster appears here, the source is confirmed as official, the copy is tested against it, and the page shows how old the copy is."
-    },
-    {
-      "file": "apps/web/src/app/page.tsx",
-      "where": "home",
-      "question": "policy",
-      "quote": "<h3>Verified local guidance</h3>",
-      "problem": "'Verified' with no statement of who verified. The checking was done by AI tools.",
-      "fix": "<h3>Local guidance from official pages</h3>"
-    },
-    {
-      "file": "apps/web/src/app/page.tsx",
-      "where": "home",
-      "question": "policy",
-      "quote": "Explore the newest reviewed county pages.",
-      "problem": "'reviewed' implies editorial review by people; 'Explore' is stock web copy.",
-      "fix": "The newest county pages."
-    },
-    {
-      "file": "apps/web/src/app/page.tsx",
-      "where": "home",
-      "question": 2,
-      "quote": "<p className=\"eyebrow\">Evidence before coverage</p>",
-      "problem": "Slogan eyebrows ('Evidence before coverage', 'How confidence is earned', 'Traceable by design') are brand-deck filler. They read as generated.",
-      "fix": "<p className=\"eyebrow\">County jail rosters</p>"
-    },
-    {
-      "file": "apps/web/src/app/page.tsx",
-      "where": "home",
-      "question": "policy",
-      "quote": "No. JailAtlas publishes only county pages whose official source, parser behavior, freshness rules, and public display have passed review.",
-      "problem": "'passed review' without saying the review is automated and owner-approved; 'parser behavior' is jargon in a public FAQ.",
-      "fix": "No. JailAtlas publishes a county only after its official source has been confirmed and automated checks on the copy have passed."
-    },
-    {
-      "file": "apps/web/src/app/privacy/page.tsx",
-      "where": "privacy",
-      "question": 1,
-      "quote": "Custody data can affect real people. The product collects only what an approved official source makes necessary for the current-custody task and retains it no longer than the documented source scope permits.",
-      "problem": "Internal product-requirements language ('The product', 'current-custody task', 'documented source scope'). Not how a privacy policy talks to a person.",
-      "fix": "Jail records are about real people. This site copies only what a jail's official roster shows about people currently in custody, and drops a record when the jail drops it."
-    },
-    {
-      "file": "apps/web/src/app/privacy/page.tsx",
-      "where": "privacy",
-      "question": "policy",
-      "quote": "Logs have a separate, time-limited operational retention policy.",
-      "problem": "Vague. A privacy policy should give the period.",
-      "fix": "Logs are deleted after a fixed period. [state the number of days]"
-    },
-    {
-      "file": "apps/web/src/app/privacy/page.tsx",
-      "where": "privacy",
-      "question": "policy",
-      "quote": "Correction reports arrive by email.",
-      "problem": "Contradicts the cookie policy, which describes 'A correction form' needing a security value. One of the two pages is wrong.",
-      "fix": "Correction reports arrive by email. [make the cookie policy match]"
-    },
-    {
-      "file": "apps/web/src/app/cookies/page.tsx",
-      "where": "cookies",
-      "question": "policy",
-      "quote": "The service may use short-lived, essential browser storage for security, rate limiting, form protection, or accessibility preferences.",
-      "problem": "'may use' - a cookie policy has to say what the site does use. The eyebrow says 'Storage and consent' yet the page describes no consent choice at all, while declaring Google advertising and analytics cookies.",
-      "fix": "[Replace with a list of the storage the site actually sets, by name, or say it sets none of its own.]"
-    },
-    {
-      "file": "apps/web/src/app/privacy/page.tsx",
-      "where": "privacy",
-      "question": 1,
-      "quote": "Read how Jail Atlas handles public custody records and correction reports, including data minimization, retention, security, and privacy concerns.",
-      "problem": "Brand is written 'Jail Atlas' in the privacy, cookies, methodology and source-policy descriptions and 'JailAtlas' everywhere else.",
-      "fix": "Read how JailAtlas handles public custody records and correction reports: what is kept, for how long, and how to raise a concern."
-    },
-    {
-      "file": "apps/web/src/app/source-policy/page.tsx",
-      "where": "source-policy",
-      "question": "policy",
-      "quote": "Official contact information is supported and verified.",
-      "problem": "Passive; does not say by whom or how.",
-      "fix": "Contact information is taken from the official page and linked to it."
-    }
-  ]
+  "county-jail-vs-state-prison": {
+   "q1": "pass",
+   "q2": "Light to moderate. 'The line sits lower.' / 'The line sits higher.' parallel openers; 'Six states skip the distinction.'; closing section is a sentence of links titled 'What this means for a search'.",
+   "q3": "The 'What this means for a search' section is one sentence of links and should be merged or cut. The 664,200 / 467,600 / 7.6 million figures are almanac material.",
+   "q4": "Partly. It reads as a civics explainer. Useful: federal detainees sit in county jails; the one-year line moves (SC, PA). A family still does not learn how to tell which system their relative is in, or what happens at sentencing. Nothing harmful.",
+   "q5": "Distinct content (BJS figures, three state statutes, unified systems). The Marshals point is repeated in find-someone-in-jail, jail-holds-and-detainers, find-a-court-date and jail-release-and-transfers.",
+   "q6": "Supported, with one arithmetic slip: 'the other 45' after naming six states makes 51. 'A roster therefore changes daily in a way a prison list does not' is inference. texasPenal12 is supported by the state-systems note. No [S] facts.",
+   "verdict": "publish-after-fixes",
+   "summary": "Accurate and adequately written, low on practical use. Fix the 45/6 sentence and drop the stub section."
+  },
+  "what-happens-after-an-arrest": {
+   "q1": "fail",
+   "q2": "Moderate. 'The federal rule gives a fair picture of the content.' announces the next sentence; 'States write their own deadlines on top of that floor.' is a bridge line; summary is a four-part list; final section ends with two cross-links.",
+   "q3": "The Rule 5.1 preliminary-hearing deadlines (14/21 days) and Rule 10 are federal detail most readers will never meet. 'We found no official source that says how long booking takes.'",
+   "q4": "Mixed, with one real risk. The 48-hour key point reads as a promise that something happens for the family within 48 hours; it is a presumptive limit on a probable-cause review. The guide is built on federal rules because those were the sources to hand, while nearly all readers have state cases. It says 'arraignment' is both a name for the first appearance and a separate step. Reader still does not know: can I attend, when will he call, how do I get the public defender.",
+   "q5": "The timeline itself is unique to this guide. Release-conditions paragraph overlaps bail-vs-bond; Lassen 'set, raise, or lower bail' is repeated in how-to-read-a-jail-roster.",
+   "q6": "Facts are supported by [D] lines. Overstated: the key-point wording of McLaughlin ('must decide... within 48 hours'). Unsupported: 'Courts call this hearing a first appearance, an initial appearance, or an arraignment'; 'Staff... take property for safekeeping' (the source lists property receipts only). No [S] facts; the Florida 24-hour rule was correctly left out.",
+   "verdict": "publish-after-fixes",
+   "summary": "Legally careful but written like a bar-review outline, and federal-heavy for a county-jail audience. Fix the 48-hour key point and the arraignment contradiction before it goes out."
+  },
+  "jail-holds-and-detainers": {
+   "q1": "pass",
+   "q2": "Moderate. 'A hold is not a new charge. It is a claim...' (not X, it is Y); one-sentence paragraphs used as scaffolding ('The plainest kind is...', 'Rules for parole and probation holds are set by each state.'); 'No official source we found...'; every section but one ends on a cross-link.",
+   "q3": "The ICE 48-hour figure is stated three times. The opening section says nothing. The Interstate Agreement on Detainers paragraph applies to people already serving a sentence, which is rarely the family reading a county roster; it is there because a source was available.",
+   "q4": "Weakly. The useful instruction (ask the jail whether a hold exists and is active before paying bond) is sound. But the commonest hold, an out-of-county warrant, gets one unsourced sentence; probation holds get 'ask the office'. A reader who sees HOLD on a record learns almost nothing specific about what happens next.",
+   "q5": "The topic is unique, but the two points that matter (ask before paying; ICE detainer) also appear in how-to-read-a-jail-roster, bail-vs-bond and jail-release-and-transfers.",
+   "q6": "Fails the house rule. No [D] line supports: the definition in the summary and key point 1; 'Bond posted on a local charge does not cancel it'; 'The plainest kind is a warrant from another county or state'; 'Whether a given jail honors those requests is decided by state law and local policy'; 'Only the jail or the agency that placed the hold can say...'; 'Rosters often show the word hold without explaining it'. ICE, IAD and California parole facts are supported.",
+   "verdict": "do-not-publish",
+   "summary": "As it stands the guide's core statements about what a hold is have no source behind them, and the sourced parts are padded or marginal. Either source the definition and the out-of-county warrant case or cut the guide down to the ICE and parole material and retitle it."
+  },
+  "how-often-jail-rosters-update": {
+   "q1": "pass",
+   "q2": "Light. 'So the order of freshness is: the jail's staff, then the official roster, then any copy.' (tidy triad); 'These official pages state their schedules.' (announcing line); colon-led list items in 'When timing matters'.",
+   "q3": "The lag section restates the key point. The guide could lose a third without loss, but nothing is egregious.",
+   "q4": "Yes, modestly. One clear habit: find the timestamp, then call. A reader still does not know how long after booking a name typically appears (the notes say this is unconfirmed, and the guide does not pretend otherwise).",
+   "q5": "The county schedule examples are unique. VINE sentence duplicates find-someone-in-jail nearly word for word; Union County caveat is repeated there too.",
+   "q6": "Supported except: 'Other pages give no interval and show a timestamp' (false for Yavapai, its own example); 'the jail's phone line is faster than any website'; 'If a roster does not print one, assume it may be a day old' (advice). The twice-a-day and 30-hour claims about this site are not on the methodology page the guide points to. Washoe County (15 minutes, [D]) was read and not used.",
+   "verdict": "publish-after-fixes",
+   "summary": "Acceptable. Small factual sloppiness and a pointer to a page that does not say what the guide says it does."
+  },
+  "bail-vs-bond": {
+   "q1": "pass",
+   "q2": "Moderate. Symmetrical definition opener ('Bail is... A bond is...'); 'ask three things' triad; section titled with a claim it barely supports ('Not every state uses cash bail or bondsmen').",
+   "q3": "The federal paragraph (18 U.S.C. 3142 plus the Marshals sentence) is off-audience and self-contradictory. The 'states' section is two unrelated facts.",
+   "q4": "Risky omission. A guide titled for refunds never says that a bondsman's fee is not bail and is not covered by any refund rule it quotes; key point 3 even asks 'whether any of it is returned'. Delaware's rule is called 'the general rule'. The Florida deduction example is a real service. Reader still does not know what a bondsman typically charges, what a co-signer is liable for, or what happens on a missed court date beyond 'may be forfeited'.",
+   "q5": "Own content: Delaware's four release types, Florida 903.286, King and Tarrant payment rules. Overlaps: Illinois sentence (how-to-read-a-jail-roster), pretrial release (what-happens-after-an-arrest), 'all charges' (jail-release-and-transfers).",
+   "q6": "Supported facts are quoted accurately. Overstated: 'the general rule' (one state). Unsupported: 'On a roster the two words are often used for the same line'; key point 1's account of what a roster bond figure is. Summary definition of a bond blends Delaware and Washington wording into something neither says. All sources are used.",
+   "verdict": "publish-after-fixes",
+   "summary": "Must not go out until the bondsman-fee gap is stated plainly. Otherwise competent and better sourced than most."
+  },
+  "send-money-to-someone-in-jail": {
+   "q1": "pass",
+   "q2": "Light. Opposites device ('One jail takes money orders by mail and the next refuses them'; 'opposite rules on money orders'). Otherwise plain.",
+   "q3": "Almost none.",
+   "q4": "Yes. The money-order contrast, 'funds go to jail debts first', 'money belongs to the inmate once sent', and the scam warning are each worth the read. Missing: any fee figures (left out as possibly outdated, which is honest), deposit limits, and what commissary money is for.",
+   "q5": "Unique among the guides. County pages on this site carry each jail's own deposit rules, so the guide's value is the comparison and the warnings. Minor overlap with jail-release-and-transfers on balances.",
+   "q6": "Supported except 'The deposit company sets the fee' / 'set by the vendor' and the generalization 'The balance leaves with the person, in a form the jail chooses'. clarkMail is listed only to support the 'CFN' label. Tarrant's money page was read and left out as dated.",
+   "verdict": "publish-after-fixes",
+   "summary": "One of the two guides that read as if written for a person with a task. Two small unsupported claims to trim."
+  },
+  "jail-phone-calls": {
+   "q1": "pass",
+   "q2": "Light to moderate. 'The practical point for families is narrower:'; 'say the same thing in different words'; 'Treat the numbers above as the rule on the day the sources were read.'",
+   "q3": "The regulatory history sentence (2024 adopted, 2025 delayed, 2025 replaced, 2026 waiver) serves the writer's sourcing, not the reader. Six FCC source links back one paragraph.",
+   "q4": "Partly. The caps table and 'do not discuss the case' are valuable. But the guide never tells a family the thing they need first: how to be able to receive the call (prepaid account with the jail's phone vendor, cell phones and collect calls). A reader finishes knowing the price ceiling and not how to pay. The lapsed April 2026 waiver is stale.",
+   "q5": "The FCC caps are unique and the strongest original material in the set. Video section overlaps jail-visitation (Clark, King).",
+   "q6": "Caps, dates and county facts match the [D] lines. Overstated: 'a call to you is never exempt'; 'Jails that publish phone rules say the same thing'; 'replaced in-person personal visits' (source says visiting 'is limited to online'). Source-list bloat: fcc2024Caps, fcc2025Waiver, fcc2025Order, fcc2026Waiver all support one history sentence.",
+   "verdict": "publish-after-fixes",
+   "summary": "Good data, incomplete service. Add how a family sets up to receive calls (from an official page) or say plainly that the jail's phone page explains it."
+  },
+  "jail-visitation": {
+   "q1": "pass",
+   "q2": "Light. Colon-labelled list ('Photo ID.' 'Clothing.' 'Belongings.' 'Timing.'); three one-paragraph stub sections at the end, each a generalization plus one county.",
+   "q3": "'Bringing children', 'Lawyer visits' and 'If a visit is refused' are stubs of one or two sentences each; merge them.",
+   "q4": "Yes, in the sense that it proves rules differ and shows what to check. It is a digest of five counties' rules, none of which is likely the reader's jail. Missing: whether visits are recorded, whether the visitor's name is checked.",
+   "q5": "Overlaps jail-phone-calls on video visits (Clark, King, Jefferson). A county page on this site with its own visiting rules is more useful than this guide for that county's readers.",
+   "q6": "County facts match the notes. Overstated: 'There are three arrangements in use' (exhaustive claim; contact visits are in the notes); 'A photo of your ID on a phone may not be accepted' (source: digital ID); 'Children are generally admitted with an adult'. All sources used.",
+   "verdict": "publish-after-fixes",
+   "summary": "Acceptable compilation. Honest about being local, but three generalizations go beyond the five counties read."
+  },
+  "mail-to-someone-in-jail": {
+   "q1": "pass",
+   "q2": "Light. 'None of this can be guessed from the outside, which is why the mail page comes first.' is a tidy closer; 'King County, by contrast,'.",
+   "q3": "The legal-mail paragraph is long for an audience that does not send legal mail; it could be three sentences.",
+   "q4": "Yes. Scanning addresses in another state, 'original is destroyed', postcard-only, books from the seller, Amazon refused in Tarrant: these are things a person gets wrong and loses days or keepsakes over. Best-targeted guide in the set.",
+   "q5": "Unique. Small overlap with send-money (money orders by mail).",
+   "q6": "Supported. Overstated only in 'nearly every jail that publishes one'. 'The roster shows that spelling' is inference. All sources used.",
+   "verdict": "publish",
+   "summary": "The one guide that reads as written by someone who knows what goes wrong. One generalization to tone down."
+  },
+  "find-a-court-date": {
+   "q1": "pass",
+   "q2": "Moderate. 'The jail holds the person; the court holds the schedule.'; key point 1 repeats the two-number symmetry; closing section 'Keep the two numbers apart' restates it a third time.",
+   "q3": "The 'Keep the two numbers apart' section. The PACER pricing paragraph is longer than the advice on state courts, where nearly all readers' cases are.",
+   "q4": "Partly. Correct core advice (find the court, search, call the clerk). But the four example states are Iowa, Washington, Colorado and Hawaii; only Iowa is among the states this site covers, and Hawaii has no county jails. The reader in Texas or Georgia gets a pointer to a state page. No mention that the jail or the public defender's office can often give the next date.",
+   "q5": "Overlaps how-to-read-a-jail-roster (booking versus case number, King County 'no information about court cases') and what-happens-after-an-arrest. PACER and the four state searches are unique.",
+   "q6": "Supported, except 'Iowa's statewide docket search is free' (note says no registration or subscription) and 'A county can have several courts, and a person with more than one charge can have cases in more than one of them' (no source). PACER figures match the note.",
+   "verdict": "publish-after-fixes",
+   "summary": "Acceptable but assembled from whichever court sites answered, not from what this site's readers need. Cut the duplicate section and fix the Iowa wording."
+  },
+  "jail-release-and-transfers": {
+   "q1": "pass",
+   "q2": "Light. Summary's four-way list; 'A transfer is not a release.'; 'Federal moves are hard to follow from outside.'",
+   "q3": "The federal designation paragraph and the federal VNS paragraph are marginal for county-jail families.",
+   "q4": "Yes on timing: 'a court order in the morning does not mean a release in the morning' is the single most useful sentence for someone waiting in a parking lot. Risk: Clark County's rules are stated as universal in the key points. Missing: where to wait, whether the jail will call, release at night.",
+   "q5": "Clark County's timetable and the property deadlines are unique. Overlaps jail-holds-and-detainers (ICE), bail-vs-bond, send-money (balances), how-often (VINE).",
+   "q6": "Clark, Tarrant, Columbia, Marshals, BOP and VINE facts match. Overgeneralized: key points 1 and 3 and 'Personal property taken at booking is returned when the person is released'. Unsupported: the list of 'common destinations'; the summary's list of ways a person leaves. Tarrant's 'only people sentenced to the state prison system' lost its 'only'.",
+   "verdict": "publish-after-fixes",
+   "summary": "Useful, but it leans on one county and says so in the body while forgetting to say so in the key points."
+  }
+ },
+ "pages": {
+  "editorial-policy": {
+   "verdict": "fix-before-publish",
+   "summary": "It does disclose AI drafting, which is to its credit, but 'AI-assisted checks' and 'nothing here is reviewed by an attorney' leave room to assume a human reviewed the text. None did; the page should say so in one plain sentence. 'Where an official site does not say something, the guide does not say it either' is not true of the guides as written."
+  },
+  "methodology": {
+   "verdict": "fix-before-publish",
+   "summary": "Written as an internal engineering spec. Repeatedly refers to 'reviewers', 'a reviewer', 'the reviewer approves' and a 'public staff identity' without saying who these are; only the last paragraph admits the checks are done 'with AI assistance'. Does not state the refresh schedule or staleness cutoff that a guide attributes to it."
+  },
+  "source-policy": {
+   "verdict": "acceptable",
+   "summary": "Clear rules, stiff prose. 'Official contact information is supported and verified' and 'A publication review records the final decision' do not say who verifies or decides."
+  },
+  "privacy": {
+   "verdict": "fix-before-publish",
+   "summary": "Opens in product-requirements language ('The product collects only what an approved official source makes necessary for the current-custody task'). Retention periods are asserted to exist but never given. Says correction reports arrive by email while the cookie policy describes a correction form. States in the present tense that the site shows AdSense ads; true only if ads are live."
+  },
+  "cookies": {
+   "verdict": "fix-before-publish",
+   "summary": "'may use', 'should remain usable', 'may require': a cookie policy that does not commit to what the site sets. Headed 'Storage and consent' but offers no consent choice while declaring advertising and analytics cookies."
+  },
+  "guides-index": {
+   "verdict": "acceptable",
+   "summary": "Plain and honest. 'Each guide names the official pages it was checked against' is accurate as far as it goes; it does not say the checking was done by AI, and relies on the editorial policy for that."
+  },
+  "home": {
+   "verdict": "fix-before-publish",
+   "summary": "Slogan eyebrows ('Evidence before coverage', 'How confidence is earned', 'Traceable by design') and abstract nouns ('Fetch and interpretation', 'field provenance', 'parser behavior') read as generated brand copy. 'Verified local guidance', 'reviewed county pages', 'Publication review' and 'have passed review' assert review without saying it is automated."
+  }
+ },
+ "findings": [
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "find-someone-in-jail",
+   "question": 1,
+   "quote": "A shorter search leaves less to mistype; Alameda County's advice below is to recheck what you entered.",
+   "problem": "Clumsy sentence that points forward to its own example ('advice below') to prop up an unsourced tip. A native editor would cut it.",
+   "fix": "If nothing comes up, recheck the spelling."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "find-someone-in-jail",
+   "question": 6,
+   "quote": "Not every jail may take part, so treat a blank result as unknown, not as proof of release.",
+   "problem": "'Not every jail may take part' is not in the research notes (OVC line says only what VINE delivers). Hedged guess plus an 'X, not Y' close.",
+   "fix": "A blank result there is not proof of release; confirm with the jail."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "find-someone-in-jail",
+   "question": 6,
+   "quote": "Staff can confirm custody that a website does not show.",
+   "problem": "Unsupported promise. No [D] source says jail staff will confirm custody by phone; some jails refuse.",
+   "fix": "Ask the booking or records line whether the person is in custody."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "how-to-read-a-jail-roster",
+   "question": 3,
+   "quote": "Illinois ended cash bail on September 18, 2023, its courts say.",
+   "problem": "Non sequitur dropped into a paragraph about roster bond figures being snapshots. It does not say what an Illinois roster shows instead. Also makes illinoisCashBail a source for a throwaway line.",
+   "fix": "remove"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "how-to-read-a-jail-roster",
+   "question": 6,
+   "quote": "A county booking number will not work in a state or federal search.",
+   "problem": "Unsupported absolute. The research notes list 'an official page contrasting booking number, case number, and state ID' under Not confirmed.",
+   "fix": "remove"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "how-to-read-a-jail-roster",
+   "question": 2,
+   "quote": "A roster answers one question well, whether the jail listed this person when the list was made, and leaves the rest to the jail and the court.",
+   "problem": "Aphoristic wrap-up sentence; says nothing the section has not already said.",
+   "fix": "remove"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "how-to-read-a-jail-roster",
+   "question": 2,
+   "quote": "A booking number belongs to the jail. A court case number belongs to the court. They are not interchangeable.",
+   "problem": "Three-beat symmetrical construction; the same point is made again in the body and again in find-a-court-date.",
+   "fix": "A booking number is the jail's; it is not the court case number."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "county-jail-vs-state-prison",
+   "question": 6,
+   "quote": "so the bureau's jail surveys cover local jails in the other 45 and leave those six out",
+   "problem": "Six plus 'the other 45' is 51. The note says the surveys cover 'local jails in 45 states'; the text turns that into arithmetic that does not add up.",
+   "fix": "so the bureau's jail surveys leave those six out"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "county-jail-vs-state-prison",
+   "question": 6,
+   "quote": "A roster therefore changes daily in a way a prison list does not.",
+   "problem": "Inference presented as a consequence; nothing in the notes compares roster and prison-list turnover.",
+   "fix": "That turnover is why a jail roster changes from one day to the next."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "county-jail-vs-state-prison",
+   "question": 1,
+   "quote": "Six states skip the distinction.",
+   "problem": "Glib. States do not 'skip' a distinction.",
+   "fix": "In six states there is no separate local jail system."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "what-happens-after-an-arrest",
+   "question": 4,
+   "quote": "After an arrest without a warrant, a judge must decide whether there was probable cause within 48 hours, under a 1991 Supreme Court ruling.",
+   "problem": "A frightened relative will read this as 'he sees a judge or gets out within 48 hours'. The ruling sets a presumptive deadline for a probable-cause review, not a release or hearing guarantee, and the guide never says what happens if it is missed.",
+   "fix": "After an arrest without a warrant, a judge must review probable cause, generally within 48 hours, under a 1991 Supreme Court ruling. That is a deadline for the judge's review, not a promise of release."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "what-happens-after-an-arrest",
+   "question": 1,
+   "quote": "The Sixth Amendment right to counsel attaches at the first appearance before a magistrate (Rothgery v. Gillespie County), and the federal rules provide an appointed lawyer from that hearing on.",
+   "problem": "Law-review phrasing ('attaches') in a key point aimed at families.",
+   "fix": "The right to a lawyer begins at the first appearance before a judge (Rothgery v. Gillespie County). In federal court a defendant who cannot get a lawyer is given one from that hearing on."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "what-happens-after-an-arrest",
+   "question": "policy",
+   "quote": "We found no official source that says how long booking takes.",
+   "problem": "'We found' implies people did the research. The notes were gathered by AI tools. Also an odd thing to tell a reader mid-guide.",
+   "fix": "No official source read for this guide says how long booking takes."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "what-happens-after-an-arrest",
+   "question": 4,
+   "quote": "Arraignment is a separate step under federal Rule 10.",
+   "problem": "Contradicts the sentence two lines up ('Courts call this hearing a first appearance, an initial appearance, or an arraignment') and the California example, where the first hearing is the arraignment. The reader is left not knowing which it is.",
+   "fix": "In federal court the arraignment is a separate, later step (Rule 10). In California, as the Lassen County example shows, the first hearing is itself called the arraignment."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "what-happens-after-an-arrest",
+   "question": 3,
+   "quote": "The federal rule gives a fair picture of the content.",
+   "problem": "Transition that announces what the next sentence will do. The guide leans on federal procedure throughout although almost every reader has a state case.",
+   "fix": "In federal court, for example:"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "jail-holds-and-detainers",
+   "question": 6,
+   "quote": "Rosters often show the word hold without explaining it.",
+   "problem": "Unsupported generalization, and the whole 'What the word covers' section (one paragraph) never says what the word covers.",
+   "fix": "remove"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "jail-holds-and-detainers",
+   "question": 6,
+   "quote": "The plainest kind is a warrant from another county or state.",
+   "problem": "No [D] line supports this; it is a one-sentence paragraph carrying the most common real-world case with no source and no detail (extradition, how long the other county has to pick up).",
+   "fix": "remove"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "jail-holds-and-detainers",
+   "question": 6,
+   "quote": "A hold is not a new charge. It is a claim on the person by another agency or court.",
+   "problem": "No official definition of 'hold' is in the notes. 'Not X. It is Y.' construction.",
+   "fix": "remove"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "jail-holds-and-detainers",
+   "question": 6,
+   "quote": "Whether a given jail honors those requests is decided by state law and local policy.",
+   "problem": "Unsupported by any [D] line.",
+   "fix": "remove"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "jail-holds-and-detainers",
+   "question": 3,
+   "quote": "ICE, for example, asks jails to hold a person up to 48 hours past the time they would otherwise be released.",
+   "problem": "Third statement of the same ICE 48-hour fact in one short guide (key point, Federal holds, here).",
+   "fix": "remove"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "jail-holds-and-detainers",
+   "question": "policy",
+   "quote": "No official source we found describes probation holds for the whole country.",
+   "problem": "'we found' implies human researchers.",
+   "fix": "This guide has no official source that describes probation holds nationwide."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "jail-holds-and-detainers",
+   "question": 6,
+   "quote": "Only the jail or the agency that placed the hold can say whether it is still active.",
+   "problem": "Unsupported absolute.",
+   "fix": "Ask the jail, or the agency that placed the hold, whether it is still active."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "how-often-jail-rosters-update",
+   "question": 6,
+   "quote": "Other pages give no interval and show a timestamp.",
+   "problem": "The second example that follows (Yavapai) shows no timestamp, so the sentence is false for half its own evidence.",
+   "fix": "Other pages are less specific."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "how-often-jail-rosters-update",
+   "question": 6,
+   "quote": "The [methodology page](/methodology/) has the rest.",
+   "problem": "The methodology page states neither the twice-a-day schedule nor the 30-hour cutoff; it speaks only of 'a source-specific threshold'. The pointer sends readers to a page that does not back the claim.",
+   "fix": "remove"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-a.ts",
+   "where": "how-often-jail-rosters-update",
+   "question": 6,
+   "quote": "For a release happening today, the jail's phone line is faster than any website.",
+   "problem": "Unsupported comparative claim.",
+   "fix": "For a release happening today, call the jail instead of waiting for a website to change."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "bail-vs-bond",
+   "question": 4,
+   "quote": "Ask a bonding company in writing what its fee covers and whether any of it is returned.",
+   "problem": "The guide's title promises how bail is refunded, yet it never tells the reader the one thing that costs families money: a bondsman's fee is a fee, not a deposit. This sentence implies it might come back. If no official page was read on this, say so outright.",
+   "fix": "A bonding company's fee is a different thing from bail paid to the court, and none of the refund rules below apply to it. Get the fee and any refund terms in writing before you sign."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "bail-vs-bond",
+   "question": 6,
+   "quote": "Delaware's courts state the general rule for cash paid to the court:",
+   "problem": "One state's help page is promoted to 'the general rule'. The editorial policy itself says an example from one jurisdiction is not the rule everywhere.",
+   "fix": "Delaware's courts state their rule for cash paid to the court:"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "bail-vs-bond",
+   "question": 6,
+   "quote": "On a roster the two words are often used for the same line.",
+   "problem": "Unsupported by any [D] line.",
+   "fix": "remove"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "bail-vs-bond",
+   "question": 5,
+   "quote": "King County, Washington, says on its bail page that bail bond agencies are privately run and separate from the jail.",
+   "problem": "Sits under the heading 'Not every state uses cash bail or bondsmen' but has nothing to do with it. The section is two unrelated facts. Move this sentence to 'Paying bail at the jail' and fold the Illinois example into the section above.",
+   "fix": "remove"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "bail-vs-bond",
+   "question": 4,
+   "quote": "The Justice Department says a federal defendant who cannot post bail may be held by the U.S. Marshals until trial.",
+   "problem": "Directly follows a sentence saying a federal judge may not set a financial condition that results in detention. The two are left side by side with no explanation; a reader cannot reconcile them. Federal detail is marginal for this audience anyway.",
+   "fix": "remove"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "send-money-to-someone-in-jail",
+   "question": 6,
+   "quote": "The deposit company sets the fee.",
+   "problem": "Not in the notes. King County says only that the vendor tells you of potential fees before the payment is final.",
+   "fix": "remove"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "send-money-to-someone-in-jail",
+   "question": 6,
+   "quote": "Deposits usually carry a processing fee set by the vendor.",
+   "problem": "'set by the vendor' is unsupported.",
+   "fix": "Deposits usually carry a processing fee."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "send-money-to-someone-in-jail",
+   "question": 6,
+   "quote": "The balance leaves with the person, in a form the jail chooses.",
+   "problem": "Two counties generalized into a rule.",
+   "fix": "Two counties describe what happens to the balance."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-phone-calls",
+   "question": 1,
+   "quote": "Treat the numbers above as the rule on the day the sources were read.",
+   "problem": "Awkward; no American editor would let 'the rule on the day the sources were read' stand.",
+   "fix": "The caps have changed repeatedly, so the figures above are good only as of the date this guide's sources were read."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-phone-calls",
+   "question": 2,
+   "quote": "The practical point for families is narrower: a call to you is never exempt.",
+   "problem": "Inflated transition plus an absolute ('never') drawn from three counties.",
+   "fix": "A call to a family member is not exempt."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-phone-calls",
+   "question": 6,
+   "quote": "Jails that publish phone rules say the same thing in different words.",
+   "problem": "Universal claim from a handful of counties.",
+   "fix": "The jails read for this guide all say the same thing."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-phone-calls",
+   "question": 3,
+   "quote": "in April 2026 it gave one provider a temporary waiver on video pricing",
+   "problem": "The waiver ran through July 6, 2026 per the notes; by the guide's date it has lapsed. Regulatory history that does nothing for a family paying for calls.",
+   "fix": "remove"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-visitation",
+   "question": 6,
+   "quote": "There are three arrangements in use: in person through a window, video from a terminal in the jail lobby, and video from your own phone or computer.",
+   "problem": "Stated as an exhaustive national list. The notes themselves record contact visits (Jefferson County, attorneys) and King County's Seattle visits are not described as through a window.",
+   "fix": "The jails read for this guide use three arrangements: in person through a window, video from a terminal in the jail lobby, and video from your own phone or computer."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-visitation",
+   "question": 6,
+   "quote": "A photo of your ID on a phone may not be accepted.",
+   "problem": "The source says Jefferson County does not accept 'digital ID'. That is not the same as a photo of an ID, and 'may not be' is a hedge covering the gap.",
+   "fix": "Jefferson County, Colorado, does not accept digital ID."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-visitation",
+   "question": 6,
+   "quote": "Children are generally admitted with an adult, under limits each jail sets.",
+   "problem": "'generally' from two counties.",
+   "fix": "remove"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "mail-to-someone-in-jail",
+   "question": 6,
+   "quote": "Publications follow a separate rule at nearly every jail that publishes one: they must arrive from the seller, not from you.",
+   "problem": "'nearly every jail' is a claim about the country from about six counties.",
+   "fix": "At the jails read for this guide, publications must arrive from the seller, not from you."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "find-a-court-date",
+   "question": 2,
+   "quote": "The jail holds the person; the court holds the schedule.",
+   "problem": "Balanced-semicolon aphorism as an opener.",
+   "fix": "Court dates are kept by the court, not the jail."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "find-a-court-date",
+   "question": 3,
+   "quote": "Jail numbers are explained in [how to read a jail roster](/guides/how-to-read-a-jail-roster/); none of them will find a case in a court search.",
+   "problem": "The whole 'Keep the two numbers apart' section repeats key point 1 and the roster guide; this sentence also makes an unsupported absolute claim.",
+   "fix": "remove"
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "find-a-court-date",
+   "question": 6,
+   "quote": "Iowa's statewide docket search is free; Hawaii charges for documents online.",
+   "problem": "The Iowa note says no registration or subscription is required; 'free' is an inference. The notes list whether searching Hawaii's is free as not confirmed.",
+   "fix": "Iowa's statewide docket search needs no registration or subscription; Hawaii charges for documents online."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-release-and-transfers",
+   "question": 6,
+   "quote": "Bail has to be paid on every charge, and a charge with no bail set keeps the person in until court.",
+   "problem": "One county's rule (Clark County, Washington) stated as universal in a key point. 'No bail set' also changes the meaning of the source's 'marked no bail'.",
+   "fix": "In Clark County, Washington, bail has to be paid on every charge, and a charge marked no bail keeps the person in until a court appearance."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-release-and-transfers",
+   "question": 6,
+   "quote": "Property and account balances are returned at release. After a transfer there is a deadline to collect them.",
+   "problem": "Three counties generalized into a rule.",
+   "fix": "The jails in these examples return property and account balances at release and set a deadline for collecting property after a transfer."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-release-and-transfers",
+   "question": 6,
+   "quote": "Personal property taken at booking is returned when the person is released.",
+   "problem": "Clark County's statement presented as a general fact.",
+   "fix": "Clark County says personal property taken at booking is returned when the person is released."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-release-and-transfers",
+   "question": 6,
+   "quote": "The common destinations are another county with a warrant, the state prison system after sentencing, federal custody, and immigration authorities.",
+   "problem": "'Common' is unsupported; no [D] line lists transfer destinations.",
+   "fix": "The person may have gone to another county, the state prison system, federal custody, or immigration authorities."
+  },
+  {
+   "file": "apps/web/src/lib/guide-articles-b.ts",
+   "where": "jail-release-and-transfers",
+   "question": 3,
+   "quote": "Federal moves are hard to follow from outside.",
+   "problem": "Editorial filler ahead of the facts that show it.",
+   "fix": "remove"
+  },
+  {
+   "file": "apps/web/src/app/editorial-policy/page.tsx",
+   "where": "editorial-policy",
+   "question": "policy",
+   "quote": "Every draft then goes through three separate AI-assisted checks",
+   "problem": "'AI-assisted' means a person doing the check with AI help. If no person checked the text, this overstates review. Say the checks are done by AI tools.",
+   "fix": "Every draft is then checked three times by AI tools, not by a person"
+  },
+  {
+   "file": "apps/web/src/app/editorial-policy/page.tsx",
+   "where": "editorial-policy",
+   "question": "policy",
+   "quote": "Guides carry no individual byline, and nothing here is reviewed by an attorney.",
+   "problem": "True but narrower than the truth. It lets the reader assume some non-attorney human reviewed the text. None did.",
+   "fix": "Guides carry no individual byline. No human editor and no attorney has reviewed them."
+  },
+  {
+   "file": "apps/web/src/app/editorial-policy/page.tsx",
+   "where": "editorial-policy",
+   "question": "policy",
+   "quote": "Guides are drafted by AI writing tools from notes taken on official pages.",
+   "problem": "Passive 'notes taken' hides who took them. AI tools did.",
+   "fix": "Guides are drafted by AI writing tools from notes that AI tools took on official pages."
+  },
+  {
+   "file": "apps/web/src/app/editorial-policy/page.tsx",
+   "where": "editorial-policy",
+   "question": "policy",
+   "quote": "Where an official site does not say something, the guide does not say it either; it tells you whom to call.",
+   "problem": "Overstated. The guides contain many unsourced statements (see the q6 findings): definitions of a hold, lists of transfer destinations, claims about who sets fees.",
+   "fix": "Where an official site does not say something, the guide is meant to leave it out and tell you whom to call. Practical suggestions, such as calling the jail to confirm, are the site's own."
+  },
+  {
+   "file": "apps/web/src/app/editorial-policy/page.tsx",
+   "where": "editorial-policy",
+   "question": "policy",
+   "quote": "An example from one jail is not meant as the rule everywhere.",
+   "problem": "Fine as policy, but the guides break it: bail-vs-bond calls Delaware's rule 'the general rule'; jail-release-and-transfers states Clark County's rules as key points.",
+   "fix": "An example from one jail is not the rule everywhere."
+  },
+  {
+   "file": "apps/web/src/app/methodology/page.tsx",
+   "where": "methodology",
+   "question": "policy",
+   "quote": "Reviewers store the institution record, the roster endpoint, the relationship evidence, and a plain-language description of what the evidence demonstrates.",
+   "problem": "'Reviewers' implies a staff of people. Vague about who does what.",
+   "fix": "Each source file records the institution, the roster endpoint, the relationship evidence, and a plain-language description of what the evidence demonstrates."
+  },
+  {
+   "file": "apps/web/src/app/methodology/page.tsx",
+   "where": "methodology",
+   "question": "policy",
+   "quote": "Last verified is when a reviewer reconfirmed the official relationship or factual item.",
+   "problem": "'a reviewer' is unidentified: the site owner, or an AI tool? Say which.",
+   "fix": "Last verified is when the official relationship or factual item was last rechecked, by the site owner or by an AI tool working under the owner's rules."
+  },
+  {
+   "file": "apps/web/src/app/methodology/page.tsx",
+   "where": "methodology",
+   "question": "policy",
+   "quote": "Recorded fixtures and regression tests must cover the behaviors the reviewer approves.",
+   "problem": "Same unidentified 'reviewer'.",
+   "fix": "Recorded fixtures and regression tests must cover the behaviors the source was approved for."
+  },
+  {
+   "file": "apps/web/src/app/methodology/page.tsx",
+   "where": "methodology",
+   "question": "policy",
+   "quote": "The review record identifies the decision and time without inventing a public staff identity.",
+   "problem": "Coy. Implies there is a staff whose names are merely withheld.",
+   "fix": "The review record identifies the decision and its time. The site has no editorial staff; it is run by its owner with AI tools."
+  },
+  {
+   "file": "apps/web/src/app/methodology/page.tsx",
+   "where": "methodology",
+   "question": 1,
+   "quote": "The method separates source authority, technical health, data freshness, custody scope, field provenance, and publication review so one signal cannot stand in for all the others.",
+   "problem": "Engineering-spec prose as the page summary. No family member, and no ad reviewer, can tell what this means.",
+   "fix": "Before a county roster appears here, the source is confirmed as official, the copy is tested against it, and the page shows how old the copy is."
+  },
+  {
+   "file": "apps/web/src/app/page.tsx",
+   "where": "home",
+   "question": "policy",
+   "quote": "<h3>Verified local guidance</h3>",
+   "problem": "'Verified' with no statement of who verified. The checking was done by AI tools.",
+   "fix": "<h3>Local guidance from official pages</h3>"
+  },
+  {
+   "file": "apps/web/src/app/page.tsx",
+   "where": "home",
+   "question": "policy",
+   "quote": "Explore the newest reviewed county pages.",
+   "problem": "'reviewed' implies editorial review by people; 'Explore' is stock web copy.",
+   "fix": "The newest county pages."
+  },
+  {
+   "file": "apps/web/src/app/page.tsx",
+   "where": "home",
+   "question": 2,
+   "quote": "<p className=\"eyebrow\">Evidence before coverage</p>",
+   "problem": "Slogan eyebrows ('Evidence before coverage', 'How confidence is earned', 'Traceable by design') are brand-deck filler. They read as generated.",
+   "fix": "<p className=\"eyebrow\">County jail rosters</p>"
+  },
+  {
+   "file": "apps/web/src/app/page.tsx",
+   "where": "home",
+   "question": "policy",
+   "quote": "No. JailAtlas publishes only county pages whose official source, parser behavior, freshness rules, and public display have passed review.",
+   "problem": "'passed review' without saying the review is automated and owner-approved; 'parser behavior' is jargon in a public FAQ.",
+   "fix": "No. JailAtlas publishes a county only after its official source has been confirmed and automated checks on the copy have passed."
+  },
+  {
+   "file": "apps/web/src/app/privacy/page.tsx",
+   "where": "privacy",
+   "question": 1,
+   "quote": "Custody data can affect real people. The product collects only what an approved official source makes necessary for the current-custody task and retains it no longer than the documented source scope permits.",
+   "problem": "Internal product-requirements language ('The product', 'current-custody task', 'documented source scope'). Not how a privacy policy talks to a person.",
+   "fix": "Jail records are about real people. This site copies only what a jail's official roster shows about people currently in custody, and drops a record when the jail drops it."
+  },
+  {
+   "file": "apps/web/src/app/privacy/page.tsx",
+   "where": "privacy",
+   "question": "policy",
+   "quote": "Logs have a separate, time-limited operational retention policy.",
+   "problem": "Vague. A privacy policy should give the period.",
+   "fix": "Logs are deleted after a fixed period. [state the number of days]"
+  },
+  {
+   "file": "apps/web/src/app/privacy/page.tsx",
+   "where": "privacy",
+   "question": "policy",
+   "quote": "Correction reports arrive by email.",
+   "problem": "Contradicts the cookie policy, which describes 'A correction form' needing a security value. One of the two pages is wrong.",
+   "fix": "Correction reports arrive by email. [make the cookie policy match]"
+  },
+  {
+   "file": "apps/web/src/app/cookies/page.tsx",
+   "where": "cookies",
+   "question": "policy",
+   "quote": "The service may use short-lived, essential browser storage for security, rate limiting, form protection, or accessibility preferences.",
+   "problem": "'may use' - a cookie policy has to say what the site does use. The eyebrow says 'Storage and consent' yet the page describes no consent choice at all, while declaring Google advertising and analytics cookies.",
+   "fix": "[Replace with a list of the storage the site actually sets, by name, or say it sets none of its own.]"
+  },
+  {
+   "file": "apps/web/src/app/privacy/page.tsx",
+   "where": "privacy",
+   "question": 1,
+   "quote": "Read how Jail Atlas handles public custody records and correction reports, including data minimization, retention, security, and privacy concerns.",
+   "problem": "Brand is written 'Jail Atlas' in the privacy, cookies, methodology and source-policy descriptions and 'JailAtlas' everywhere else.",
+   "fix": "Read how JailAtlas handles public custody records and correction reports: what is kept, for how long, and how to raise a concern."
+  },
+  {
+   "file": "apps/web/src/app/source-policy/page.tsx",
+   "where": "source-policy",
+   "question": "policy",
+   "quote": "Official contact information is supported and verified.",
+   "problem": "Passive; does not say by whom or how.",
+   "fix": "Contact information is taken from the official page and linked to it."
+  }
+ ]
 }

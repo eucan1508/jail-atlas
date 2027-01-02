@@ -6,7 +6,7 @@ export const metadata = createPageMetadata({
   path: "/privacy/",
   title: "Privacy and Data Retention",
   description:
-    "Read how Jail Atlas handles public custody records and correction reports, including data minimization, retention, security, and privacy concerns."
+    "Read how JailAtlas handles public custody records and correction reports: what is kept, for how long, and how to raise a concern."
 });
 
 export default function PrivacyPage() {
@@ -15,7 +15,7 @@ export default function PrivacyPage() {
       eyebrow="Data minimization"
       path="/privacy/"
       title="Privacy policy and data retention"
-      summary="Custody data can affect real people. The product collects only what an approved official source makes necessary for the current-custody task and retains it no longer than the documented source scope permits."
+      summary="Jail records are about real people. This site copies only what a jail's official roster shows about people currently in custody, and drops a record when the jail drops it."
       sections={[
         {
           heading: "Custody records",
@@ -27,7 +27,7 @@ export default function PrivacyPage() {
         {
           heading: "Logs and operational data",
           paragraphs: [
-            "Structured logs use run, source, adapter, outcome, duration, and aggregate-count identifiers. Names, booking identifiers, charge text, contact-form narratives, raw source bodies, cookies, authorization values, and secrets are redacted or omitted. Logs have a separate, time-limited operational retention policy.",
+            "Structured logs use run, source, adapter, outcome, duration, and aggregate-count identifiers. Names, booking identifiers, charge text, contact-form narratives, raw source bodies, cookies, authorization values, and secrets are redacted or omitted. Logs of the refresh runs are kept by GitHub for 90 days.",
             "The site measures visits with Google Analytics, loaded through Google Tag Manager, and with Cloudflare Web Analytics. Google Analytics sets cookies in your browser (their names begin with _ga) to count visits and show which pages are used. These tools report page addresses, approximate location, and device type in aggregate; we do not send them custody records or correction reports, and a name typed into a roster search goes only to this site and never becomes part of the page address. Google offers a browser add-on that turns Google Analytics off on every site."
           ]
         },

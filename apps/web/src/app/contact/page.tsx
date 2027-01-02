@@ -6,9 +6,9 @@ import { createPageMetadata } from "@/lib/site";
 
 export const metadata = createPageMetadata({
   path: "/contact/",
-  title: "Contact Jail Atlas",
+  title: "Contact JailAtlas",
   description:
-    "Contact Jail Atlas by email about the site, a county page, or a privacy question. Jail Atlas is not a jail or sheriff's office and cannot help with a person's case."
+    "Contact JailAtlas by email about the site, a county page, or a privacy question. JailAtlas is not a jail or sheriff's office and cannot help with a person's case."
 });
 
 export default function ContactPage() {
@@ -63,7 +63,7 @@ export default function ContactPage() {
         <section className="content-section">
           <h2>What we cannot help with</h2>
           <p>
-            Jail Atlas is an independent site. We are not a jail, sheriff&apos;s office, court, or
+            JailAtlas is an independent site. We are not a jail, sheriff&apos;s office, court, or
             law firm, and we cannot release anyone, post bond, pass on messages to people in
             custody, or give legal advice. For any of those, contact the jail directly; its phone
             number is on each county page.
@@ -77,9 +77,9 @@ export default function ContactPage() {
           <h2>Suggesting a county</h2>
           <p>
             If your county publishes a full current inmate roster on its sheriff&apos;s or county
-            website and it is not on Jail Atlas yet, send us the address of the official page. We
-            add a county only after checking that its roster is complete, current, and free to
-            reuse, so not every suggestion can be added, and the{" "}
+            website and it is not on JailAtlas yet, send us the address of the official page. We add
+            a county only after checking that its roster is complete, current, and free to reuse, so
+            not every suggestion can be added, and the{" "}
             <Link href="/source-policy/">source policy</Link> explains why.
           </p>
         </section>

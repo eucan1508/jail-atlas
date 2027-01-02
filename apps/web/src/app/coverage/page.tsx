@@ -496,8 +496,8 @@ export default async function CoveragePage() {
           Many counties do not publish a roster that can be shown fairly. Some offer only a name
           search, so a full list cannot be read without guessing names. Some put the list behind a
           CAPTCHA or block automated visits, some cut charge text short or leave most charges blank,
-          and a few forbid reuse of the data. Jail Atlas leaves those counties out instead of
-          working around the restriction or showing an incomplete list.
+          and a few forbid reuse of the data. JailAtlas leaves those counties out instead of working
+          around the restriction or showing an incomplete list.
         </p>
         <p>
           A county can also drop out for a while. If its roster has not been read successfully for

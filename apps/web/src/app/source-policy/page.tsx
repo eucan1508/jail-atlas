@@ -5,7 +5,7 @@ export const metadata = createPageMetadata({
   path: "/source-policy/",
   title: "Official Jail Roster Source Policy",
   description:
-    "Read the source requirements for Jail Atlas county rosters, including official ownership, vendor authorization, publication review, and data limits."
+    "Read the source requirements for JailAtlas county rosters, including official ownership, vendor authorization, publication review, and data limits."
 });
 
 export default function SourcePolicyPage() {
@@ -41,7 +41,7 @@ export default function SourcePolicyPage() {
             "Source-specific fixtures and regression tests cover parsing and normalization.",
             "Valid empty, source failure, parser failure, and stale states are distinguishable.",
             "Field provenance and source retention scope are documented.",
-            "Official contact information is supported and verified.",
+            "Contact information is taken from the official page and linked to it.",
             "Useful county-specific editorial information is tied to evidence.",
             "A publication review records the final decision."
           ]

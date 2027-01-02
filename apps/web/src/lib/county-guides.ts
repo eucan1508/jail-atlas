@@ -709,7 +709,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "500 S German Lane, Conway, AR",
     phone: "501-328-4160",
     operatedBy: "Faulkner County Sheriff's Office",
-    reviewedAt: "October 5, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Faulkner County Sheriff's Office runs the detention center in Conway in two units. Unit Two at 500 S German Lane handles booking and holds up to 218 men and 88 women; Unit One at 801 Locust Street is the maximum-security unit for up to 118 men. The county also has a separate 16-bed juvenile detention center.",
     contactSourceLabel: "Official jail page",
@@ -738,6 +738,18 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Judges set the bond amount and the sheriff decides whether a bond is sufficient. Bond can be posted in full in cash or through a licensed bail bonding company, whose fees are not refunded. Release on one's own recognizance is rarely allowed except for very minor offenses. Call Unit Two at 501-328-4160 for the amount.",
         sourceLabel: "Official jail page",
         sourceUrl: "https://www.fcso.ar.gov/jail"
+      },
+      {
+        title: "Public defender",
+        body: "People a court has found indigent are represented by the Arkansas Public Defender Commission's Trial Public Defender Division, whose office for the 20th Judicial District (Faulkner, Van Buren and Searcy counties) is at 1270 Bruce St, Conway, AR 72034. The phone is 501-450-4975. The county page says a user fee of up to $400.00 may be assessed at the start of a case, and an attorney fee may be assessed at the end of a case in some circumstances.",
+        sourceLabel: "Faulkner County: Public Defender",
+        sourceUrl: "https://www.faulknercountyar.gov/government/departments-2/public-defender"
+      },
+      {
+        title: "District Court",
+        body: "Misdemeanor cases for both the City of Conway and Faulkner County are heard in District Court at 810 Parkway St, Conway, AR 72034, phone 501-450-6112. The building is open Monday through Friday from 8:15 a.m. to 4:15 p.m. It closes for lunch from 12:00 to 1:00 p.m. on Monday, Wednesday and Friday, and from 11:30 a.m. to 12:30 p.m. on Tuesday and Thursday. The court's page links to pay.arcourts.gov for paying a ticket online and to CourtConnect at caseinfo.arcourts.gov for looking up a case.",
+        sourceLabel: "City of Conway: District Court",
+        sourceUrl: "https://www.conwayarkansas.gov/court"
       }
     ],
     faq: [
@@ -759,7 +771,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "What are the phone numbers for the Faulkner County Detention Center?",
         answer:
-          "Unit Two, which handles booking, is at 501-328-4160. Unit One is reached through the Sheriff's Office at 501-450-4914, then press 3."
+          "Unit Two, which handles booking, is at 501-328-4160. Unit One is reached through the Sheriff's Office at 501-450-4914, then press 3. The county's Sheriff page also lists a direct line for Unit 1, 501-450-4995, and describes both unit lines as open 24/7."
       }
     ]
   },
@@ -1125,7 +1137,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "1 Detention Lane, Malvern, AR 72104",
     phone: "501-332-7410",
     operatedBy: "Hot Spring County Sheriff's Office",
-    reviewedAt: "October 6, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Hot Spring County Detention Center in Malvern opened in March 2009 and is run by the Hot Spring County Sheriff's Office. The county seat is Malvern. The city of Hot Springs is not part of Hot Spring County; it is in neighboring Garland County, a separate jurisdiction.",
     contactSourceLabel: "Official jail page",
@@ -1154,6 +1166,12 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Bond amounts appear on the official roster, but the Sheriff's Office does not post how to pay a bond; call the jail at 501-332-7410. Misdemeanor and traffic cases go through District Court, 305 Locust St., Suite 3, Malvern (501-332-7604). Felony fines on cases numbered 30CR are paid to the Sheriff's Office at 215 E. Highland Ave., Malvern, in cash, card, money order, or cashier's check.",
         sourceLabel: "Official FAQ and fines pages",
         sourceUrl: "https://www.hotspringcountysoar.gov/faq"
+      },
+      {
+        title: "Sheriff's office on Highland Avenue",
+        body: "The county lists the Sheriff's office at 215 East Highland Ave., Suite 119, Malvern, AR 72104, phone (501) 332-3671. It is open Monday through Friday, 8 a.m. to 4:30 p.m. That is a different address from the detention center at 1 Detention Lane.",
+        sourceLabel: "Hot Spring County: County Sheriff",
+        sourceUrl: "https://hotspringcounty.org/county-sheriff/"
       }
     ],
     faq: [
@@ -1184,7 +1202,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "904 Hwy 62 W., Mountain Home, AR 72653",
     phone: "870-425-7000",
     operatedBy: "Baxter County Sheriff's Office",
-    reviewedAt: "October 7, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "Everyone arrested in Baxter County is booked into the Sheriff's Office detention center in Mountain Home, which has separate housing for low- and medium-risk men, high-risk men, and women. It holds people awaiting trial and people serving sentences or waiting to go to the Arkansas Department of Corrections; in 2025 it booked 2,008 people, with a daily count between 83 and 131.",
     contactSourceLabel: "Official jail page",
@@ -1213,6 +1231,18 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Bond can be posted in cash or through a licensed bail bonding company; the Sheriff's Office does not accept so-called Sheriff's Bonds, generally does not accept property bonds, and staff cannot recommend a bondsman. A warrant usually lists its bond amount, though some are No Bond and the person waits to see a judge. Call 870-425-7000 to ask about a warrant's charge, bond, and issuing court.",
         sourceLabel: "Official FAQ page",
         sourceUrl: "https://www.baxtercountysheriff.com/faq"
+      },
+      {
+        title: "Public defender",
+        body: "The Public Defender for the Fourteenth Judicial District, which covers Baxter, Boone, Marion and Newton counties, has its office in Mountain Home at 301 East 6th Street, Ste 182, Mountain Home, Arkansas, 72653, phone 870-424-2907. Marion County's court page, which describes this office, tells defendants to call after arraignment to make an appointment with their attorney. It warns that the judge may revoke bond and jail a defendant until the next court date if the defendant does not meet with the attorney.",
+        sourceLabel: "Marion County: Court",
+        sourceUrl: "https://marioncounty.arkansas.gov/court"
+      },
+      {
+        title: "District Court in Mountain Home",
+        body: "The City of Mountain Home lists the District Court at 301 East 6th St., Suite 130, Mountain Home, AR 72653, office phone 870-425-3140. The city page describes traffic and misdemeanor cases in the city, civil cases up to $25,000 and small claims up to $5,000. It does not list court days or say where cases filed by the Sheriff's Office are heard.",
+        sourceLabel: "City of Mountain Home: District Court",
+        sourceUrl: "https://www.mountainhomear.gov/district-court"
       }
     ],
     faq: [
@@ -1243,7 +1273,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "2124 South Washington, Forrest City, AR",
     phone: "870-633-2611",
     operatedBy: "St. Francis County Sheriff's Office",
-    reviewedAt: "October 7, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The St. Francis County Detention Center in Forrest City is a long-term jail built for 144 people: 124 men and 20 women. Besides county detainees, it holds Arkansas state prisoners waiting for a prison bed and federal inmates awaiting extradition. Some people held on misdemeanors work off their fines cleaning county roadways.",
     contactSourceLabel: "Official detention center page",
@@ -1272,6 +1302,12 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "When a warrant lists a bond, the Sheriff's Office takes it in cash or as a surety bond from a licensed bail bonding company; it generally does not accept property bonds or release on recognizance. Some warrants are No Bond, and the person stays in custody until seeing a judge. District Court is at 615 East Cross in Forrest City.",
         sourceLabel: "Official FAQ page",
         sourceUrl: "https://www.stfranciscountysheriff.org/faq"
+      },
+      {
+        title: "District Court schedule and fines",
+        body: "District Court holds plea and arraignment at 9 a.m. on Fridays and trials on Monday and Wednesday at 1:00 p.m. The court is in the District Court Building behind the county courthouse, on East Cross St.; the office phone is (870) 261-1410, and it is open Monday through Thursday from 8:00 a.m. to 4:00 p.m. and Friday from 8:00 a.m. to 3:00 p.m. Fines can be paid online at myfinepayment.com, or by mail with a money order or cashier's check payable to DISTRICT COURT, sent to District Court, 615 East Cross, Forrest City, Arkansas 72335. Personal checks are not accepted.",
+        sourceLabel: "St. Francis County: District Court",
+        sourceUrl: "https://stfranciscountyar.gov/departments/district-court/"
       }
     ],
     faq: [
@@ -1301,7 +1337,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "685 North County Road 599, Luxora, AR 72358",
     phone: "870-658-2242",
     operatedBy: "Mississippi County Sheriff's Office",
-    reviewedAt: "October 7, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "Mississippi County has two county seats, Blytheville and Osceola, but its Sheriff's Office and detention center are in Luxora, at 685 North County Road 599. The office answers 870-658-2242 and 870-762-2243 around the clock.",
     contactSourceLabel: "Official FAQ page",
@@ -1327,9 +1363,21 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's Office charges a $20 fee, set by state law, for taking and entering each bail bond, and accepts cash, money orders, and credit or debit cards (cards carry a 2.49% fee). Call 870-658-2242 for the bond amount on a specific charge. Property left behind after release can be picked up Monday through Friday, 8:30 a.m. to 3:30 p.m., with a photo ID.",
+        body: "The Sheriff's Office fee list includes a $20.00 fee, set by state law, for taking and entering each bail or delivery bond. The office takes cash, money orders, and credit or debit cards for the services it provides, with a 2.49% convenience fee on card payments. The FAQ does not say how a bond amount itself is paid. Call 870-658-2242 for the bond amount on a specific charge. Property left behind after release can be picked up Monday through Friday, 8:30 a.m. to 3:30 p.m., with a photo ID. Pickup is at the reception desk in the administrative offices. To find out whether the jail is holding property for you, call 870-658-2242 or 870-762-2243, Monday through Friday between 8:00 a.m. and 4:00 p.m.",
         sourceLabel: "Official FAQ page",
         sourceUrl: "https://www.mississippicountysheriffar.org/faqs"
+      },
+      {
+        title: "District Court in Blytheville",
+        body: "Mississippi County District Court in Blytheville is at 121 N 2nd St, Blytheville, AR 72315, phone 870-763-7513. Court is held Monday through Thursday, and the court holds felony probable cause hearings daily. The dockets posted on the city's page cover Blytheville city cases only, and the page says people in custody may not appear on them.",
+        sourceLabel: "City of Blytheville: District Court",
+        sourceUrl: "https://www.cityofblytheville.gov/government/district-court"
+      },
+      {
+        title: "Medical care and daily life",
+        body: "A contracted medical service handles all nurse calls and medications at the jail, and a doctor visits weekly. Detainees have access to TVs, phones, church service, visitation, a law library and yard call.",
+        sourceLabel: "Mississippi County Sheriff: Detention Center",
+        sourceUrl: "https://www.mississippicountysheriffar.org/detention-center"
       }
     ],
     faq: [
@@ -1360,9 +1408,9 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "1510 Pace Road, Pocahontas, AR 72455",
     phone: "870-892-8888",
     operatedBy: "Randolph County Sheriff's Office",
-    reviewedAt: "October 8, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
-      "The Randolph County Sheriff's Office and Detention Center share a building at 1510 Pace Road in Pocahontas, and the office answers 870-892-8888 around the clock. Since May 2025, inmates have used wall phones and handheld tablets from NCIC Inmate Communications for calls, video visits, messages, and education programs.",
+      "The Randolph County Sheriff's Office and Detention Center share a building at 1510 Pace Road in Pocahontas, and the office answers 870-892-8888 around the clock. Inmates use phones in each housing area and handheld tablets from NCIC Inmate Communications for calls, video visits, and messages.",
     contactSourceLabel: "Official FAQ page",
     contactSourceUrl: "https://www.randolphcountysheriff.org/faqs",
     sections: [
@@ -1374,13 +1422,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Money and commissary",
-        body: "Money for calls, video visits, and messages goes on a prepaid NCIC account, which can be funded online or by phone at any hour. The Sheriff's Office does not post how to put money on an inmate's commissary account, so call the jail at 870-892-8888 before bringing or mailing funds.",
+        body: "Money for calls, video visits, and messages goes on a prepaid NCIC account, which can be funded online or by phone at any hour. The Sheriff's Office does not post how to put money on an inmate's commissary account, so call the jail at 870-892-8888 before bringing or mailing funds. Prepaid accounts are created and funded at account.ncic.com, or in Spanish at cuenta.ncic.com.",
         sourceLabel: "Official jail communications page",
         sourceUrl: "https://www.randolphcountysheriff.org/jail-communications"
       },
       {
         title: "Phone and mail",
-        body: "Inmates cannot receive calls, only voicemail; their calls cost $0.20 a minute in the U.S., and three-way calls are not allowed. Letters go to the inmate's name and inmate number, Randolph County Detention Center AR, PO Box 591, Longview, TX 75606, where they are scanned to the inmate's tablet and destroyed. Keep letters to 5 pages, one side, letter size, with no more than one photo. Legal mail goes to 1510 Pace Road, Pocahontas, AR 72455.",
+        body: "Inmates cannot receive calls, only voicemail; their calls cost $0.20 a minute in the U.S., and three-way calls are not allowed. Letters go to the inmate's name and inmate number, Randolph County Detention Center AR, PO Box 591, Longview, TX 75606, where they are scanned to the inmate's tablet and destroyed. Keep letters to 5 pages, one side, letter size, with no more than one photo. Legal mail goes to 1510 Pace Road, Pocahontas, AR 72455. Calls to Mexico and Canada cost $0.25 a minute and other international calls $0.35 a minute, with no connection fees, and inmates get phone access once booking is complete. Messages cost $0.25 each and picture or video messages $0.35 each, with no limit on how many can be sent. The Longview address has been in use since May 28, 2025. Mail has to fit within 8.5 by 11 inches, a letter over 5 pages is returned to the sender, and nothing sent to PO Box 591 is returned or reimbursed once it is processed. Medical mail goes to the Pace Road address along with legal mail. Magazines, newspapers, books and bulk mailings sent to Longview are returned; the guidelines say to send those to the facility.",
         sourceLabel: "Official inmate mail guidelines",
         sourceUrl: "https://www.randolphcountysheriff.org/jail-communications"
       },
@@ -1825,7 +1873,6 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
-
   "texas/upshur-county": {
     facilityName: "Upshur County Jail",
     address: "405 North Titus, Gilmer, TX 75644",
@@ -2581,7 +2628,6 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
-
   "kansas/jackson-county": {
     facilityName: "Jackson County Jail",
     address: "210 US 75 Highway, Holton, KS 66436",
@@ -3451,7 +3497,6 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
-
   "florida/walton-county": {
     facilityName: "Walton County Jail",
     address: "40 Sheriff Circle, DeFuniak Springs, FL 32433",
@@ -5206,7 +5251,6 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
-
   "kansas/atchison-county": {
     facilityName: "Atchison County Jail",
     address: "518 Parallel Street, Atchison, KS 66002",
@@ -5905,7 +5949,6 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
-
   "missouri/crawford-county": {
     facilityName: "Crawford County Detention Center",
     address: "212 Third Street, Steelville, MO 65565",
@@ -6193,7 +6236,6 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
-
   "oklahoma/custer-county": {
     facilityName: "Custer County Jail",
     address: "300 North 7th Ave., Arapaho, OK 73620",
@@ -8431,7 +8473,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "300 East 2nd Avenue, Pine Bluff, AR 71601",
     phone: "870-541-1921",
     operatedBy: "Jefferson County Sheriff's Office",
-    reviewedAt: "October 4, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Jefferson County Sheriff's Office runs the W.C. \"Dub\" Brassell Adult Detention Center in Pine Bluff, a 300-bed jail that opened in 2007. The booking desk is at 870-541-1921 and jail administration at 870-541-4620. The Sheriff's Office FAQ covers video visits, commissary deposits, and bonds.",
     contactSourceLabel: "Official Jefferson County jail page",
@@ -8439,7 +8481,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Family visits are by video through HomeWAV, seven days a week from 8 to 10 a.m. and 1 to 3 p.m., from home or at the detention center. The HomeWAV account has to be set up before you arrive; it cannot be created at the jail. Setup costs $1.00 and visits $0.50 a minute, and HomeWAV support is at 1-877-241-7559.",
+        body: "Family visits are by video through HomeWAV, seven days a week from 8 to 10 a.m. and 1 to 3 p.m., from home or at the detention center. The HomeWAV account has to be set up before you arrive; it cannot be created at the jail. Setup costs $1.00 and visits $0.50 a minute, and HomeWAV support is at 1-877-241-7559. Family members may not accompany clergy on a visit. Requests for special visits are decided case by case by the sheriff.",
         sourceLabel: "Official Sheriff's Office FAQ",
         sourceUrl: "https://www.jeffcoso.org/faq"
       },
@@ -8451,15 +8493,27 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Video visits run through HomeWAV monitors in each housing pod; once your account is set up, the detainee's name shows on the pod monitor, so there is no need to call the jail to have a deputy notify them. Money orders are mailed to 300 East 2nd Avenue, Pine Bluff, AR 71601. The Sheriff's Office does not post separate letter rules, so call jail administration at 870-541-4620 before mailing anything else.",
+        body: "Video visits run through HomeWAV monitors in each housing pod; once your account is set up, the detainee's name shows on the pod monitor, so there is no need to call the jail to have a deputy notify them. Money orders are mailed to 300 East 2nd Avenue, Pine Bluff, AR 71601. The Sheriff's Office does not post separate letter rules, so call jail administration at 870-541-4620 before mailing anything else. The Sheriff's Office main line, 870-541-5351, is answered 24 hours.",
         sourceLabel: "Official Jefferson County jail page",
         sourceUrl: "https://www.jeffcoso.org/jail"
       },
       {
         title: "Bail and court records",
-        body: 'Most warrants carry a bond set by the court; "No Bond" warrants mean the person stays in custody until seeing a judge. The Sheriff\'s Office accepts a cash bond or a surety bond from a licensed bail bonding company, and generally does not accept a release on recognizance or a property bond. A roster charge is not a court outcome.',
+        body: 'Most warrants carry a bond set by the court; "No Bond" warrants mean the person stays in custody until seeing a judge. The Sheriff\'s Office lists cash bonds, surety bonds from a licensed bail bond company, and other court-authorized forms of release as ways to meet a bond. Release on recognizance and property bonds are subject to legal requirements, according to the FAQ. A roster charge is not a court outcome.',
         sourceLabel: "Official Sheriff's Office FAQ",
         sourceUrl: "https://www.jeffcoso.org/faq"
+      },
+      {
+        title: "Juvenile detention visits",
+        body: "Juveniles are held at the Jack Jones Juvenile Justice Center, and its jail administrator's office is at 870-541-8502. General visits there are on weekends only: non-contact visits on Saturday and contact visits on Sunday, both from 2 to 4 p.m. A visit lasts 20 minutes in total, shared by everyone in the session, and no general visits are allowed during a juvenile's first 24 hours in detention. Legal guardians must bring documents showing their guardianship, and juveniles cannot receive incoming phone calls.",
+        sourceLabel: "Jefferson County Sheriff's Office: Jail",
+        sourceUrl: "https://www.jeffcoso.org/jail"
+      },
+      {
+        title: "Posting bond and paying tickets",
+        body: "The Sheriff's Office ticket page says a person who needs to post bond may speak with the person in Dispatch. A ticket received in Jefferson County can be paid online with a credit card at Jeffersoncotix.com.",
+        sourceLabel: "Jefferson County Sheriff's Office: Pay Tickets Online",
+        sourceUrl: "https://www.jeffcoso.org/pay-tickets"
       }
     ],
     faq: [
@@ -8481,7 +8535,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "How do I post bail at Jefferson County Jail?",
         answer:
-          'Bring the bond amount in cash or use a licensed bail bonding company; the Sheriff\'s Office generally does not accept a release on recognizance or a property bond. Call booking at 870-541-1921 to confirm the bond amount first. A "No Bond" warrant means the person must see a judge before release.'
+          'Bring the bond amount in cash or use a licensed bail bonding company; the Sheriff\'s Office FAQ says release on recognizance and property bonds are subject to legal requirements. Call booking at 870-541-1921 to confirm the bond amount first. A "No Bond" warrant means the person must see a judge before release.'
       }
     ]
   },
@@ -8549,7 +8603,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "1809 N Rockingchair Road, Paragould, AR 72450",
     phone: "870-239-6334",
     operatedBy: "Greene County Sheriff's Office",
-    reviewedAt: "October 4, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Greene County Sheriff's Office runs the detention center in Paragould, which can hold up to 456 people and averages about 350. Video visits, messages, and deposits go through JailATM, and the Sheriff's Office lists separate addresses for regular mail, legal mail, and money orders.",
     contactSourceLabel: "Official detention center page",
@@ -8578,6 +8632,18 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Cash bonds can be paid at the Sheriff's Office at any time through dispatch, or online through the county's CIS Arkansas payment page, and carry a 10% Arkansas bond fee that is not refunded. Misdemeanor fines are paid at the courthouse, Monday through Friday, 8:30 a.m. to 4:30 p.m. Bond amounts and court dates also appear on the official roster.",
         sourceLabel: "Official Sheriff's Office FAQ",
         sourceUrl: "https://www.greenesoar.gov/faqs"
+      },
+      {
+        title: "District Court fines",
+        body: "The Greene County District Court clerk's office, at 870-239-7507, takes fine payments by money order, cashier's check or debit card, and its page notes a 4.7% processing fee. Fines can also be paid online at myfinepayment.com or by phone at 877-591-8768. The office does not accept cash or personal checks at this time.",
+        sourceLabel: "Greene County: District Clerk",
+        sourceUrl: "https://greenecounty.arkansas.gov/district-clerk/"
+      },
+      {
+        title: "Public defender",
+        body: "The Greene County Public Defender's Office represents people who cannot afford a private lawyer. The county lists its office hours as Monday through Friday, 8:00 a.m. to 2:00 p.m. The county page shows two different phone numbers for the office, so none is given here.",
+        sourceLabel: "Greene County: Public Defender",
+        sourceUrl: "https://greenecounty.arkansas.gov/public-defender/"
       }
     ],
     faq: [
@@ -8608,7 +8674,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "914 South 9th Street, Heber Springs, AR 72543",
     phone: "501-362-2596",
     operatedBy: "Cleburne County Sheriff's Office",
-    reviewedAt: "October 4, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Cleburne County Sheriff's Office runs a 70-bed detention center in Heber Springs. It holds only men on a long-term basis; women held long term are housed at the White County Jail in Searcy, and the jail does not house juveniles.",
     contactSourceLabel: "Official detention center page",
@@ -8622,7 +8688,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Money and commissary",
-        body: "Cash can be left at the front counter for an inmate's commissary account, or deposited at the kiosk in the jail lobby. Inmates use the account for phone cards, underwear, socks, and commissary items. The jail does not accept food or clothing from outside.",
+        body: "Cash can be left at the front counter for an inmate's commissary account (the Sheriff's Office FAQ also lists money orders), or deposited at the kiosk in the jail lobby. Inmates use the account for phone cards, underwear, socks, and commissary items. The jail does not accept food or clothing from outside.",
         sourceLabel: "Official detention center page",
         sourceUrl: "https://www.cleburnearso.gov/detention-center"
       },
@@ -8634,9 +8700,27 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Judges set the bond amount and the sheriff decides whether a bond is sufficient. Bond can be posted in full in cash or through a licensed bail bonding company; the Cleburne County Sheriff's Office does not accept so-called sheriff's bonds. A roster charge or bond label is not a court outcome.",
+        body: "Judges set the bond amount and the sheriff decides whether a bond is sufficient. Bond can be posted in full in cash or through a licensed bail bonding company; the Cleburne County Sheriff's Office does not accept so-called sheriff's bonds. A roster charge or bond label is not a court outcome. A bonding company's fee is not refunded and does not count toward fines, costs or restitution the court orders later. The FAQ says release on a person's own recognizance is rarely authorized for anything but very minor offenses. It also describes Rule 5.2 pretrial release, which is left to the Sheriff for misdemeanors and requires a recommendation from the Prosecuting Attorney for felonies.",
         sourceLabel: "Official Sheriff's Office FAQ",
         sourceUrl: "https://www.cleburnearso.gov/faqs"
+      },
+      {
+        title: "Weekend visits listed on the FAQ page",
+        body: "The Sheriff's Office FAQ page gives a different visiting rule from the detention center page. It lists visits on Saturday and Sunday from 9 a.m. to 4 p.m., 20 minutes long, for people who are on the inmate's visitation list and show ID. Under that rule, visitors for inmates with last names A-M contact the jail on Thursday to arrange a Saturday visit, and visitors for N-Z contact it on Friday for Sunday, between 7:30 a.m. and 7:30 p.m. Both pages are live and they disagree: the detention center page says the jail offers no in-person visits and that all visits go through the kiosk system.",
+        sourceLabel: "Cleburne County Sheriff: FAQs",
+        sourceUrl: "https://www.cleburnearso.gov/faqs"
+      },
+      {
+        title: "Medical co-pays and inmate work",
+        body: "Inmates pay a co-pay for doctor, nurse and dentist visits, and they pay for their own medication and prescriptions. A family member can bring an inmate's medication to the detention center in its original bottle with a prescription that has not expired. Some inmates are allowed to work for the City of Heber Springs and Cleburne County to pay their fines and court costs.",
+        sourceLabel: "Cleburne County Sheriff: Detention Center",
+        sourceUrl: "https://www.cleburnearso.gov/detention-center"
+      },
+      {
+        title: "District Court",
+        body: "Cleburne County District Court is at 922 S 9th Street, Heber Springs, Arkansas 72543. The office phone is 501-362-6585, and office hours are Monday through Friday, 8:30 a.m. to 4:30 p.m. The county page links a yearly court calendar but does not list arraignment days.",
+        sourceLabel: "Cleburne County: District Judge",
+        sourceUrl: "https://www.cleburnecountyar.com/district-judge"
       }
     ],
     faq: [
@@ -8902,7 +8986,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "1600 South Falls Blvd, Wynne, AR 72396",
     phone: "870-238-5700",
     operatedBy: "Cross County Sheriff's Office",
-    reviewedAt: "October 21, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Cross County Sheriff's Office runs the county jail and detention center in Wynne, with 14 jailers and 10 dispatcher/matrons under Jail Administrator L.N. Hagler. Men are housed by security risk, women separately, and there are isolation and holding cells. The jail holds people awaiting trial, people serving sentences, and people waiting for transport to the Arkansas Department of Corrections. The Sheriff's Office is at 1600 South Falls Blvd in Wynne, and its non-emergency line, 870-238-5700, is answered 24 hours a day.",
     contactSourceLabel: "Official jail page",
@@ -8931,6 +9015,12 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Most warrants carry a bond set by the court, which has to be posted before release. The Sheriff's Office takes cash or a surety bond from a licensed bail bonding company; it does not accept release on own recognizance or property bonds. Someone held on a no-bond warrant stays in jail until they see a judge. The roster does not show bond amounts, so call 870-238-5700 to ask.",
         sourceLabel: "Official frequently asked questions",
         sourceUrl: "https://www.crosscountysheriff.org/frequently-asked-questions"
+      },
+      {
+        title: "District Court in Wynne",
+        body: "Wynne District Court sits in the Cross County District Courtroom on Tuesday at 9:00 AM and 1:00 PM and on Thursday at 9:00 AM. Fines can be paid in person, by mail to District Court, 205 Mississippi Street, Wynne, AR 72396, by phone at 1-877-591-8768, or online at myfinepayment.com. Anyone who does not pay a fine has to be in court on the date printed on the citation. The court office answers 870-238-9171 and is open 8:00 AM to 5:00 PM Monday through Thursday and 8:00 AM to 12:00 PM on Friday.",
+        sourceLabel: "City of Wynne: District Court",
+        sourceUrl: "https://www.cityofwynne.gov/district-court"
       }
     ],
     faq: [
@@ -8961,7 +9051,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "440 Dee Dee Lane, Lonoke, AR 72086",
     phone: "501-676-6494",
     operatedBy: "Lonoke County Sheriff's Office",
-    reviewedAt: "October 23, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Lonoke County Jail is at 440 Dee Dee Lane in Lonoke, run by the Sheriff's Office. It holds people awaiting trial, people serving sentences, and people waiting for transport to the Arkansas Department of Corrections, with separate housing for men by security level, for women, and for isolation. The jail's number is 501-676-6494; the Sheriff's Office answers 501-676-3001 around the clock.",
     contactSourceLabel: "Official Detention page",
@@ -8990,6 +9080,18 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The roster shows the bond amounts listed for each person. The Sheriff's Office does not post how bonds are paid, so call the jail at 501-676-6494 to ask.",
         sourceLabel: "Official Jail Roster page",
         sourceUrl: "https://www.lonokeso.org/JailLog/JailLog.html"
+      },
+      {
+        title: "Paying fines through the Sheriff's Office",
+        body: "The Sheriff's Office accepts credit card payments for fines online through the Relativity Court Payment System, which is linked from its Fines Payments page. Questions about a payment go to the Sheriff's Office at 501-676-3002.",
+        sourceLabel: "Lonoke County Sheriff's Office: Fines Payments",
+        sourceUrl: "https://www.lonokeso.org/styled-5/ReportsCivil.html"
+      },
+      {
+        title: "Lonoke District Court",
+        body: "The district court in the City of Lonoke is at 107 W. 2nd Street, Lonoke, Arkansas 72086, phone 501-676-3585. Its office is open Monday through Friday, 8:00am to 4:30pm. The city's court page links to the state court payment site, pay.arcourts.gov, for paying fines online.",
+        sourceLabel: "City of Lonoke: Lonoke District Court",
+        sourceUrl: "https://cityoflonokear.gov/lonoke-district-court"
       }
     ],
     faq: [
@@ -9019,7 +9121,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "569 W Main St., Batesville, AR 72501",
     phone: "870-612-6880",
     operatedBy: "Independence County Sheriff's Office",
-    reviewedAt: "October 23, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Independence County Jail is at 569 W Main St. in Batesville and is run by the Sheriff's Office, which handles law enforcement for the county and the City of Southside. The jail's number is 870-612-6880; Jail Administrator Jennifer Sanders can be reached at jailadmin@independencesheriff.org.",
     contactSourceLabel: "Official visitation and jail page",
@@ -9048,6 +9150,18 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The roster does not list bond amounts, and the Sheriff's Office does not post how bonds are paid. Call the jail at 870-612-6880 to ask.",
         sourceLabel: "Official visitation and jail page",
         sourceUrl: "https://www.independencesheriff.org/visitationRulesAndSchedule"
+      },
+      {
+        title: "District Court schedule",
+        body: "Independence County District Court is at 549 W. Main, Batesville, AR 72501, phone 870-793-8817, with office hours Monday through Friday, 8:00 a.m. to 4:30 p.m. Court is held every Wednesday except holidays and begins at 9:00 a.m. Criminal and traffic trials normally begin at 1:00 p.m., and DWI Court meets every Wednesday from noon to 1:00 p.m. Small claims and civil trials are heard on the last Wednesday of the month.",
+        sourceLabel: "Independence County: District Court",
+        sourceUrl: "https://www.independencecounty.com/district-court"
+      },
+      {
+        title: "Paying circuit court fines",
+        body: "Circuit court fines and fees owed to the Independence County Circuit Clerk can be paid online at payment.cisarkansas.com/IndependenceCircuit at any hour. To find the account you need at least two of these: last name, date of birth, case number. The site takes debit and credit cards (Visa, Mastercard, Discover, Amex) and emails a receipt, and payments post in real time. The Clerk's page says you are responsible for paying by your court-ordered deadline.",
+        sourceLabel: "Independence County: Circuit Clerk",
+        sourceUrl: "https://www.independencecounty.com/circuit-clerk"
       }
     ],
     faq: [
@@ -9130,7 +9244,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "Marshall, AR 72650",
     phone: "870-448-2340",
     operatedBy: "Searcy County Sheriff's Office",
-    reviewedAt: "November 11, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Searcy County Sheriff's Office runs the county jail in Marshall. The Sheriff's Office is at 301 Factory Road and answers at 870-448-2340 around the clock; administrative hours are 8 a.m. to 4 p.m. on weekdays. The Sheriff's own Jail Roster page points the public to the RPS inmate app.",
     contactSourceLabel: "Official Jail Roster page",
@@ -9159,6 +9273,12 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "For court information on people held on felony charges, the Sheriff points to the Arkansas courts' public case search; for misdemeanor charges, call the District Court office at 870-448-5411, 8 a.m. to 4 p.m. on weekdays.",
         sourceLabel: "Official Jail Roster page",
         sourceUrl: "https://www.searcycountysheriff.org/jail-roster"
+      },
+      {
+        title: "Public defender",
+        body: "Searcy County is in the 20th Judicial District with Faulkner and Van Buren counties. The district's Public Defender office is at 1270 Bruce St, Conway, AR 72034, telephone 501-450-4975, and public defenders are assigned to each county in the district. The office represents people a court has found financially indigent who face charges that could lead to loss of liberty. Representation is free for those who qualify, apart from a user fee of no more than $400.00 assessed at the start of a case.",
+        sourceLabel: "Faulkner County: Public Defender (20th Judicial District)",
+        sourceUrl: "https://www.faulknercountyar.gov/government/departments-2/public-defender"
       }
     ],
     faq: [
@@ -9187,7 +9307,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "3201 West Roosevelt Road, Little Rock, AR 72204",
     phone: "501-340-7001",
     operatedBy: "Pulaski County Sheriff's Office",
-    reviewedAt: "December 15, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Pulaski County Sheriff's Office runs the Regional Detention Facility in Little Rock, the largest county detention facility in Arkansas. Opened in 1994, it holds more than 1,200 people a day for twelve law enforcement agencies and thirty-three courts. The non-emergency line is 501-340-7001.",
     contactSourceLabel: "Official Detention page",
@@ -9195,7 +9315,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "The Sheriff's visitation page still says in-person visits are suspended, but it also says the facility offers both in-person and video visits, so call 501-340-7001, option 1, to confirm. Video visits are set up through a Jail ATM account. When in-person visits run, they are scheduled 24 hours ahead, from 9 a.m. to 7 p.m., one 30-minute visit a week with up to three visitors, on days set by last name and housing unit. Adults need photo ID, and anyone under 18 must be with an adult. Call 501-340-7001, option 1, for visitation.",
+        body: "The Sheriff's visitation page still says in-person visits are suspended, but it also says the facility offers both in-person and video visits, so call 501-340-7001, option 1, to confirm. Video visits are set up through a Jail ATM account. When in-person visits run, they are scheduled 24 hours ahead, from 9 a.m. to 7 p.m., one 30-minute visit a week with up to three visitors, on days set by last name and housing unit. Adults need photo ID, and anyone under 18 must be with an adult. Call 501-340-7001, option 1, for visitation. Inmates whose last names begin with A-M have visits on Monday or Saturday and N-Z on Tuesday or Sunday; inmates housed in A, B, and W Units have Wednesday or Thursday. Visits start on the hour, except the one at 4:30 p.m. A visitor who is 10 minutes or more late loses the visit and has to reschedule for the following week. Inmates on disciplinary status get no personal visits until it ends. When visitation closes for a county holiday, bad weather, or a facility code, that day's visits move to the following week. A special visit may be approved for someone who has traveled 100 miles or more; expect to show proof of distance such as a driver's license with your address. Belongings, including keys, cell phones, and money, stay in the lockers in the visitors' lobby, and visitors pass through a metal detector.",
         sourceLabel: "Official visitation page",
         sourceUrl: "https://pcso.org/detention/visitation/"
       },
@@ -9207,7 +9327,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Inmates make calls from a PIN Debit account that family and friends can fund online. Letters go to Pulaski County Regional Detention Facility, the inmate's ID and name, 500 Amity Road, Ste. 5B, PMB53, Conway, AR 72032. Checks, cash, photos, stamps, and writing paper are not accepted, and books, magazines, and newspapers from publishers are no longer allowed; only softbound Bibles marked as a Bible are.",
+        body: "Inmates make calls from a PIN Debit account that family and friends can fund online. Letters go to Pulaski County Regional Detention Facility, the inmate's ID and name, 500 Amity Road, Ste. 5B, PMB53, Conway, AR 72032. The commissary page says magazines, newspapers, and books from publishers are no longer accepted. Family members may send softbound Bibles, or have a publisher send them, in packages marked as Bible.",
         sourceLabel: "Official commissary page",
         sourceUrl: "https://pcso.org/detention/commissary/"
       },
@@ -9216,6 +9336,31 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Cash bonds for the Detention Facility are processed by the Sheriff's Judicial Division in the basement of the Pulaski County Courthouse, 401 West Markham, during courthouse hours (501-340-8450).",
         sourceLabel: "Official Judicial Division page",
         sourceUrl: "https://pcso.org/enforcement/judicial-division/"
+      },
+      {
+        title: "Mail that gets returned",
+        body: "The visitation page lists what inmates cannot receive, and a letter containing any of it goes back to the sender: checks or cash, pictures or photocopies of pictures, stickers and re-address labels, fragrance on or in the envelope, and mail-in envelopes, stamps, or writing paper, which inmates buy from commissary. Construction paper, glue, tape, glitter, ribbon, metal, magic marker, and crayons are on the list too. Inmates cannot send letters to other inmates in the facility, and visitation staff do not accept property for inmates. This page still says newspapers and magazines may come by subscription from the publisher, while the commissary page says they are no longer accepted.",
+        sourceLabel: "Pulaski County Sheriff's Office: Visitation",
+        sourceUrl: "https://pcso.org/detention/visitation/"
+      },
+      {
+        title: "Paying circuit court fines",
+        body: "The Circuit and County Clerk's Accounting Department, Room 122, 401 West Markham Street, Little Rock, AR 72201, takes court fine and fee payments by credit card, money order, cash, or check; its phone is 501-340-8549. Money orders and checks are made payable to the Circuit Clerk and should carry your full name, case number, driver's license number, and phone number. Payments can be mailed to the same room, and credit card payments can be made online from the Accounting page.",
+        sourceLabel: "Pulaski County Circuit and County Clerk: Accounting",
+        sourceUrl: "https://pulaskiclerkar.gov/departments/accounting/"
+      },
+      {
+        title: "Public defender",
+        body: "The Clerk's contact directory lists the Pulaski County Public Defender at 201 S. Broadway, Suite 211, Little Rock, AR 72203, office phone 501-340-6124.",
+        sourceLabel: "Pulaski County Circuit and County Clerk: Contact Us",
+        sourceUrl: "https://pulaskiclerkar.gov/about-us/contact-us/"
+      },
+      {
+        title: "Little Rock Criminal Court",
+        body: "The City of Little Rock's Criminal Court, one of the city's district courts, is at 600 West Markham Street, Little Rock, AR 72201, phone 501-371-4739. Its hours are Monday through Friday, 8:00 A.M. to 3:45 P.M., and the court doors open at 8:15 A.M.",
+        sourceLabel: "City of Little Rock: Criminal Court",
+        sourceUrl:
+          "https://littlerock.gov/government/city-departments/district-courts/criminal-court/"
       }
     ],
     faq: [
@@ -9303,13 +9448,12 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       }
     ]
   },
-
   "arkansas/dallas-county": {
     facilityName: "Dallas County Jail",
     address: "106 South Charlotte, Fordyce, AR 71742",
     phone: "870-352-2002",
     operatedBy: "Dallas County Sheriff's Office",
-    reviewedAt: "October 24, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Dallas County Jail in Fordyce opened in October 1999 and can hold 125 inmates. It holds men only; the county does not house women. The Sheriff's Office answers 870-352-2002, Monday through Friday from 8 a.m. to 4:30 p.m.",
     contactSourceLabel: "Official Jail page",
@@ -9329,7 +9473,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Personal mail goes to the inmate's name, SO#, Dallas County Jail, PO Box 591, Longview, Texas 75606, where it is scanned for the inmate. Envelopes need the inmate's name and booking number and a return address; letters must fit 8.5 by 11 inches, run no more than 5 pages written on the front only, and hold at most one photo. Money orders and legal and medical mail go to the inmate's name, 106 South Charlotte, Fordyce, AR 71742. Inmate calls, messages, and photos go through a prepaid NCIC account (1-800-943-2189); inmates cannot receive incoming calls except voicemail.",
+        body: "Personal mail goes to the inmate's name, SO#, Dallas County Jail, PO Box 591, Longview, Texas 75606, where it is scanned for the inmate. Envelopes need the inmate's name and booking number and a return address; letters must fit 8.5 by 11 inches, run no more than 5 pages written on the front only, and hold at most one photo. Money orders and legal and medical mail go to the inmate's name, 106 South Charlotte, Fordyce, AR 71742. Inmate calls, messages, and photos go through a prepaid NCIC account (1-800-943-2189); inmates cannot receive incoming calls except voicemail. A letter over 5 pages, or with writing on the back of a page, is returned to the sender. If an envelope holds more than one photo, the whole letter is returned and nothing reaches the inmate. Books, magazines, newspapers, and bulk mail sent to the Longview box are also returned; the jail page says to send those to the facility under its mail rules.",
         sourceLabel: "Official Jail page",
         sourceUrl: "https://www.dallascosoar.gov/jail"
       },
@@ -9338,6 +9482,12 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "A person can be released on their own recognizance, through a private bonding company, or by posting a property bond or a cash bond, depending on the charge. Call the jail at 870-352-2002 to find out the bond required for a particular person.",
         sourceLabel: "Official frequently asked questions",
         sourceUrl: "https://www.dallascosoar.gov/faq-s"
+      },
+      {
+        title: "Message and call charges",
+        body: "Through NCIC, a message to an inmate costs $0.25 and a picture message $0.35, with no limit on how many can be sent. Calls are billed by the minute with no connection fee, and three-way calls are prohibited. The NCIC account site is also available in Spanish at cuenta.ncic.com.",
+        sourceLabel: "Dallas County Sheriff's Office: Inmate Phone and Visitation",
+        sourceUrl: "https://www.dallascosoar.gov/general-5"
       }
     ],
     faq: [
@@ -9367,15 +9517,15 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "312 South Washington, Hope, AR 71801",
     phone: "870-777-6727",
     operatedBy: "Hempstead County Sheriff's Office",
-    reviewedAt: "October 18, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
-      "The Hempstead County Detention Center in Hope is a 100-bed jail run by the Sheriff's Office and staffed by 21 full-time jailers. It holds people awaiting trial, people arrested on warrants, people serving county sentences, and state inmates waiting for a bed with the Arkansas Department of Corrections, with separate housing for men by security level and for women. The Sheriff's Office is at 312 South Washington, and its phone number is 870-777-6727.",
+      "The Hempstead County Detention Center in Hope is a 100-bed jail run by the Sheriff's Office and staffed by 21 full-time jailers. It holds people awaiting trial, people arrested on warrants, people serving county sentences, and state inmates waiting for a bed with the Arkansas Department of Corrections, with separate housing for men by security level and for women. The Sheriff's Office is at 312 South Washington, and its phone line, 870-777-6727, is answered 24 hours.",
     contactSourceLabel: "Official detention center page",
     contactSourceUrl: "https://www.hempsteadcountysheriff.org/detention-center",
     sections: [
       {
         title: "Visitation",
-        body: "Visits are by video. Each housing pod has a video kiosk, and family members can visit from home seven days a week from 8 a.m. to 8 p.m. through the jail's CTC video visitation service at hempsteadar.citytelecoin.com. Video visits also let relatives under 18 see someone in the jail, which the old in-person rules did not allow.",
+        body: "Visits are by video. Each housing pod has a video kiosk, and family members can visit from home seven days a week from 8 a.m. to 8 p.m. through the jail's CTC video visitation service at hempsteadar.citytelecoin.com. The Sheriff's Office announcement of the system said video visits will allow family members under 18 to visit, which the jail's in-person policy did not. The page is written as a plan and does not confirm the rule for minors now in effect.",
         sourceLabel: "Official video visitation page",
         sourceUrl: "https://www.hempsteadcountysheriff.org/visitation"
       },
@@ -9396,6 +9546,18 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The roster shows the bond listed for each booking, but the Sheriff's Office does not post how bonds are paid. Call 870-777-6727 to confirm the amount and how to post it.",
         sourceLabel: "Official inmate roster",
         sourceUrl: "https://www.hempsteadcountysheriff.org/roster-choose"
+      },
+      {
+        title: "District Court",
+        body: "Hempstead County District Court is at 200 E 3rd, Hope, AR 71801, phone (870) 777-2525. It has county-wide jurisdiction over misdemeanor and traffic cases and hears civil matters of less than $25,000.",
+        sourceLabel: "Hempstead County: District Court",
+        sourceUrl: "https://hempsteadcountyar.com/district-court/"
+      },
+      {
+        title: "Paying circuit court fines",
+        body: "Circuit court fines and fees can be mailed to Hempstead Circuit Clerk's Office, PO Box 1420, Hope, AR 71802, or hand-delivered to the Circuit Clerk's Office. They can also be paid online at myfinepayment.com with a credit or debit card. The clerk's hours are Monday through Friday, 8 a.m. to 4 p.m.",
+        sourceLabel: "Hempstead County: Circuit Clerk",
+        sourceUrl: "https://hempsteadcountyar.com/circuit-clerk/"
       }
     ],
     faq: [
@@ -9407,7 +9569,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "Can someone under 18 visit an inmate in Hempstead County?",
         answer:
-          "Yes, by video. The Sheriff's Office says video visits let family members under 18 see an inmate, which in-person visits did not allow."
+          "The Sheriff's Office announcement of video visitation said the system will allow family members under 18 to visit, which the in-person policy did not. The page is written as a plan and does not confirm the rule now in effect."
       },
       {
         question: "Who runs inmate phone calls at the Hempstead County jail?",

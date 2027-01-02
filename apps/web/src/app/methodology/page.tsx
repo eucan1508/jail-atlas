@@ -5,7 +5,7 @@ export const metadata = createPageMetadata({
   path: "/methodology/",
   title: "How We Verify Jail Rosters",
   description:
-    "See how Jail Atlas checks official jail sources, processes custody records, and distinguishes successful updates from empty, stale, or unavailable data."
+    "See how JailAtlas checks official jail sources, processes custody records, and distinguishes successful updates from empty, stale, or unavailable data."
 });
 
 export default function MethodologyPage() {
@@ -14,19 +14,19 @@ export default function MethodologyPage() {
       eyebrow="Evidence and freshness"
       path="/methodology/"
       title="How we verify county jail rosters"
-      summary="The method separates source authority, technical health, data freshness, custody scope, field provenance, and publication review so one signal cannot stand in for all the others."
+      summary="Before a county roster appears here, the source is confirmed as official, the copy is tested against it, and the page shows how old the copy is."
       sections={[
         {
           heading: "1. Establish the official relationship",
           paragraphs: [
-            "An official county, sheriff, jail, detention authority, or public detention authority must operate the roster or explicitly authorize its vendor. A vendor domain by itself is not evidence. Reviewers store the institution record, the roster endpoint, the relationship evidence, and a plain-language description of what the evidence demonstrates.",
+            "An official county, sheriff, jail, detention authority, or public detention authority must operate the roster or explicitly authorize its vendor. A vendor domain by itself is not evidence. Each source file records the institution, the roster endpoint, the relationship evidence, and a plain-language description of what the evidence demonstrates.",
             "Search snippets, directories, aggregators, marketing sites, and vendor discovery pages are not factual evidence. Access controls and technical protections are never bypassed."
           ]
         },
         {
           heading: "2. Test the source-specific ingestion path",
           paragraphs: [
-            "Each approved source receives its own adapter. The adapter fetches only allowlisted endpoints, validates the external response, parses source fields, normalizes known concepts, runs a health check, interprets a valid empty response, and classifies failures. Recorded fixtures and regression tests must cover the behaviors the reviewer approves.",
+            "Each approved source receives its own adapter. The adapter fetches only allowlisted endpoints, validates the external response, parses source fields, normalizes known concepts, runs a health check, interprets a valid empty response, and classifies failures. Recorded fixtures and regression tests must cover the behaviors the source was approved for.",
             "The web application never fetches or parses an external roster during a visitor request. A separate worker writes validated snapshots to PostgreSQL; the web application reads those validated records. Code deployment and data refresh are independent."
           ],
           bullets: [
@@ -46,14 +46,14 @@ export default function MethodologyPage() {
         {
           heading: "4. Measure health, freshness, and review separately",
           paragraphs: [
-            "Last checked is when the worker most recently attempted the source. Last successful fetch is when a response passed validation and parsing. Last verified is when a reviewer reconfirmed the official relationship or factual item. Editorial review is when the county publication package was approved. These timestamps are shown only for events that actually occurred.",
+            "Last checked is when the worker most recently attempted the source. Last successful fetch is when a response passed validation and parsing. Last verified is when the official relationship or factual item was last rechecked, by the site owner or by an AI tool working under the owner's rules. Editorial review is when the county publication package was approved. These timestamps are shown only for events that actually occurred.",
             "Freshness is the elapsed time since the last successful source result compared with a source-specific threshold. A healthy fetch can still yield a valid empty roster. A stale snapshot can remain visible with a warning only when the approved display policy permits it; a failure is never presented as evidence that nobody is in custody."
           ]
         },
         {
           heading: "5. Complete a publication review",
           paragraphs: [
-            "The review confirms the source relationship, source health, parser fixtures, empty and failure states, field provenance, contact evidence, custody and retention scope, county-specific usefulness, accessibility checks, and correction path. The review record identifies the decision and time without inventing a public staff identity.",
+            "The review confirms the source relationship, source health, parser fixtures, empty and failure states, field provenance, contact evidence, custody and retention scope, county-specific usefulness, accessibility checks, and correction path. The review record identifies the decision and its time. The site has no editorial staff; it is run by its owner with AI tools.",
             "Automation can fetch, validate, parse, normalize, compare timestamps, and raise health alerts. Those steps cannot approve a county, infer absent legal meaning, or certify a contact. Approval is a separate recorded decision, made under the source rules the site owner has set; the checks behind it are carried out with AI assistance and are not a legal or expert review."
           ]
         },

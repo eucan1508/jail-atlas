@@ -6,7 +6,7 @@ export const metadata = createPageMetadata({
   path: "/terms/",
   title: "Terms of Use",
   description:
-    "Review the terms for using Jail Atlas, including permitted use of county custody information, source limitations, corrections, and service availability."
+    "Review the terms for using JailAtlas, including permitted use of county custody information, source limitations, corrections, and service availability."
 });
 
 export default function TermsPage() {

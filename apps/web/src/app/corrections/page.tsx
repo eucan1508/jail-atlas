@@ -9,7 +9,7 @@ export const metadata: Metadata = createPageMetadata({
   path: "/corrections/",
   title: "Report a Roster Data Concern",
   description:
-    "Report a stale jail roster, incorrect display, privacy concern, or accessibility issue on Jail Atlas by email. Include the affected county page and what looks wrong."
+    "Report a stale jail roster, incorrect display, privacy concern, or accessibility issue on JailAtlas by email. Include the affected county page and what looks wrong."
 });
 
 export default function CorrectionsPage() {

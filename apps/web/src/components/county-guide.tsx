@@ -125,6 +125,14 @@ export function CountyGuide({
   // above on every page were removed; see docs/content-quality/PROGRESS.md, phase 4.
   const faqItems = profile.faq;
   const guidanceSources = [...new Set(profile.sections.map((section) => section.sourceLabel))];
+  // Two cards on the same topic would get the same question; the later one keeps its own title.
+  const usedQuestions = new Set<string>();
+  const cardHeadings = profile.sections.map((section) => {
+    const question = guidanceQuestion(section.title, facility);
+    if (usedQuestions.has(question)) return section.title;
+    usedQuestions.add(question);
+    return question;
+  });
   const pagePath = `/${entry.state}/${entry.slug}/custody/`;
   const reviewedIso = reviewedDateIso(profile.reviewedAt);
   const steps = firstSteps({ profile, rosterPublished, capturedLabel });
@@ -239,7 +247,7 @@ export function CountyGuide({
               How do you visit, call, or send money to someone at {facility}?
             </h2>
             <p className="section-lede">
-              From the {profile.operatedBy}: {guidanceSources.join("; ")}. Checked{" "}
+              Taken from these official pages: {guidanceSources.join("; ")}. Checked{" "}
               {profile.reviewedAt}.
             </p>
           </div>
@@ -249,7 +257,7 @@ export function CountyGuide({
             <article className="guidance-card" id={sectionAnchor(index)} key={section.title}>
               <header className="guidance-card__header">
                 <span aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
-                <h3>{guidanceQuestion(section.title, facility)}</h3>
+                <h3>{cardHeadings[index]}</h3>
               </header>
               <p className="guidance-card__body">{section.body}</p>
               <p className="guidance-source">Source: {section.sourceLabel}</p>

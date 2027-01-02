@@ -5,7 +5,7 @@ export const metadata = createPageMetadata({
   path: "/disclaimer/",
   title: "Custody Information Disclaimer",
   description:
-    "Understand the limits of Jail Atlas custody records, charge labels, identity matching, and update times. A jail roster entry is not proof of guilt."
+    "Understand the limits of JailAtlas custody records, charge labels, identity matching, and update times. A jail roster entry is not proof of guilt."
 });
 
 export default function DisclaimerPage() {

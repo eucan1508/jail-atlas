@@ -27,21 +27,21 @@ export default function EditorialPolicyPage() {
           heading: "What counts as a source",
           paragraphs: [
             "Statements of fact come from official pages: a sheriff's office, a county or state government, a court system, a legislature's published statutes, or a federal agency. Each guide lists the pages it relies on.",
-            "Inmate-search aggregators, bail bond companies, law firm marketing pages, and search-result summaries are not used as the basis for a fact. Where an official site does not say something, the guide does not say it either; it tells you whom to call."
+            "Inmate-search aggregators, bail bond companies, law firm marketing pages, and search-result summaries are not used as the basis for a fact. Where an official site does not say something, the guide is meant to leave it out and tell you whom to call. Practical suggestions, such as calling the jail to confirm, are the site's own."
           ]
         },
         {
           heading: "Local rules stay local",
           paragraphs: [
-            "Jail procedures differ from one county to the next. When a guide describes how something works in practice, it names the county or state and links that jurisdiction's own page. An example from one jail is not meant as the rule everywhere."
+            "Jail procedures differ from one county to the next. When a guide describes how something works in practice, it names the county or state and links that jurisdiction's own page. An example from one jail is not the rule everywhere."
           ]
         },
         {
           heading: "How text is written and reviewed",
           paragraphs: [
-            "Guides are drafted by AI writing tools from notes taken on official pages. Every draft then goes through three separate AI-assisted checks: each claim against its source, a read for plain and accurate wording, and a comparison with the rest of the site so that pages do not repeat one another.",
+            "Guides are drafted by AI writing tools from notes that AI tools took on official pages. Every draft is then checked three times by AI tools, not by a person: each claim against its source, a read for plain and accurate wording, and a comparison with the rest of the site so that pages do not repeat one another.",
             "Automated tests run on every change. They reject stock phrases, sentences copied between states or counties with the names swapped, links to unofficial sources, and review dates in the future.",
-            "The site does not claim expert authorship it does not have. Guides carry no individual byline, and nothing here is reviewed by an attorney."
+            "The site does not claim expert authorship it does not have. Guides carry no individual byline. No human editor and no attorney has reviewed them."
           ]
         },
         {
