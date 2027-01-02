@@ -2763,7 +2763,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "293 E. 20th St., Fort Scott, KS 66701",
     phone: "620-223-1440",
     operatedBy: "Bourbon County Sheriff's Office",
-    reviewedAt: "November 2, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Bourbon County Sheriff's Office runs the county jail at 293 E. 20th St. in Fort Scott. The Sheriff's Office answers around the clock at 620-223-1440, and administrative hours are 8 a.m. to 4 p.m. on weekdays.",
     contactSourceLabel: "Official jail page",
@@ -2792,6 +2792,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's Office posts a list of approved bonding companies, which it updates as needed. Call 620-223-1440 to ask about a bond.",
         sourceLabel: "Official bonding companies page",
         sourceUrl: "https://www.bourboncountysheriffks.org/bonding-companies"
+      },
+      {
+        title: "Public defender for serious felonies",
+        body: "The state indigent-defense board says the Chanute office of its Southeast Kansas Regional Public Defender represents people charged with high level felonies in Bourbon County. The board lists that office at 10 S Highland Ave, Chanute, KS 66720, 620-431-3796.",
+        sourceLabel:
+          "Kansas State Board of Indigents' Defense Services: The History of Public Defense in Kansas",
+        sourceUrl: "https://www.ksbids.gov/the-history-of-public-defense-in-kansas"
       }
     ],
     faq: [
@@ -2821,7 +2828,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "625 Neosho Street, Burlington, KS 66839",
     phone: "620-364-3199",
     operatedBy: "Coffey County Sheriff's Office",
-    reviewedAt: "November 2, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Coffey County Sheriff's Office runs the county jail in Burlington. The jail answers at 620-364-3199 and the Sheriff's Office at 620-364-2123; administrative hours are 8 a.m. to 5 p.m. on weekdays.",
     contactSourceLabel: "Official detention page",
@@ -2850,6 +2857,20 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's Office posts a list of approved bonding agencies, valid through December 31, 2026. Call the jail at 620-364-3199 to ask about a bond.",
         sourceLabel: "Official bonding agencies page",
         sourceUrl: "https://www.coffeycountysheriff.org/bonding-agencies"
+      },
+      {
+        title: "Criminal court days",
+        body: "The Fourth Judicial District's Coffey County page says the chief judge presides on Wednesday, Thursday and Friday, hearing domestic, criminal and probate cases. The same page has Court Docket, Court Case Information and Court Payments links for the district.",
+        sourceLabel:
+          "Fourth Judicial District (Franklin County, KS official website): Coffey County",
+        sourceUrl: "https://www.franklincountyks.gov/332/Coffey"
+      },
+      {
+        title: "Public defender",
+        body: "For Coffey County, the Kansas State Board of Indigents' Defense Services names its Chanute public defender office, and only for people charged with high level felonies. The office is at 10 S Highland Ave, Chanute, KS 66720, and answers at 620-431-3796.",
+        sourceLabel:
+          "Kansas State Board of Indigents' Defense Services: The History of Public Defense in Kansas",
+        sourceUrl: "https://www.ksbids.gov/the-history-of-public-defense-in-kansas"
       }
     ],
     faq: [
@@ -2879,7 +2900,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "105 West Rutledge Street, Yates Center, KS 66783",
     phone: "620-625-8640",
     operatedBy: "Woodson County Sheriff's Office",
-    reviewedAt: "November 5, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Woodson County Sheriff's Office runs the county jail in Yates Center. The office answers at 620-625-8640 around the clock; administrative hours are 8 a.m. to 5 p.m. on weekdays.",
     contactSourceLabel: "Official FAQ page",
@@ -2908,6 +2929,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The site does not explain how to post bond. Call 620-625-8640 to ask about a bond amount and how to pay it. Victims can register with Kansas VINE at 866-574-8463 to be told when an offender is released.",
         sourceLabel: "Official FAQ page",
         sourceUrl: "https://www.woodsonsheriff.com/faqs"
+      },
+      {
+        title: "Public defender",
+        body: "Woodson County is one of five counties where the Southeast Kansas Regional Public Defender Office represents people charged with felonies, according to the Kansas State Board of Indigents' Defense Services. The board lists a Chanute office at 10 S Highland Ave, Chanute, KS 66720, 620-431-3796, and an Independence office at 400 N 14th St, Independence, KS 67301, 620-331-4329.",
+        sourceLabel:
+          "Kansas State Board of Indigents' Defense Services: The History of Public Defense in Kansas",
+        sourceUrl: "https://www.ksbids.gov/the-history-of-public-defense-in-kansas"
       }
     ],
     faq: [
@@ -2932,7 +2960,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "915 East Country Road, Columbus, KS 66725",
     phone: "620-429-3897",
     operatedBy: "Cherokee County Sheriff's Office",
-    reviewedAt: "November 5, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Cherokee County Sheriff's Office runs a 106-bed jail in Columbus. It holds people awaiting trial and serving sentences, along with inmates for city police in the county, state agencies, other Kansas counties, and the Kansas Department of Corrections. The jail answers at 620-429-3897 and the Sheriff's Office at 620-429-3992.",
     contactSourceLabel: "Official jail page",
@@ -2961,6 +2989,12 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Ask the jail staff for the charges and bond amount, decide whether to pay a cash bond or use a bonding agent, and tell the staff at 620-429-3897. A bonding agent must be approved by the 11th Judicial District.",
         sourceLabel: "Official jail page",
         sourceUrl: "https://www.cherokeecountykssheriff.com/jail"
+      },
+      {
+        title: "Public defender",
+        body: "The Kansas State Board of Indigents' Defense Services lists an Eleventh Judicial District Public Defender Office at 506 N Pine, Suite A, Pittsburg, KS 66762, 620-670-6616. The board's history page describes the 11th Judicial District as Crawford, Cherokee and Labette Counties and records a 2023 vote to open an office for it. Neither page says which Cherokee County cases the office takes.",
+        sourceLabel: "Kansas State Board of Indigents' Defense Services: Contact Information",
+        sourceUrl: "https://www.ksbids.gov/contact-info"
       }
     ],
     faq: [
@@ -2989,7 +3023,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "718 5th Street, Oswego, KS 67356",
     phone: "620-795-2565",
     operatedBy: "Labette County Sheriff's Office",
-    reviewedAt: "November 15, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Labette County Sheriff's Office runs the county jail at 718 5th Street in Oswego. The Sheriff's non-emergency line, 620-795-2565, is answered 24 hours a day.",
     contactSourceLabel: "Official inmate mail page",
@@ -3018,6 +3052,12 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Confirm the charges and bond amount with jail staff before posting. Bonds can be posted online at JailATM.com, at the lobby kiosk, or through a bondsman approved by the 11th Judicial District. Out-of-state bonds are not accepted here.",
         sourceLabel: "Official bonding page",
         sourceUrl: "https://www.labettecountykssheriff.org/inmate-bonding-procedures"
+      },
+      {
+        title: "Public defender",
+        body: "Labette County sits in the 11th Judicial District with Crawford and Cherokee Counties, and the state indigent-defense board voted in 2023 to open a public defender office for that district. Its contact page now shows an Eleventh Judicial District Public Defender Office in Pittsburg: 506 N Pine, Suite A, Pittsburg, KS 66762, 620-670-6616. The board does not say on either page which charges that office handles.",
+        sourceLabel: "Kansas State Board of Indigents' Defense Services: Contact Information",
+        sourceUrl: "https://www.ksbids.gov/contact-info"
       }
     ],
     faq: [
@@ -3047,7 +3087,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "210 US 75 Highway, Holton, KS 66436",
     phone: "785-364-2251",
     operatedBy: "Jackson County Sheriff's Office",
-    reviewedAt: "November 5, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Jackson County Sheriff's Office runs the county jail in Holton, which holds up to 121 people, including inmates from other counties. The Sheriff's Office answers at 785-364-2251, and jail staff at 785-364-4121.",
     contactSourceLabel: "Official jail division page",
@@ -3055,7 +3095,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "All visits are by video through City Tele-Coin, seven days a week during daytime hours, either from the jail lobby or online from anywhere in the U.S. Register at citytelecoin.com. Visits last up to 30 minutes, and staff end a visit if anyone acts inappropriately.",
+        body: "All visits are by video through City Tele-Coin, either from the jail lobby or online from anywhere in the U.S. The Sheriff's Jail Division page says visits are allowed 7 days a week, and its Information page posts inmate visitation hours of 9:00 am to 11:20 am, 12:00 pm to 3:30 pm and 6:30 pm to 9:30 pm. Register at citytelecoin.com. Visits last up to 30 minutes, and staff end a visit if anyone acts inappropriately. Future visiting privileges may be revoked after a stopped visit, and the page warns that all visits may be recorded.",
         sourceLabel: "Official jail information page",
         sourceUrl: "https://www.jasoks.org/divisions/jail-division/information/"
       },
@@ -3073,9 +3113,28 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Ask the jail staff for the charges and bond amount, decide on a cash bond or a bonding agent approved by the 2nd Judicial District, and tell the staff at 785-364-4121. A cash bond is posted in the defendant's name only and is not refunded to the person who pays it.",
+        body: "Ask the jail staff for the charges and bond amount, decide on a cash bond or a bonding agent approved by the 2nd Judicial District, and tell the staff at 785-364-4121. A cash bond is posted in the defendant's name only and is not refunded to the person who pays it. The same page links the Sheriff's list of Jackson County approved bonding agents. The cash bond notice adds that the money may be forfeited if the defendant does not meet every requirement to appear in court.",
         sourceLabel: "Official jail information page",
         sourceUrl: "https://www.jasoks.org/divisions/jail-division/information/"
+      },
+      {
+        title: "County Attorney and diversion",
+        body: "The Jackson County Attorney's office is at 400 New York, Suite 400, Holton, KS 66436, phone 785-364-3103, fax 785-364-3273. Business hours are Monday - Friday, 8:00 a.m. - 12:00 p.m. and 12:30 p.m. - 4:30 p.m., closed for lunch 12:00 - 12:30 p.m. Its page posts a Traffic Diversion Application and a Criminal Diversion Application; under a diversion the County Attorney dismisses the charges if the terms are fulfilled.",
+        sourceLabel: "Jackson County, KS: County Attorney",
+        sourceUrl: "https://www.jacksoncountyks.com/165/County-Attorney"
+      },
+      {
+        title: "District Court hours",
+        body: "Jackson County is part of the 2nd Judicial District with Jefferson, Pottawatomie and Wabaunsee counties. The county site, which gives its address as 400 New York Ave, Holton, KS 66436, lists District Court hours as 8:00 a.m. to 4:00 p.m., Monday through Friday.",
+        sourceLabel: "Jackson County, KS: 2nd Judicial District",
+        sourceUrl: "https://www.jacksoncountyks.com/170/2nd-Judicial-District"
+      },
+      {
+        title: "Public defender",
+        body: "People charged with high level felonies in Jackson County are represented by the Northeast Kansas Conflicts Public Defender Office, according to the Kansas State Board of Indigents' Defense Services. That office is at 700 SW Jackson St, Suite 1001, Topeka, KS 66603, 785-296-4402.",
+        sourceLabel:
+          "Kansas State Board of Indigents' Defense Services: The History of Public Defense in Kansas",
+        sourceUrl: "https://www.ksbids.gov/the-history-of-public-defense-in-kansas"
       }
     ],
     faq: [
@@ -3106,7 +3165,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "709 Utah Street, Hiawatha, KS 66434",
     phone: "785-742-7125",
     operatedBy: "Brown County Sheriff's Office",
-    reviewedAt: "November 7, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Brown County Sheriff's Office runs a 50-bed jail in Hiawatha, built in 2010, that usually holds about 24 people. It does not house inmates from other counties. The Sheriff's Office answers at 785-742-7125.",
     contactSourceLabel: "Official jail operations page",
@@ -3135,6 +3194,18 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's Office lists the bonding companies allowed to write bail bonds in Brown County, with each company's per-bond limit. Call 785-742-7125 to ask about a bond.",
         sourceLabel: "Official bail bonds page",
         sourceUrl: "https://www.brownso.org/bail-bonds/"
+      },
+      {
+        title: "Jail and records direct lines",
+        body: "Besides the main number, the Sheriff's contact page lists a Jail Sergeant at 785-742-3291 and a Records line at 785-742-3188.",
+        sourceLabel: "Brown County Sheriff's Office: Contact Us",
+        sourceUrl: "https://www.brownso.org/contact-us/"
+      },
+      {
+        title: "Court docket",
+        body: "The 22nd Judicial District's Court Hearings page has an entry labeled Link to Brown County Docket, which is where hearing dates for Brown County District Court cases are posted.",
+        sourceLabel: "22nd Judicial District of Kansas: Court Hearings",
+        sourceUrl: "https://districtcourts22jdks.com/court-hearings-2/"
       }
     ],
     faq: [
@@ -3162,7 +3233,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "212 N 6th Street, Seneca, KS 66538",
     phone: "785-336-2311",
     operatedBy: "Nemaha County Sheriff's Office",
-    reviewedAt: "November 7, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Nemaha County Sheriff's Office runs the county jail in Seneca, a pod-style facility opened in 2016 and supervised around the clock. The office is open 24 hours a day at 785-336-2311; administrative staff work 8 a.m. to 4 p.m. on weekdays.",
     contactSourceLabel: "Official contact page",
@@ -3170,19 +3241,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Visits are by video through InmateSales: up to three 25-minute visits a week, scheduled any day from 10 a.m. to 8 p.m. Create an account at inmatesales.com, buy minutes for a remote or on-site visit, and schedule it, or use the kiosks in the Sheriff's Office lobby. Anyone with an active warrant, out on bond, or on probation or parole is not approved. Visits are recorded.",
+        body: "Visits are by video through InmateSales: up to three 25-minute visits a week, scheduled any day from 10 a.m. to 8 p.m. Create an account at inmatesales.com, buy minutes for a remote or on-site visit, and schedule it, or use the kiosks in the Sheriff's Office lobby. Anyone with an active warrant, out on bond, or on probation or parole is not approved. Visits are recorded. A video visit is cancelled if the inmate is on restriction. After you sign up, the jail runs its approval process and sends a notice saying whether you were approved or denied.",
         sourceLabel: "Official visitation page",
         sourceUrl: "https://nemahasoks.gov/jail/visitation-information/"
       },
       {
         title: "Money and commissary",
-        body: "Inmates can buy food, hygiene, and other items from commissary every week. Deposit cash at the machine inside the north entrance of the Sheriff's Office (minimum $5), or online through JailATM by choosing Kansas and the Nemaha County Jail.",
+        body: "Inmates can buy food, hygiene, and other items from commissary every week. Deposit cash at the machine inside the north entrance of the Sheriff's Office (minimum $5.00, maximum $100.00), or online through JailATM by choosing Kansas and the Nemaha County Jail. Online deposits can be paid with Mastercard or Visa. The jail does not accept cash, money orders or checks through the U.S. Postal Service.",
         sourceLabel: "Official commissary page",
         sourceUrl: "https://nemahasoks.gov/jail/commissary-information/"
       },
       {
         title: "Phone and mail",
-        body: "Mail goes to the inmate's full name, C/O Nemaha County Jail, 212 N 6th Street, Seneca, Kansas 66538, with a complete return address. Letters, cards, postcards, and 3x5 or 4x6 photos are allowed; everything except legal mail is opened and inspected. Emails to inmates can be bought through InmateSales.",
+        body: "Mail goes to the inmate's full name, C/O Nemaha County Jail, 212 N 6th Street, Seneca, Kansas 66538, with a complete return address. Letters, cards, postcards, and 3x5 or 4x6 photos are allowed; everything except legal mail is opened and inspected. Emails to inmates can be bought through InmateSales. Mail is handed out Monday through Saturday, with no delivery on Sundays or holidays. A piece without the correct information may be put in the inmate's property or sent back, and mail for someone who has left the jail is returned to the sender. Legal mail is opened in front of the inmate.",
         sourceLabel: "Official inmate mail page",
         sourceUrl: "https://nemahasoks.gov/jail/inmate-mail/"
       },
@@ -3191,6 +3262,12 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The site does not explain how to post bond. Call the Sheriff's Office at 785-336-2311 to ask about a bond amount and how to pay it.",
         sourceLabel: "Official contact page",
         sourceUrl: "https://nemahasoks.gov/contact-us/"
+      },
+      {
+        title: "Court docket",
+        body: "Nemaha County hearing dockets are posted by date range on the 22nd Judicial District's Court Hearings page. On January 2, 2027 the newest one listed was the Nemaha County Docket for November 20, 2026 to December 25, 2026.",
+        sourceLabel: "22nd Judicial District of Kansas: Court Hearings",
+        sourceUrl: "https://districtcourts22jdks.com/court-hearings-2/"
       }
     ],
     faq: [
@@ -3220,7 +3297,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "748 Walnut Gate Road, Russellville, AL 35654",
     phone: "256-332-8425",
     operatedBy: "Franklin County Sheriff's Office",
-    reviewedAt: "November 7, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Franklin County Sheriff's Office runs the Franklin County Detention Center in Russellville, opened in 2008, which holds about 220 people and has on-site medical care. The jail answers at 256-332-8425; the Sheriff's Office is open around the clock at 256-332-8820. Visitors and deposits use the Mike Green Center entrance, the double glass doors of the jail lobby.",
     contactSourceLabel: "Official detention center page",
@@ -3249,6 +3326,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "A bond can be made three ways: pay the full cash amount at the clerk's office in the courthouse and bring the receipt to the jail; use a property bond with a Revenue Commissioner assessment worth at least the bond; or use a bondsman licensed in Franklin County, who takes 10 percent. Every bond also needs a $35 filing fee by money order payable to the Franklin County Circuit Clerk.",
         sourceLabel: "Official detention center page",
         sourceUrl: "https://www.franklinsheriff.org/detention-center"
+      },
+      {
+        title: "Russellville Municipal Court",
+        body: "Traffic citations written by the Russellville Police Department and misdemeanors inside the city limits go to Russellville Municipal Court, 400 N Jackson Ave, Russellville, AL 35653, phone (256) 332-8700. Court is typically held on the first Monday of the month; when that Monday is a holiday it moves to the following Monday. The court accepts cash, money orders and credit cards, and cards carry a 4.5% fee. After hours, a money order can be left in the drop box at the front of the building with the name of the person whose fines are being paid written on it. Payments are also taken online at RMCpayment.com or by phone at (938)200-8055.",
+        sourceLabel: "City of Russellville: Municipal Court",
+        sourceUrl: "https://www.russellvilleal.org/municipal-court"
+      },
+      {
+        title: "Community corrections, probation and victim services",
+        body: "The county's department list gives (256) 332-8856 for Community Corrections and (256) 332-8870 for the District Attorney. The state's community corrections directory places the Franklin County program at 410 North Jackson Avenue in Russellville. State probation and parole officers for the county work from the Russellville Field Office, Byars Building, Suite 8, 501 North Jackson Avenue, phone 256.332.3071, open Monday to Friday from 8:00 a.m. to 5:00 p.m. and closed on state and federal holidays. The Alabama Crime Victims Compensation Commission lists the county's Victim Services Officer at the District Attorney's number, 256-332-8870.",
+        sourceLabel:
+          "Franklin County Commission: Departments; Alabama Bureau of Pardons and Paroles, ADOC and Crime Victims Compensation Commission directories",
+        sourceUrl: "https://franklincountyal.org/departments/"
       }
     ],
     faq: [
@@ -3279,7 +3369,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "301 City Street, Clanton, AL 35045",
     phone: "205-755-1053",
     operatedBy: "Chilton County Sheriff's Office",
-    reviewedAt: "November 7, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Chilton County Sheriff's Office runs the 232-bed Chilton County Jail in Clanton, which holds local, county, and state inmates awaiting trial or serving sentences, with on-site medical, dental, and mental health care. Call the jail at 205-755-1053 with questions; the Sheriff's Office is at 53 Robert Threlkeld Parkway.",
     contactSourceLabel: "Official corrections page",
@@ -3308,6 +3398,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Bonds can be posted three ways: with the Circuit Clerk's Office on the third floor of the courthouse, weekdays 8 a.m. to 5 p.m. (205-755-4275); as a property bond at the jail any time, with property worth three times the bond and two owners for a felony; or through a bonding company approved by the Sheriff. Bonds over $1,000,000 need Circuit Court approval.",
         sourceLabel: "Official corrections page",
         sourceUrl: "https://www.chiltoncountyso.org/corrections"
+      },
+      {
+        title: "Paying court fines and reaching the judges",
+        body: "The county's Circuit Court page gives 205-755-4275 for the circuit judges and the Circuit Clerk, and 205-755-1558 for the district judge. Court fines can be paid online at alapay.com. In person, the Circuit Clerk's Office takes cash, money orders, cashier's checks and credit cards during regular business hours. By mail, a money order or cashier's check made payable to District/Circuit Court goes to the Circuit Clerk's office, P.O. Box 1946, Clanton, AL 35046.",
+        sourceLabel: "Chilton County Commission: Chilton County Circuit Court",
+        sourceUrl: "https://chiltoncounty.org/circuit-court/"
+      },
+      {
+        title: "Probation office, community corrections and the District Attorney",
+        body: "State probation and parole supervision for Chilton County runs from the Clanton Field Office, 232 Town Mart, Clanton, AL 35045, phone 205.280.0914. It is open Monday to Friday from 8:00 a.m. to 5:00 p.m., closes from 12:00 p.m. to 1:00 p.m. for lunch, and is closed on state and federal holidays. The state's community corrections directory lists the Chilton County program at 215 6th Street North, Clanton, phone (205) 280-1030. The District Attorney for the 19th Circuit lists its Clanton office at 500 2nd Ave N, phone 205-755-4242.",
+        sourceLabel:
+          "Alabama Bureau of Pardons and Paroles: Clanton Field Office; ADOC community corrections directory; 19th Circuit District Attorney contact page",
+        sourceUrl: "https://paroles.alabama.gov/locations/clanton-field-office/"
       }
     ],
     faq: [
@@ -3336,7 +3439,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "100 18th St. North, Pell City, AL 35125",
     phone: "205-814-3525",
     operatedBy: "St. Clair County Sheriff's Office",
-    reviewedAt: "December 16, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The St. Clair County Sheriff's Office runs one jail, in Pell City, for people awaiting sentencing and serving sentences. The jail lobby is open around the clock; call the jail at 205-814-3525.",
     contactSourceLabel: "Official corrections page",
@@ -3365,6 +3468,31 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "All bonds are made at the Sheriff's Office, at 48 6th St. in Ashville or 1610 Cogswell Ave. in Pell City. Property bonds are approved by the Sheriff and need two property owners on felony charges; a defendant cannot use their own property.",
         sourceLabel: "Official corrections page",
         sourceUrl: "https://www.stclairsheriff.org/corrections"
+      },
+      {
+        title: "District Attorney offices and victim services",
+        body: "The District Attorney has two offices. The Pell City office, 1815 Cogswell Avenue, Suite 221, phone 205-338-9429, serves the southern part of the county. The Ashville office, P.O. Box 40, Ashville, AL 35953, phone 205-594-2180, serves the northern part. The office says its Victim Service Officers give victims personal assistance throughout the criminal process and that it helps collect restitution.",
+        sourceLabel: "St. Clair County, AL: District Attorney",
+        sourceUrl: "https://www.stclairco.com/160/District-Attorney"
+      },
+      {
+        title: "Community Corrections and Drug Court",
+        body: "St. Clair County Community Corrections, 1815 Cogswell Avenue, Suite B22, Pell City, AL 35125, phone 205-338-5560, runs two programs: Community Corrections and Drug Court. A person enters either one only by a judge's order. People ordered into a program may be required to attend cognitive development or drug treatment classes, complete inpatient rehabilitation, hold a job, obtain a GED and take random drug tests.",
+        sourceLabel: "St. Clair County, AL: Community Corrections",
+        sourceUrl: "https://www.stclairco.com/155/Community-Corrections"
+      },
+      {
+        title: "Pell City Municipal Court",
+        body: "City traffic cases and misdemeanors are heard in Pell City Municipal Court, which meets on Tuesday at 2:00 pm in the Council Chambers at City Hall, 1905 1st Ave N, Pell City, AL 35125. The court office, (205) 338-2244, ext. 113, 114 and 115, is open Monday, Wednesday, Thursday and Friday from 8 a.m. to 5 p.m. On Tuesday the office closes at 12 noon and reopens in the court chamber at 2:00 p.m. Traffic citations may be paid until 5:00 pm at the clerk's office on the ground floor of City Hall, and the payment must be made the day before the case is scheduled to be heard.",
+        sourceLabel: "City of Pell City: Municipal Court",
+        sourceUrl: "https://www.pellcity.gov/court"
+      },
+      {
+        title: "State probation and parole offices",
+        body: "The Alabama Bureau of Pardons and Paroles has two offices for St. Clair County. The Pell City Field Office, 111 20th Street North, phone 205.338.9718, is listed as the main office. The Ashville Field Office is at 35755 US Hwy 231, phone 256.344.9140. Both are open Monday to Friday from 8:00 a.m. to 5:00 p.m. and closed on state and federal holidays.",
+        sourceLabel:
+          "Alabama Bureau of Pardons and Paroles: Pell City Field Office and Ashville Field Office",
+        sourceUrl: "https://paroles.alabama.gov/locations/pell-city-field-office/"
       }
     ],
     faq: [
@@ -3395,7 +3523,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "Scottsboro, AL 35768",
     phone: "256-574-1884",
     operatedBy: "Jackson County Sheriff's Office",
-    reviewedAt: "November 8, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Jackson County Sheriff's Office runs the county jail in Scottsboro, which holds up to 208 people, about 155 on an average day, awaiting trial, waiting for transfer to the Alabama Department of Corrections, or serving sentences under a year. The jail answers at 256-574-1884. The Sheriff's Office, at 102 East Laurel St. in the Jackson County Courthouse, is at 256-574-2610.",
     contactSourceLabel: "Official jail staff page",
@@ -3403,7 +3531,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "All visits are by video. They can be scheduled daily from 9 a.m. to 9 p.m., except Friday, when the hours are 4 to 9 p.m. Schedule at gettingout.com or at the kiosk in the jail lobby. Each inmate gets one free visit every seven days; more can be bought.",
+        body: "All visits are by video. They can be scheduled daily from 9 a.m. to 9 p.m., except Friday, when the hours are 4 to 9 p.m. Schedule at gettingout.com or at the kiosk in the jail lobby. Each inmate gets one free visit every seven days. Additional visits cost $7.50 plus taxes and fees for a 30 minute visit, or $3.75 for a 15 minute visit. The Sheriff's FAQ says visits need to be scheduled 24 hours in advance.",
         sourceLabel: "Official FAQ page",
         sourceUrl: "https://www.jacksoncountysheriffal.org/faqs"
       },
@@ -3424,6 +3552,25 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "A person may be released on their own recognizance, through a private bonding company, on a property bond, or on a cash bond. Cash bonds cannot be paid at the jail; pay them at the Jackson County Clerk's Office or the city that is owed. Call the jail to learn the bond type for a specific person.",
         sourceLabel: "Official FAQ page",
         sourceUrl: "https://www.jacksoncountysheriffal.org/faqs"
+      },
+      {
+        title: "City arrests and Scottsboro Municipal Court",
+        body: "The jail also holds people arrested by city police departments, including Scottsboro, and the Sheriff's FAQ sends a cash bond owed to a city to that municipality. Scottsboro Municipal Court is at 916 S Broad Street, Scottsboro, AL 35768, phone 256-259-2767, open Monday to Friday from 8am to 4:30pm. The court's page has a link for paying a Scottsboro ticket online.",
+        sourceLabel: "City of Scottsboro: Municipal Court",
+        sourceUrl: "https://cityofscottsboro.com/departments/municipal-court/"
+      },
+      {
+        title: "Report copies and protection orders",
+        body: "A copy of an incident report goes only to the person who filed it. Copies are given out at the Sheriff's Office between 8 a.m. and 4:30 p.m., Monday through Friday except state holidays, with photo identification, and there is no fee. Protection from Abuse orders are issued by the Circuit Clerk's Office, where an application packet is filled out. The Sheriff's FAQ names Crisis Services of North AL, 256-574-5826, for help with the packet.",
+        sourceLabel: "Jackson County Sheriff's Office: FAQs",
+        sourceUrl: "https://www.jacksoncountysheriffal.org/faqs"
+      },
+      {
+        title: "Probation, community corrections and victim services",
+        body: "The Scottsboro Field Office of the Alabama Bureau of Pardons and Paroles, 115 West Willow Street, phone 256.999.1099, supervises probation and parole in Jackson County. Its hours are Monday to Friday, 8:00 a.m. to 4:30 p.m., and it is closed on state and federal holidays. The state's community corrections directory lists the Jackson County program at 305 W. Peachtree Street, Scottsboro, phone (256) 259-3570. For crime victims, the Alabama Crime Victims Compensation Commission lists a Victim Services Officer at 256-574-9240, 102 E. Laurel St. Ste 301.",
+        sourceLabel:
+          "Alabama Bureau of Pardons and Paroles: Scottsboro Field Office; ADOC community corrections directory; Crime Victims Compensation Commission",
+        sourceUrl: "https://paroles.alabama.gov/locations/scottsboro-field-office/"
       }
     ],
     faq: [
@@ -3452,7 +3599,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "423 Blount Ave., Guntersville, AL 35976",
     phone: "256-582-2034",
     operatedBy: "Marshall County Sheriff's Office",
-    reviewedAt: "November 8, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Marshall County Sheriff's Office runs the county jail at 423 Blount Ave. in Guntersville, which holds people awaiting sentencing and serving sentences. The Sheriff's Office answers around the clock at 256-582-2034.",
     contactSourceLabel: "Official corrections page",
@@ -3481,6 +3628,25 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Cash bonds are paid in full at the Circuit Clerk's office, weekdays 8 a.m. to 4:30 p.m., and the receipt brought to the Sheriff's Office. Property bond signers are approved by the Sheriff, and most felony bonds need two property owners. Every bond also carries a $35 transmittal fee paid to the Sheriff's Office in exact cash.",
         sourceLabel: "Official corrections page",
         sourceUrl: "https://www.marshallso.org/corrections"
+      },
+      {
+        title: "Court and District Attorney contacts",
+        body: "Marshall County holds court on the second floor of the Guntersville Courthouse and on the ground floor of the Albertville Courthouse. The county's court page lists the District Attorney at (256)582-8113, the District Judge at (256)571-7779 and the Circuit Judge at (256)571-7776. Adult Probation is listed at (256)571-7830.",
+        sourceLabel: "Marshall County Commission: Court Related",
+        sourceUrl: "https://marshallal.gov/courtrelated.html"
+      },
+      {
+        title: "Court Referral testing laboratory",
+        body: "Marshall County Court Referral has its main office and testing laboratory at 109 N. Emmett St., Albertville, AL 35950, phone 256-660-1850; the same number is its color code line. Its site says all testing must be done at the Albertville location. Lab hours are Monday to Friday 8:00 am to 6:00 pm, closed from 12:00 pm to 3:00 pm.",
+        sourceLabel: "Marshall County Court Referral: Contacts",
+        sourceUrl: "https://www.mccrsi.com/?page_id=14"
+      },
+      {
+        title: "Probation offices, community corrections and victim services",
+        body: "State probation and parole officers for Marshall County are in Room BG01 of the Marshall County Courthouse, 424 Blount Avenue, Guntersville (Guntersville Field Office, 256.571.7830). The office lists hours of Monday to Friday 8:00 a.m. to 5:00 p.m. and notes that the courthouse closes at 4:30 p.m. The Bureau also runs the Sand Mountain Day Reporting Center Lite at 5850 US Highway 431, Albertville, phone 256.673.2429. The state's community corrections directory lists the county program at 119 Sand Mountain Dr. Southwest, Albertville, phone (256) 894-9969. The Victim Services Officer in the District Attorney's office is listed at 256-582-8113 ex. 203, 424 Blount Ave., Ste 208.",
+        sourceLabel:
+          "Alabama Bureau of Pardons and Paroles: Guntersville Field Office and Sand Mountain DRC Lite; ADOC community corrections directory; Crime Victims Compensation Commission",
+        sourceUrl: "https://paroles.alabama.gov/locations/guntersville-field-office/"
       }
     ],
     faq: [
@@ -3509,7 +3675,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "842 Industrial Dr., Hamilton, AL 35570",
     phone: "205-921-7433",
     operatedBy: "Marion County Sheriff's Office",
-    reviewedAt: "November 8, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Marion County Sheriff's Office runs the county jail in Hamilton, built in 1979, with the Sheriff's offices in a 2005 addition. The office answers around the clock at 205-921-7433; administrative hours are 8 a.m. to 4:30 p.m. on weekdays.",
     contactSourceLabel: "Official jail page",
@@ -3538,6 +3704,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The site does not explain how to post bond. Call the Sheriff's Office at 205-921-7433, or the courthouse office at 205-921-2101, to ask about a bond.",
         sourceLabel: "Official contact information",
         sourceUrl: "https://www.marionsoal.com/marion-county-sheriffs-office-contact-information"
+      },
+      {
+        title: "Courthouse offices",
+        body: "The Marion County Courthouse, 132 Military St S in Hamilton, is open Monday to Friday, 8am-4:30pm, and its main number is (205) 921-3172. The county lists the District Attorney at 205-921-7403, Probation & Parole at 205-921-2064, Juvenile Probation at 205-921-4562, and Community Corrections at 205-487-0608 in Winfield and 205-921-0628 in Hamilton.",
+        sourceLabel: "Marion County, Alabama: County Courthouse",
+        sourceUrl: "https://www.marioncountyal.org/home/about/county-courthouse/"
+      },
+      {
+        title: "State probation office and victim services",
+        body: "The state probation and parole office for Marion County is Room 310 of the courthouse (Hamilton Field Office, 205.921.2064), open Monday to Friday from 7:00 a.m. to 5:00 p.m. and closed on state and federal holidays. Community corrections is organized by judicial circuit here: the state directory lists one program for the 25th Judicial Circuit, covering Marion and Winston counties, at 1007 U.S. Hwy 43 in Winfield. The Alabama Crime Victims Compensation Commission lists Marion County's Victim Services Officer at 205-921-7403, 132 Military Street.",
+        sourceLabel:
+          "Alabama Bureau of Pardons and Paroles: Hamilton Field Office; ADOC community corrections directory; Crime Victims Compensation Commission",
+        sourceUrl: "https://paroles.alabama.gov/locations/hamilton-field-office/"
       }
     ],
     faq: [
@@ -3567,7 +3746,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "Fort Payne, AL 35968",
     phone: "256-845-3801",
     operatedBy: "DeKalb County Sheriff's Office",
-    reviewedAt: "November 8, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The DeKalb County Sheriff's Office runs the detention center in Fort Payne, which holds about 235 people on an average day, including people awaiting trial, people serving sentences under a year, and federal inmates under a U.S. Marshals contract. The Sheriff's Office is at 2801 Jordan Road SW and answers at 256-845-3801.",
     contactSourceLabel: "Official jail page",
@@ -3596,6 +3775,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "A person may be released on their own recognizance, through a private bonding company, on a property bond, or on a cash bond. The bond required depends on the charge, so call the Detention Center to learn the type for a specific person.",
         sourceLabel: "Official FAQ page",
         sourceUrl: "https://www.dekalbcountysheriff.org/faq"
+      },
+      {
+        title: "Probation, community corrections and victim services",
+        body: "Fort Payne has two Alabama Bureau of Pardons and Paroles offices for DeKalb County: the Fort Payne Field Office at 211 Gault Ave South, phone 256.840.7114, and the Fort Payne Day Reporting Center Lite at 400 Gault Avenue South, phone 256.979.8282. Each is open Monday to Friday from 7:30 a.m. to 4:30 p.m. and closed on state and federal holidays. The state lists the DeKalb County community corrections program at 508-B Glenn Blvd SW, Fort Payne, phone (256) 845-8542. Victim Services Officers in the District Attorney's office are listed at 256-845-8550, DeKalb County Courthouse, 300 Grand Avenue SW, Ste 505.",
+        sourceLabel:
+          "Alabama Bureau of Pardons and Paroles: Fort Payne Field Office and Fort Payne DRC Lite; ADOC community corrections directory; Crime Victims Compensation Commission",
+        sourceUrl: "https://paroles.alabama.gov/locations/fort-payne-field-office/"
       }
     ],
     faq: [
@@ -3623,10 +3809,10 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
   },
   "alabama/mobile-county": {
     facilityName: "Mobile County Metro Jail",
-    address: "450 St. Emmanuel Street, Mobile, AL",
+    address: "450 St. Emanuel Street, Mobile, AL 36603",
     phone: "251-574-6412",
     operatedBy: "Mobile County Sheriff's Office",
-    reviewedAt: "November 13, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Mobile County Sheriff's Office runs Metro Jail, the detention facility for the county and the City of Mobile. It holds an average of about 1,500 people a day in a main jail and a minimum-security barracks. For information about someone held there, the Sheriff's automated line is 251-574-6412; the Sheriff's Office main number is 251-574-2423.",
     contactSourceLabel: "Official Metro Jail page",
@@ -3634,7 +3820,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Personal visits are video visits, registered and scheduled through GettingOut, one day to seven days ahead. Onsite video visits at Metro Jail are free; remote visits run seven days a week. Visitors must be on the inmate's approved list (four at most) and signed in 15 minutes early. Registration is also possible in the Metro Jail lobby at 450 St. Emmanuel Street on weekdays, or by phone at 866-516-0115. Only clergy, medical, and legal visitors meet face to face.",
+        body: "Personal visits are video visits, registered and scheduled through GettingOut, one day to seven days ahead. Onsite video visits at Metro Jail are free; remote visits run seven days a week. Visitors must be on the inmate's approved list (four at most) and signed in 15 minutes early. Registration is also possible in the Metro Jail lobby at 450 St. Emanuel Street on weekdays, or by phone at 866-516-0115. Only clergy, medical, and legal visitors meet face to face.",
         sourceLabel: "Official Metro Jail page",
         sourceUrl: "https://www.mobileso.com/metro-jail-2/"
       },
@@ -3655,6 +3841,33 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's pages do not explain how to post bond. Call the Sheriff's automated line at 251-574-6412 or the Sheriff's Office at 251-574-2423 to ask.",
         sourceLabel: "Official Metro Jail page",
         sourceUrl: "https://www.mobileso.com/metro-jail-2/"
+      },
+      {
+        title: "City of Mobile magistrates at Metro Jail",
+        body: "City of Mobile magistrates work at Mobile Metro Jail, 450 St Emanuel St, 24 hours a day, Monday to Saturday; the city prints their phone numbers as 208-1286 or 208-1287. Magistrates also sit at the Western Administrative Complex, 4851 Museum Drive (Monday 4:30 AM to 2:00 PM, Tuesday to Friday 6:00 AM to 2:00 PM; 208-1282 or 208-1285) and at the Second Precinct, 5441 US-90 #25 (Monday to Friday, 8:00 to 4:30 PM; 208-1283). Municipal Court's policy is that a case will not go beyond arraignment until the complaining party swears to a complaint. The Municipal Court's own number is 251-208-7055.",
+        sourceLabel: "City of Mobile: Municipal Court Magistrates",
+        sourceUrl:
+          "https://www.cityofmobile.gov/government/municipal-courts/municipal-court-magistrates/"
+      },
+      {
+        title: "Municipal Court posted bond ranges (city cases)",
+        body: "Mobile Municipal Court, which handles city cases, posts bond ranges on its site: Class A misdemeanor $300 to $6,000, Class B misdemeanor $300 to $3,000, Class C misdemeanor $300 to $1,000, municipal-ordinance violations $300 to $1,000, and DUI $1,000 to $7,500. These are ranges for Municipal Court cases, and the court says bonds are subject to change based on case information and a defendant's criminal history, so they do not tell you the bond in a particular case. The page covers only Municipal Court; county charges in District or Circuit Court are outside it. The same page lists bonding companies.",
+        sourceLabel: "City of Mobile: Municipal Court Bond Information",
+        sourceUrl:
+          "https://www.cityofmobile.gov/government/municipal-courts/municipal-court-bond-information/"
+      },
+      {
+        title: "Pretrial Services for people who cannot post bond",
+        body: "Mobile Community Corrections Center, 111 Canal Street, Mobile, AL 36603, has a Pretrial Services unit for people who are in jail and unable to post bond. The unit primarily supervises nonviolent people with cases pending before the District Court, Grand Jury or Circuit Court, after a screening, a criminal history check, an interview and a recommendation. The Center lists Pretrial at (251) 574-5665 and its information line at (251) 574-3295. Its fee schedule shows pretrial supervision at $30.00 a month.",
+        sourceLabel: "Mobile Community Corrections Center: Pretrial Services and Intake Unit",
+        sourceUrl: "https://www.mobileccc.gov/programs/pretrial-services-and-intake-unit/"
+      },
+      {
+        title: "State probation offices and victim assistance",
+        body: "The Alabama Bureau of Pardons and Paroles has a Mobile Field Office at 1514 South Broad Street, phone 251.433.0554, open Monday to Friday 7:00 a.m. to 5:00 p.m., and a Mobile Day Reporting Center at 3410 Demetropolis Road, phone 251.957.7699, open Monday to Friday 8:00 a.m. to 5:00 p.m. Both close on state and federal holidays. The District Attorney's Victim Assistance Unit answers at (251) 574-8400, and the state Crime Victims Compensation Commission lists Victim Services Officers in that office at 251-574-8411 and 251-574-5515.",
+        sourceLabel:
+          "Alabama Bureau of Pardons and Paroles: Mobile Field Office and Mobile Day Reporting Center; Mobile County District Attorney: Victim Services; Crime Victims Compensation Commission",
+        sourceUrl: "https://paroles.alabama.gov/locations/mobile-field-office"
       }
     ],
     faq: [
@@ -3684,7 +3897,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "Sheriff's Office: 8955 U.S. Highway 231, Wetumpka, AL 36092",
     phone: "334-567-5441",
     operatedBy: "Elmore County Sheriff's Office",
-    reviewedAt: "November 15, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Elmore County Sheriff's Office runs the county jail, which holds municipal and county inmates and people waiting for transfer to the Alabama Department of Corrections. The jail operates around the clock and can be reached at 334-567-5441; the Sheriff's Office main line is 334-567-5546.",
     contactSourceLabel: "Official jail page",
@@ -3713,6 +3926,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's jail page does not explain how to post bond. Call the jail at 334-567-5441 to ask.",
         sourceLabel: "Official jail page",
         sourceUrl: "https://www.elmoreso.com/jail"
+      },
+      {
+        title: "Probation office, community corrections and victim services",
+        body: "The state probation and parole office for Elmore County is in Room 173 of the Elmore County Judicial Building, 8935 US Highway 231, Wetumpka (Wetumpka Field Office, 334.567.4367). It is open Monday to Friday from 8:00 a.m. to 4:30 p.m. and closes for lunch from 12:00 p.m. to 1:00 p.m. Elmore shares a community corrections program with Autauga County; the state directory lists it at 5771 Airport Road, Coosada, AL 36020, phone (334) 285-9757. The District Attorney's Wetumpka office and the Victim Services Officer listed by the Alabama Crime Victims Compensation Commission share one number, 334-567-2237.",
+        sourceLabel:
+          "Alabama Bureau of Pardons and Paroles: Wetumpka Field Office; ADOC community corrections directory; Crime Victims Compensation Commission; 19th Circuit District Attorney contact page",
+        sourceUrl: "https://paroles.alabama.gov/locations/wetumpka-field-office/"
       }
     ],
     faq: [
@@ -3741,7 +3961,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "110 Cedar Bluff Road, Centre, AL 35960",
     phone: "256-927-6435",
     operatedBy: "Cherokee County Sheriff's Office",
-    reviewedAt: "November 15, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Cherokee County Sheriff's Office runs the Detention Center at 110 Cedar Bluff Road in Centre. Opened in 1996 and renovated in 2004, it holds adult men and women for the county, its towns, the state, and the U.S. Marshals Service.",
     contactSourceLabel: "Official Detention Center page",
@@ -3770,6 +3990,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The jail takes property bonds (two signers, each with unmortgaged property equal to the bond), cash bonds paid in full at the Circuit Clerk's Office or through Cash Bond Online (1-888-726-6301), and bonds from bonding companies licensed in Cherokee County. Bonds can be made any time except 5-7 a.m., 11 a.m.-1 p.m., and 5-7 p.m. People with a zero bond leave only by court order or after fines are paid at the Circuit Clerk's Office (256-927-3637).",
         sourceLabel: "Official Detention Center page",
         sourceUrl: "https://www.cherokeecountyalsheriff.com/detention-facility"
+      },
+      {
+        title: "Centre Municipal Court dates for 2027",
+        body: "Centre Municipal Court hears traffic citations, non-traffic misdemeanor cases and city ordinance violations from the City of Centre or its police jurisdiction. Court is held at the Centre Police Dept, 999 W. Main St, Centre, AL 35960, with initial appearances set at 9:00 a.m. The city describes court as held on the first Friday of the month, and the court's 2027 order sets these dates: January 8, February 5, March 5, April 9, May 7, June 4, July 9, August 6, September 10, October 8, November 5 and December 10. Payment reviews, trials and other hearings are generally set at 3:00 pm on the Wednesday before each Friday date. The court office is in City Hall, 350 East Main Street, phone 256-927-2419, open Monday to Friday from 8:00 a.m. to 4:00 p.m. and closed for lunch from 12:00 to 1:00 p.m. It accepts cash, checks, money orders and debit or credit cards; the online portal at centreal.govtportal.com accepts only traffic and adjudicated cases.",
+        sourceLabel: "City of Centre: Municipal Court",
+        sourceUrl: "https://centreal.gov/departments/municipal-court/"
+      },
+      {
+        title: "Probation office and victim services",
+        body: "Probation and parole in Cherokee County is supervised from the Centre Field Office of the Alabama Bureau of Pardons and Paroles, 203 South River Street, Centre, AL 35960, phone 256.927.5693, open Monday to Friday from 8:00 a.m. to 5:00 p.m. The state's community corrections directory lists the Cherokee County program at 201 South River St., Centre, with the phone number (256) 845-8542. Cherokee has no page of its own on the Alabama Crime Victims Compensation Commission site; the Commission's DeKalb County page lists a Victim Services Officer whose area is DeKalb and Cherokee at 256-845-8550.",
+        sourceLabel:
+          "Alabama Bureau of Pardons and Paroles: Centre Field Office; ADOC community corrections directory; Crime Victims Compensation Commission: DeKalb County Resources",
+        sourceUrl: "https://paroles.alabama.gov/locations/centre-field-office/"
       }
     ],
     faq: [
@@ -3800,7 +4033,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "107 W. 4th Street, Tuscumbia, AL 35674",
     phone: "256-386-8551",
     operatedBy: "Colbert County Sheriff's Office",
-    reviewedAt: "November 17, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Colbert County Sheriff's Office runs the Colbert County Jail in Tuscumbia, built in 1962 to hold 62 people. Men are held at the county jail; women are held at the Tuscumbia City Jail and follow that jail's rules.",
     contactSourceLabel: "Official jail page",
@@ -3829,6 +4062,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Cash and property bonds are made at the jail Monday to Friday, 8 a.m. to 4 p.m.; bondsmen must be licensed in Colbert County. Every bond needs a $35 money order filing fee payable to the Colbert County Circuit Clerk. For bond questions, call the jail at 256-386-8551.",
         sourceLabel: "Official jail page",
         sourceUrl: "https://www.colbertsheriff.net/jail"
+      },
+      {
+        title: "Community Corrections and court referral",
+        body: "Colbert County Community Corrections, 108 N Water St, Tuscumbia, AL 35674, is the Court Referral Officer Program and Community Corrections office for the Circuit, District and Municipal courts in the county. It also offers ankle monitoring, drug court, drug screening, anger management classes, defensive driving courses and the Change Class Program. The office is open Monday to Thursday from 7:00 a.m. to 4:00 p.m. and Friday from 8:00 a.m. to 4:00 p.m., and it closes every day between 11:30 a.m. and 1:00 p.m. for lunch. The state's community corrections directory gives its phone as (256) 381-3630.",
+        sourceLabel: "Colbert County Community Corrections: home page",
+        sourceUrl: "https://colbertcc.org/"
+      },
+      {
+        title: "Probation office and victim services",
+        body: "People on state probation or parole in Colbert County report to the Sheffield Field Office, 707 East 2nd Street, Suite G, Sheffield, AL 35660, phone 256.389.9249. The office is open Monday to Friday from 8:00 a.m. to 4:30 p.m. and is closed on state and federal holidays. The District Attorney's Victim Services Officer is listed by the Alabama Crime Victims Compensation Commission at 256-386-8520, 201 N. Main Street.",
+        sourceLabel:
+          "Alabama Bureau of Pardons and Paroles: Sheffield Field Office; Crime Victims Compensation Commission: Colbert County Resources",
+        sourceUrl: "https://paroles.alabama.gov/locations/sheffield-field-office/"
       }
     ],
     faq: [
@@ -3857,7 +4103,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "188 Cemetery Street, Carrollton, AL 35447",
     phone: "205-367-2000",
     operatedBy: "Pickens County Sheriff's Office",
-    reviewedAt: "November 20, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Pickens County Sheriff's Office runs the county jail at 188 Cemetery Street in Carrollton. The Sheriff's Office answers 205-367-2000 around the clock; visit appointments go through 205-367-2006.",
     contactSourceLabel: "Official jail page",
@@ -3886,6 +4132,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's site does not explain how to post bond. Call the jail at 205-367-2000.",
         sourceLabel: "Official jail page",
         sourceUrl: "https://www.pcsoal.org/jail"
+      },
+      {
+        title: "Probation office, District Attorney and victim services",
+        body: "The Carrollton Field Office of the Alabama Bureau of Pardons and Paroles, 155 Reform Street, Carrollton, AL 35447 (mail: PO Box 81), phone 205.710.6659, is open Monday to Friday from 7:00 a.m. to 4:30 p.m. Pickens is part of the 24th Judicial Circuit with Fayette and Lamar counties. The circuit's community corrections program is listed at 106 Columbus Street E., Fayette, AL 35555, phone (205) 932-5624, and the District Attorney's Victim Services line for the circuit is 205-932-6349. The District Attorney's Restitution Recovery unit, which collects restitution owed to victims by convicted offenders, is at 205-367-9917.",
+        sourceLabel:
+          "Alabama Bureau of Pardons and Paroles: Carrollton Field Office; ADOC community corrections directory; District Attorney, 24th Judicial Circuit",
+        sourceUrl: "https://paroles.alabama.gov/locations/carrollton-field-office/"
       }
     ],
     faq: [
@@ -3916,7 +4169,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "40 Sheriff Circle, DeFuniak Springs, FL 32433",
     phone: "850-892-8196",
     operatedBy: "Walton County Sheriff's Office",
-    reviewedAt: "November 16, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Walton County Sheriff's Office runs the Walton County Jail in DeFuniak Springs, an accredited 596-bed jail for men and women with an average of about 500 people held. The jail offers GED, trade, and treatment programs.",
     contactSourceLabel: "Official jail page",
@@ -3924,7 +4177,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Visits are by video, on-site or remote (remote visits are paid by the visitor). On-site video visits run 8:00 to 11:45 a.m. and 1:00 to 4:30 p.m., seven days a week. Contact visits are not allowed except in rare cases with prior approval. Former inmates cannot visit until 60 days after release.",
+        body: "Visits are by video, on-site or remote (remote visits are paid by the visitor). On-site video visits run 8:00 to 11:45 a.m. and 1:00 to 4:30 p.m., seven days a week. Contact visits are not allowed except in rare cases with prior approval. Former inmates cannot visit until 60 days after release. One free 15-minute phone call is provided each week when a visitor comes on-site. On-site visitors must wear a shirt and shoes; shorts above mid-thigh and skirts or dresses above the knee are not allowed. Special visit requests go through the Captain or Major.",
         sourceLabel: "Official inmate handbook",
         sourceUrl: "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf"
       },
@@ -3936,15 +4189,39 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Calls, messages, and video run through GettingOut by Telmate, and you must verify your identity before you can communicate. Only inmates can place calls. Personal mail goes to Walton County Jail, Florida, inmate name and booking number, PO Box 247, Phoenix, MD 21131; it is scanned and shown on tablets. Legal mail goes to 40 Sheriff Circle, DeFuniak Springs, FL 32433.",
+        body: "Calls, messages, and video run through GettingOut by Telmate, and you must verify your identity before you can communicate. Only inmates can place calls. Personal mail goes to Walton County Jail, Florida, inmate name and booking number, PO Box 247, Phoenix, MD 21131; it is scanned and shown on tablets. Legal mail goes to 40 Sheriff Circle, DeFuniak Springs, FL 32433. To leave an inmate a voicemail of up to 3 minutes, call 1-866-516-0115 and select option 4. To stop calls from an inmate, call the same number from the phone you want blocked and select option 5. When an inmate with no funds calls a number for the first time, the call is free for a brief period, often less than a minute. Questions about remote video visits go to (866) 516-0115, option 2.",
         sourceLabel: "Official inmate communications page",
         sourceUrl: "https://waltonso.org/inmate-calling/"
       },
       {
         title: "Bail and court records",
-        body: "The jail accepts bail bonds only from the bondsmen on the Sheriff's approved list; anyone else must bring a certified power of attorney filed with the Walton County Clerk of Court, a valid driver's license, a Florida bail bond license, and full business details.",
+        body: "The jail accepts bail bonds only from the bondsmen on the Sheriff's approved list; anyone else must bring a certified power of attorney filed with the Walton County Clerk of Court, a valid driver's license, a Florida bail bond license, and full business details. For cash bonds, the same page lists Cash Bonds Online at 1-888-726-6301 or cashbondsonline.com and says to specify Walton County Jail, Florida.",
         sourceLabel: "Official bail bonds page",
         sourceUrl: "https://waltonso.org/bail-bonds/"
+      },
+      {
+        title: "Fees charged to an inmate's account",
+        body: "The jail takes its fees out of the inmate's account the same way commissary purchases are deducted. Booking brings a $20.00 initial subsistence fee, and a $2.00 subsistence fee is charged daily. The handbook says no subsistence fees are charged for inmate workers, federal inmates with no local charges, juveniles, overnight holds or weekenders. Medical fees apply whether or not the inmate asked for the visit: sick call $10.00, nurse visit $10.00, staff doctor visit $20.00, prescriptions $5.00 each, emergency dentist $20.00, lab work $10.00, X-ray or scans $50.00, outside doctor $75.00, psychologist $75.00, emergency room visit $125.00, outpatient care $175.00 and hospital inpatient $250.00. The required 14-day health appraisal is free, and the handbook states that all inmates get necessary medical care regardless of ability to pay. Haircuts are $3.00 and copies $0.15 per page.",
+        sourceLabel: "Walton County Sheriff's Office: Inmate Handbook (PDF, updated February 2026)",
+        sourceUrl: "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf"
+      },
+      {
+        title: "Lobby kiosk, money orders and debts",
+        body: "The inmate handbook lists ways to add money besides the online deposit site. The kiosk in the jail lobby takes cash and debit cards, and Customer Care takes deposits by phone at 1-800-673-7335. A money order can be mailed to the inmate in an envelope with the inmate ID number and the words attention inmate welfare printed on the front, or delivered to the front desk during normal business hours. The sender must sign the money order, and it has to be received the working day before the commissary order day for the money to be usable that week. Cash and payroll checks are not accepted. A percentage of every deposit is applied to any debt the inmate owes the jail, and 50% of the money a person has at booking is deducted when there is debt from a previous booking. Inmates may spend up to $150 a week on food and $150 a week on hygiene items. Inmate funds are not paid out to family members, but they can be used for court or bond payments.",
+        sourceLabel: "Walton County Sheriff's Office: Inmate Handbook (PDF, updated February 2026)",
+        sourceUrl: "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf"
+      },
+      {
+        title: "Property pickup and money at release",
+        body: "An inmate who wants to release property to someone outside must release all of it, except the clothing needed at release, on a signed Property Release Form. The person collecting it has to call the jail to schedule a time, Monday through Friday between 8 AM and 4 PM, then show a valid ID and sign. Property not picked up within 60 days of release is disposed of. Someone sentenced to state prison must arrange a pickup before transport, or the property goes with them to prison. At release the jail issues a debit card for the money left in the account after any debt is taken out; for a transfer to another facility it sends an agency check with the inmate.",
+        sourceLabel: "Walton County Sheriff's Office: Inmate Handbook (PDF, updated February 2026)",
+        sourceUrl: "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf"
+      },
+      {
+        title: "Victim advocate and custody notices",
+        body: "The Sheriff's victims' rights page lists the Sheriff's Office Victim Advocate at (850) 951-4952 and the State Attorney's Office in DeFuniak Springs at (850) 892-8080. The same list gives VINE, the custody notification service, at vinelink.com or 1-877-846-3435.",
+        sourceLabel: "Walton County Sheriff's Office: Victims' Rights",
+        sourceUrl: "https://waltonso.org/victims-rights/"
       }
     ],
     faq: [
@@ -4864,7 +5141,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "4700 East Filager Road, Batavia, OH 45103",
     phone: "513-732-7500",
     operatedBy: "Clermont County Sheriff's Office",
-    reviewedAt: "December 6, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Clermont County Sheriff's Office runs the county jail at 4700 East Filager Road in Batavia, next to the Municipal Courthouse and the Sheriff's Office. The jail answers at 513-732-7500.",
     contactSourceLabel: "Official Corrections FAQ",
@@ -4878,21 +5155,46 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Money and commissary",
-        body: "Jail staff cannot take money or money orders for inmates. Money can be added online at accesscorrections.com, by phone to Access Corrections at 1-866-345-1884, at the cash or card kiosk in the jail's main lobby, or by a USPS money order made out to Clermont County Jail with the inmate's name on it. The account pays for snacks, phone cards, and magazines; the jail supplies basic needs.",
+        body: "Jail staff cannot take money or money orders for inmates. Money can be added online at accesscorrections.com, by phone to Access Corrections at 1-866-345-1884, at the cash or card kiosk in the jail's main lobby, or by a money order sent through the U.S. Postal Service to the inmate in care of the Clermont County Jail, with the inmate's name written on the money order. The FAQ does not say who the money order should be made payable to. The account pays for snacks, phone cards, and magazines; the jail supplies basic needs. The only items the jail accepts for an inmate are medically necessary devices such as prosthetics, contact lenses and glasses. People being sent to a state institution generally cannot take personal property with them and may call family to pick it up.",
         sourceLabel: "Official Corrections FAQ",
         sourceUrl: "https://clermontsheriff.org/corrections-frequently-asked-questions"
       },
       {
         title: "Phone and mail",
-        body: "Letters from family and friends go to the inmate's name and ID, Clermont County Jail, OH, PO Box 76550, Highland Heights, KY 41076. Legal mail and money orders go to the inmate's name and ID, Clermont County Jail, 4700 Filager Rd, Batavia, OH 45103. Every letter must have a return address.",
+        body: "Letters from family and friends go to the inmate's name and ID, Clermont County Jail, OH, PO Box 76550, Highland Heights, KY 41076. Legal mail and money orders go to the inmate's name and ID, Clermont County Jail, 4700 Filager Rd, Batavia, OH 45103. Every letter must have a return address. An inmate gets two free local phone calls at booking. The FAQ's rate table lists local calls at 0.10 per minute on a prepaid card or a 2.00 flat rate for direct pay or collect, and state-to-state calls at 0.20 per minute prepaid or direct pay and 0.25 per minute collect. You can buy an inmate a $5, $10 or $20 phone card at the kiosk in the jail's South Lobby, or set up a direct pay account at inmatesales.com. Staff pass a phone message to an inmate only for a verifiable family emergency. To block calls to your number, or for a billing problem, the FAQ names Combined Public Communications at 859-441-5554.",
         sourceLabel: "Official Corrections FAQ",
         sourceUrl: "https://clermontsheriff.org/corrections-frequently-asked-questions"
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's FAQ does not explain how to post bond; it points to the jail inmate search and the Clerk of Courts for case and bond information. Call the jail at 513-732-7500 before going.",
+        body: "The Sheriff's FAQ does not explain how to post bond; it points to the jail inmate search and to the Common Pleas and Municipal Clerks of Court for charges, court dates and bond amounts. To be told when someone is released, the FAQ gives VINE at 800-770-0192 or vinelink.com.",
         sourceLabel: "Official Corrections FAQ",
         sourceUrl: "https://clermontsheriff.org/corrections-frequently-asked-questions"
+      },
+      {
+        title: "Where bond is posted",
+        body: "The Clermont County Municipal Clerk of Court's Traffic & Criminal office is at 4430 State Route 222, Batavia, Ohio 45103. Its posted bond posting hours are Monday - Friday 8:00am - 4:30pm and Saturday & Sunday 7:00am - 4:00pm. In the office the Clerk takes credit card, cash, check and money order, with checks and money orders made payable to Clermont County Municipal Court. The Clerk's phone directory lists a Bond Information Line at 513-732-8006 and the Traffic/Criminal desk at 513-732-7290.",
+        sourceLabel:
+          "Clermont County Municipal Clerk of Court: Locations and Hours; Phone Directory; Criminal Division",
+        sourceUrl: "https://municipalclerk.clermontcountyohio.gov/locations/"
+      },
+      {
+        title: "Municipal Court",
+        body: "Clermont County Municipal Court has jurisdiction over traffic and non-traffic misdemeanors and holds preliminary hearings in felony cases. Its Traffic & Criminal clerk's office is open Monday - Friday 8:00am - 4:30pm, excluding observed holidays.",
+        sourceLabel: "Clermont County Municipal Clerk of Court",
+        sourceUrl: "https://municipalclerk.clermontcountyohio.gov/"
+      },
+      {
+        title: "Common Pleas Clerk of Courts",
+        body: "Criminal cases in Common Pleas Court are kept by the Clerk's General Division (Civil & Criminal) in the Common Pleas Courthouse, 270 East Main Street, Batavia, Ohio 45103. Its hours are Monday - Friday, 7:30am - 4:00pm, excluding observed holidays.",
+        sourceLabel: "Clermont County Common Pleas Clerk of Courts: Locations and Hours",
+        sourceUrl: "https://commonpleasclerk.clermontcountyohio.gov/locations/"
+      },
+      {
+        title: "Public defender",
+        body: "The Clermont County Public Defender's Office is at 302 E. Main St., Batavia, Ohio 45103, 513-732-7223. Apply at the 302 Main Street office for felony, juvenile and contempt cases, or at its Municipal Court office for misdemeanors; eligibility is decided from a Financial Disclosure Form. The office tells people not to wait until the court date to apply. It also says that after an arrest the initial appearance takes place within 48 hours.",
+        sourceLabel: "Clermont County Public Defender",
+        sourceUrl: "https://publicdefender.clermontcountyohio.gov/"
       }
     ],
     faq: [
@@ -4910,6 +5212,11 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         question: "How do I put money on a Clermont County inmate's account?",
         answer:
           "Online at accesscorrections.com, by phone at 1-866-345-1884, at the jail lobby kiosk, or by USPS money order."
+      },
+      {
+        question: "What do the bond types mean in Clermont County?",
+        answer:
+          "The Clermont County Public Defender explains them this way. An O.R. bond means release without paying money, though a cosigner may be required. A 10% bond is met by posting 10% of the bond amount. A cash, professional or real estate bond requires the entire amount, a bondsman, or Clermont County real estate with equity of twice the bond amount."
       }
     ]
   },
@@ -4918,7 +5225,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "Sheriff's Office: 155 E Main St., Newark, OH 43055",
     phone: "740-670-5501",
     operatedBy: "Licking County Sheriff's Office",
-    reviewedAt: "December 6, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Licking County Sheriff's Office runs the Licking County Justice Center in Newark. The Sheriff's pages give the office address, 155 E Main St., but not a separate street address for the jail. The Justice Center answers questions at 740-670-5501.",
     contactSourceLabel: "Official Jail Inmate Information page",
@@ -4926,7 +5233,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Family and friends visit by video. Register for free at icsolutions.com and choose Register for Visitation; only the main visitor has to register. Visits last 30 minutes, are booked at least 12 hours and up to two weeks ahead, and run every day from 8:15 to 10:45 a.m., 11:15 a.m. to 3:45 p.m., 4:15 to 5:15 p.m., and 5:45 to 10 p.m. Attorneys with a current Bar ID can visit in person every day during set hours.",
+        body: "Family and friends visit by video. Register for free at icsolutions.com and choose Register for Visitation; only the main visitor has to register. Visits last 30 minutes, are booked at least 12 hours and up to two weeks ahead, and run every day from 8:15 to 10:45 a.m., 11:15 a.m. to 3:45 p.m., 4:15 to 5:15 p.m., and 5:45 to 10 p.m. Attorneys with a current Bar ID can visit clients 7 days a week, only during these hours: 6:00 AM - 7:45 AM, 8:15 AM - 10:30 AM, 11:30 AM - 3:45 PM and 5:30 PM - 10:30 PM. Two adults and two children can visit at one time, and children of every age count toward that total. Minors 16 and over may register and visit by themselves. A visit is marked missed once a visitor or inmate is 25 minutes late, and arriving late does not restart the 30 minutes.",
         sourceLabel: "Official Jail Inmate Information page",
         sourceUrl: "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm"
       },
@@ -4938,7 +5245,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Personal mail goes to Smart Communications / Licking Co Jus Ctr, the inmate's name and booking ID, PO Box 9160, Seminole, FL 33775-9137. The inmate's name and booking number must be on the envelope, and the sender's full name and address are required. Cards and photos up to 5 by 7 inches are allowed; packages, cash, checks, and books are not. Legal mail and court papers go to the facility directly.",
+        body: "Personal mail goes to Smart Communications / Licking Co Jus Ctr, the inmate's name and booking ID, PO Box 9160, Seminole, FL 33775-9137. The inmate's name and booking number must be on the envelope, and the sender's full name and address are required. Cards and photos up to 5 by 7 inches are allowed; packages, cash, checks, and books are not. Legal mail and court papers go to the facility directly. Family and friends can leave an inmate a 30 second voice mail for $1.00 by calling (740) 870-0707; it takes a prepaid account with available funds and the inmate's ID number. Inmates without funds can still call collect, and the jail does not take messages for inmates. Senders can open a free MailGuard Tracker account at smartjailmail.com to see delivery status and get a notice if mail is rejected. Every Saturday the vendor gives each inmate one free outgoing and one free incoming electronic message. After release, a person can log in at smartinmate.com with their inmate number and password to download their photos, messages and postal mail for free. Incoming mail without a return address is returned to the post office.",
         sourceLabel: "Official Jail Inmate Information page",
         sourceUrl: "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm"
       },
@@ -4947,6 +5254,30 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The inmate list shows bond amounts inside each charge's court notes, but the Sheriff's page does not explain how to post bond. Call the Justice Center at 740-670-5501 to ask.",
         sourceLabel: "Official Jail Inmate Information page",
         sourceUrl: "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm"
+      },
+      {
+        title: "Medical care",
+        body: "The Sheriff's page says no inmate is denied medical, dental or mental health services because of inability to pay. Inmates get a physical and mental health assessment within 14 days of incarceration; a dentist is in-house every 2 weeks and a psychiatrist every week.",
+        sourceLabel: "Licking County Sheriff's Office: Jail Inmate Information",
+        sourceUrl: "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm"
+      },
+      {
+        title: "Licking County Municipal Court",
+        body: "Licking County Municipal Court, in Newark, serves all of Licking County and has jurisdiction over traffic offenses and misdemeanor criminal cases. Its Clerk of Courts is at 40 West Main Street, 3rd Floor, Newark, Ohio 43055, phone (740) 670-7800, open Mon - Fri 8:00 AM to 4:30 PM and closed daily noon to 1:00 PM. The court's page has a Records Search/Online Payments link, live YouTube links for its courtrooms, and criminal forms that include a Court Appointed Attorney Form (Affidavit of Indigency) and a Lost Bond Receipt Affidavit.",
+        sourceLabel: "City of Newark: Licking County Municipal Court",
+        sourceUrl: "https://www.newarkohio.gov/licking-county-municipal-court/"
+      },
+      {
+        title: "Common Pleas Clerk of Courts",
+        body: "The Common Pleas Clerk of Courts' General Division, in the main courthouse on the square, handles civil and criminal cases. The Clerk lists its civil and criminal office at 1 Courthouse Square, Newark, OH 43055, phone 740-670-5791, hours 8:00 - 4:30, Monday through Friday. Court records are searched through the Common Pleas Case Records Search on the Clerk's site, and court costs billed in a case can be paid in person, by mailed check or money order, or online.",
+        sourceLabel: "Licking County Clerk of Courts",
+        sourceUrl: "https://lickingcounty.gov/depts/clerk/"
+      },
+      {
+        title: "Victim advocate and records lines",
+        body: "The Sheriff's Office lists a Victim Advocate at (740) 670-5545 and its Civil/Records Division at (740) 670-5541.",
+        sourceLabel: "Licking County Sheriff's Office",
+        sourceUrl: "https://lickingcounty.gov/depts/sheriff/default.htm"
       }
     ],
     faq: [
@@ -4972,7 +5303,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "104 East Erie Street, Painesville, OH 44077",
     phone: "440-350-5601",
     operatedBy: "Lake County Sheriff's Office",
-    reviewedAt: "December 6, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Lake County Sheriff's Office Corrections Division runs the Lake County Adult Detention Facility, a five-story brick building at 104 East Erie Street in Painesville that opened in January 1990. The Corrections Division answers at 440-350-5601; questions about a bond go to 440-350-5602.",
     contactSourceLabel: "Official Corrections Division page",
@@ -5004,6 +5335,31 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         sourceLabel: "Official jail FAQ",
         sourceUrl:
           "https://wpassets.lakecountyohio.gov/wp-content/uploads/sites/46/2023/01/30151009/2023-Jails-Most-Frequently-Asked-Questions.pdf"
+      },
+      {
+        title: "Posting bond at Painesville Municipal Court",
+        body: "Painesville Municipal Court, 7 Richmond Street, Painesville, OH 44077, posts bond posting hours of Monday, Tuesday, Wednesday 8:00 am - 4:00 pm and Thursday and Friday 8:00 am - 3:30 pm; the bond desk number is (440) 392-5901. Accepted forms of payment are cash, cashier's check, debit, money order or credit card, and picture identification is required to post in your own name. A bond posted in your name comes back as a check at the end of the case, less 10% and state fees; the court's example is a $5000 bond with a 10% option plus $64 state fees, where you post $564 and $450 is returned. If you owe the court money on a case of your own, the bond is applied to that balance first. A bond posted in the defendant's name is applied to fines and costs before anything is refunded. If the defendant misses a hearing or breaks bond conditions, the bond is forfeited and the person who posted it in their own name is liable for the balance. To collect a refund, bring the original bond receipt and picture identification. If the case is bound over, the money moves to the Lake County Court of Common Pleas.",
+        sourceLabel: "Painesville Municipal Court: Bond Posting Information (PDF, 5/25)",
+        sourceUrl: "https://painesvillemunicipalcourt-ohio.gov/pdf/bondPosting-20250512.pdf"
+      },
+      {
+        title: "Painesville Municipal Court and its misdemeanor bond schedule",
+        body: "Painesville Municipal Court handles misdemeanors, traffic and ordinance violations and preliminary hearings in felony cases for Concord Township, Fairport Harbor Village, Grand River Village, Leroy Township, Madison Township, Madison Village, North Perry Village, Painesville City, Painesville Township, Perry Township and Perry Village. Its criminal and traffic number is (440) 392-5900. The bond schedule on the court's site, which shows no effective date, lists non-traffic misdemeanors for Ohio residents from $1,500 - 10% for a minor misdemeanor to $5,000 - 10% for a first or second degree misdemeanor, plus state fees, with higher amounts for non-Ohio residents. The schedule says any bond may instead be personal recognizance at the discretion of the arresting authority, and a judge can set a different bond in a given case.",
+        sourceLabel: "Painesville Municipal Court: About the Court; Bond Schedule",
+        sourceUrl: "https://painesvillemunicipalcourt-ohio.gov/bond.php"
+      },
+      {
+        title: "Willoughby Municipal Court",
+        body: "Willoughby Municipal Court, 4000 Erie Street, Willoughby, OH 44094, phone 440-953-4150, tries misdemeanors, ordinance violations and traffic cases for the cities of Eastlake, Kirtland, Wickliffe, Willoughby, Willoughby Hills and Willowick and the villages of Kirtland Hills, Lakeline, Timberlake and Waite Hill. It is open Monday - Friday, 8:00 a.m. - 4:30 p.m.",
+        sourceLabel: "Willoughby Municipal Court",
+        sourceUrl: "https://www.willoughbycourt.com/"
+      },
+      {
+        title: "Public defender",
+        body: "Painesville Municipal Court's Financial Disclosure Form is the application for a public defender there. The instructions state a $25 application fee, say a Court Deputy Clerk reviews the form, and ask applicants to wait 3 business days before calling the Public Defender's office. They give the Lake County Public Defender as 100 W. Erie Street, Painesville, OH 44077, (440) 350-3200.",
+        sourceLabel: "Painesville Municipal Court: Financial Disclosure Form instructions (PDF)",
+        sourceUrl:
+          "https://painesvillemunicipalcourt-ohio.gov/pdf/financialDisclosureInstructions-20250219.pdf"
       }
     ],
     faq: [
@@ -5087,7 +5443,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "11540 Upper Gilchrist Road, Mount Vernon, OH 43050",
     phone: "740-399-3940",
     operatedBy: "Knox County Sheriff's Office",
-    reviewedAt: "December 7, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Knox County Sheriff's Office Jail Division runs the Knox County Jail at 11540 Upper Gilchrist Road in Mount Vernon. The jail answers at 740-399-3940.",
     contactSourceLabel: "Official Jail Division page",
@@ -5116,6 +5472,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Jail Division page does not explain how to post bond. Call the jail at 740-399-3940 to ask.",
         sourceLabel: "Official Jail Division page",
         sourceUrl: "https://www.co.knox.oh.us/327/Jail-Division"
+      },
+      {
+        title: "Mount Vernon Municipal Court",
+        body: "Misdemeanor and traffic cases from anywhere in Knox County go to the Criminal and Traffic Division of Mount Vernon Municipal Court, which also holds bond and preliminary hearings for felony cases. The court is at 5 North Gay Street, Third Floor, Mount Vernon, OH 43050, phone 740-393-9510. The Clerk of Court's office is open Monday through Friday, 8 am to 4 pm, closed all federal holidays, and takes payments there by credit card, cash, check or money order.",
+        sourceLabel: "Mount Vernon Municipal Court: Criminal & Traffic Division; Clerk of Court",
+        sourceUrl: "https://www.mountvernonmunicipalcourt.org/168/Criminal-Traffic-Division"
+      },
+      {
+        title: "Misdemeanor bail schedule",
+        body: "Mount Vernon Municipal Court's bail schedule for misdemeanor charges, effective 06/01/26, opens with the statement that personal recognizance is the rule. Its table of amounts for Knox County residents runs from $250.00 for an M4 to $1,000.00 for an M1, with higher figures for people from out of county or out of state. Domestic violence and protection order charges are handled separately: where the schedule's listed risk factors apply, the person is held with no bond if the court will be open again within two court days. The jail administrator may also hold someone for a bond hearing, for instance after a history of failing to appear. These are schedule amounts for the time before a hearing, and the judge can set a different bond.",
+        sourceLabel: "Mount Vernon Municipal Court: Bail Schedule (eff. 06/01/26) (PDF)",
+        sourceUrl:
+          "https://www.mountvernonmunicipalcourt.org/DocumentCenter/View/191/Mount-Vernon-Municipal-Court-Bail-Schedule-6126-PDF"
       }
     ],
     faq: [
@@ -5140,7 +5509,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "Sheriff's Office: 1205 East Main Street, Ashland, OH 44805",
     phone: "419-281-9009",
     operatedBy: "Ashland County Sheriff's Office",
-    reviewedAt: "December 7, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Ashland County Sheriff's Office Corrections Division runs the Ashland County Jail, the only full-service jail in the county, which opened in 2001 with room for 127 people. The Sheriff's page gives the office address, 1205 East Main Street, but not a separate jail address. Corrections answers around the clock at 419-281-9009.",
     contactSourceLabel: "Official Corrections page",
@@ -5148,19 +5517,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Visits are by video through ICSolutions and last 30 minutes. Visitors register at icsolutions.com and schedule at least 24 hours and up to two weeks ahead. Off-site visits from home cost $10; visits on the two kiosks at the Sheriff's Office are free. Minors stay with the adult visitor, though visitors 16 and older may register on their own.",
+        body: "Visits are by video through ICSolutions and last 30 minutes. Visitors register at icsolutions.com and schedule at least 24 hours and up to two weeks ahead. Off-site visits from home cost $10; visits on the two kiosks at the Sheriff's Office are free. Minors stay with the adult visitor, though visitors 16 and older may register on their own. The page lists visit times under headings marked SAT & SUN: off-site visits 8:00am - 11:25am, 1:00pm - 2:05pm, 3:30pm - 4:35pm and 6:00pm - 10:00pm, and on-site visits 6:00pm - 8:50pm. No separate weekday times are shown. A visit can also be scheduled on the registration computer in the night lobby, and you need your visitor code to log in at a kiosk.",
         sourceLabel: "Official Corrections page",
         sourceUrl: "https://www.ashlandcountysheriff.org/corrections"
       },
       {
         title: "Money and commissary",
-        body: "Cash or card deposits can be made at the kiosk in the night lobby, open around the clock, for a $4 fee, or through Access Corrections online or at 866-345-1884. Personal checks and money orders are not accepted. Commissary orders go out Monday and Thursday mornings, and a $50 package can be ordered once a quarter through ashlandpackages.com or 1-800-546-6283.",
+        body: "Cash or card deposits can be made at the kiosk in the night lobby, open around the clock, for a $4 fee, or through Access Corrections online or at 866-345-1884. Personal checks and money orders are not accepted. Commissary orders go out Monday and Thursday mornings, and a $50 package can be ordered once a quarter through ashlandpackages.com or 1-800-546-6283. An inmate who is sentenced, pleads guilty or is held for a probation violation is charged a $40.00 booking fee, and medical fees and haircuts may be charged to the same account. If the inmate owes money from a previous booking, 100% of new deposits go to that debt. Money left on the account at release is returned on a debit card; if the inmate is moved to another facility, the jail sends the money there.",
         sourceLabel: "Official Corrections page",
         sourceUrl: "https://www.ashlandcountysheriff.org/corrections"
       },
       {
         title: "Phone and mail",
-        body: "Letters go to Ashland County Sheriff's Office, the inmate's name and ID number, PO Box 247, Phoenix, MD 21131; mail is scanned to the inmate's tablet. Only standard envelopes and 4x6 photos are accepted. Calls go through ICSolutions at 21 cents a minute, up to 15 minutes, from 7:30 a.m. to 10:30 p.m.; accounts are set up at icsolutions.com or 1-888-506-8407.",
+        body: "Letters go to Ashland County Sheriff's Office, the inmate's name and ID number, PO Box 247, Phoenix, MD 21131; mail is scanned to the inmate's tablet. Only standard envelopes and 4x6 photos are accepted. Calls go through ICSolutions at 21 cents a minute, up to 15 minutes, from 7:30 a.m. to 10:30 p.m.; accounts are set up at icsolutions.com or 1-888-506-8407. Inmate calls display 419-685-9191, and the first minute of an inmate's first call out is free. A 30 second voicemail for an inmate costs $1.00: call 419-685-9191 with the inmate's ID number and your prepaid account PIN. Collect calls only go through to a traditional wire-line number. Tablets have a free side and a pay side at $0.05 per minute.",
         sourceLabel: "Official Corrections page",
         sourceUrl: "https://www.ashlandcountysheriff.org/corrections"
       },
@@ -5169,6 +5538,26 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The portal lists the bond set for each charge, but the Sheriff's page does not explain how to post it. Call Corrections at 419-281-9009 to ask.",
         sourceLabel: "Official Corrections page",
         sourceUrl: "https://www.ashlandcountysheriff.org/corrections"
+      },
+      {
+        title: "Property, paperwork and work release",
+        body: "The jail takes no drop-off items except medical items, and it does not accept underclothes, shirts or socks, which are sold on commissary. For property to be released to a friend or family member, the inmate has to put in writing who gets it and what is to be released. Paperwork that an inmate must sign or have notarized has to go through the inmate's attorney. The Sheriff's page states that the Work Release Program has been suspended indefinitely.",
+        sourceLabel: "Ashland County Sheriff's Office: Corrections",
+        sourceUrl: "https://www.ashlandcountysheriff.org/corrections"
+      },
+      {
+        title: "Ashland Municipal Court",
+        body: "Misdemeanor criminal cases, ordinance violations and traffic violations that occur within Ashland County are heard by the Criminal/Traffic Division of Ashland Municipal Court, 1209 East Main Street, Ashland, OH 44805, phone (419) 289-8137, open Monday - Friday 8 AM-4:30 PM. The court's Criminal Traffic: Bonds page lists the surety bail bond agencies and agents registered with it.",
+        sourceLabel: "Ashland Municipal Court",
+        sourceUrl: "https://www.ashlandmunicourt.com/"
+      },
+      {
+        title: "Misdemeanor bond schedule",
+        body: "Ashland Municipal Court's Criminal Bond and Waiver Schedule, effective January 4, 2027, applies when a summons or an O.R. bond is not appropriate. It lists a $5,000.00 bond for an M-1, payable at 10% as $554.00 including $54.00 in fees, down to a $1,000.00 bond for an M-4, payable at 10% as $154.00. The schedule allows no bond until a bond hearing for domestic violence, aggravated menacing, stalking and several other listed offenses. The court can set a different bond at that hearing or in any case.",
+        sourceLabel:
+          "Ashland Municipal Court: 2027 Traffic, Criminal and Speed Bond and Waiver Schedules (PDF)",
+        sourceUrl:
+          "https://www.ashlandmunicourt.com/wp-content/uploads/2026/12/2027-01-04-Updated-Court-Schedules_Part1-1.pdf"
       }
     ],
     faq: [
@@ -5194,7 +5583,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "Sheriff's Office: 500 East Perry Street, Paulding, OH 45879",
     phone: "419-399-2170",
     operatedBy: "Paulding County Sheriff's Office",
-    reviewedAt: "December 8, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Paulding County Sheriff's Office runs the Paulding County Jail, which reopened as a full-service jail in 2017 and holds up to 52 people. The Sheriff's site gives the office address, 500 East Perry Street in Paulding, but not a separate jail address. The jail answers at 419-399-2170.",
     contactSourceLabel: "Official Corrections page",
@@ -5223,6 +5612,31 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The portal lists the bond set for each charge, and the Sheriff's site points to Access Corrections for bonds. Call the jail at 419-399-2170 with questions.",
         sourceLabel: "Official Sheriff's Office site",
         sourceUrl: "https://www.pauldingohsheriff.com/"
+      },
+      {
+        title: "Paulding County Municipal Court",
+        body: "Paulding County Municipal Court covers all of Paulding County, and its criminal division handles misdemeanor criminal cases. The court is at 201 East Caroline St. Suite 2, Paulding, Ohio 45879, phone (419) 399-5370. Monday - Friday the lobby is open 8:30am - 4:00pm and phones are answered 8:00am - 4:30pm; it is closed weekends and legal holidays. Personal checks are not accepted.",
+        sourceLabel: "Paulding County Municipal Court",
+        sourceUrl: "https://pauldingcountycourt.com/"
+      },
+      {
+        title: "County Clerk of Courts",
+        body: "The county's officials page lists the Paulding County Clerk of Courts at 115 N Williams St, Room 104, Paulding, OH 45879, with 419-399-8210 for its Legal Division and hours of Monday through Friday, 8:00 A.M. - 4:30 P.M.",
+        sourceLabel: "Paulding County, Ohio: Officials",
+        sourceUrl: "https://www.pauldingcountyoh.com/officials-2/"
+      },
+      {
+        title: "Misdemeanor bond schedule",
+        body: "The Municipal Court's posted bond schedule, effective February 17, 2017, runs from $3,000 with 10% ($300.00) for a fourth degree misdemeanor to $11,250 with 10% ($1,125.00) for a first degree misdemeanor. It is the court's standing schedule, and the judge can set a different bond in a particular case.",
+        sourceLabel: "Paulding County Municipal Court: Bond Schedule, Waiver Schedule & Costs",
+        sourceUrl: "https://pauldingcountycourt.com/bond.php"
+      },
+      {
+        title: "Victim advocate",
+        body: "The Sheriff's Crime Victims' Rights page lists a Victim's Advocate at 303 West Harrison Street, Paulding, Ohio 45879, phone (419) 399-4476. The Municipal Court describes its Victims Assistance Unit, reached at the same number, as crisis intervention 24/7 for rape victims and for domestic violence victims seeking shelter.",
+        sourceLabel:
+          "Paulding County Sheriff's Office: Crime Victims' Rights; Paulding County Municipal Court: Victims Assistance Unit",
+        sourceUrl: "https://www.pauldingohsheriff.com/links-2/"
       }
     ],
     faq: [
@@ -6026,7 +6440,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "1002 Justice Lane, Bunnell, FL 32110",
     phone: "386-437-4116",
     operatedBy: "Flagler County Sheriff's Office",
-    reviewedAt: "November 16, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Flagler County Sheriff's Office runs the Sheriff Perry Hall Inmate Detention Facility, also called the Flagler County Inmate Facility, at 1002 Justice Lane in Bunnell. It has 15 housing units and room for 400 people, sentenced and awaiting trial.",
     contactSourceLabel: "Official Court and Detention page",
@@ -6034,27 +6448,33 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Visits are by video at the Video Visitation Center, 1001 Justice Lane, Bunnell, (386) 586-4871, from 9 to 11 a.m. and 1 to 4 p.m., Monday through Friday. Each inmate may have two 60-minute visits a week. Bring a valid government photo ID; car keys and ID are the only items allowed.",
+        body: "Visits are by video at the Video Visitation Center, 1001 Justice Lane, Bunnell, (386) 586-4871, from 9 to 11 a.m. and 1 to 4 p.m., Monday through Friday. Each inmate may have two 60-minute visits a week. Bring a valid government photo ID; car keys and ID are the only items allowed. A visit can be scheduled online, by calling 386-586-4871, or in person at the receptionist desk in the front lobby at 1001 Justice Lane; same-day appointments are first-come, first-served. Children of any age may take part when an adult is with them. A visit is denied if the visitor is a victim of a violent crime involving the inmate, or if an injunction or a judge's no-contact order stands between them. Private attorneys and public defenders may visit at any time, subject to space.",
         sourceLabel: "Official visitation page",
         sourceUrl: "https://flaglersheriff.com/divisions/court-and-detention/jail-visitation/"
       },
       {
         title: "Money and commissary",
-        body: "Money can be added at the lobby kiosk at 1001 Justice Lane (cash or card, weekdays 8 a.m. to 5 p.m.), online at AccessCorrections.com, by phone at 1-866-345-1884, in cash at CashPayToday retailers, or by money order mailed to the facility payable to the Flagler County Inmate Trust Fund.",
+        body: "Money can be added at the lobby kiosk at 1001 Justice Lane (cash or card, weekdays 8 a.m. to 5 p.m.), online at AccessCorrections.com, by phone at 1-866-345-1884, in cash at CashPayToday retailers, or by money order mailed to the facility payable to the Flagler County Inmate Trust Fund. The kiosk accepts cash only in $5, $10, $20, $50 and $100 bills and posts funds to the account in real time. A mailed money order must arrive before 4:00 pm on Tuesday to be available for commissary purchases on Wednesday, and it must carry the sender's name and return address and the inmate's name. Phone deposits take Visa and MasterCard. CashPayToday retailers take cash only and scan a barcode that you get by registering at cashpaytoday.com.",
         sourceLabel: "Official inmate funds page",
         sourceUrl: "https://flaglersheriff.com/inmate-funds"
       },
       {
         title: "Phone and mail",
-        body: "Personal mail goes to Flagler County Jail, inmate name and ID, P.O. Box 16120, Jonesboro, AR 72401; it is scanned and delivered on tablets. The sender's full name and address must be on the envelope. Legal mail goes to Flagler County Jail, 1002 Justice Lane, Bunnell, FL 32110.",
+        body: "Personal mail goes to Flagler County Jail, inmate name and ID, P.O. Box 16120, Jonesboro, AR 72401; it is scanned and delivered on tablets. The sender's full name and address must be on the envelope. Legal mail goes to Flagler County Jail, 1002 Justice Lane, Bunnell, FL 32110. Mail is processed daily, Monday through Saturday except holidays, and inmates can retrieve it the same day. Books, magazines and other publications sent to an inmate or brought to the front lobby are refused and returned to the sender. Cash and personal checks are returned along with the letter.",
         sourceLabel: "Official inmate mail page",
         sourceUrl: "https://flaglersheriff.com/inmate-mail"
       },
       {
         title: "Bail and court records",
-        body: "Bonds and cash are accepted 24 hours a day. A cash bond is the full amount; a surety bond goes through a bonding agency registered with the Flagler County Clerk of Court. To confirm someone is in jail before posting bond, call (386) 437-4116. Credit card bonds go through Access Corrections.",
+        body: "Bonds and cash are accepted 24 hours a day. A cash bond is the full amount; a surety bond goes through a bonding agency registered with the Flagler County Clerk of Court. To confirm someone is in jail before posting bond, call (386) 437-4116. Credit card bonds go through Access Corrections. The bond amount is set by a judge or taken from an established bond schedule. A cash bond is refunded at the end of the case, less any court costs or fines a judge orders taken out, and refunds are made at the Flagler County Clerk of Court's Office at the Flagler County Courthouse. Inmate Facility staff cannot recommend a bonding agency.",
         sourceLabel: "Official bail and bond page",
         sourceUrl: "https://flaglersheriff.com/bail-bond-info"
+      },
+      {
+        title: "Medical concerns and the family hotline",
+        body: "Family members can call a 24-hour Jail Medical Hotline, (386) 263-6260, with concerns about an inmate that they feel may need immediate attention. The Inmate Medical Section itself is at (386) 586-4867, where an answering machine is checked frequently. Medical staff cannot give out medical information without the inmate's written consent. The Sheriff's Office says no inmate is refused medical care because of insufficient funds, and it lists these services as free of charge: intake screenings, medical histories and physicals, medical emergencies, chronic illnesses, follow-up care, referred illnesses and mental health services.",
+        sourceLabel: "Flagler County Sheriff's Office: Inmate Medical Services",
+        sourceUrl: "https://flaglersheriff.com/divisions/court-and-detention/medical/"
       }
     ],
     faq: [
@@ -6085,7 +6505,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "518 Parallel Street, Atchison, KS 66002",
     phone: "913-804-6080",
     operatedBy: "Atchison County Sheriff's Office",
-    reviewedAt: "November 3, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Atchison County Sheriff's Office runs the 74-bed Atchison County Jail, which holds local, state, and federal detainees but no juveniles. The office and jail share one number, 913-804-6080; office hours are 8 a.m. to 5 p.m. on weekdays.",
     contactSourceLabel: "Official jail division page",
@@ -6114,6 +6534,12 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Call the jail at 913-804-6080 before you come to post bond, then use the control tower window at the main entrance. Cash bonds must be the exact amount. Surety bonds have to come from a bondsman approved by the Atchison County District Court.",
         sourceLabel: "Official bond information page",
         sourceUrl: "https://www.atcosheriffks.org/inmate-bond-information"
+      },
+      {
+        title: "Bond supervision fees and court payments",
+        body: "A person released on supervised bond may owe Atchison County Community Corrections a bond supervision fee of $15 per week of applicable bond supervision. That fee is paid to Community Corrections itself, by debit or credit card in person at its office or by money order made payable to Atchison County Community Corrections; its payment page says cash and personal checks are not listed as accepted. The page adds that fees owed to Court Services should not be paid to Community Corrections. Court costs and fines, restitution, booking/fingerprint fees and BIDS attorney and application fees are paid through the District Court: online at the Kansas Courts Central Payment Center, in person at the Atchison County District Court Clerk, 423 N. 5th Street, Atchison, KS 66002, or by mail to Kansas Courts Central Payment Center, P.O. Box 750200, Topeka, KS 66675-0200.",
+        sourceLabel: "Atchison County Community Corrections: Payment Information",
+        sourceUrl: "https://www.atchisoncountyks.org/1764/Payment-Information"
       }
     ],
     faq: [
@@ -6202,7 +6628,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "1360 Walnut, Oskaloosa, KS 66066",
     phone: "785-863-2765",
     operatedBy: "Jefferson County Sheriff's Office",
-    reviewedAt: "November 4, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Jefferson County Sheriff's Office runs the county jail in Oskaloosa, where everyone arrested in the county is booked. Men and women are housed apart. The Sheriff's Office answers at 785-863-2765 around the clock; office hours are 8 a.m. to 4:30 p.m. on weekdays.",
     contactSourceLabel: "Official contact page",
@@ -6231,6 +6657,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The site does not explain how to post bond. Call the Sheriff's Office at 785-863-2765 to ask about a bond amount and how to pay it.",
         sourceLabel: "Official contact page",
         sourceUrl: "https://www.jeffersoncountykssheriff.com/contact"
+      },
+      {
+        title: "County Attorney",
+        body: "The Jefferson County Attorney's Office prosecutes crimes committed in the county. It is at 300 Jefferson St., Suite 200, P.O. Box 351, Oskaloosa, KS 66066, phone (785) 863-2251, open Monday - Friday 8:00 am - 4:00 pm.",
+        sourceLabel: "Jefferson County, KS: County Attorney's Office",
+        sourceUrl: "https://www.jfcountyks.com/118/County-Attorney"
+      },
+      {
+        title: "Public defender",
+        body: "A Topeka office covers the most serious Jefferson County cases: the state indigent-defense board says its Northeast Kansas Conflicts Public Defender Office represents people charged with high level felonies in the county. The board lists it at 700 SW Jackson St, Suite 1001, Topeka, KS 66603, 785-296-4402.",
+        sourceLabel:
+          "Kansas State Board of Indigents' Defense Services: The History of Public Defense in Kansas",
+        sourceUrl: "https://www.ksbids.gov/the-history-of-public-defense-in-kansas"
       }
     ],
     faq: [

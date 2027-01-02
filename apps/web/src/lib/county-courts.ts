@@ -42,10 +42,10 @@ const courts: Readonly<Record<string, CountyCourtProfile>> = {
         name: "Chilton County Circuit Clerk",
         office: "Circuit Clerk",
         address: "500 2nd Ave. N., Clanton, AL 35045",
-        phone: "205-755-1551",
+        phone: "205-755-4275",
         hours: "8:00 am – 4:30 pm",
-        sourceLabel: "Chilton County Circuit Clerk on alacourt.gov",
-        sourceUrl: "https://chilton.alacourt.gov/"
+        sourceLabel: "Chilton County: Circuit Court",
+        sourceUrl: "https://chiltoncounty.org/circuit-court/"
       }
     ],
     note: null,

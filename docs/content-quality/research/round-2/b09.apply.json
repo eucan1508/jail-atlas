@@ -1,0 +1,960 @@
+{
+ "kansas/bourbon-county": {
+  "rereadPages": [
+   "https://www.ksbids.gov/the-history-of-public-defense-in-kansas",
+   "https://www.ksbids.gov/contact-info",
+   "https://www.bourboncountyks.org/elected-officials/",
+   "https://www.bourboncountyks.org/district-court-search/"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Public defender for serious felonies",
+    "body": "The state indigent-defense board says the Chanute office of its Southeast Kansas Regional Public Defender represents people charged with high level felonies in Bourbon County. The board lists that office at 10 S Highland Ave, Chanute, KS 66720, 620-431-3796.",
+    "sourceLabel": "Kansas State Board of Indigents' Defense Services: The History of Public Defense in Kansas",
+    "sourceUrl": "https://www.ksbids.gov/the-history-of-public-defense-in-kansas"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "District Court Clerk 620-223-0780 at 210 S. National Ave.",
+    "reason": "already published"
+   },
+   {
+    "fact": "County courthouse hours Monday to Friday 8:30AM to 4:30PM (confirmed on the county page; the court block in county-courts.ts has hours null and this brief does not edit that file)",
+    "reason": "not useful"
+   },
+   {
+    "fact": "County Attorney (620) 223-2910 and Sheriff fax (confirmed on the county officials page)",
+    "reason": "not useful"
+   },
+   {
+    "fact": "County Clerk handles open records requests",
+    "reason": "not useful"
+   },
+   {
+    "fact": "BIDS statement that judges appoint private counsel where there is no office",
+    "reason": "not on page at second reading"
+   }
+  ],
+  "open": [
+   "The Sheriff's site (bourboncountysheriffks.org) timed out for the researcher and was not retried, so nothing on the published jail sections was re-verified.",
+   "Who is appointed in Bourbon County misdemeanor and lower-level felony cases: the board's page only covers high level felonies."
+  ]
+ },
+ "kansas/coffey-county": {
+  "rereadPages": [
+   "https://www.ksbids.gov/the-history-of-public-defense-in-kansas",
+   "https://www.ksbids.gov/contact-info",
+   "http://www.franklincountyks.gov/332/Coffey",
+   "https://www.franklincountyks.gov/432/Court-Services",
+   "http://www.franklincountyks.gov/1136/Fourth-Judicial-District"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Criminal court days",
+    "body": "The Fourth Judicial District's Coffey County page says the chief judge presides on Wednesday, Thursday and Friday, hearing domestic, criminal and probate cases. The same page has Court Docket, Court Case Information and Court Payments links for the district.",
+    "sourceLabel": "Fourth Judicial District (Franklin County, KS official website): Coffey County",
+    "sourceUrl": "http://www.franklincountyks.gov/332/Coffey"
+   },
+   {
+    "title": "Public defender",
+    "body": "For Coffey County, the Kansas State Board of Indigents' Defense Services names its Chanute public defender office, and only for people charged with high level felonies. The office is at 10 S Highland Ave, Chanute, KS 66720, and answers at 620-431-3796.",
+    "sourceLabel": "Kansas State Board of Indigents' Defense Services: The History of Public Defense in Kansas",
+    "sourceUrl": "https://www.ksbids.gov/the-history-of-public-defense-in-kansas"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Clerk of the District Court (620) 364-8628, 110 S. 6th, Suite 102",
+    "reason": "already published"
+   },
+   {
+    "fact": "Court Services (probation) office for Coffey County, (620) 364-5304, marked Tuesday, Thursday",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Language Access Coordinator contact in Ottawa",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Judges' names and staff phone numbers",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "The Sheriff's site (coffeycountysheriff.org) timed out for the researcher and was not retried. The published bonding agencies line says the list is valid through December 31, 2026, which has now passed; someone should confirm the current list by phone at 620-364-3199.",
+   "The inmate mailing address is still not published anywhere reachable."
+  ]
+ },
+ "kansas/atchison-county": {
+  "rereadPages": [
+   "https://www.atchisoncountyks.org/1764/Payment-Information",
+   "https://www.atchisoncountyks.org/7/District-Court",
+   "https://www.atchisoncountyks.org/6/County-Attorney"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Bond supervision fees and court payments",
+    "body": "A person released on supervised bond may owe Atchison County Community Corrections a bond supervision fee of $15 per week of applicable bond supervision. That fee is paid to Community Corrections itself, by debit or credit card in person at its office or by money order made payable to Atchison County Community Corrections; its payment page says cash and personal checks are not listed as accepted. The page adds that fees owed to Court Services should not be paid to Community Corrections. Court costs and fines, restitution, booking/fingerprint fees and BIDS attorney and application fees are paid through the District Court: online at the Kansas Courts Central Payment Center, in person at the Atchison County District Court Clerk, 423 N. 5th Street, Atchison, KS 66002, or by mail to Kansas Courts Central Payment Center, P.O. Box 750200, Topeka, KS 66675-0200.",
+    "sourceLabel": "Atchison County Community Corrections: Payment Information",
+    "sourceUrl": "https://www.atchisoncountyks.org/1764/Payment-Information"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Community Corrections main office phone 913-804-6110",
+    "reason": "not on page at second reading"
+   },
+   {
+    "fact": "District Court address, phone (913) 804-6060 and fax",
+    "reason": "already published"
+   },
+   {
+    "fact": "County Attorney's office phone 913-804-6020",
+    "reason": "not useful"
+   },
+   {
+    "fact": "$25 monthly Community Corrections supervision fee (applies to supervision after sentencing)",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "The Sheriff's site (atcosheriffks.org) returned 403 to the researcher and was not retried.",
+   "The state board's pages name no public defender office for Atchison County; ask the District Court Clerk at (913) 804-6060 how counsel is appointed.",
+   "Community Corrections phone number: not on its payment page."
+  ]
+ },
+ "kansas/leavenworth-county": {
+  "rereadPages": [
+   "https://www.ksbids.gov/contact-info"
+  ],
+  "edits": [],
+  "addSections": [],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Public defender office for Leavenworth County",
+    "reason": "not on page at second reading"
+   }
+  ],
+  "open": [
+   "lvsheriff.org, leavenworthcounty.gov and kscourts.gov all returned 403 to the researcher and were not retried; nothing in this guide was re-verified.",
+   "The state board's contact page lists no public defender office for Leavenworth County."
+  ]
+ },
+ "kansas/jefferson-county": {
+  "rereadPages": [
+   "https://www.ksbids.gov/the-history-of-public-defense-in-kansas",
+   "https://www.ksbids.gov/contact-info",
+   "https://www.jfcountyks.com/784/District-Court",
+   "https://www.jfcountyks.com/118/County-Attorney"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "County Attorney",
+    "body": "The Jefferson County Attorney's Office prosecutes crimes committed in the county. It is at 300 Jefferson St., Suite 200, P.O. Box 351, Oskaloosa, KS 66066, phone (785) 863-2251, open Monday - Friday 8:00 am - 4:00 pm.",
+    "sourceLabel": "Jefferson County, KS: County Attorney's Office",
+    "sourceUrl": "https://www.jfcountyks.com/118/County-Attorney"
+   },
+   {
+    "title": "Public defender",
+    "body": "A Topeka office covers the most serious Jefferson County cases: the state indigent-defense board says its Northeast Kansas Conflicts Public Defender Office represents people charged with high level felonies in the county. The board lists it at 700 SW Jackson St, Suite 1001, Topeka, KS 66603, 785-296-4402.",
+    "sourceLabel": "Kansas State Board of Indigents' Defense Services: The History of Public Defense in Kansas",
+    "sourceUrl": "https://www.ksbids.gov/the-history-of-public-defense-in-kansas"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "District Court clerk address, phone 785-863-2461 and hours",
+    "reason": "already published"
+   },
+   {
+    "fact": "District Court fax and jury line",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "The Sheriff's site (jeffersoncountykssheriff.com) timed out for the researcher and was not retried. How bond is posted and the inmate mailing address remain unconfirmed."
+  ]
+ },
+ "kansas/woodson-county": {
+  "rereadPages": [
+   "https://www.ksbids.gov/the-history-of-public-defense-in-kansas",
+   "https://www.ksbids.gov/contact-info"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Public defender",
+    "body": "Woodson County is one of five counties where the Southeast Kansas Regional Public Defender Office represents people charged with felonies, according to the Kansas State Board of Indigents' Defense Services. The board lists a Chanute office at 10 S Highland Ave, Chanute, KS 66720, 620-431-3796, and an Independence office at 400 N 14th St, Independence, KS 67301, 620-331-4329.",
+    "sourceLabel": "Kansas State Board of Indigents' Defense Services: The History of Public Defense in Kansas",
+    "sourceUrl": "https://www.ksbids.gov/the-history-of-public-defense-in-kansas"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [],
+  "open": [
+   "The Sheriff's site (woodsonsheriff.com) timed out for the researcher and was not retried; money, phone, mail and bond steps are still unpublished and need a phone call to 620-625-8640.",
+   "Which of the two public defender offices handles Woodson County cases."
+  ]
+ },
+ "kansas/cherokee-county": {
+  "rereadPages": [
+   "https://www.ksbids.gov/the-history-of-public-defense-in-kansas",
+   "https://www.ksbids.gov/contact-info"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Public defender",
+    "body": "The Kansas State Board of Indigents' Defense Services lists an Eleventh Judicial District Public Defender Office at 506 N Pine, Suite A, Pittsburg, KS 66762, 620-670-6616. The board's history page describes the 11th Judicial District as Crawford, Cherokee and Labette Counties and records a 2023 vote to open an office for it. Neither page says which Cherokee County cases the office takes.",
+    "sourceLabel": "Kansas State Board of Indigents' Defense Services: Contact Information",
+    "sourceUrl": "https://www.ksbids.gov/contact-info"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [],
+  "open": [
+   "The Sheriff's site (cherokeecountykssheriff.com) and county site timed out for the researcher and were not retried.",
+   "Whether the Pittsburg public defender office is taking Cherokee County cases yet, and at which felony levels (the board's history page still says an opening date is forthcoming).",
+   "District court clerk contact for Cherokee County: no court block exists and kscourts.gov was blocked."
+  ]
+ },
+ "kansas/jackson-county": {
+  "rereadPages": [
+   "https://www.ksbids.gov/the-history-of-public-defense-in-kansas",
+   "https://www.ksbids.gov/contact-info",
+   "https://www.jasoks.org/divisions/jail-division/",
+   "https://www.jasoks.org/divisions/jail-division/information/",
+   "https://www.jacksoncountyks.com/165/County-Attorney",
+   "https://www.jacksoncountyks.com/170/2nd-Judicial-District"
+  ],
+  "edits": [
+   {
+    "find": "All visits are by video through City Tele-Coin, seven days a week during daytime hours, either from the jail lobby or online from anywhere in the U.S.",
+    "replace": "All visits are by video through City Tele-Coin, either from the jail lobby or online from anywhere in the U.S. The Sheriff's Jail Division page says visits are allowed 7 days a week, and its Information page posts inmate visitation hours of 9:00 am to 11:20 am, 12:00 pm to 3:30 pm and 6:30 pm to 9:30 pm.",
+    "why": "contradiction",
+    "sourceUrl": "https://www.jasoks.org/divisions/jail-division/information/"
+   }
+  ],
+  "addSections": [
+   {
+    "title": "County Attorney and diversion",
+    "body": "The Jackson County Attorney's office is at 400 New York, Suite 400, Holton, KS 66436, phone 785-364-3103, fax 785-364-3273. Business hours are Monday - Friday, 8:00 a.m. - 12:00 p.m. and 12:30 p.m. - 4:30 p.m., closed for lunch 12:00 - 12:30 p.m. Its page posts a Traffic Diversion Application and a Criminal Diversion Application; under a diversion the County Attorney dismisses the charges if the terms are fulfilled.",
+    "sourceLabel": "Jackson County, KS: County Attorney",
+    "sourceUrl": "https://www.jacksoncountyks.com/165/County-Attorney"
+   },
+   {
+    "title": "District Court hours",
+    "body": "Jackson County is part of the 2nd Judicial District with Jefferson, Pottawatomie and Wabaunsee counties. The county site, which gives its address as 400 New York Ave, Holton, KS 66436, lists District Court hours as 8:00 a.m. to 4:00 p.m., Monday through Friday.",
+    "sourceLabel": "Jackson County, KS: 2nd Judicial District",
+    "sourceUrl": "https://www.jacksoncountyks.com/170/2nd-Judicial-District"
+   },
+   {
+    "title": "Public defender",
+    "body": "People charged with high level felonies in Jackson County are represented by the Northeast Kansas Conflicts Public Defender Office, according to the Kansas State Board of Indigents' Defense Services. That office is at 700 SW Jackson St, Suite 1001, Topeka, KS 66603, 785-296-4402.",
+    "sourceLabel": "Kansas State Board of Indigents' Defense Services: The History of Public Defense in Kansas",
+    "sourceUrl": "https://www.ksbids.gov/the-history-of-public-defense-in-kansas"
+   }
+  ],
+  "appendToSection": [
+   {
+    "title": "Visitation",
+    "text": "Future visiting privileges may be revoked after a stopped visit, and the page warns that all visits may be recorded.",
+    "sourceUrl": "https://www.jasoks.org/divisions/jail-division/information/"
+   },
+   {
+    "title": "Bail and court records",
+    "text": "The same page links the Sheriff's list of Jackson County approved bonding agents. The cash bond notice adds that the money may be forfeited if the defendant does not meet every requirement to appear in court.",
+    "sourceUrl": "https://www.jasoks.org/divisions/jail-division/information/"
+   }
+  ],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Holton Direct Healthcare medical contract and the Jail Division captain's name",
+    "reason": "not useful"
+   },
+   {
+    "fact": "VINELink link on the Jail Division page",
+    "reason": "not useful"
+   },
+   {
+    "fact": "PREA reporting number and 2023 average population",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Sheriff's Office fax",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Clerk of the District Court phone number",
+    "reason": "not on page at second reading"
+   }
+  ],
+  "open": [
+   "Whether the three posted visiting blocks apply every day of the week: the hours are on the Information page and the '7 days a week' statement is on the Jail Division page, which also still says 'during daytime hours'.",
+   "Clerk of the District Court phone for Jackson County (the 2nd District site timed out and was not retried)."
+  ]
+ },
+ "kansas/brown-county": {
+  "rereadPages": [
+   "https://www.brownso.org/departments/jai/",
+   "https://www.brownso.org/contact-us/",
+   "https://www.brownso.org/bail-bonds/",
+   "https://districtcourts22jdks.com/court-clerks/",
+   "https://districtcourts22jdks.com/court-hearings-2/",
+   "https://districtcourts22jdks.com/court-hearings/",
+   "https://www.brcoks.org/1262/CourthouseDirectory"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Jail and records direct lines",
+    "body": "Besides the main number, the Sheriff's contact page lists a Jail Sergeant at 785-742-3291 and a Records line at 785-742-3188.",
+    "sourceLabel": "Brown County Sheriff's Office: Contact Us",
+    "sourceUrl": "https://www.brownso.org/contact-us/"
+   },
+   {
+    "title": "Court docket",
+    "body": "The 22nd Judicial District's Court Hearings page has an entry labeled Link to Brown County Docket, which is where hearing dates for Brown County District Court cases are posted.",
+    "sourceLabel": "22nd Judicial District of Kansas: Court Hearings",
+    "sourceUrl": "https://districtcourts22jdks.com/court-hearings-2/"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "City Tele-Coin customer service hours shown as '07:00 am- 11:00 am CST'",
+    "reason": "not useful"
+   },
+   {
+    "fact": "City Tele-Coin support number (316)-746-1114",
+    "reason": "already published"
+   },
+   {
+    "fact": "Cost of report copies (page not opened at second reading)",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Court Services (probation) office 785-742-7818",
+    "reason": "not useful"
+   },
+   {
+    "fact": "County Attorney phone 785-740-7401",
+    "reason": "not useful"
+   },
+   {
+    "fact": "District Court clerk phone 785-742-7481",
+    "reason": "already published"
+   }
+  ],
+  "open": [
+   "The City Tele-Coin support hours on the jail page read '07:00 am- 11:00 am CST', which looks like a typo for 11:00 pm; confirm before publishing any hours.",
+   "Visiting hours, mail rules and how bond is paid are still not posted; call 785-742-7125.",
+   "The Brown County docket link itself was not opened; only the Court Hearings page that carries it."
+  ]
+ },
+ "kansas/nemaha-county": {
+  "rereadPages": [
+   "https://nemahasoks.gov/jail/visitation-information/",
+   "https://nemahasoks.gov/jail/commissary-information/",
+   "https://nemahasoks.gov/jail/inmate-mail/",
+   "https://nemahasoks.gov/jail/",
+   "https://districtcourts22jdks.com/court-clerks/",
+   "https://districtcourts22jdks.com/court-hearings-2/",
+   "https://districtcourts22jdks.com/court-hearings/"
+  ],
+  "edits": [
+   {
+    "find": "(minimum $5)",
+    "replace": "(minimum $5.00, maximum $100.00)",
+    "why": "gap answered",
+    "sourceUrl": "https://nemahasoks.gov/jail/commissary-information/"
+   }
+  ],
+  "addSections": [
+   {
+    "title": "Court docket",
+    "body": "Nemaha County hearing dockets are posted by date range on the 22nd Judicial District's Court Hearings page. On January 2, 2027 the newest one listed was the Nemaha County Docket for November 20, 2026 to December 25, 2026.",
+    "sourceLabel": "22nd Judicial District of Kansas: Court Hearings",
+    "sourceUrl": "https://districtcourts22jdks.com/court-hearings-2/"
+   }
+  ],
+  "appendToSection": [
+   {
+    "title": "Money and commissary",
+    "text": "Online deposits can be paid with Mastercard or Visa. The jail does not accept cash, money orders or checks through the U.S. Postal Service.",
+    "sourceUrl": "https://nemahasoks.gov/jail/commissary-information/"
+   },
+   {
+    "title": "Phone and mail",
+    "text": "Mail is handed out Monday through Saturday, with no delivery on Sundays or holidays. A piece without the correct information may be put in the inmate's property or sent back, and mail for someone who has left the jail is returned to the sender. Legal mail is opened in front of the inmate.",
+    "sourceUrl": "https://nemahasoks.gov/jail/inmate-mail/"
+   },
+   {
+    "title": "Visitation",
+    "text": "A video visit is cancelled if the inmate is on restriction. After you sign up, the jail runs its approval process and sends a notice saying whether you were approved or denied.",
+    "sourceUrl": "https://nemahasoks.gov/jail/visitation-information/"
+   }
+  ],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Jail holds a maximum of 32 inmates plus 4 temporary holding cells",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Sheriff's own Kansas VINE page",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Open records request rules",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Sheriff's Office fax",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Court Services (probation) office 785-336-3502",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Public defender office for Nemaha County",
+    "reason": "not on page at second reading"
+   }
+  ],
+  "open": [
+   "How and where bond is posted is still not on the Sheriff's site.",
+   "The newest Nemaha County docket on the district page ended December 25, 2026; check whether a current one has been posted."
+  ]
+ },
+ "kansas/labette-county": {
+  "rereadPages": [
+   "https://www.ksbids.gov/the-history-of-public-defense-in-kansas",
+   "https://www.ksbids.gov/contact-info"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Public defender",
+    "body": "Labette County sits in the 11th Judicial District with Crawford and Cherokee Counties, and the state indigent-defense board voted in 2023 to open a public defender office for that district. Its contact page now shows an Eleventh Judicial District Public Defender Office in Pittsburg: 506 N Pine, Suite A, Pittsburg, KS 66762, 620-670-6616. The board does not say on either page which charges that office handles.",
+    "sourceLabel": "Kansas State Board of Indigents' Defense Services: Contact Information",
+    "sourceUrl": "https://www.ksbids.gov/contact-info"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [],
+  "open": [
+   "The Sheriff's site (labettecountykssheriff.org) and county site timed out for the researcher and were not retried.",
+   "Whether the Pittsburg office already takes Labette County cases (the board's history page still says the opening date is forthcoming)."
+  ]
+ },
+ "ohio/clermont-county": {
+  "rereadPages": [
+   "https://clermontsheriff.org/corrections-frequently-asked-questions",
+   "https://municipalclerk.clermontcountyohio.gov/",
+   "https://municipalclerk.clermontcountyohio.gov/criminal-division/",
+   "https://municipalclerk.clermontcountyohio.gov/locations/",
+   "https://municipalclerk.clermontcountyohio.gov/phone-directory/",
+   "https://publicdefender.clermontcountyohio.gov/",
+   "https://commonpleasclerk.clermontcountyohio.gov/locations/"
+  ],
+  "edits": [
+   {
+    "find": "or by a USPS money order made out to Clermont County Jail with the inmate's name on it",
+    "replace": "or by a money order sent through the U.S. Postal Service to the inmate in care of the Clermont County Jail, with the inmate's name written on the money order. The FAQ does not say who the money order should be made payable to",
+    "why": "unsupported",
+    "sourceUrl": "https://clermontsheriff.org/corrections-frequently-asked-questions"
+   },
+   {
+    "find": "The Sheriff's FAQ does not explain how to post bond; it points to the jail inmate search and the Clerk of Courts for case and bond information. Call the jail at 513-732-7500 before going.",
+    "replace": "The Sheriff's FAQ does not explain how to post bond; it points to the jail inmate search and to the Common Pleas and Municipal Clerks of Court for charges, court dates and bond amounts. To be told when someone is released, the FAQ gives VINE at 800-770-0192 or vinelink.com.",
+    "why": "gap answered",
+    "sourceUrl": "https://clermontsheriff.org/corrections-frequently-asked-questions"
+   }
+  ],
+  "addSections": [
+   {
+    "title": "Where bond is posted",
+    "body": "The Clermont County Municipal Clerk of Court's Traffic & Criminal office is at 4430 State Route 222, Batavia, Ohio 45103. Its posted bond posting hours are Monday - Friday 8:00am - 4:30pm and Saturday & Sunday 7:00am - 4:00pm. In the office the Clerk takes credit card, cash, check and money order, with checks and money orders made payable to Clermont County Municipal Court. The Clerk's phone directory lists a Bond Information Line at 513-732-8006 and the Traffic/Criminal desk at 513-732-7290.",
+    "sourceLabel": "Clermont County Municipal Clerk of Court: Locations and Hours; Phone Directory; Criminal Division",
+    "sourceUrl": "https://municipalclerk.clermontcountyohio.gov/locations/"
+   },
+   {
+    "title": "Municipal Court",
+    "body": "Clermont County Municipal Court has jurisdiction over traffic and non-traffic misdemeanors and holds preliminary hearings in felony cases. Its Traffic & Criminal clerk's office is open Monday - Friday 8:00am - 4:30pm, excluding observed holidays.",
+    "sourceLabel": "Clermont County Municipal Clerk of Court",
+    "sourceUrl": "https://municipalclerk.clermontcountyohio.gov/"
+   },
+   {
+    "title": "Common Pleas Clerk of Courts",
+    "body": "Criminal cases in Common Pleas Court are kept by the Clerk's General Division (Civil & Criminal) in the Common Pleas Courthouse, 270 East Main Street, Batavia, Ohio 45103. Its hours are Monday - Friday, 7:30am - 4:00pm, excluding observed holidays.",
+    "sourceLabel": "Clermont County Common Pleas Clerk of Courts: Locations and Hours",
+    "sourceUrl": "https://commonpleasclerk.clermontcountyohio.gov/locations/"
+   },
+   {
+    "title": "Public defender",
+    "body": "The Clermont County Public Defender's Office is at 302 E. Main St., Batavia, Ohio 45103, 513-732-7223. Apply at the 302 Main Street office for felony, juvenile and contempt cases, or at its Municipal Court office for misdemeanors; eligibility is decided from a Financial Disclosure Form. The office tells people not to wait until the court date to apply. It also says that after an arrest the initial appearance takes place within 48 hours.",
+    "sourceLabel": "Clermont County Public Defender",
+    "sourceUrl": "https://publicdefender.clermontcountyohio.gov/"
+   }
+  ],
+  "appendToSection": [
+   {
+    "title": "Phone and mail",
+    "text": "An inmate gets two free local phone calls at booking. The FAQ's rate table lists local calls at 0.10 per minute on a prepaid card or a 2.00 flat rate for direct pay or collect, and state-to-state calls at 0.20 per minute prepaid or direct pay and 0.25 per minute collect. You can buy an inmate a $5, $10 or $20 phone card at the kiosk in the jail's South Lobby, or set up a direct pay account at inmatesales.com. Staff pass a phone message to an inmate only for a verifiable family emergency. To block calls to your number, or for a billing problem, the FAQ names Combined Public Communications at 859-441-5554.",
+    "sourceUrl": "https://clermontsheriff.org/corrections-frequently-asked-questions"
+   },
+   {
+    "title": "Money and commissary",
+    "text": "The only items the jail accepts for an inmate are medically necessary devices such as prosthetics, contact lenses and glasses. People being sent to a state institution generally cannot take personal property with them and may call family to pick it up.",
+    "sourceUrl": "https://clermontsheriff.org/corrections-frequently-asked-questions"
+   }
+  ],
+  "addFaq": [
+   {
+    "question": "What do the bond types mean in Clermont County?",
+    "answer": "The Clermont County Public Defender explains them this way. An O.R. bond means release without paying money, though a cosigner may be required. A 10% bond is met by posting 10% of the bond amount. A cash, professional or real estate bond requires the entire amount, a bondsman, or Clermont County real estate with equity of twice the bond amount."
+   }
+  ],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Other Municipal Court office numbers (administration, assignment, probation, prosecutor)",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Jail history, bed counts and compliance statement",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Jail program list",
+    "reason": "not useful"
+   },
+   {
+    "fact": "IntraLata and InterLata call rates",
+    "reason": "not useful"
+   },
+   {
+    "fact": "State jail inspection report",
+    "reason": "page refused"
+   }
+  ],
+  "open": [
+   "Who a mailed money order should be made payable to (the FAQ does not say).",
+   "Whether bond on a Common Pleas (felony) case is also posted at the Municipal Clerk's office, and where bond is posted outside the posted hours; the Bond Information Line is 513-732-8006.",
+   "Phone rates are printed on the FAQ without a currency sign (0.10, 2.00); published as printed."
+  ]
+ },
+ "ohio/licking-county": {
+  "rereadPages": [
+   "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm",
+   "https://lickingcounty.gov/depts/sheriff/default.htm",
+   "https://lickingcounty.gov/depts/clerk/",
+   "https://lickingcounty.gov/depts/clerk/fees_list.htm",
+   "https://www.newarkohio.gov/licking-county-municipal-court/"
+  ],
+  "edits": [
+   {
+    "find": "Attorneys with a current Bar ID can visit in person every day during set hours.",
+    "replace": "Attorneys with a current Bar ID can visit clients 7 days a week, only during these hours: 6:00 AM - 7:45 AM, 8:15 AM - 10:30 AM, 11:30 AM - 3:45 PM and 5:30 PM - 10:30 PM.",
+    "why": "gap answered",
+    "sourceUrl": "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm"
+   }
+  ],
+  "addSections": [
+   {
+    "title": "Medical care",
+    "body": "The Sheriff's page says no inmate is denied medical, dental or mental health services because of inability to pay. Inmates get a physical and mental health assessment within 14 days of incarceration; a dentist is in-house every 2 weeks and a psychiatrist every week.",
+    "sourceLabel": "Licking County Sheriff's Office: Jail Inmate Information",
+    "sourceUrl": "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm"
+   },
+   {
+    "title": "Licking County Municipal Court",
+    "body": "Licking County Municipal Court, in Newark, serves all of Licking County and has jurisdiction over traffic offenses and misdemeanor criminal cases. Its Clerk of Courts is at 40 West Main Street, 3rd Floor, Newark, Ohio 43055, phone (740) 670-7800, open Mon - Fri 8:00 AM to 4:30 PM and closed daily noon to 1:00 PM. The court's page has a Records Search/Online Payments link, live YouTube links for its courtrooms, and criminal forms that include a Court Appointed Attorney Form (Affidavit of Indigency) and a Lost Bond Receipt Affidavit.",
+    "sourceLabel": "City of Newark: Licking County Municipal Court",
+    "sourceUrl": "https://www.newarkohio.gov/licking-county-municipal-court/"
+   },
+   {
+    "title": "Common Pleas Clerk of Courts",
+    "body": "The Common Pleas Clerk of Courts' General Division, in the main courthouse on the square, handles civil and criminal cases. The Clerk lists its civil and criminal office at 1 Courthouse Square, Newark, OH 43055, phone 740-670-5791, hours 8:00 - 4:30, Monday through Friday. Court records are searched through the Common Pleas Case Records Search on the Clerk's site, and court costs billed in a case can be paid in person, by mailed check or money order, or online.",
+    "sourceLabel": "Licking County Clerk of Courts",
+    "sourceUrl": "https://lickingcounty.gov/depts/clerk/"
+   },
+   {
+    "title": "Victim advocate and records lines",
+    "body": "The Sheriff's Office lists a Victim Advocate at (740) 670-5545 and its Civil/Records Division at (740) 670-5541.",
+    "sourceLabel": "Licking County Sheriff's Office",
+    "sourceUrl": "https://lickingcounty.gov/depts/sheriff/default.htm"
+   }
+  ],
+  "appendToSection": [
+   {
+    "title": "Visitation",
+    "text": "Two adults and two children can visit at one time, and children of every age count toward that total. Minors 16 and over may register and visit by themselves. A visit is marked missed once a visitor or inmate is 25 minutes late, and arriving late does not restart the 30 minutes.",
+    "sourceUrl": "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm"
+   },
+   {
+    "title": "Phone and mail",
+    "text": "Family and friends can leave an inmate a 30 second voice mail for $1.00 by calling (740) 870-0707; it takes a prepaid account with available funds and the inmate's ID number. Inmates without funds can still call collect, and the jail does not take messages for inmates. Senders can open a free MailGuard Tracker account at smartjailmail.com to see delivery status and get a notice if mail is rejected. Every Saturday the vendor gives each inmate one free outgoing and one free incoming electronic message. After release, a person can log in at smartinmate.com with their inmate number and password to download their photos, messages and postal mail for free. Incoming mail without a return address is returned to the post office.",
+    "sourceUrl": "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm"
+   }
+  ],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Jail program list, haircuts",
+    "reason": "not useful"
+   },
+   {
+    "fact": "ICSolutions payment forms and mailing address for money orders",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Card processing fee 2.95% and $3.50 online transaction fee on Common Pleas court costs",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Indigent inmates get paper and stamped envelopes for two letters a week",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Municipal Court probation phone and clerk's name",
+    "reason": "not useful"
+   },
+   {
+    "fact": "State jail inspection report",
+    "reason": "page refused"
+   }
+  ],
+  "open": [
+   "Where and how bond is posted, and the Justice Center's own street address, are still not on any page reached.",
+   "No public defender office for Licking County was found; the Municipal Court posts a Court Appointed Attorney Form.",
+   "The published Visitation text said attorneys visit 'in person'; the page does not say in person, so the edit removes that wording."
+  ]
+ },
+ "ohio/lake-county": {
+  "rereadPages": [
+   "https://painesvillemunicipalcourt-ohio.gov/index.php",
+   "https://painesvillemunicipalcourt-ohio.gov/bond.php",
+   "https://painesvillemunicipalcourt-ohio.gov/pdf/bondPosting-20250512.pdf",
+   "https://painesvillemunicipalcourt-ohio.gov/about.php",
+   "https://painesvillemunicipalcourt-ohio.gov/pdf/financialDisclosureInstructions-20250219.pdf",
+   "https://www.willoughbycourt.com/"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Posting bond at Painesville Municipal Court",
+    "body": "Painesville Municipal Court, 7 Richmond Street, Painesville, OH 44077, posts bond posting hours of Monday, Tuesday, Wednesday 8:00 am - 4:00 pm and Thursday and Friday 8:00 am - 3:30 pm; the bond desk number is (440) 392-5901. Accepted forms of payment are cash, cashier's check, debit, money order or credit card, and picture identification is required to post in your own name. A bond posted in your name comes back as a check at the end of the case, less 10% and state fees; the court's example is a $5000 bond with a 10% option plus $64 state fees, where you post $564 and $450 is returned. If you owe the court money on a case of your own, the bond is applied to that balance first. A bond posted in the defendant's name is applied to fines and costs before anything is refunded. If the defendant misses a hearing or breaks bond conditions, the bond is forfeited and the person who posted it in their own name is liable for the balance. To collect a refund, bring the original bond receipt and picture identification. If the case is bound over, the money moves to the Lake County Court of Common Pleas.",
+    "sourceLabel": "Painesville Municipal Court: Bond Posting Information (PDF, 5/25)",
+    "sourceUrl": "https://painesvillemunicipalcourt-ohio.gov/pdf/bondPosting-20250512.pdf"
+   },
+   {
+    "title": "Painesville Municipal Court and its misdemeanor bond schedule",
+    "body": "Painesville Municipal Court handles misdemeanors, traffic and ordinance violations and preliminary hearings in felony cases for Concord Township, Fairport Harbor Village, Grand River Village, Leroy Township, Madison Township, Madison Village, North Perry Village, Painesville City, Painesville Township, Perry Township and Perry Village. Its criminal and traffic number is (440) 392-5900. The bond schedule on the court's site, which shows no effective date, lists non-traffic misdemeanors for Ohio residents from $1,500 - 10% for a minor misdemeanor to $5,000 - 10% for a first or second degree misdemeanor, plus state fees, with higher amounts for non-Ohio residents. The schedule says any bond may instead be personal recognizance at the discretion of the arresting authority, and a judge can set a different bond in a given case.",
+    "sourceLabel": "Painesville Municipal Court: About the Court; Bond Schedule",
+    "sourceUrl": "https://painesvillemunicipalcourt-ohio.gov/bond.php"
+   },
+   {
+    "title": "Willoughby Municipal Court",
+    "body": "Willoughby Municipal Court, 4000 Erie Street, Willoughby, OH 44094, phone 440-953-4150, tries misdemeanors, ordinance violations and traffic cases for the cities of Eastlake, Kirtland, Wickliffe, Willoughby, Willoughby Hills and Willowick and the villages of Kirtland Hills, Lakeline, Timberlake and Waite Hill. It is open Monday - Friday, 8:00 a.m. - 4:30 p.m.",
+    "sourceLabel": "Willoughby Municipal Court",
+    "sourceUrl": "https://www.willoughbycourt.com/"
+   },
+   {
+    "title": "Public defender",
+    "body": "Painesville Municipal Court's Financial Disclosure Form is the application for a public defender there. The instructions state a $25 application fee, say a Court Deputy Clerk reviews the form, and ask applicants to wait 3 business days before calling the Public Defender's office. They give the Lake County Public Defender as 100 W. Erie Street, Painesville, OH 44077, (440) 350-3200.",
+    "sourceLabel": "Painesville Municipal Court: Financial Disclosure Form instructions (PDF)",
+    "sourceUrl": "https://painesvillemunicipalcourt-ohio.gov/pdf/financialDisclosureInstructions-20250219.pdf"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Painesville court fine payment phone line and hours of operation",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Traffic bond amounts (OVI, reckless operation)",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Drug paraphernalia and marijuana possession bond rows",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Everything on lakecountyohio.gov",
+    "reason": "page refused"
+   },
+   {
+    "fact": "State jail inspection report",
+    "reason": "page refused"
+   }
+  ],
+  "open": [
+   "lakecountyohio.gov and wpassets.lakecountyohio.gov returned 403 to the researcher and were not retried, so none of the published Sheriff's sections was re-verified.",
+   "The Painesville bond schedule page shows no effective date; the nearest dated item is the local rules PDF it links (localRules-20260617), which was not opened.",
+   "Mentor Municipal Court did not respond to the researcher; Mentor cases are not covered by either court described.",
+   "Whether a Painesville or Willoughby bond can be posted at the jail after court hours; the published text sends bond questions to 440-350-5602."
+  ]
+ },
+ "ohio/tuscarawas-county": {
+  "rereadPages": [],
+  "edits": [],
+  "addSections": [],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "New Philadelphia Municipal Court clerk page, local rules and bond schedule PDFs",
+    "reason": "S only"
+   }
+  ],
+  "open": [
+   "co.tuscarawas.oh.us returned 403 and npmunicipalcourt.org did not answer for the researcher; neither was retried, so nothing in this guide was re-verified and how bond is posted remains unknown."
+  ]
+ },
+ "ohio/knox-county": {
+  "rereadPages": [
+   "https://www.mountvernonmunicipalcourt.org/168/Criminal-Traffic-Division",
+   "https://www.mountvernonmunicipalcourt.org/101/Clerk-of-Court",
+   "https://www.mountvernonmunicipalcourt.org/DocumentCenter/View/191/Mount-Vernon-Municipal-Court-Bail-Schedule-6126-PDF"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Mount Vernon Municipal Court",
+    "body": "Misdemeanor and traffic cases from anywhere in Knox County go to the Criminal and Traffic Division of Mount Vernon Municipal Court, which also holds bond and preliminary hearings for felony cases. The court is at 5 North Gay Street, Third Floor, Mount Vernon, OH 43050, phone 740-393-9510. The Clerk of Court's office is open Monday through Friday, 8 am to 4 pm, closed all federal holidays, and takes payments there by credit card, cash, check or money order.",
+    "sourceLabel": "Mount Vernon Municipal Court: Criminal & Traffic Division; Clerk of Court",
+    "sourceUrl": "https://www.mountvernonmunicipalcourt.org/168/Criminal-Traffic-Division"
+   },
+   {
+    "title": "Misdemeanor bail schedule",
+    "body": "Mount Vernon Municipal Court's bail schedule for misdemeanor charges, effective 06/01/26, opens with the statement that personal recognizance is the rule. Its table of amounts for Knox County residents runs from $250.00 for an M4 to $1,000.00 for an M1, with higher figures for people from out of county or out of state. Domestic violence and protection order charges are handled separately: where the schedule's listed risk factors apply, the person is held with no bond if the court will be open again within two court days. The jail administrator may also hold someone for a bond hearing, for instance after a history of failing to appear. These are schedule amounts for the time before a hearing, and the judge can set a different bond.",
+    "sourceLabel": "Mount Vernon Municipal Court: Bail Schedule (eff. 06/01/26) (PDF)",
+    "sourceUrl": "https://www.mountvernonmunicipalcourt.org/DocumentCenter/View/191/Mount-Vernon-Municipal-Court-Bail-Schedule-6126-PDF"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Out-of-county and out-of-state bail figures, and the cash/surety amounts for domestic violence charges",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Rule that the City Law Director reviews a case if the person would be held more than 48 hours before court opens",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Everything on co.knox.oh.us",
+    "reason": "page refused"
+   },
+   {
+    "fact": "State jail inspection report",
+    "reason": "page refused"
+   }
+  ],
+  "open": [
+   "co.knox.oh.us returned 403 to the researcher and was not retried; the published jail sections were not re-verified.",
+   "Whether bond is paid at the court or at the jail, and which forms of payment are taken for bond.",
+   "The bail schedule is a scanned PDF; the figures published ($250.00 for M4, $1,000.00 for M1, resident column) were read from the page image and were clear."
+  ]
+ },
+ "ohio/ashland-county": {
+  "rereadPages": [
+   "https://www.ashlandcountysheriff.org/corrections",
+   "https://www.ashlandmunicourt.com/",
+   "https://www.ashlandmunicourt.com/court-services/criminal-traffic-bonds/",
+   "https://www.ashlandmunicourt.com/wp-content/uploads/2026/12/2027-01-04-Updated-Court-Schedules_Part1-1.pdf"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Property, paperwork and work release",
+    "body": "The jail takes no drop-off items except medical items, and it does not accept underclothes, shirts or socks, which are sold on commissary. For property to be released to a friend or family member, the inmate has to put in writing who gets it and what is to be released. Paperwork that an inmate must sign or have notarized has to go through the inmate's attorney. The Sheriff's page states that the Work Release Program has been suspended indefinitely.",
+    "sourceLabel": "Ashland County Sheriff's Office: Corrections",
+    "sourceUrl": "https://www.ashlandcountysheriff.org/corrections"
+   },
+   {
+    "title": "Ashland Municipal Court",
+    "body": "Misdemeanor criminal cases, ordinance violations and traffic violations that occur within Ashland County are heard by the Criminal/Traffic Division of Ashland Municipal Court, 1209 East Main Street, Ashland, OH 44805, phone (419) 289-8137, open Monday - Friday 8 AM-4:30 PM. The court's Criminal Traffic: Bonds page lists the surety bail bond agencies and agents registered with it.",
+    "sourceLabel": "Ashland Municipal Court",
+    "sourceUrl": "https://www.ashlandmunicourt.com/"
+   },
+   {
+    "title": "Misdemeanor bond schedule",
+    "body": "Ashland Municipal Court's Criminal Bond and Waiver Schedule, effective January 4, 2027, applies when a summons or an O.R. bond is not appropriate. It lists a $5,000.00 bond for an M-1, payable at 10% as $554.00 including $54.00 in fees, down to a $1,000.00 bond for an M-4, payable at 10% as $154.00. The schedule allows no bond until a bond hearing for domestic violence, aggravated menacing, stalking and several other listed offenses. The court can set a different bond at that hearing or in any case.",
+    "sourceLabel": "Ashland Municipal Court: 2027 Traffic, Criminal and Speed Bond and Waiver Schedules (PDF)",
+    "sourceUrl": "https://www.ashlandmunicourt.com/wp-content/uploads/2026/12/2027-01-04-Updated-Court-Schedules_Part1-1.pdf"
+   }
+  ],
+  "appendToSection": [
+   {
+    "title": "Visitation",
+    "text": "The page lists visit times under headings marked SAT & SUN: off-site visits 8:00am - 11:25am, 1:00pm - 2:05pm, 3:30pm - 4:35pm and 6:00pm - 10:00pm, and on-site visits 6:00pm - 8:50pm. No separate weekday times are shown. A visit can also be scheduled on the registration computer in the night lobby, and you need your visitor code to log in at a kiosk.",
+    "sourceUrl": "https://www.ashlandcountysheriff.org/corrections"
+   },
+   {
+    "title": "Money and commissary",
+    "text": "An inmate who is sentenced, pleads guilty or is held for a probation violation is charged a $40.00 booking fee, and medical fees and haircuts may be charged to the same account. If the inmate owes money from a previous booking, 100% of new deposits go to that debt. Money left on the account at release is returned on a debit card; if the inmate is moved to another facility, the jail sends the money there.",
+    "sourceUrl": "https://www.ashlandcountysheriff.org/corrections"
+   },
+   {
+    "title": "Phone and mail",
+    "text": "Inmate calls display 419-685-9191, and the first minute of an inmate's first call out is free. A 30 second voicemail for an inmate costs $1.00: call 419-685-9191 with the inmate's ID number and your prepaid account PIN. Collect calls only go through to a traditional wire-line number. Tablets have a free side and a pay side at $0.05 per minute.",
+    "sourceUrl": "https://www.ashlandcountysheriff.org/corrections"
+   }
+  ],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Jail statistics and inspection rating claim",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Jail program list",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Attorney and clergy visiting rules",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Sheriff's Office reception and non-emergency numbers",
+    "reason": "not useful"
+   },
+   {
+    "fact": "M-2 and M-3 bond rows, traffic and speed schedules",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Bond office registration contact extension",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Common Pleas Court site",
+    "reason": "page refused"
+   },
+   {
+    "fact": "State jail inspection report",
+    "reason": "page refused"
+   }
+  ],
+  "open": [
+   "Whether the posted visit times apply only on Saturday and Sunday: the headings read 'OFF-SITE VISITS (SAT & SUN)' and 'ON-SITE VISITS (SAT & SUN)' and no weekday times appear.",
+   "Where bond is paid, especially after court hours.",
+   "The bond schedule is a scanned PDF; the M-1 and M-4 rows, fee note and effective date were read from the page image and were clear.",
+   "Public defender or appointed counsel office for Ashland County: not found."
+  ]
+ },
+ "ohio/paulding-county": {
+  "rereadPages": [
+   "https://www.pauldingohsheriff.com/corrections/",
+   "https://www.pauldingohsheriff.com/links-2/",
+   "https://www.pauldingohsheriff.com/records-request/",
+   "https://www.pauldingcountyoh.com/officials-2/",
+   "https://pauldingcountycourt.com/",
+   "https://pauldingcountycourt.com/bond.php",
+   "https://pauldingcountycourt.com/victims.php"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Paulding County Municipal Court",
+    "body": "Paulding County Municipal Court covers all of Paulding County, and its criminal division handles misdemeanor criminal cases. The court is at 201 East Caroline St. Suite 2, Paulding, Ohio 45879, phone (419) 399-5370. Monday - Friday the lobby is open 8:30am - 4:00pm and phones are answered 8:00am - 4:30pm; it is closed weekends and legal holidays. Personal checks are not accepted.",
+    "sourceLabel": "Paulding County Municipal Court",
+    "sourceUrl": "https://pauldingcountycourt.com/"
+   },
+   {
+    "title": "County Clerk of Courts",
+    "body": "The county's officials page lists the Paulding County Clerk of Courts at 115 N Williams St, Room 104, Paulding, OH 45879, with 419-399-8210 for its Legal Division and hours of Monday through Friday, 8:00 A.M. - 4:30 P.M.",
+    "sourceLabel": "Paulding County, Ohio: Officials",
+    "sourceUrl": "https://www.pauldingcountyoh.com/officials-2/"
+   },
+   {
+    "title": "Misdemeanor bond schedule",
+    "body": "The Municipal Court's posted bond schedule, effective February 17, 2017, runs from $3,000 with 10% ($300.00) for a fourth degree misdemeanor to $11,250 with 10% ($1,125.00) for a first degree misdemeanor. It is the court's standing schedule, and the judge can set a different bond in a particular case.",
+    "sourceLabel": "Paulding County Municipal Court: Bond Schedule, Waiver Schedule & Costs",
+    "sourceUrl": "https://pauldingcountycourt.com/bond.php"
+   },
+   {
+    "title": "Victim advocate",
+    "body": "The Sheriff's Crime Victims' Rights page lists a Victim's Advocate at 303 West Harrison Street, Paulding, Ohio 45879, phone (419) 399-4476. The Municipal Court describes its Victims Assistance Unit, reached at the same number, as crisis intervention 24/7 for rape victims and for domestic violence victims seeking shelter.",
+    "sourceLabel": "Paulding County Sheriff's Office: Crime Victims' Rights; Paulding County Municipal Court: Victims Assistance Unit",
+    "sourceUrl": "https://www.pauldingohsheriff.com/links-2/"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Jail capacity detail (40 males, 8 females, 4 solitary cells) and reopening history",
+    "reason": "already published"
+   },
+   {
+    "fact": "Sheriff's Office main and fax numbers; records contact",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Second and third degree bond rows; waiver and cost tables",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Prosecutor's phone and fax",
+    "reason": "not useful"
+   },
+   {
+    "fact": "County 'How do I' FAQ page",
+    "reason": "page refused"
+   },
+   {
+    "fact": "State jail inspection report",
+    "reason": "page refused"
+   }
+  ],
+  "open": [
+   "Visiting hours, the inmate mailing address and phone rates are still not posted.",
+   "Whether bond is paid at the court, at the jail, or only through Access Corrections.",
+   "The bond schedule's effective date is February 17, 2017; confirm with the court at (419) 399-5370 that it is still in force."
+  ]
+ }
+}

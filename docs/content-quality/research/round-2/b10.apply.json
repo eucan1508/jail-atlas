@@ -1,0 +1,900 @@
+{
+ "alabama/franklin-county": {
+  "rereadPages": [
+   "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/?jsf=jet-data-table:ccp-dir-query&pagenum=2",
+   "https://paroles.alabama.gov/locations/russellville-field-office/",
+   "https://acvcc.alabama.gov/resources/franklin-county-resources/",
+   "https://franklincountyal.org/departments/",
+   "https://www.russellvilleal.org/municipal-court",
+   "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+   "https://www.franklinsheriff.org/detention-center"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Russellville Municipal Court",
+    "body": "Traffic citations written by the Russellville Police Department and misdemeanors inside the city limits go to Russellville Municipal Court, 400 N Jackson Ave, Russellville, AL 35653, phone (256) 332-8700. Court is typically held on the first Monday of the month; when that Monday is a holiday it moves to the following Monday. The court accepts cash, money orders and credit cards, and cards carry a 4.5% fee. After hours, a money order can be left in the drop box at the front of the building with the name of the person whose fines are being paid written on it. Payments are also taken online at RMCpayment.com or by phone at (938)200-8055.",
+    "sourceLabel": "City of Russellville: Municipal Court",
+    "sourceUrl": "https://www.russellvilleal.org/municipal-court"
+   },
+   {
+    "title": "Community corrections, probation and victim services",
+    "body": "The county's department list gives (256) 332-8856 for Community Corrections and (256) 332-8870 for the District Attorney. The state's community corrections directory places the Franklin County program at 410 North Jackson Avenue in Russellville. State probation and parole officers for the county work from the Russellville Field Office, Byars Building, Suite 8, 501 North Jackson Avenue, phone 256.332.3071, open Monday to Friday from 8:00 a.m. to 5:00 p.m. and closed on state and federal holidays. The Alabama Crime Victims Compensation Commission lists the county's Victim Services Officer at the District Attorney's number, 256-332-8870.",
+    "sourceLabel": "Franklin County Commission: Departments; Alabama Bureau of Pardons and Paroles, ADOC and Crime Victims Compensation Commission directories",
+    "sourceUrl": "https://franklincountyal.org/departments/"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Department of Corrections statement that a judge may sentence a defendant directly to community corrections",
+    "reason": "not on page at second reading"
+   },
+   {
+    "fact": "Secretary of State circuit clerk listing",
+    "reason": "already published"
+   },
+   {
+    "fact": "County department list numbers for Sheriff, Jail Administrator, Circuit Clerk and judges' offices",
+    "reason": "already published"
+   },
+   {
+    "fact": "County records request form and courthouse hours; the page does not mention jail records",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "Sheriff site did not answer on the single attempt made today (www.franklinsheriff.org, timeout); nothing from it was re-read, and the existing visiting, money, mail and bond text could not be re-checked.",
+   "Property pickup and release hours are not on any page that could be opened."
+  ]
+ },
+ "alabama/chilton-county": {
+  "rereadPages": [
+   "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+   "https://paroles.alabama.gov/locations/clanton-field-office/",
+   "https://acvcc.alabama.gov/resources/chilton-county-resources/",
+   "https://chiltoncounty.org/circuit-court/",
+   "https://chiltoncounty.org/pay-a-court-fine/",
+   "https://alada19.com/contact/",
+   "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+   "https://www.chiltoncountyso.org/corrections"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Paying court fines and reaching the judges",
+    "body": "The county's Circuit Court page gives 205-755-4275 for the circuit judges and the Circuit Clerk, and 205-755-1558 for the district judge. Court fines can be paid online at alapay.com. In person, the Circuit Clerk's Office takes cash, money orders, cashier's checks and credit cards during regular business hours. By mail, a money order or cashier's check made payable to District/Circuit Court goes to the Circuit Clerk's office, P.O. Box 1946, Clanton, AL 35046.",
+    "sourceLabel": "Chilton County Commission: Chilton County Circuit Court",
+    "sourceUrl": "https://chiltoncounty.org/circuit-court/"
+   },
+   {
+    "title": "Probation office, community corrections and the District Attorney",
+    "body": "State probation and parole supervision for Chilton County runs from the Clanton Field Office, 232 Town Mart, Clanton, AL 35045, phone 205.280.0914. It is open Monday to Friday from 8:00 a.m. to 5:00 p.m., closes from 12:00 p.m. to 1:00 p.m. for lunch, and is closed on state and federal holidays. The state's community corrections directory lists the Chilton County program at 215 6th Street North, Clanton, phone (205) 280-1030. The District Attorney for the 19th Circuit lists its Clanton office at 500 2nd Ave N, phone 205-755-4242.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Clanton Field Office; ADOC community corrections directory; 19th Circuit District Attorney contact page",
+    "sourceUrl": "https://paroles.alabama.gov/locations/clanton-field-office/"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Department of Corrections statement that a judge may sentence a defendant directly to community corrections",
+    "reason": "not on page at second reading"
+   },
+   {
+    "fact": "19th Circuit District Attorney 'full-time caseworkers for crime victims'",
+    "reason": "not on page at second reading"
+   },
+   {
+    "fact": "Victim Services Officer for Chilton: the state page for Chilton lists only officers whose area served is Shelby",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Circuit Court Office number 205-755-7275 printed on the county's Pay a Court Fine page",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "CHANGE BY HAND in county-courts.ts: the Chilton County Circuit Clerk phone is published as 205-755-1551. The county's Circuit Court page (https://chiltoncounty.org/circuit-court/) prints 205-755-4275 'For Circuit Judges and Circuit Clerk' and shows (205) 755-1551 as the Chilton County Commission at 53 Robert Threlkeld Parkway. The Secretary of State lookup (https://www.sos.alabama.gov/city-county-lookup/circuit-clerk) also lists the Chilton Circuit Clerk at (205) 755-4275. Both pages were re-read today. The guide's own bail section already uses 205-755-4275.",
+   "The county's Pay a Court Fine page (https://chiltoncounty.org/pay-a-court-fine/) prints 205-755-7275 for the Circuit Court Office, one digit away from 205-755-4275. Likely a typo on the county page; confirm by phone.",
+   "Sheriff site did not answer on the single attempt made today (www.chiltoncountyso.org, timeout); nothing from it was re-read, and the existing visiting, money, mail and bond text could not be re-checked.",
+   "The Secretary of State lists the clerk's ZIP as 35046; county-courts.ts has 35045 for 500 2nd Ave. N."
+  ]
+ },
+ "alabama/st-clair-county": {
+  "rereadPages": [
+   "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/?jsf=jet-data-table:ccp-dir-query&pagenum=3",
+   "https://paroles.alabama.gov/locations/pell-city-field-office/",
+   "https://paroles.alabama.gov/locations/ashville-field-office/",
+   "https://www.stclairco.com/149/Circuit-Clerk",
+   "https://www.stclairco.com/160/District-Attorney",
+   "https://www.stclairco.com/155/Community-Corrections",
+   "https://www.stclairco.com/m/directory/department?did=44",
+   "https://www.stclairco.com/m/directory/department?did=15",
+   "https://www.pellcity.gov/court",
+   "https://www.stclairsheriff.org/corrections"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "District Attorney offices and victim services",
+    "body": "The District Attorney has two offices. The Pell City office, 1815 Cogswell Avenue, Suite 221, phone 205-338-9429, serves the southern part of the county. The Ashville office, P.O. Box 40, Ashville, AL 35953, phone 205-594-2180, serves the northern part. The office says its Victim Service Officers give victims personal assistance throughout the criminal process and that it helps collect restitution.",
+    "sourceLabel": "St. Clair County, AL: District Attorney",
+    "sourceUrl": "https://www.stclairco.com/160/District-Attorney"
+   },
+   {
+    "title": "Community Corrections and Drug Court",
+    "body": "St. Clair County Community Corrections, 1815 Cogswell Avenue, Suite B22, Pell City, AL 35125, phone 205-338-5560, runs two programs: Community Corrections and Drug Court. A person enters either one only by a judge's order. People ordered into a program may be required to attend cognitive development or drug treatment classes, complete inpatient rehabilitation, hold a job, obtain a GED and take random drug tests.",
+    "sourceLabel": "St. Clair County, AL: Community Corrections",
+    "sourceUrl": "https://www.stclairco.com/155/Community-Corrections"
+   },
+   {
+    "title": "Pell City Municipal Court",
+    "body": "City traffic cases and misdemeanors are heard in Pell City Municipal Court, which meets on Tuesday at 2:00 pm in the Council Chambers at City Hall, 1905 1st Ave N, Pell City, AL 35125. The court office, (205) 338-2244, ext. 113, 114 and 115, is open Monday, Wednesday, Thursday and Friday from 8 a.m. to 5 p.m. On Tuesday the office closes at 12 noon and reopens in the court chamber at 2:00 p.m. Traffic citations may be paid until 5:00 pm at the clerk's office on the ground floor of City Hall, and the payment must be made the day before the case is scheduled to be heard.",
+    "sourceLabel": "City of Pell City: Municipal Court",
+    "sourceUrl": "https://www.pellcity.gov/court"
+   },
+   {
+    "title": "State probation and parole offices",
+    "body": "The Alabama Bureau of Pardons and Paroles has two offices for St. Clair County. The Pell City Field Office, 111 20th Street North, phone 205.338.9718, is listed as the main office. The Ashville Field Office is at 35755 US Hwy 231, phone 256.344.9140. Both are open Monday to Friday from 8:00 a.m. to 5:00 p.m. and closed on state and federal holidays.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Pell City Field Office and Ashville Field Office",
+    "sourceUrl": "https://paroles.alabama.gov/locations/pell-city-field-office/"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Department of Corrections statement that a judge may sentence a defendant directly to community corrections",
+    "reason": "not on page at second reading"
+   },
+   {
+    "fact": "State directory entry for St. Clair County community corrections",
+    "reason": "already published (same address and phone come from the county's own page, used instead)"
+   },
+   {
+    "fact": "Pell City Jail address 1805 1st Ave. N., phone 205-884-6842, nurse line and fax from the county staff directory",
+    "reason": "not useful (conflicts with the published Sheriff figures; listed in open, no change made)"
+   },
+   {
+    "fact": "Ashville Jail phone 205-594-2149 in the county staff directory",
+    "reason": "not useful (the guide describes one jail in Pell City; listed in open)"
+   },
+   {
+    "fact": "Circuit Clerk office hours 8 a.m. to 5 p.m.",
+    "reason": "not on page at second reading"
+   },
+   {
+    "fact": "Circuit Clerk offices and toll-free traffic citation line 877-252-7294",
+    "reason": "already published (offices are in the court block); traffic line not useful for a jail guide"
+   },
+   {
+    "fact": "Judges listed at the Ashville Courthouse",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "Jail address and phone: the guide has 100 18th St. North, Pell City, AL 35125 and 205-814-3525 (from the Sheriff's corrections page). The county staff directory (https://www.stclairco.com/m/directory/department?did=44) lists 'Pell City Jail' at 1805 1st Ave. N., Pell City, AL 35120, phone 205-884-6842, nurse 205-814-9837, fax 205-814-0998, facility captain 205-814-3527. No change made; confirm with the Sheriff's Office which is current.",
+   "The county staff directory (https://www.stclairco.com/m/directory/department?did=15) lists an 'Ashville Jail' phone, 205-594-2149, under the Ashville Sheriff's Office. The guide says the Sheriff runs one jail, in Pell City. Ask whether anyone is held in Ashville.",
+   "www.stclairsheriff.org returned HTTP 403 (blocked) on the single attempt today; visiting, deposit, mail and bond text could not be re-checked.",
+   "The Alabama Crime Victims Compensation Commission has no St. Clair County page (404 at research time), so no state-listed Victim Services Officer number."
+  ]
+ },
+ "alabama/jackson-county": {
+  "rereadPages": [
+   "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/?jsf=jet-data-table:ccp-dir-query&pagenum=2",
+   "https://paroles.alabama.gov/locations/scottsboro-field-office/",
+   "https://acvcc.alabama.gov/resources/jackson-county-resources/",
+   "https://www.jacksoncountysheriffal.org/faqs",
+   "https://www.jacksoncountysheriffal.org/jail-staff",
+   "https://www.jacksoncountysheriffal.org/administration",
+   "https://cityofscottsboro.com/departments/municipal-court/",
+   "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk"
+  ],
+  "edits": [
+   {
+    "find": "Each inmate gets one free visit every seven days; more can be bought.",
+    "replace": "Each inmate gets one free visit every seven days. Additional visits cost $7.50 plus taxes and fees for a 30 minute visit, or $3.75 for a 15 minute visit. The Sheriff's FAQ says visits need to be scheduled 24 hours in advance.",
+    "why": "gap answered",
+    "sourceUrl": "https://www.jacksoncountysheriffal.org/faqs"
+   }
+  ],
+  "addSections": [
+   {
+    "title": "City arrests and Scottsboro Municipal Court",
+    "body": "The jail also holds people arrested by city police departments, including Scottsboro, and the Sheriff's FAQ sends a cash bond owed to a city to that municipality. Scottsboro Municipal Court is at 916 S Broad Street, Scottsboro, AL 35768, phone 256-259-2767, open Monday to Friday from 8am to 4:30pm. The court's page has a link for paying a Scottsboro ticket online.",
+    "sourceLabel": "City of Scottsboro: Municipal Court",
+    "sourceUrl": "https://cityofscottsboro.com/departments/municipal-court/"
+   },
+   {
+    "title": "Report copies and protection orders",
+    "body": "A copy of an incident report goes only to the person who filed it. Copies are given out at the Sheriff's Office between 8 a.m. and 4:30 p.m., Monday through Friday except state holidays, with photo identification, and there is no fee. Protection from Abuse orders are issued by the Circuit Clerk's Office, where an application packet is filled out. The Sheriff's FAQ names Crisis Services of North AL, 256-574-5826, for help with the packet.",
+    "sourceLabel": "Jackson County Sheriff's Office: FAQs",
+    "sourceUrl": "https://www.jacksoncountysheriffal.org/faqs"
+   },
+   {
+    "title": "Probation, community corrections and victim services",
+    "body": "The Scottsboro Field Office of the Alabama Bureau of Pardons and Paroles, 115 West Willow Street, phone 256.999.1099, supervises probation and parole in Jackson County. Its hours are Monday to Friday, 8:00 a.m. to 4:30 p.m., and it is closed on state and federal holidays. The state's community corrections directory lists the Jackson County program at 305 W. Peachtree Street, Scottsboro, phone (256) 259-3570. For crime victims, the Alabama Crime Victims Compensation Commission lists a Victim Services Officer at 256-574-9240, 102 E. Laurel St. Ste 301.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Scottsboro Field Office; ADOC community corrections directory; Crime Victims Compensation Commission",
+    "sourceUrl": "https://paroles.alabama.gov/locations/scottsboro-field-office/"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Department of Corrections statement that a judge may sentence a defendant directly to community corrections",
+    "reason": "not on page at second reading"
+   },
+   {
+    "fact": "Secretary of State circuit clerk listing",
+    "reason": "already published"
+   },
+   {
+    "fact": "Medical care contracted to Southern Health Partners",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Full list of municipal police departments whose arrestees are held",
+    "reason": "not useful (Scottsboro mentioned in the new municipal court section)"
+   },
+   {
+    "fact": "How warrants are obtained through the District Attorney and Circuit Clerk",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Sheriff's Office hours and jail line 256-574-1884",
+    "reason": "already published"
+   }
+  ],
+  "open": [
+   "The Sheriff's site still posts no inmate mailing address or mail rules.",
+   "Property pickup, release hours and any medical co-pay or booking fee are not posted."
+  ]
+ },
+ "alabama/marshall-county": {
+  "rereadPages": [
+   "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/?jsf=jet-data-table:ccp-dir-query&pagenum=2",
+   "https://paroles.alabama.gov/locations/guntersville-field-office/",
+   "https://paroles.alabama.gov/locations/sand-mountain-day-reporting-center-lite/",
+   "https://acvcc.alabama.gov/resources/marshall-county-resources/",
+   "https://marshallal.gov/courtrelated.html",
+   "https://marshallal.gov/phonedir.html",
+   "https://www.mccrsi.com/?page_id=14",
+   "https://www.marshallso.org/corrections"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Court and District Attorney contacts",
+    "body": "Marshall County holds court on the second floor of the Guntersville Courthouse and on the ground floor of the Albertville Courthouse. The county's court page lists the District Attorney at (256)582-8113, the District Judge at (256)571-7779 and the Circuit Judge at (256)571-7776. Adult Probation is listed at (256)571-7830.",
+    "sourceLabel": "Marshall County Commission: Court Related",
+    "sourceUrl": "https://marshallal.gov/courtrelated.html"
+   },
+   {
+    "title": "Court Referral testing laboratory",
+    "body": "Marshall County Court Referral has its main office and testing laboratory at 109 N. Emmett St., Albertville, AL 35950, phone 256-660-1850; the same number is its color code line. Its site says all testing must be done at the Albertville location. Lab hours are Monday to Friday 8:00 am to 6:00 pm, closed from 12:00 pm to 3:00 pm.",
+    "sourceLabel": "Marshall County Court Referral: Contacts",
+    "sourceUrl": "https://www.mccrsi.com/?page_id=14"
+   },
+   {
+    "title": "Probation offices, community corrections and victim services",
+    "body": "State probation and parole officers for Marshall County are in Room BG01 of the Marshall County Courthouse, 424 Blount Avenue, Guntersville (Guntersville Field Office, 256.571.7830). The office lists hours of Monday to Friday 8:00 a.m. to 5:00 p.m. and notes that the courthouse closes at 4:30 p.m. The Bureau also runs the Sand Mountain Day Reporting Center Lite at 5850 US Highway 431, Albertville, phone 256.673.2429. The state's community corrections directory lists the county program at 119 Sand Mountain Dr. Southwest, Albertville, phone (256) 894-9969. The Victim Services Officer in the District Attorney's office is listed at 256-582-8113 ex. 203, 424 Blount Ave., Ste 208.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Guntersville Field Office and Sand Mountain DRC Lite; ADOC community corrections directory; Crime Victims Compensation Commission",
+    "sourceUrl": "https://paroles.alabama.gov/locations/guntersville-field-office/"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Department of Corrections statement that a judge may sentence a defendant directly to community corrections",
+    "reason": "not on page at second reading"
+   },
+   {
+    "fact": "Albertville Courthouse street address 200 W Main St and 'all offices open 8:00am to 4:30pm'",
+    "reason": "not on page at second reading"
+   },
+   {
+    "fact": "Circuit Court and Albertville Circuit Clerk numbers",
+    "reason": "already published"
+   },
+   {
+    "fact": "County phone directory numbers for Court Referral (256)571-9130 and Domestic Violence (256)891-9864",
+    "reason": "not useful (the county's two pages give different Court Referral numbers; listed in open)"
+   },
+   {
+    "fact": "Indigent Status Form and records request form on the county home page",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Court Referral drug court program names",
+    "reason": "not on page at second reading"
+   }
+  ],
+  "open": [
+   "Sheriff site did not answer on the single attempt made today (www.marshallso.org, timeout); nothing from it was re-read, and the existing visiting, money, mail and bond text could not be re-checked.",
+   "Court Referral phone: the county's Court Related page prints (256)571-7776 (the same as the Circuit Judge), the county phone directory prints (256)571-9130, and the program's own site prints 256-660-1850. The guide uses the program's own number.",
+   "Property pickup and release hours are not on any page that could be opened."
+  ]
+ },
+ "alabama/marion-county": {
+  "rereadPages": [
+   "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+   "https://paroles.alabama.gov/locations/hamilton-field-office/",
+   "https://acvcc.alabama.gov/resources/marion-county-resources/",
+   "https://www.marioncountyal.org/home/about/county-courthouse/",
+   "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+   "https://www.marionsoal.com/jail"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Courthouse offices",
+    "body": "The Marion County Courthouse, 132 Military St S in Hamilton, is open Monday to Friday, 8am-4:30pm, and its main number is (205) 921-3172. The county lists the District Attorney at 205-921-7403, Probation & Parole at 205-921-2064, Juvenile Probation at 205-921-4562, and Community Corrections at 205-487-0608 in Winfield and 205-921-0628 in Hamilton.",
+    "sourceLabel": "Marion County, Alabama: County Courthouse",
+    "sourceUrl": "https://www.marioncountyal.org/home/about/county-courthouse/"
+   },
+   {
+    "title": "State probation office and victim services",
+    "body": "The state probation and parole office for Marion County is Room 310 of the courthouse (Hamilton Field Office, 205.921.2064), open Monday to Friday from 7:00 a.m. to 5:00 p.m. and closed on state and federal holidays. Community corrections is organized by judicial circuit here: the state directory lists one program for the 25th Judicial Circuit, covering Marion and Winston counties, at 1007 U.S. Hwy 43 in Winfield. The Alabama Crime Victims Compensation Commission lists Marion County's Victim Services Officer at 205-921-7403, 132 Military Street.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Hamilton Field Office; ADOC community corrections directory; Crime Victims Compensation Commission",
+    "sourceUrl": "https://paroles.alabama.gov/locations/hamilton-field-office/"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Department of Corrections statement that a judge may sentence a defendant directly to community corrections",
+    "reason": "not on page at second reading"
+   },
+   {
+    "fact": "Courthouse numbers for CRO, judges, DHR, registrars and other offices",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Circuit Clerk 205-921-7451 on the county courthouse page",
+    "reason": "already published"
+   }
+  ],
+  "open": [
+   "Circuit Clerk phone: official sources disagree. The county courthouse page (https://www.marioncountyal.org/home/about/county-courthouse/) prints 'Circuit Clerk 205-921-7451', which matches county-courts.ts. The Secretary of State lookup (https://www.sos.alabama.gov/city-county-lookup/circuit-clerk) prints (205) 921-4301 with PO Box 1595, Hamilton. Both re-read today; no change made. Confirm by phone.",
+   "Sheriff site did not answer on the single attempt made today (www.marionsoal.com, timeout); nothing from it was re-read, and the existing visiting, money, mail and bond text could not be re-checked.",
+   "How to post bond and how to deposit money are still not explained on any page that could be opened. The guide's courthouse number 205-921-2101 does not appear on the county's courthouse page."
+  ]
+ },
+ "alabama/dekalb-county": {
+  "rereadPages": [
+   "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+   "https://paroles.alabama.gov/locations/fort-payne-field-office/",
+   "https://paroles.alabama.gov/locations/fort-payne-day-reporting-center-lite/",
+   "https://acvcc.alabama.gov/resources/dekalb-county-resources/",
+   "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+   "https://www.dekalbcountysheriff.org/jail"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Probation, community corrections and victim services",
+    "body": "Fort Payne has two Alabama Bureau of Pardons and Paroles offices for DeKalb County: the Fort Payne Field Office at 211 Gault Ave South, phone 256.840.7114, and the Fort Payne Day Reporting Center Lite at 400 Gault Avenue South, phone 256.979.8282. Each is open Monday to Friday from 7:30 a.m. to 4:30 p.m. and closed on state and federal holidays. The state lists the DeKalb County community corrections program at 508-B Glenn Blvd SW, Fort Payne, phone (256) 845-8542. Victim Services Officers in the District Attorney's office are listed at 256-845-8550, DeKalb County Courthouse, 300 Grand Avenue SW, Ste 505.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Fort Payne Field Office and Fort Payne DRC Lite; ADOC community corrections directory; Crime Victims Compensation Commission",
+    "sourceUrl": "https://paroles.alabama.gov/locations/fort-payne-field-office/"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Department of Corrections statement that a judge may sentence a defendant directly to community corrections",
+    "reason": "not on page at second reading"
+   },
+   {
+    "fact": "Secretary of State circuit clerk listing",
+    "reason": "already published"
+   }
+  ],
+  "open": [
+   "Sheriff site did not answer on the single attempt made today (www.dekalbcountysheriff.org, timeout); nothing from it was re-read, and the existing visiting, money, mail and bond text could not be re-checked.",
+   "Inmate phone and mail rules, where cash bond is paid, and property pickup hours are still not available from any page that could be opened."
+  ]
+ },
+ "alabama/mobile-county": {
+  "rereadPages": [
+   "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/?jsf=jet-data-table:ccp-dir-query&pagenum=2",
+   "https://paroles.alabama.gov/locations/mobile-field-office",
+   "https://paroles.alabama.gov/locations/mobile-drc/",
+   "https://acvcc.alabama.gov/resources/mobile-county-resources/",
+   "https://www.mobilecountyal.gov/county-directory/",
+   "https://www.cityofmobile.gov/departments/municipal-courts/",
+   "https://www.cityofmobile.gov/government/municipal-courts/municipal-court-magistrates/",
+   "https://www.cityofmobile.gov/government/municipal-courts/municipal-court-bond-information/",
+   "https://www.cityofmobile.gov/government/municipal-courts/municipal-court-payment-information/",
+   "https://www.mobileccc.gov/programs/pretrial-services-and-intake-unit/",
+   "https://www.mobileccc.gov/contact/",
+   "https://www.mobileccc.gov/fees/",
+   "https://mobileda.org/victim-services/",
+   "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+   "https://www.mobileso.com/metro-jail-2/"
+  ],
+  "edits": [
+   {
+    "find": "450 St. Emmanuel Street, Mobile, AL",
+    "replace": "450 St. Emanuel Street, Mobile, AL 36603",
+    "why": "contradiction",
+    "sourceUrl": "https://www.mobilecountyal.gov/county-directory/"
+   },
+   {
+    "find": "Metro Jail lobby at 450 St. Emmanuel Street on weekdays",
+    "replace": "Metro Jail lobby at 450 St. Emanuel Street on weekdays",
+    "why": "contradiction",
+    "sourceUrl": "https://www.mobilecountyal.gov/county-directory/"
+   }
+  ],
+  "addSections": [
+   {
+    "title": "City of Mobile magistrates at Metro Jail",
+    "body": "City of Mobile magistrates work at Mobile Metro Jail, 450 St Emanuel St, 24 hours a day, Monday to Saturday; the city prints their phone numbers as 208-1286 or 208-1287. Magistrates also sit at the Western Administrative Complex, 4851 Museum Drive (Monday 4:30 AM to 2:00 PM, Tuesday to Friday 6:00 AM to 2:00 PM; 208-1282 or 208-1285) and at the Second Precinct, 5441 US-90 #25 (Monday to Friday, 8:00 to 4:30 PM; 208-1283). Municipal Court's policy is that a case will not go beyond arraignment until the complaining party swears to a complaint. The Municipal Court's own number is 251-208-7055.",
+    "sourceLabel": "City of Mobile: Municipal Court Magistrates",
+    "sourceUrl": "https://www.cityofmobile.gov/government/municipal-courts/municipal-court-magistrates/"
+   },
+   {
+    "title": "Municipal Court posted bond ranges (city cases)",
+    "body": "Mobile Municipal Court, which handles city cases, posts bond ranges on its site: Class A misdemeanor $300 to $6,000, Class B misdemeanor $300 to $3,000, Class C misdemeanor $300 to $1,000, municipal-ordinance violations $300 to $1,000, and DUI $1,000 to $7,500. These are ranges for Municipal Court cases, and the court says bonds are subject to change based on case information and a defendant's criminal history, so they do not tell you the bond in a particular case. The page covers only Municipal Court; county charges in District or Circuit Court are outside it. The same page lists bonding companies.",
+    "sourceLabel": "City of Mobile: Municipal Court Bond Information",
+    "sourceUrl": "https://www.cityofmobile.gov/government/municipal-courts/municipal-court-bond-information/"
+   },
+   {
+    "title": "Pretrial Services for people who cannot post bond",
+    "body": "Mobile Community Corrections Center, 111 Canal Street, Mobile, AL 36603, has a Pretrial Services unit for people who are in jail and unable to post bond. The unit primarily supervises nonviolent people with cases pending before the District Court, Grand Jury or Circuit Court, after a screening, a criminal history check, an interview and a recommendation. The Center lists Pretrial at (251) 574-5665 and its information line at (251) 574-3295. Its fee schedule shows pretrial supervision at $30.00 a month.",
+    "sourceLabel": "Mobile Community Corrections Center: Pretrial Services and Intake Unit",
+    "sourceUrl": "https://www.mobileccc.gov/programs/pretrial-services-and-intake-unit/"
+   },
+   {
+    "title": "State probation offices and victim assistance",
+    "body": "The Alabama Bureau of Pardons and Paroles has a Mobile Field Office at 1514 South Broad Street, phone 251.433.0554, open Monday to Friday 7:00 a.m. to 5:00 p.m., and a Mobile Day Reporting Center at 3410 Demetropolis Road, phone 251.957.7699, open Monday to Friday 8:00 a.m. to 5:00 p.m. Both close on state and federal holidays. The District Attorney's Victim Assistance Unit answers at (251) 574-8400, and the state Crime Victims Compensation Commission lists Victim Services Officers in that office at 251-574-8411 and 251-574-5515.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Mobile Field Office and Mobile Day Reporting Center; Mobile County District Attorney: Victim Services; Crime Victims Compensation Commission",
+    "sourceUrl": "https://paroles.alabama.gov/locations/mobile-field-office"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Department of Corrections statement that a judge may sentence a defendant directly to community corrections",
+    "reason": "not on page at second reading"
+   },
+   {
+    "fact": "Secretary of State circuit clerk listing",
+    "reason": "already published"
+   },
+   {
+    "fact": "State directory entry for Mobile County community corrections, 111 Canal Street, (251) 574-6444",
+    "reason": "already published (the Center's own address and lines are used in the new Pretrial section)"
+   },
+   {
+    "fact": "Municipal Court payment methods (payment window, alapay.com, phone, mail)",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Municipal Court location and hours at Government Plaza",
+    "reason": "not useful (court phone given in the magistrates section)"
+   },
+   {
+    "fact": "Indigent defense attorneys page for Municipal Court",
+    "reason": "not useful (could not state an appointment process beyond 'appointed by a Municipal Judge')"
+   },
+   {
+    "fact": "Community Corrections fees other than pretrial supervision, and its other program lines",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Bond ranges for reckless driving, speeding and other traffic violations",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Warrants, Records and other Sheriff division lines in the county directory",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Statement that the Community Corrections Center 'has moved' to 111 Canal Street",
+    "reason": "not on page at second reading"
+   },
+   {
+    "fact": "Direct Metro Jail lines from the county directory",
+    "reason": "directory still names a former sheriff; may be stale"
+   }
+  ],
+  "open": [
+   "Sheriff site did not answer on the single attempt made today (www.mobileso.com, timeout); nothing from it was re-read, and the existing visiting, money, mail and bond text could not be re-checked.",
+   "The county directory that supplies the direct Metro Jail lines still names Sam Cochran as Sheriff, so parts of it may be out of date. Confirm 251-574-4702, 251-574-2355, 251-574-2329, 251-574-4782, 251-574-7729 and the visitation appointment line 251-574-4734 by phone.",
+   "Street spelling changed from 'St. Emmanuel' to 'St. Emanuel' on the strength of the county directory ('450 St Emanuel St 36603') and the City of Mobile magistrates page ('450 St Emanuel St, Mobile 36603'). The Sheriff's own page could not be opened to compare.",
+   "The City of Mobile prints magistrate phone numbers without an area code (208-1286 and others). Published as printed.",
+   "How bond is posted on county (District or Circuit Court) charges is still not explained on any page that could be opened."
+  ]
+ },
+ "alabama/elmore-county": {
+  "rereadPages": [
+   "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+   "https://paroles.alabama.gov/locations/wetumpka-field-office/",
+   "https://acvcc.alabama.gov/resources/elmore-county-resources/",
+   "https://www.elmoreco.org/service-directory",
+   "https://alada19.com/contact/",
+   "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+   "https://www.elmoreso.com/jail"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Probation office, community corrections and victim services",
+    "body": "The state probation and parole office for Elmore County is in Room 173 of the Elmore County Judicial Building, 8935 US Highway 231, Wetumpka (Wetumpka Field Office, 334.567.4367). It is open Monday to Friday from 8:00 a.m. to 4:30 p.m. and closes for lunch from 12:00 p.m. to 1:00 p.m. Elmore shares a community corrections program with Autauga County; the state directory lists it at 5771 Airport Road, Coosada, AL 36020, phone (334) 285-9757. The District Attorney's Wetumpka office and the Victim Services Officer listed by the Alabama Crime Victims Compensation Commission share one number, 334-567-2237.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Wetumpka Field Office; ADOC community corrections directory; Crime Victims Compensation Commission; 19th Circuit District Attorney contact page",
+    "sourceUrl": "https://paroles.alabama.gov/locations/wetumpka-field-office/"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Department of Corrections statement that a judge may sentence a defendant directly to community corrections",
+    "reason": "not on page at second reading"
+   },
+   {
+    "fact": "Secretary of State circuit clerk listing",
+    "reason": "already published"
+   },
+   {
+    "fact": "Where traffic tickets are paid (city hall or Circuit Clerk)",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Sheriff's Dispatch Office (334) 567-5227, listed by the county for animal control calls",
+    "reason": "not useful"
+   },
+   {
+    "fact": "19th Circuit District Attorney 'full-time caseworkers for crime victims'",
+    "reason": "not on page at second reading"
+   }
+  ],
+  "open": [
+   "Sheriff site did not answer on the single attempt made today (www.elmoreso.com, timeout); nothing from it was re-read, and the existing visiting, money, mail and bond text could not be re-checked.",
+   "How to post bond, property pickup and release hours are still not explained on any page that could be opened.",
+   "The Victim Services Officer's address is printed as 100 East Commerce St. on the state page, while the District Attorney's site gives the Wetumpka office as 8935 US-231. Address left out of the guide."
+  ]
+ },
+ "alabama/cherokee-county": {
+  "rereadPages": [
+   "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+   "https://paroles.alabama.gov/locations/centre-field-office/",
+   "https://acvcc.alabama.gov/resources/dekalb-county-resources/",
+   "https://centreal.gov/departments/municipal-court/",
+   "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+   "https://www.cherokeecountyalsheriff.com/detention-facility"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Centre Municipal Court dates for 2027",
+    "body": "Centre Municipal Court hears traffic citations, non-traffic misdemeanor cases and city ordinance violations from the City of Centre or its police jurisdiction. Court is held at the Centre Police Dept, 999 W. Main St, Centre, AL 35960, with initial appearances set at 9:00 a.m. The city describes court as held on the first Friday of the month, and the court's 2027 order sets these dates: January 8, February 5, March 5, April 9, May 7, June 4, July 9, August 6, September 10, October 8, November 5 and December 10. Payment reviews, trials and other hearings are generally set at 3:00 pm on the Wednesday before each Friday date. The court office is in City Hall, 350 East Main Street, phone 256-927-2419, open Monday to Friday from 8:00 a.m. to 4:00 p.m. and closed for lunch from 12:00 to 1:00 p.m. It accepts cash, checks, money orders and debit or credit cards; the online portal at centreal.govtportal.com accepts only traffic and adjudicated cases.",
+    "sourceLabel": "City of Centre: Municipal Court",
+    "sourceUrl": "https://centreal.gov/departments/municipal-court/"
+   },
+   {
+    "title": "Probation office and victim services",
+    "body": "Probation and parole in Cherokee County is supervised from the Centre Field Office of the Alabama Bureau of Pardons and Paroles, 203 South River Street, Centre, AL 35960, phone 256.927.5693, open Monday to Friday from 8:00 a.m. to 5:00 p.m. The state's community corrections directory lists the Cherokee County program at 201 South River St., Centre, with the phone number (256) 845-8542. Cherokee has no page of its own on the Alabama Crime Victims Compensation Commission site; the Commission's DeKalb County page lists a Victim Services Officer whose area is DeKalb and Cherokee at 256-845-8550.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Centre Field Office; ADOC community corrections directory; Crime Victims Compensation Commission: DeKalb County Resources",
+    "sourceUrl": "https://paroles.alabama.gov/locations/centre-field-office/"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Department of Corrections statement that a judge may sentence a defendant directly to community corrections",
+    "reason": "not on page at second reading"
+   },
+   {
+    "fact": "Secretary of State circuit clerk listing",
+    "reason": "already published"
+   },
+   {
+    "fact": "Courthouse address 100 West Main St. seen only in a search snippet of the alacourt.gov site",
+    "reason": "S only"
+   }
+  ],
+  "open": [
+   "Sheriff site did not answer on the single attempt made today (www.cherokeecountyalsheriff.com, timeout); nothing from it was re-read, and the existing visiting, money, mail and bond text could not be re-checked.",
+   "The state directory gives the Cherokee County community corrections program the same phone number as DeKalb County's, (256) 845-8542. Published as listed; confirm whether Centre has its own line.",
+   "The separate inmate mail policy the Sheriff's page refers to, and property pickup hours, could not be read.",
+   "Centre's page says court is the first Friday of the month, but six of the twelve 2027 dates fall on the second Friday. The guide prints the dated list."
+  ]
+ },
+ "alabama/colbert-county": {
+  "rereadPages": [
+   "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+   "https://paroles.alabama.gov/locations/sheffield-field-office/",
+   "https://acvcc.alabama.gov/resources/colbert-county-resources/",
+   "https://colbertcc.org/",
+   "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+   "https://www.colbertsheriff.net/jail"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Community Corrections and court referral",
+    "body": "Colbert County Community Corrections, 108 N Water St, Tuscumbia, AL 35674, is the Court Referral Officer Program and Community Corrections office for the Circuit, District and Municipal courts in the county. It also offers ankle monitoring, drug court, drug screening, anger management classes, defensive driving courses and the Change Class Program. The office is open Monday to Thursday from 7:00 a.m. to 4:00 p.m. and Friday from 8:00 a.m. to 4:00 p.m., and it closes every day between 11:30 a.m. and 1:00 p.m. for lunch. The state's community corrections directory gives its phone as (256) 381-3630.",
+    "sourceLabel": "Colbert County Community Corrections: home page",
+    "sourceUrl": "https://colbertcc.org/"
+   },
+   {
+    "title": "Probation office and victim services",
+    "body": "People on state probation or parole in Colbert County report to the Sheffield Field Office, 707 East 2nd Street, Suite G, Sheffield, AL 35660, phone 256.389.9249. The office is open Monday to Friday from 8:00 a.m. to 4:30 p.m. and is closed on state and federal holidays. The District Attorney's Victim Services Officer is listed by the Alabama Crime Victims Compensation Commission at 256-386-8520, 201 N. Main Street.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Sheffield Field Office; Crime Victims Compensation Commission: Colbert County Resources",
+    "sourceUrl": "https://paroles.alabama.gov/locations/sheffield-field-office/"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Department of Corrections statement that a judge may sentence a defendant directly to community corrections",
+    "reason": "not on page at second reading"
+   },
+   {
+    "fact": "Secretary of State circuit clerk listing",
+    "reason": "already published"
+   },
+   {
+    "fact": "County Commission address and phone; links to the clerk and District Attorney sites that did not open",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Daily drug-test color codes posted on the community corrections site",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "Sheriff site did not answer on the single attempt made today (www.colbertsheriff.net, timeout); nothing from it was re-read, and the existing visiting, money, mail and bond text could not be re-checked.",
+   "Tuscumbia City Jail rules for women and the current in-person visiting status could not be checked (city site returned HTTP 511 at research time)."
+  ]
+ },
+ "alabama/pickens-county": {
+  "rereadPages": [
+   "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+   "https://paroles.alabama.gov/locations/carrollton-field-office/",
+   "https://acvcc.alabama.gov/resources/pickens-county-resources/",
+   "https://24thdao.net/",
+   "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+   "https://www.pcsoal.org/jail"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Probation office, District Attorney and victim services",
+    "body": "The Carrollton Field Office of the Alabama Bureau of Pardons and Paroles, 155 Reform Street, Carrollton, AL 35447 (mail: PO Box 81), phone 205.710.6659, is open Monday to Friday from 7:00 a.m. to 4:30 p.m. Pickens is part of the 24th Judicial Circuit with Fayette and Lamar counties. The circuit's community corrections program is listed at 106 Columbus Street E., Fayette, AL 35555, phone (205) 932-5624, and the District Attorney's Victim Services line for the circuit is 205-932-6349. The District Attorney's Restitution Recovery unit, which collects restitution owed to victims by convicted offenders, is at 205-367-9917.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Carrollton Field Office; ADOC community corrections directory; District Attorney, 24th Judicial Circuit",
+    "sourceUrl": "https://paroles.alabama.gov/locations/carrollton-field-office/"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Department of Corrections statement that a judge may sentence a defendant directly to community corrections",
+    "reason": "not on page at second reading"
+   },
+   {
+    "fact": "Secretary of State circuit clerk listing",
+    "reason": "already published"
+   },
+   {
+    "fact": "District Attorney child support, criminal investigation and worthless check unit lines",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Victim Services Officer street address '50 Court Square, Ste 200' (city not stated on the page)",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "Sheriff site did not answer on the single attempt made today (www.pcsoal.org, timeout); nothing from it was re-read, and the existing visiting, money, mail and bond text could not be re-checked.",
+   "How to add money to an inmate's account, how to post bond, and property pickup hours are still not explained on any page that could be opened."
+  ]
+ },
+ "florida/walton-county": {
+  "rereadPages": [
+   "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf",
+   "https://waltonso.org/inmate-calling/",
+   "https://waltonso.org/bail-bonds/",
+   "https://waltonso.org/jail/",
+   "https://waltonso.org/victims-rights/",
+   "https://waltonso.org/deposit-inmate-commissary-funds/",
+   "https://waltonclerkfl.gov/criminal",
+   "https://osa1.org/about/locations/"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Fees charged to an inmate's account",
+    "body": "The jail takes its fees out of the inmate's account the same way commissary purchases are deducted. Booking brings a $20.00 initial subsistence fee, and a $2.00 subsistence fee is charged daily. The handbook says no subsistence fees are charged for inmate workers, federal inmates with no local charges, juveniles, overnight holds or weekenders. Medical fees apply whether or not the inmate asked for the visit: sick call $10.00, nurse visit $10.00, staff doctor visit $20.00, prescriptions $5.00 each, emergency dentist $20.00, lab work $10.00, X-ray or scans $50.00, outside doctor $75.00, psychologist $75.00, emergency room visit $125.00, outpatient care $175.00 and hospital inpatient $250.00. The required 14-day health appraisal is free, and the handbook states that all inmates get necessary medical care regardless of ability to pay. Haircuts are $3.00 and copies $0.15 per page.",
+    "sourceLabel": "Walton County Sheriff's Office: Inmate Handbook (PDF, updated February 2026)",
+    "sourceUrl": "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf"
+   },
+   {
+    "title": "Lobby kiosk, money orders and debts",
+    "body": "The inmate handbook lists ways to add money besides the online deposit site. The kiosk in the jail lobby takes cash and debit cards, and Customer Care takes deposits by phone at 1-800-673-7335. A money order can be mailed to the inmate in an envelope with the inmate ID number and the words attention inmate welfare printed on the front, or delivered to the front desk during normal business hours. The sender must sign the money order, and it has to be received the working day before the commissary order day for the money to be usable that week. Cash and payroll checks are not accepted. A percentage of every deposit is applied to any debt the inmate owes the jail, and 50% of the money a person has at booking is deducted when there is debt from a previous booking. Inmates may spend up to $150 a week on food and $150 a week on hygiene items. Inmate funds are not paid out to family members, but they can be used for court or bond payments.",
+    "sourceLabel": "Walton County Sheriff's Office: Inmate Handbook (PDF, updated February 2026)",
+    "sourceUrl": "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf"
+   },
+   {
+    "title": "Property pickup and money at release",
+    "body": "An inmate who wants to release property to someone outside must release all of it, except the clothing needed at release, on a signed Property Release Form. The person collecting it has to call the jail to schedule a time, Monday through Friday between 8 AM and 4 PM, then show a valid ID and sign. Property not picked up within 60 days of release is disposed of. Someone sentenced to state prison must arrange a pickup before transport, or the property goes with them to prison. At release the jail issues a debit card for the money left in the account after any debt is taken out; for a transfer to another facility it sends an agency check with the inmate.",
+    "sourceLabel": "Walton County Sheriff's Office: Inmate Handbook (PDF, updated February 2026)",
+    "sourceUrl": "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf"
+   },
+   {
+    "title": "Victim advocate and custody notices",
+    "body": "The Sheriff's victims' rights page lists the Sheriff's Office Victim Advocate at (850) 951-4952 and the State Attorney's Office in DeFuniak Springs at (850) 892-8080. The same list gives VINE, the custody notification service, at vinelink.com or 1-877-846-3435.",
+    "sourceLabel": "Walton County Sheriff's Office: Victims' Rights",
+    "sourceUrl": "https://waltonso.org/victims-rights/"
+   }
+  ],
+  "appendToSection": [
+   {
+    "title": "Visitation",
+    "text": "One free 15-minute phone call is provided each week when a visitor comes on-site. On-site visitors must wear a shirt and shoes; shorts above mid-thigh and skirts or dresses above the knee are not allowed. Special visit requests go through the Captain or Major.",
+    "sourceUrl": "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf"
+   },
+   {
+    "title": "Phone and mail",
+    "text": "To leave an inmate a voicemail of up to 3 minutes, call 1-866-516-0115 and select option 4. To stop calls from an inmate, call the same number from the phone you want blocked and select option 5. When an inmate with no funds calls a number for the first time, the call is free for a brief period, often less than a minute. Questions about remote video visits go to (866) 516-0115, option 2.",
+    "sourceUrl": "https://waltonso.org/inmate-calling/"
+   },
+   {
+    "title": "Bail and court records",
+    "text": "For cash bonds, the same page lists Cash Bonds Online at 1-888-726-6301 or cashbondsonline.com and says to specify Walton County Jail, Florida.",
+    "sourceUrl": "https://waltonso.org/bail-bonds/"
+   }
+  ],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Spanish-language handbook (Manual del Recluso) linked from the jail page",
+    "reason": "not useful (link seen on the page, but one sentence with no rule or contact in it)"
+   },
+   {
+    "fact": "Accreditation date and program list",
+    "reason": "already published"
+   },
+   {
+    "fact": "Records requests through wcso.justfoia.com",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Clerk court date contact 850-892-8115",
+    "reason": "already published"
+   },
+   {
+    "fact": "ADA liaison contact for court accommodations",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Clerk's online court records search",
+    "reason": "not useful"
+   },
+   {
+    "fact": "State Attorney DeFuniak Springs office address and hours",
+    "reason": "not useful (phone published from the Sheriff's page)"
+   },
+   {
+    "fact": "TTY access, no jail time limit on calls, indigent stationery",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Visit Now feature and no missed-visit fees; on-site visits in the lobby on tablet stations",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "The handbook says a money order is 'mailed to the inmate' but does not print the address. Personal mail goes to a scanning center in Phoenix, MD, so ask the jail which address money orders should use.",
+   "Public defender office, first-appearance schedule and release hours were not found on any page that could be opened (pd1.fl.gov and the county site did not open at research time).",
+   "The handbook PDF's footer reads 'Updated February 2026' while its file name is dated 9-21-26."
+  ]
+ },
+ "florida/flagler-county": {
+  "rereadPages": [
+   "https://flaglersheriff.com/divisions/court-and-detention/medical/",
+   "https://flaglersheriff.com/divisions/court-and-detention/jail-visitation/",
+   "https://flaglersheriff.com/divisions/court-and-detention/inmate-funds/",
+   "https://flaglersheriff.com/divisions/court-and-detention/inmate-mail/",
+   "https://flaglersheriff.com/divisions/bail-bond-info/",
+   "https://flaglersheriff.com/divisions/court-and-detention/",
+   "https://flaglersheriff.com/divisions/victims-services/",
+   "https://flaglersheriff.com/inmate-funds",
+   "https://flaglersheriff.com/inmate-mail",
+   "https://flaglersheriff.com/bail-bond-info"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Medical concerns and the family hotline",
+    "body": "Family members can call a 24-hour Jail Medical Hotline, (386) 263-6260, with concerns about an inmate that they feel may need immediate attention. The Inmate Medical Section itself is at (386) 586-4867, where an answering machine is checked frequently. Medical staff cannot give out medical information without the inmate's written consent. The Sheriff's Office says no inmate is refused medical care because of insufficient funds, and it lists these services as free of charge: intake screenings, medical histories and physicals, medical emergencies, chronic illnesses, follow-up care, referred illnesses and mental health services.",
+    "sourceLabel": "Flagler County Sheriff's Office: Inmate Medical Services",
+    "sourceUrl": "https://flaglersheriff.com/divisions/court-and-detention/medical/"
+   }
+  ],
+  "appendToSection": [
+   {
+    "title": "Visitation",
+    "text": "A visit can be scheduled online, by calling 386-586-4871, or in person at the receptionist desk in the front lobby at 1001 Justice Lane; same-day appointments are first-come, first-served. Children of any age may take part when an adult is with them. A visit is denied if the visitor is a victim of a violent crime involving the inmate, or if an injunction or a judge's no-contact order stands between them. Private attorneys and public defenders may visit at any time, subject to space.",
+    "sourceUrl": "https://flaglersheriff.com/divisions/court-and-detention/jail-visitation/"
+   },
+   {
+    "title": "Money and commissary",
+    "text": "The kiosk accepts cash only in $5, $10, $20, $50 and $100 bills and posts funds to the account in real time. A mailed money order must arrive before 4:00 pm on Tuesday to be available for commissary purchases on Wednesday, and it must carry the sender's name and return address and the inmate's name. Phone deposits take Visa and MasterCard. CashPayToday retailers take cash only and scan a barcode that you get by registering at cashpaytoday.com.",
+    "sourceUrl": "https://flaglersheriff.com/inmate-funds"
+   },
+   {
+    "title": "Phone and mail",
+    "text": "Mail is processed daily, Monday through Saturday except holidays, and inmates can retrieve it the same day. Books, magazines and other publications sent to an inmate or brought to the front lobby are refused and returned to the sender. Cash and personal checks are returned along with the letter.",
+    "sourceUrl": "https://flaglersheriff.com/inmate-mail"
+   },
+   {
+    "title": "Bail and court records",
+    "text": "The bond amount is set by a judge or taken from an established bond schedule. A cash bond is refunded at the end of the case, less any court costs or fines a judge orders taken out, and refunds are made at the Flagler County Clerk of Court's Office at the Flagler County Courthouse. Inmate Facility staff cannot recommend a bonding agency.",
+    "sourceUrl": "https://flaglersheriff.com/bail-bond-info"
+   }
+  ],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "VINE number printed on the Sheriff's Victim Services page as (800) 846-3435",
+    "reason": "not useful (differs from the 1-877-846-3435 shown on other official pages; not published, listed in open)"
+   },
+   {
+    "fact": "Victim advocates at (386) 437-4116",
+    "reason": "already published (same number as the facility)"
+   },
+   {
+    "fact": "Division direct line 386-586-4862, facility fax, Judicial Process section address",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Attorney privileged video visit setup through JailATM.com",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Public records through the NextRequest portal",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Mail address effective date Oct. 8, 2025 and rule on nude or graphic images",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Seventh Circuit first appearance within 24 hours (search snippet; page returned 403)",
+    "reason": "S only"
+   }
+  ],
+  "open": [
+   "VINE number: the Sheriff's Victim Services page (https://flaglersheriff.com/divisions/victims-services/) prints 'VINE Program \u2013 (800) 846-3435'. Walton County's Sheriff page and other Florida pages print 1-877-846-3435. Not published for Flagler; confirm which number is correct.",
+   "Flagler first-appearance time, Clerk of Court hours, the public defender office, any medical co-pay or booking fee, and property pickup hours could not be read (circuit7.org, flaglerclerk and pd7.org refused at research time).",
+   "The guide's source links flaglersheriff.com/inmate-funds, /inmate-mail and /bail-bond-info now redirect to longer addresses under /divisions/; the appended text was read on the redirected pages."
+  ]
+ }
+}
