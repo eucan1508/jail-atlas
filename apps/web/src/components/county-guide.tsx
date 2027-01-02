@@ -14,7 +14,12 @@ function sectionAnchor(index: number): string {
 }
 
 type StepLink = Readonly<{ href: string; label: string }>;
-type FirstStep = Readonly<{ title: string; body?: string; link?: StepLink; guide?: StepLink }>;
+type FirstStep = Readonly<{
+  title: string;
+  body?: string;
+  link?: StepLink;
+  guide?: StepLink | undefined;
+}>;
 
 /**
  * The first things a family usually needs after an arrest, in order. Each step points to this
