@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { PageIntro } from "@/components/page-intro";
-import { CONTACT_EMAIL } from "@/lib/contact";
+import { ContactEmail } from "@/components/contact-email";
 import { createPageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = createPageMetadata({
@@ -11,8 +11,6 @@ export const metadata: Metadata = createPageMetadata({
   description:
     "Report a stale jail roster, incorrect display, privacy concern, or accessibility issue on Jail Atlas by email. Include the affected county page and what looks wrong."
 });
-
-const reportSubject = encodeURIComponent("Jail Atlas correction");
 
 export default function CorrectionsPage() {
   return (
@@ -36,8 +34,8 @@ export default function CorrectionsPage() {
       <section className="content-section prose" aria-labelledby="report-heading">
         <h2 id="report-heading">How to report</h2>
         <p>
-          Email <a href={`mailto:${CONTACT_EMAIL}?subject=${reportSubject}`}>{CONTACT_EMAIL}</a>. To
-          help us check it quickly, include:
+          Email <ContactEmail subject="Jail Atlas correction" />. To help us check it quickly,
+          include:
         </p>
         <ul>
           <li>the county page, or a link to it;</li>

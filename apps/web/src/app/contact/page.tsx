@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { PageIntro } from "@/components/page-intro";
-import { CONTACT_EMAIL } from "@/lib/contact";
+import { ContactEmail } from "@/components/contact-email";
 import { createPageMetadata } from "@/lib/site";
 
 export const metadata = createPageMetadata({
@@ -23,8 +23,8 @@ export default function ContactPage() {
         title="Contact"
         summary={
           <p>
-            Email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> with questions about the
-            site, a county page, or how we handle data.
+            Email <ContactEmail /> with questions about the site, a county page, or how we handle
+            data.
           </p>
         }
       />
