@@ -89,8 +89,9 @@ export default async function ChargeTermsPage({ params }: { params: Promise<Char
         <section className="content-section" aria-labelledby="offense-levels-heading">
           <h2 id="offense-levels-heading">{name} offense levels and penalties</h2>
           <p className="section-lede">
-            {levels.note ??
-              "From the least to the most serious. These are the general limits; a specific offense can carry a different penalty."}
+            {levels.note ?? "From the least to the most serious."} These are the general limits. A
+            specific offense, a sentence enhancement, or a repeat-offense rule can set a different
+            penalty.
           </p>
           <table className="county-facts charge-levels">
             <caption className="ui-visually-hidden">{name} offense levels</caption>

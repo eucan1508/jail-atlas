@@ -10,7 +10,8 @@ import type { CoverageState } from "./coverage-catalog";
  *    Office of Revisor of Statutes (chapters 8, 21 and 22), the Missouri Revisor of Statutes, and
  *    the Texas Legislature (Penal Code, Health and Safety Code chapters 481 and 483, and
  *    Transportation Code chapters 502, 521, 545, 547, 548, 550, and 601).
- *  - Texas penalty groups follow Texas Health and Safety Code 481.102 to 481.105.
+ *  - Texas penalty groups follow Texas Health and Safety Code 481.102 to 481.105, including
+ *    481.1021, 481.1022, and 481.1031.
  *  - Offense-level penalties follow the statutes named in each level's source.
  * A note is only shown when the term matches; unknown abbreviations are left alone rather than
  * guessed.
@@ -29,12 +30,12 @@ const terms: readonly Term[] = [
   {
     term: "FTA",
     pattern: /\bFTA\b/,
-    meaning: "Failure to appear: the person missed a required court date."
+    meaning: "Failure to appear: the entry alleges the person missed a required court date."
   },
   {
     term: "FTP",
     pattern: /\bFTP\b/,
-    meaning: "Failure to pay: a fine, fee, or court cost was not paid as ordered."
+    meaning: "Failure to pay: the charge says a fine, fee, or court cost was not paid as ordered."
   },
   {
     term: "DWI",
@@ -222,7 +223,7 @@ const terms: readonly Term[] = [
     term: "Bond forfeiture",
     pattern: /\bBOND FORFEITURE\b/i,
     meaning:
-      "The court declared a bail bond forfeited, usually after a missed court date, and ordered a new arrest."
+      "A court order declaring a bail bond forfeited. Such orders often follow a missed court date."
   },
   {
     term: "Hold for other agency",
@@ -234,13 +235,13 @@ const terms: readonly Term[] = [
     term: "Probable cause",
     pattern: /\bPROBABLE CAUSE\b/i,
     meaning:
-      "Arrested without a warrant because an officer believed a crime was committed. A judge reviews the arrest soon after."
+      "The arrest was made without a warrant, on an officer's stated belief that a crime was committed."
   },
   {
     term: "Fugitive from justice",
     pattern: /\bFUGITIVE\b/i,
     meaning:
-      "Wanted in another state. The person is held while that state arranges to take them back."
+      "The jail lists the person as wanted in another state and is holding them on that state's case."
   },
   {
     term: "Absconding",
@@ -251,7 +252,7 @@ const terms: readonly Term[] = [
     term: "Revocation of stay",
     pattern: /\bREVOCATION OF STAY\b/i,
     meaning:
-      "A request to end a stayed sentence because conditions, such as probation terms, were not followed.",
+      "A request to end a stayed sentence because the person is accused of not following conditions, such as probation terms.",
     states: ["minnesota"]
   },
   // Minnesota offense levels and terms.
@@ -290,7 +291,7 @@ const terms: readonly Term[] = [
     term: "Inimical to public safety",
     pattern: /\bIPS\b|\bINIMICAL\b/i,
     meaning:
-      "The license was canceled because the driver's alcohol or drug record was found to make driving a danger to public safety.",
+      "The license was canceled or denied because the state found good cause to believe the person's driving would be inimical (harmful) to public safety (Minn. Stat. 171.04, subd. 1(10)). Driving after that kind of cancellation is a gross misdemeanor (Minn. Stat. 171.24, subd. 5).",
     states: ["minnesota"]
   },
   { term: "CSC", pattern: /\bCSC\b/, meaning: "Criminal sexual conduct.", states: ["minnesota"] },
@@ -348,7 +349,7 @@ const terms: readonly Term[] = [
     term: "MTA",
     pattern: /\bMTA\b/,
     meaning:
-      "Motion to adjudicate: prosecutors asked the judge to find the person guilty after deferred adjudication terms were not followed.",
+      "Motion to adjudicate: prosecutors asked the judge to find the person guilty, saying the terms of deferred adjudication were not followed.",
     states: ["texas"]
   },
   {
@@ -366,7 +367,8 @@ const terms: readonly Term[] = [
   {
     term: "UUMV",
     pattern: /\bUUMV\b/,
-    meaning: "Unauthorized use of a motor vehicle.",
+    meaning:
+      "Unauthorized use of a motor vehicle (Penal Code 31.07, Unauthorized Use of a Vehicle).",
     states: ["texas"]
   },
   {
@@ -535,10 +537,13 @@ const terms: readonly Term[] = [
 
 const texasPenaltyGroups: Readonly<Record<string, string>> = {
   "1": "Penalty Group 1, the Texas drug group that includes cocaine, methamphetamine, heroin, oxycodone, and hydrocodone.",
-  "1-A": "Penalty Group 1-A, the Texas drug group for LSD and related drugs.",
-  "1-B": "Penalty Group 1-B, the Texas drug group for fentanyl and drugs made from it.",
+  "1-A":
+    "Penalty Group 1-A, the Texas drug group for LSD and certain synthetic hallucinogens listed in Health and Safety Code 481.1021.",
+  "1-B":
+    "Penalty Group 1-B, the Texas drug group for fentanyl and related drugs such as carfentanil.",
   "2": "Penalty Group 2, the Texas drug group that includes MDMA (ecstasy) and psilocybin.",
-  "2-A": "Penalty Group 2-A, the Texas drug group for synthetic cannabinoids.",
+  "2-A":
+    "Penalty Group 2-A, the Texas drug group for the natural or synthetic chemical substances listed in Health and Safety Code 481.1031.",
   "3": "Penalty Group 3, the Texas drug group that includes prescription drugs such as alprazolam (Xanax) and diazepam (Valium).",
   "4": "Penalty Group 4, the Texas drug group for medicines with small amounts of a narcotic, such as some codeine cough syrups."
 };
@@ -749,7 +754,11 @@ export const offenseLevels: Partial<Record<CoverageState, OffenseLevelGuide>> = 
         name: "First degree felony",
         meaning: "Five to 99 years or life in prison and a fine of up to $10,000."
       },
-      { name: "Capital felony", meaning: "Life in prison, or death if the state seeks it." }
+      {
+        name: "Capital felony",
+        meaning:
+          "Life in prison without parole (life for someone under 18 at the time), or death if the state seeks it."
+      }
     ]
   },
   minnesota: {
@@ -781,7 +790,7 @@ export const offenseLevels: Partial<Record<CoverageState, OffenseLevelGuide>> = 
     ]
   },
   kansas: {
-    source: "Kansas Statutes sections 21-6602, 21-6804, and 21-6805",
+    source: "Kansas Statutes sections 21-6602, 21-6804, 21-6805, 21-6807, and 21-6808",
     levels: [
       { name: "Class C misdemeanor", meaning: "Up to one month in the county jail." },
       { name: "Class B misdemeanor", meaning: "Up to six months in the county jail." },
@@ -821,10 +830,13 @@ export const offenseLevels: Partial<Record<CoverageState, OffenseLevelGuide>> = 
   georgia: {
     source: "Georgia Code sections 16-1-3, 17-10-3, and 17-10-4",
     levels: [
-      { name: "Misdemeanor", meaning: "Up to 12 months in jail and a $1,000 fine." },
+      {
+        name: "Misdemeanor",
+        meaning: "Any crime that is not a felony. The punishment is set in O.C.G.A. 17-10-3."
+      },
       {
         name: "Misdemeanor of a high and aggravated nature",
-        meaning: "Up to 12 months in jail and a $5,000 fine."
+        meaning: "Not a felony. The punishment is set separately in O.C.G.A. 17-10-4."
       },
       {
         name: "Felony",
@@ -853,7 +865,7 @@ export const offenseLevels: Partial<Record<CoverageState, OffenseLevelGuide>> = 
     ]
   },
   ohio: {
-    source: "Ohio Revised Code sections 2929.14 and 2929.24",
+    source: "Ohio Revised Code sections 2929.02, 2929.14, 2929.24, and 2929.28",
     levels: [
       { name: "Minor misdemeanor (MM)", meaning: "No jail; a fine of up to $150." },
       { name: "Fourth-degree misdemeanor (M4)", meaning: "Up to 30 days in jail." },
@@ -876,7 +888,7 @@ export const offenseLevels: Partial<Record<CoverageState, OffenseLevelGuide>> = 
       },
       {
         name: "Murder and aggravated murder",
-        meaning: "Carry their own penalties, up to life in prison."
+        meaning: "Carry their own penalties, set separately in Ohio Revised Code 2929.02."
       }
     ]
   },

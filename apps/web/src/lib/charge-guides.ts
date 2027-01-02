@@ -43,7 +43,7 @@ export const chargeGuides: Record<CoverageState, ChargeGuide> = {
     description:
       "GM, DANCO, OFP, DAC, and other codes on Minnesota jail rosters, plus how to read a Minnesota Statutes citation down to the subdivision.",
     intro:
-      "Minnesota rosters print the statute number down to the subdivision and mark the level with short codes such as GM. Several court-order terms on them, such as DANCO and OFP, are Minnesota's own.",
+      "Minnesota rosters print the statute number down to the subdivision and mark the level with short codes such as GM. Several court-order terms on them, such as DANCO and OFP, come from Minnesota statutes.",
     citation: [
       "Minnesota rosters often print a Minnesota Statutes citation such as 609.52.2(a)(1). That means section 609.52 (in chapter 609, the Criminal Code), subdivision 2, paragraph (a), clause (1).",
       "Chapter 609 holds most criminal offenses, chapter 152 covers drug crimes, chapter 169A covers driving while impaired, and chapter 171 covers driver's licenses."
@@ -122,7 +122,7 @@ export const chargeGuides: Record<CoverageState, ChargeGuide> = {
     description:
       "How Kansas jail rosters cite the K.S.A., what Class A to C misdemeanors carry, and how the felony severity levels work on a sentencing grid.",
     intro:
-      "Kansas rosters cite the Kansas Statutes Annotated. Misdemeanors have three classes, while felony sentences come from a grid of severity levels, so a Kansas felony rarely has one simple maximum.",
+      "Kansas rosters cite the Kansas Statutes Annotated. Misdemeanors have three classes, while felony sentences come from a grid that crosses the severity level of the crime with the person's criminal history.",
     citation: [
       "Kansas rosters cite the Kansas Statutes Annotated. In 21-5414(a)(2), 21 is the chapter and 5414 the section; the letters and numbers in parentheses point to a subsection.",
       "Chapter 21 holds the criminal code, chapter 22 covers criminal procedure such as probation violations, and chapter 8 covers vehicles and driving."
@@ -184,10 +184,10 @@ export const chargeGuides: Record<CoverageState, ChargeGuide> = {
     description:
       "South Carolina Code citations, Class A to F felonies, and Class A to C misdemeanors, explained for county detention center rosters.",
     intro:
-      "South Carolina classes both felonies and misdemeanors by letter, and its misdemeanors can carry more time than in most states, up to three years for Class A.",
+      "South Carolina classes both felonies and misdemeanors by letter. A Class A misdemeanor can carry up to three years.",
     citation: [
       "South Carolina rosters cite the South Carolina Code of Laws by title, chapter, and section. In 16-11-311, 16 is the title (crimes and offenses), 11 the chapter (offenses against property), and 311 the section.",
-      "Title 16 holds most crimes, title 44 covers controlled substances, and title 56 covers motor vehicles, such as 56-5-2930 for driving under the influence."
+      "Title 16 holds most crimes, chapter 53 of title 44 (Health) covers controlled substances, and title 56 covers motor vehicles, such as 56-5-2930 for driving under the influence."
     ],
     statuteSource: {
       label: "South Carolina Code of Laws",
