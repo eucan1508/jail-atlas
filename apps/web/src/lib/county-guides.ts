@@ -278,7 +278,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "512 N. Jefferson, Suite A, Cameron, TX 76520",
     phone: "254-697-7063",
     operatedBy: "Milam County Sheriff's Office",
-    reviewedAt: "October 1, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Milam County Sheriff's Office operates the county jail in Cameron and publishes the current inmate roster. Its jail page provides the facility's current mail, deposit, care-package, and visitation instructions.",
     contactSourceLabel: "Milam County Sheriff's Office",
@@ -304,9 +304,22 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Court status and filed case records must be confirmed with the appropriate court. The Milam County District Clerk is at 102 S. Fannin, Suite 5, Cameron, and lists 254-697-7052.",
-        sourceLabel: "Official Milam County District Clerk information",
-        sourceUrl: "https://www.milamcounty.net/upload/page/8923/New%202024%20Filing%20Fees.pdf"
+        body: "Court status and filed case records must be confirmed with the appropriate court. The Milam County District Clerk is at 102 S. Fannin, Suite 5, Cameron, and lists 254-697-7052. Its posted hours are Monday through Thursday 8:00 to 12:00 and 1:00 to 5:00, and Friday 8:00 to 12:00 and 1:00 to 4:00. The office does not handle traffic tickets, and its page links an online court search.",
+        sourceLabel: "Milam County: District Clerk",
+        sourceUrl: "https://newtools.cira.state.tx.us/page/milam.distclerk"
+      },
+      {
+        title: "First court appearance",
+        body: "Milam County's justices of the peace list the magistration docket as 9:00 AM to 5:00 PM daily and as needed on weekends, and their page links a video feed of the docket. Precincts 1 and 2 are at 204 N. Central Ave in Cameron (Suites A and B), and Precinct 3 is at 313 N. Main in Rockdale. The Precinct 4 office in Thorndale is listed as temporarily closed, with Precinct 3 as the contact.",
+        sourceLabel: "Milam County: Justice of the Peace",
+        sourceUrl: "https://newtools.cira.state.tx.us/page/milam.jp"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "A person who wants a court-appointed lawyer before the first court date can get the request forms from the arresting agency's municipal court or a justice of the peace office. The forms go back to the office that supplied them or straight to the District Court Coordinator. Milam County's plan requires the appointment by the end of the third working day after the request is received, whether or not a case has been filed yet.",
+        sourceLabel:
+          "Texas Indigent Defense Commission: Milam District Court and County Court Plan",
+        sourceUrl: "https://tidc.tamu.edu/IDPlan/ViewPlan.aspx?PlanID=34"
       }
     ],
     faq: [
@@ -327,35 +340,49 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "500 N. Main St., Stinnett, TX 79083",
     phone: "806-878-4012",
     operatedBy: "Hutchinson County Sheriff's Office",
-    reviewedAt: "October 1, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Hutchinson County Sheriff's Office publishes the current jail roster and facility information for the county jail in Stinnett, including a physical address, mailing address, phone number, and visitation schedule.",
     contactSourceLabel: "Official Hutchinson County Jail page",
-    contactSourceUrl: "https://www.hutchinsonsherifftx.org/jail",
+    contactSourceUrl:
+      "https://www.co.hutchinson.tx.us/government/sheriff-s-office/jail-information/",
     sections: [
       {
         title: "Visitation",
         body: "The county lists male visitation Tuesday from 8–11:30 a.m. and 1–3:30 p.m. and Saturday from 9 a.m.–noon; female visitation is Thursday from 8–11:30 a.m. and 1–3:30 p.m. and Saturday from 1–4 p.m. Confirm the schedule before traveling.",
         sourceLabel: "Official visitation schedule",
-        sourceUrl: "https://www.hutchinsonsherifftx.org/jail"
+        sourceUrl: "https://www.co.hutchinson.tx.us/government/sheriff-s-office/jail-information/"
       },
       {
         title: "Money and commissary",
         body: "The official jail page does not publish an online deposit provider or detailed commissary procedure. Call the jail at 806-878-4012 before sending funds so the method and recipient can be confirmed.",
         sourceLabel: "Official jail contact",
-        sourceUrl: "https://www.hutchinsonsherifftx.org/jail"
+        sourceUrl: "https://www.co.hutchinson.tx.us/government/sheriff-s-office/jail-information/"
       },
       {
         title: "Phone and mail",
         body: "The facility lists P.O. Box 516, Stinnett, TX 79083 as its mailing address but does not publish detailed personal-mail or inmate-phone rules on the jail page. Contact the jail for the current format and restrictions.",
         sourceLabel: "Official jail contact and mailing address",
-        sourceUrl: "https://www.hutchinsonsherifftx.org/jail"
+        sourceUrl: "https://www.co.hutchinson.tx.us/government/sheriff-s-office/jail-information/"
       },
       {
         title: "Bail and court records",
-        body: "For district-court filings, contact the Hutchinson County District Clerk at 515 S. Main St. in Stinnett, 806-878-4017. Confirm bond and hearing information with the jail or court rather than relying on a roster label.",
+        body: "For district-court filings, contact the Hutchinson County District Clerk at 515 S. Main St. in Stinnett, 806-878-4017. Confirm bond and hearing information with the jail or court rather than relying on a roster label. The District Clerk's office is open 8:00am to 6:00pm Monday through Thursday, and its page links the Hutchinson County Courts Records Inquiry portal.",
         sourceLabel: "Official Hutchinson County District Clerk",
         sourceUrl: "https://www.co.hutchinson.tx.us/government/district-clerk/"
+      },
+      {
+        title: "First court appearance",
+        body: "Justice of the Peace Precinct 1 says magistrations take place between 9:00 AM and 5:00 PM daily as needed. They are held remotely in a public Zoom meeting that is linked on the precinct's page. The office is at 515 S. Main Street, Suite 106, Stinnett, phone 806-878-4024, open 8am to 6pm Monday through Thursday.",
+        sourceLabel: "Hutchinson County: Justice of the Peace Pct 1",
+        sourceUrl: "https://www.co.hutchinson.tx.us/government/justice-of-the-peace-pct-1/"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "Hutchinson County's indigent defense plan covers the County Court and the 84th and 316th District Courts. Request forms are posted on the Texas Indigent Defense Commission website, and the plan gives one email contact for felony charges and another for misdemeanors, where the forms can also be requested and returned. A lawyer has to be appointed no later than the end of the third working day after the request reaches the appointing authority.",
+        sourceLabel:
+          "Texas Indigent Defense Commission: Hutchinson District Court and County Court Plan",
+        sourceUrl: "https://tidc.tamu.edu/IDPlan/ViewPlan.aspx?PlanID=134"
       }
     ],
     faq: [
@@ -376,7 +403,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "8 Staudt St., Box 7, Boerne, TX 78006",
     phone: "830-249-4989",
     operatedBy: "Kendall County Sheriff's Office",
-    reviewedAt: "October 1, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Kendall County Sheriff's Office operates the 153-bed Kendall County Detention Center in Boerne. The county publishes the current inmate roster and separate official pages for jail contact, mail, deposits, and visitation.",
     contactSourceLabel: "Official detention-center information",
@@ -402,9 +429,28 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Bonds and jail records are directed to the detention center address. For felony and district-court records, the Kendall County District Clerk is at 201 E. San Antonio Ave., Suite 201, Boerne, and lists 830-249-9343.",
+        body: "Bonds and jail records are directed to the detention center address. For felony and district-court records, the Kendall County District Clerk is at 201 E. San Antonio Ave., Suite 201, Boerne, and lists 830-249-9343. The District Clerk's posted hours are 8 am to 12 pm and 1 pm to 4 pm. A search of criminal or civil records older than 2010 costs $5 per person plus $5 per decade.",
         sourceLabel: "Official Kendall County District Clerk",
         sourceUrl: "https://co.kendall.tx.us/196/District-Clerk"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "Kendall County Pretrial Services handles requests for a court-appointed lawyer. Anyone with a pending criminal case in the county who cannot afford a lawyer can contact the office to see if they qualify, and the Affidavit of Indigence is posted on its page. The office is at 37131 I-10W, Suite 102, Boerne, TX 78006; the Indigent Defense Coordinator answers at 830-264-5975. Pretrial payments are accepted by money order, cashier's check, or debit or credit card, and online through GovPay.",
+        sourceLabel: "Kendall County: Pretrial Services",
+        sourceUrl: "https://www.kendallcountytx.gov/245/Pretrial-Services"
+      },
+      {
+        title: "How lawyers are appointed",
+        body: "Under the county's indigent defense plan, the Indigent Defense Coordinator in the Pretrial Department makes the appointment, subject to the approval of the presiding district judge. The regional Public Defender's Office is appointed first, and a lawyer from the county's appointment lists takes the case if that office has a conflict. The plan's deadline is the end of the third working day after the request is received, not counting days the courthouse is closed.",
+        sourceLabel:
+          "Texas Indigent Defense Commission: Kendall District Court and County Court Plan",
+        sourceUrl: "https://tidc.tamu.edu/IDPlan/ViewPlan.aspx?PlanID=627"
+      },
+      {
+        title: "Victim services",
+        body: "The Victim Services Division of the Kendall County Criminal District Attorney's Office lists a victim advocate at 210-289-3042 and help in Spanish at 210-524-7642. Its staff help with Crime Victim Compensation applications, victim impact statements, restitution, protective orders, and recovering property involved in a criminal case.",
+        sourceLabel: "Kendall County: Victims Services",
+        sourceUrl: "https://www.kendallcountytx.gov/194/Victims-Services-Home"
       }
     ],
     faq: [
@@ -1254,7 +1300,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "1500 E. King Ave., Kingsville, TX 78363",
     phone: "361-595-8500",
     operatedBy: "Kleberg County Sheriff's Office",
-    reviewedAt: "October 4, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Kleberg County Sheriff's Office runs the detention center in Kingsville. Its website keeps a current-inmates roster separate from a 48-hour release list, and the Detention Division pages cover visiting, deposits, phone and video calls, mail, and bonds.",
     contactSourceLabel: "Official Detention Division page",
@@ -1283,6 +1329,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's Office lets families post bond online through eBONDS with a credit card. For district-court filings and case records, the Kleberg County District Clerk lists 361-595-8561.",
         sourceLabel: "Official posting bond page",
         sourceUrl: "https://www.klebergcoso.org/posting-bond"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "Kleberg and Kenedy counties share one indigent defense plan. Forms to request a court-appointed lawyer can be obtained from the 105th District Court and are turned in to that court or to the District Clerk. When the magistrate cannot make the appointment, the request is sent to the Jail Liaison/Court Coordinator within 24 hours, and the plan allows three working days for a lawyer to be appointed.",
+        sourceLabel:
+          "Texas Indigent Defense Commission: Kenedy and Kleberg District Court and County Court Plan",
+        sourceUrl: "https://tidc.tamu.edu/IDPlan/ViewPlan.aspx?PlanID=561"
+      },
+      {
+        title: "Victim assistance",
+        body: "The Kleberg County Attorney's office has a Victims' Assistance Program, reached at 361-595-8547. The County Attorney's office is in the Kleberg County Courthouse, 700 E Kleberg Ave, Kingsville, and its main number is 361-595-8583.",
+        sourceLabel: "Kleberg County: County Attorney",
+        sourceUrl: "https://www.co.kleberg.tx.us/page/kleberg.County.Attorney"
       }
     ],
     faq: [
@@ -1820,7 +1879,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "1334 State Highway 21 East, Caldwell, TX 77836",
     phone: "979-567-4343",
     operatedBy: "Burleson County Sheriff's Office",
-    reviewedAt: "October 10, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Burleson County Sheriff's Office runs the county jail at 1334 State Highway 21 East in Caldwell. The jail is overseen by a jail administrator and a jail lieutenant, and the office's main line, 979-567-4343, handles jail questions. Its fax number is 979-567-0615.",
     contactSourceLabel: "Official jail page",
@@ -1828,7 +1887,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "In-person visits are held only on Thursdays and Sundays, 1 to 5 p.m. Every visit must be booked on HomeWAV at least 24 hours ahead, and the inmate has to accept the requested time. Each inmate gets one 20-minute visit, and all visitors must come to that same session. You can visit only one inmate per visiting day. Bring a current state photo ID, driver's license, or passport, and arrive before your time; late visitors are turned away. Children 16 and under must be the inmate's dependents and come with an adult. Only car keys and ID may be brought in. The dress code is strict, and shoulders must be covered. Anyone released from a jail or from TDCJ in the last six months cannot visit.",
+        body: "In-person visits are held only on Thursdays and Sundays, 1 to 5 p.m. Every visit must be booked on HomeWAV at least 24 hours ahead, and the inmate has to accept the requested time. Each inmate gets one 20-minute visit, and all visitors must come to that same session. You can visit only one inmate per visiting day. Bring a current state photo ID, driver's license, or passport, and arrive before your time; late visitors are turned away. Children under 16 must be the inmate's dependents and come with an adult; visitors 16 and older need their own photo ID or driver's license. Only car keys and ID may be brought in. The dress code is strict, and shoulders must be covered. Anyone released from a jail or from TDCJ in the last six months cannot visit. The Thursday and Sunday in-person schedule has applied since January 1, 2025. Shoes are required, and the posted list of banned clothing includes sundresses, halter tops, backless tops, pajamas, hats, and jeans that are ripped or have holes.",
         sourceLabel: "Official visitation and commissary page",
         sourceUrl: "https://www.burlesoncountysherifftx.org/visitation-and-commissary"
       },
@@ -1846,9 +1905,28 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Bond labels appear on the roster as the Sheriff's Office lists them. For how to post a bond, call 979-567-4343. For records, fill out the Sheriff's Office open records form and mail, fax, or email it; every request has a fee, and the fees are listed on the form.",
+        body: "Bond labels appear on the roster as the Sheriff's Office lists them. For how to post a bond, call 979-567-4343. For records, fill out the Sheriff's Office open records form and mail, fax, or email it; every request has a fee, and the fees are listed on the form. Questions about a records request go to 979-567-4343 ext. 5011.",
         sourceLabel: "Official records request page",
         sourceUrl: "https://www.burlesoncountysherifftx.org/records-request"
+      },
+      {
+        title: "Court-appointed lawyer: misdemeanors",
+        body: "In a misdemeanor case in the Burleson County Court, a request for a court-appointed lawyer made before the first court appearance is sent to the County Judge, 100 West Buck, Suite 306, Caldwell, Texas 77836. The forms are posted on the Texas Indigent Defense Commission website. The county court's plan sets the end of the third working day after the request arrives as the deadline for the appointment.",
+        sourceLabel: "Texas Indigent Defense Commission: Burleson County Court Plan",
+        sourceUrl: "https://tidc.tamu.edu/IDPlan/ViewPlan.aspx?PlanID=439"
+      },
+      {
+        title: "Court-appointed lawyer: felonies",
+        body: "Felony cases fall under a district court plan that Burleson shares with Bastrop, Lee and Washington counties. A felony defendant turns in the request forms to the District Court Coordinator or the District Clerk's Office in the county where the charges are pending.",
+        sourceLabel:
+          "Texas Indigent Defense Commission: Bastrop, Burleson, Lee and Washington District Court Plan",
+        sourceUrl: "https://tidc.tamu.edu/IDPlan/ViewPlan.aspx?PlanID=487"
+      },
+      {
+        title: "District Clerk hours and payments",
+        body: "The District Clerk's office at 205 E. Fox, Suite 2001, Caldwell is open Monday through Friday from 8:00 to 12:00 and 1:00 to 4:00, closing for lunch. It accepts cash, personal check, cashier's check, money order, or credit card. Court-ordered criminal fees are paid through the Community Supervision and Corrections Department, and record searches can be done in person.",
+        sourceLabel: "Burleson County: District Clerk",
+        sourceUrl: "https://www.burlesoncountytx.gov/page/gov.district.clerk"
       }
     ],
     faq: [
@@ -1879,35 +1957,47 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "5030 Hwy 69 S., Beaumont, TX 77705",
     phone: "409-726-2540",
     operatedBy: "Jefferson County Sheriff's Office",
-    reviewedAt: "November 12, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
-      "The Jefferson County Sheriff's Office runs the Jefferson County Correctional Facility in Beaumont, a short-term, direct-supervision jail certified by the Texas Commission on Jail Standards. The inmate log lists 409-726-2540 for bond and fee details; the Sheriff's Office is at 1001 Pearl St. #103 and answers at 409-835-8411 on weekdays from 8 a.m. to 5 p.m.",
+      "The Jefferson County Sheriff's Office runs the Jefferson County Correctional Facility in Beaumont, a short-term, direct-supervision jail certified by the Texas Commission on Jail Standards. The Sheriff's Office is at 1001 Pearl St. #103 and answers at 409-835-8411 on weekdays from 8 a.m. to 5 p.m.",
     contactSourceLabel: "Official Corrections page",
     contactSourceUrl: "https://www.sheriff.jeffersoncountytx.gov/corrections",
     sections: [
       {
         title: "Visitation",
-        body: "Each inmate may have two 30-minute visits a week, scheduled before the day of the visit by calling Visitation at 409-726-2565. Visits run Wednesday through Sunday from 11 a.m. to 8 p.m., with each day set aside for certain housing areas. Only ID, keys, and cash or a card for the kiosk are allowed in the building; phones and smart devices are not.",
+        body: "Each inmate may have two 30-minute visits a week, scheduled before the day of the visit by calling Visitation at 409-726-2565. Visits run Wednesday through Sunday from 11 a.m. to 8 p.m., with each day set aside for certain housing areas. Only ID, keys, and cash or a card for the kiosk are allowed in the building; phones and smart devices are not. The schedule by day is: Wednesday, Q side/FB and Maximum Security/FA; Thursday, General Population/Youths and Females; Friday, Maximum Security/FA and P side; Saturday, Females and General Population/Youths; Sunday, P side Dorms and Q side/FB. Visitors must stay in the Visitation Building from arrival until the visit is over, or the visit is terminated. The schedule is also posted in Spanish.",
         sourceLabel: "Official visitation page",
         sourceUrl: "https://www.sheriff.jeffersoncountytx.gov/visitation"
       },
       {
         title: "Money and commissary",
-        body: "Phone accounts are funded through Smart Communications at smartinmate.com or (888) 253-5178, which also handles messages, photos, and remote video visits. The visitation building's kiosk takes deposits Wednesday through Sunday from 11 a.m. to 8 p.m.",
+        body: "Phone accounts are funded through Smart Communications at smartinmate.com or (888) 253-5178, which also handles messages, photos, and remote video visits. The visitation building's kiosk takes deposits Wednesday through Sunday from 11 a.m. to 8 p.m. Smart Communications charges a $3.00 processing fee on calling-account deposits made online, at a kiosk, or through the automated operator, and $5.95 through a live operator; a money order or certified check mailed to its deposit center carries no fee. SmartInmate account deposits have a $5.00 minimum and a $1.50 fee. On-site video visits are free, and remote visits from home cost 20 cents per minute in 15 or 30 minute blocks. Two free electronic messages are provided every Saturday, additional messages are 50 cents each, and electronic photos are $1.00 each. For commissary and trust accounts the page lists an automated deposit line, 1-888-988-4PMT (4768), with Site ID 164 for Jefferson County Correctional, and says a money order made payable to the inmate, with the inmate's ID number, can be mailed to 5030 Hwy 69 S., Beaumont, TX 77705. Gift packages are ordered through Access Securepak.",
         sourceLabel: "Official send money page",
         sourceUrl: "https://www.sheriff.jeffersoncountytx.gov/sendMoneyToAnInmate"
       },
       {
         title: "Phone and mail",
-        body: "Personal mail goes to JCSO-SCH, the inmate's name and booking number, 9490 FM 1960 Bypass W #355, Humble, TX 77338, where it is scanned for the inmate to read on a kiosk. Legal mail, court documents, bank statements, money orders, and publications go to the facility at 5030 Hwy 69 S., Beaumont, TX 77705.",
+        body: "Personal mail goes to JCSO-SCH, the inmate's name and booking number, 9490 FM 1960 Bypass W #355, Humble, TX 77338, where it is scanned for the inmate to read on a kiosk. Legal mail, court documents, bank statements, money orders, and publications go to the facility at 5030 Hwy 69 S., Beaumont, TX 77705. After release, a person can log in at smartjailmail.com with their inmate number and password and download their photos, messages, and scanned mail for free.",
         sourceLabel: "Official send mail page",
         sourceUrl: "https://www.sheriff.jeffersoncountytx.gov/sendMailToAnInmate"
       },
       {
         title: "Bail and court records",
-        body: "Bond and fees must be paid in exact cash; call 409-726-2540 for details.",
+        body: "The Sheriff's Corrections page does not say how or where bond is paid.",
         sourceLabel: "Official Corrections page",
         sourceUrl: "https://www.sheriff.jeffersoncountytx.gov/corrections"
+      },
+      {
+        title: "Booking and release",
+        body: "Everyone brought to the facility goes through the Intake and Releasing Section. At intake, property is taken, logged, and bagged, the person is medically screened, and at book-in they are told the charges and the means of release, if any. The Sheriff lists the most common forms of release as posting bond, paying fines, credit for time served, a refusal of the case by the Jefferson County District Attorney's Office, or a commitment to the Texas Department of Criminal Justice.",
+        sourceLabel: "Jefferson County Sheriff: Corrections Facility",
+        sourceUrl: "https://www.sheriff.jeffersoncountytx.gov/corrections/69e7e305a0015e922705f4f4"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "The Jefferson District Court Plan covers felony cases before the Criminal District Court and the 252nd District Court. Forms to request a court-appointed lawyer are provided at the magistrate's hearing and are also available from the Jefferson County Jail Intake/Book in Division; completed forms go to the Magistrate Judge. Under the plan a lawyer must be appointed by the end of the first working day after the request is received. Its income test is net household income at or below 100% of the federal poverty guidelines.",
+        sourceLabel: "Texas Indigent Defense Commission: Jefferson District Court Plan",
+        sourceUrl: "https://tidc.tamu.edu/IDPlan/ViewPlan.aspx?PlanID=61"
       }
     ],
     faq: [
@@ -1924,11 +2014,6 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "How do I put money on a phone account?",
         answer: "Through Smart Communications at smartinmate.com or (888) 253-5178."
-      },
-      {
-        question: "How is bond paid?",
-        answer:
-          "Bond and any fees have to be paid in exact cash, so bring the exact amount. The inmate log lists 409-726-2540 as the number for bond and fee details; call it before you go."
       }
     ]
   },
@@ -1937,7 +2022,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "5700 Avenue H, Galveston, TX 77551",
     phone: "409-766-2315",
     operatedBy: "Galveston County Sheriff's Office",
-    reviewedAt: "November 14, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Galveston County Sheriff's Office Corrections Division runs the county jail at 5700 Avenue H in Galveston. The Sheriff's Inmate Inquiry lists everyone currently held with their primary charge. The jail line is 409-766-2315 and the Sheriff's Office main line is 409-766-2300.",
     contactSourceLabel: "Official Corrections Division page",
@@ -1966,6 +2051,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Most people need a bond or fine paid to be released. The Sheriff lists two options: pay the full bond or fine yourself, or contact a bondsman (the Sheriff cannot suggest one). Release paperwork starts only after every payment and document is received. The inmate list shows each person's primary charge; call 409-766-2315 for the full list of charges.",
         sourceLabel: "Official Corrections Division page",
         sourceUrl: "https://sheriff.galvestoncountytx.gov/Corrections.html"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "At the Galveston County Jail, the Personal Bond Office offers everyone arrested the chance to complete an Affidavit of Financial Conditions before magistrate court; the affidavit is used if the person asks for a court-appointed lawyer. For someone in jail on Galveston County charges, a judge must appoint a lawyer by the end of the first working day after the court receives the request. A person who is out of custody can get the request form (GC-15) from the District or County Clerk and submit it to the Office of District Court Administration, 600 - 59th Street, Galveston, Texas 77551. Net household income up to 125% of the federal poverty guidelines qualifies. Between 125% and 175%, a person is treated as partially indigent and gets an appointed lawyer after paying the county a fee of $100 for misdemeanors or $200 for felonies. Posting bail is not counted against the person. In Class A and B misdemeanor cases where there is reason to believe the person has a mental illness or an intellectual disability, the Misdemeanor Mental Health Public Defender's Office gets priority.",
+        sourceLabel:
+          "Texas Indigent Defense Commission: Galveston District Court and County Court Plan",
+        sourceUrl: "https://tidc.tamu.edu/IDPlan/ViewPlan.aspx?PlanID=291"
       }
     ],
     faq: [
@@ -1995,9 +2087,9 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "13100 NE 29th Ave., Amarillo, TX 79111",
     phone: "806-335-4100",
     operatedBy: "Potter County Sheriff's Office",
-    reviewedAt: "November 14, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
-      "The Potter County Sheriff's Office runs the Detention Center in Amarillo, a 576-bed facility with a 27-bed infirmary that opened in 1995. It holds people awaiting trial, people sentenced to county time, and people waiting for transfer to state and federal prisons. The Detention Center number is 806-335-4100; the Sheriff's Office is at 806-379-2900.",
+      "The Potter County Sheriff's Office runs the Detention Center in Amarillo, which was completed in November 1995. It holds people awaiting trial, people sentenced to county time, and people waiting for transfer to state and federal prisons. The Detention Center number is 806-335-4100; the Sheriff's Office is at 806-379-2900.",
     contactSourceLabel: "Official Detention Center page",
     contactSourceUrl: "https://www.pottercountysheriff.org/detention-center",
     sections: [
@@ -2024,6 +2116,25 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's pages do not explain how to post bond, and the Sheriff's Office does not give out court dates. Call the Detention Center at 806-335-4100 about bond.",
         sourceLabel: "Official FAQ",
         sourceUrl: "https://www.pottercountysheriff.org/faq"
+      },
+      {
+        title: "Visitor registration, special visits, and property",
+        body: "Visitor registration begins 15 minutes before visiting hours start. Anyone who was held in the Potter County Detention Center in the preceding 6 months cannot visit, except the inmate's legal spouse, parents, or children, who need a supervisor's authorization. Special visits are allowed only for a confirmed emergency such as a serious illness or a death in the immediate family, need the approval of the supervisor on duty, and are limited to two in a thirty-day period; travel over 150 miles may be reviewed case by case. An inmate can release personal property to a visitor, and Sheriff's Office staff complete the paperwork at that time. Money orders and cashier's checks sent by mail are returned to the sender. Magazines and newspapers are not allowed, and a soft-cover book becomes property of the jail library when the inmate finishes it or is released. To stop calls from an inmate, ask the Detention Center to place a call block on your number.",
+        sourceLabel: "Potter County Sheriff: FAQ",
+        sourceUrl: "https://www.pottercountysheriff.org/faq"
+      },
+      {
+        title: "Court dates and case records",
+        body: "The District Clerk's Criminal Department answers at (806) 379-2313. The office is at 350 SE 6th Ave., Suite 1B, Amarillo, with mail to P.O. Box 9570. Its page links the county's online Case Information portal.",
+        sourceLabel: "Potter County: District Clerk",
+        sourceUrl: "https://www.co.potter.tx.us/page/District.Clerk"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "Under the plan Potter County shares with Armstrong and Randall counties, forms to request a court-appointed lawyer are available from the jail at any time before the first court appearance. They can be turned in through the jail or given to the court coordinator of the court where the case is pending. The appointment is due by the end of the third working day after the request and completed forms are received, whether the person is in jail or out on bond, and the ability to post bail cannot be counted in deciding who qualifies.",
+        sourceLabel:
+          "Texas Indigent Defense Commission: Armstrong, Potter and Randall District Court and County Court Plan",
+        sourceUrl: "https://tidc.tamu.edu/IDPlan/ViewPlan.aspx?PlanID=212"
       }
     ],
     faq: [
@@ -2054,7 +2165,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "405 North Titus, Gilmer, TX 75644",
     phone: "903-843-2541",
     operatedBy: "Upshur County Sheriff's Office",
-    reviewedAt: "November 1, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Upshur County Sheriff's Office runs the county jail from the Upshur County Justice Center in Gilmer. The Sheriff's Office answers at 903-843-2541, and office hours are 8 a.m. to 5 p.m. on weekdays.",
     contactSourceLabel: "Official Sheriff's Office page",
@@ -2084,6 +2195,24 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The jail portal lists each charge or warrant with its bond, but the county site does not explain how to post bond. Call the Sheriff's Office at 903-843-2541 to ask.",
         sourceLabel: "Official Sheriff's Office page",
         sourceUrl: "https://www.countyofupshur.com/page/sheriff"
+      },
+      {
+        title: "First court appearance and court-appointed lawyer",
+        body: "Upshur County's justices of the peace take turns holding magistrate hearings every morning at 11:00 a.m., and each arrested person must be brought before a magistrate within 48 hours of arrest. At that hearing the magistrate sets bail, and a person who wants a court-appointed lawyer fills out a Sworn Application for Court Appointed Attorney. Someone released before the first court appearance can get the forms from, and return them to, the Court Coordinator at 405 N. Titus, Gilmer, Texas 75644. The 115th District Court Coordinator handles felony requests and a justice of the peace appoints in misdemeanor-only cases, within 3 working days of the request. A family qualifies with income below 150% of the federal poverty level, or if it receives food stamps, public housing, TANF, or Medicaid, unless it has more than $2,500.00 in net liquid assets, not counting one vehicle.",
+        sourceLabel: "Texas Indigent Defense Commission: Upshur District Court Plan",
+        sourceUrl: "https://tidc.tamu.edu/IDPlan/ViewPlan.aspx?PlanID=538"
+      },
+      {
+        title: "District Clerk hours",
+        body: "The District Clerk keeps the records of the 115th District Court, including felony criminal cases, at 405 N. Titus Street in Gilmer. The office is open Monday through Thursday 8:00AM to 4:30PM and Friday 8:00AM to 2:00PM, and it manages the court's Bond Account.",
+        sourceLabel: "Upshur County: District Clerk",
+        sourceUrl: "https://www.countyofupshur.com/page/district_clerk"
+      },
+      {
+        title: "Victim services",
+        body: "Crime Victim Services is part of the Upshur County Criminal District Attorney's Office in the Upshur County Justice Center, 405 North Titus Street, Gilmer, phone (903) 843-5513. Office hours are 8:00 a.m. to 5:00 p.m. Monday through Friday, closed 12:00pm to 1:00pm daily.",
+        sourceLabel: "Upshur County: Victims Services",
+        sourceUrl: "https://www.countyofupshur.com/page/Victims%20Services"
       }
     ],
     faq: [
@@ -2114,9 +2243,9 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "Sheriff's Office: 1206 Old Independence Rd., Brenham, TX 77833",
     phone: "979-277-6251",
     operatedBy: "Washington County Sheriff's Office",
-    reviewedAt: "November 29, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
-      "The Washington County Sheriff's Office runs the county jail in Brenham. It has 176 beds and is the only jail in the county, so it holds people arrested by every police agency there. The Sheriff's Office main line is 979-277-6251; for anything that is not an emergency, the county asks you to call dispatch at 979-277-7373.",
+      "The Washington County Sheriff's Office runs the county jail in Brenham. It is the only jail in the county, so it holds people arrested by every police agency there. The Sheriff's Office main line is 979-277-6251; for anything that is not an emergency, the county asks you to call dispatch at 979-277-7373.",
     contactSourceLabel: "Official county Sheriff page",
     contactSourceUrl: "https://newtools.cira.state.tx.us/page/washington.Sheriff",
     sections: [
@@ -2128,7 +2257,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Money and commissary",
-        body: "The jail does not take deposits in person. Money for an inmate's commissary account is added online at connectnetwork.com or by phone: 888-428-1845 for trust deposits and PIN debit, 800-483-8314 for advance pay. Have the inmate's first and last name, birthdate, and inmate ID number ready.",
+        body: "The jail does not take deposits in person. Money for an inmate's commissary account is added online at connectnetwork.com or by phone: 888-428-1845 for trust deposits and PIN debit, 800-483-8314 for advance pay. Have the inmate's first and last name, birthdate, inmate ID number, and the Site ID number ready.",
         sourceLabel: "Official commissary page",
         sourceUrl: "https://www.washingtoncosheriff.org/inmate-commissary.html"
       },
@@ -2143,6 +2272,25 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The jail portal lists each charge or warrant with its bond. Bail bond companies in the county are licensed by the Washington County Bail Bond Board, which posts its approved list on the county site. For how to post bond, call the Sheriff's Office at 979-277-6251.",
         sourceLabel: "Official Bail Bond Board page",
         sourceUrl: "https://newtools.cira.state.tx.us/page/washington.BailBond"
+      },
+      {
+        title: "Court-appointed lawyer: misdemeanors",
+        body: "For a misdemeanor, the forms to request a court-appointed lawyer are available from the Washington County Clerk's Office, 100 E. Main St. STE 102, Brenham, TX 77833, and are returned to the same office. The County Court at Law plan requires a lawyer to be appointed by the end of the third working day after the request is received.",
+        sourceLabel: "Texas Indigent Defense Commission: Washington County Court Plan",
+        sourceUrl: "https://tidc.tamu.edu/IDPlan/ViewPlan.aspx?PlanID=444"
+      },
+      {
+        title: "Court-appointed lawyer: felonies",
+        body: "Washington County's district courts follow a plan shared with Bastrop, Burleson and Lee counties. In a felony case the request forms go to the District Court Coordinator or to the District Clerk's Office.",
+        sourceLabel:
+          "Texas Indigent Defense Commission: Bastrop, Burleson, Lee and Washington District Court Plan",
+        sourceUrl: "https://tidc.tamu.edu/IDPlan/ViewPlan.aspx?PlanID=487"
+      },
+      {
+        title: "District Clerk hours and case search",
+        body: "The District Clerk files all felony criminal cases and is at 100 E. Main, Suite 304, Brenham, phone (979) 277-6231. Business hours are Monday through Thursday 8:00 am to 4:30 pm and Friday 8:00 am to 3:00 pm. Felony case files can be searched at idocket.com.",
+        sourceLabel: "Washington County: District Clerk",
+        sourceUrl: "https://newtools.cira.state.tx.us/page/washington.District.Clerk"
       }
     ],
     faq: [
@@ -2173,7 +2321,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "1006 W US Hwy 79, Franklin, TX 77856",
     phone: "979-828-3299",
     operatedBy: "Robertson County Sheriff's Office",
-    reviewedAt: "October 23, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Robertson County Jail is run by the Sheriff's Office at 1006 W US Hwy 79 in Franklin. The Sheriff's Office answers 979-828-3299 around the clock, and jail questions can also go to jailinfo@robertsoncountysherifftx.org with \"Jail Info\" in the subject.",
     contactSourceLabel: "Official Jail Information page",
@@ -2202,6 +2350,13 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The roster shows the bond listed for each booking. The Sheriff's Office does not post how bonds are paid, so call 979-828-3299 to ask.",
         sourceLabel: "Official Jail Information page",
         sourceUrl: "https://www.robertsoncountysherifftx.org/jail-information"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "Robertson and Falls counties share one indigent defense plan. Forms to request a court-appointed lawyer before the first court appearance are available from the local justice of the peace, and the completed forms are submitted to the 82nd District Court, which rules on the request.",
+        sourceLabel:
+          "Texas Indigent Defense Commission: Falls and Robertson District Court and County Court Plan",
+        sourceUrl: "https://tidc.tamu.edu/IDPlan/ViewPlan.aspx?PlanID=84"
       }
     ],
     faq: [
@@ -2232,27 +2387,27 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "2311 E. Lufkin Ave., Lufkin, TX 75901",
     phone: "936-634-2724",
     operatedBy: "Angelina County Sheriff's Office",
-    reviewedAt: "October 18, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
-      "The Angelina County Sheriff's Office runs the county jail at 2311 E. Lufkin Ave. in Lufkin, which opened in 2003. It holds people charged with everything from Class C misdemeanors to capital murder. The jail division's main line is 936-634-2724, and the Sheriff's Office can be reached at 936-634-3331 or by mail at P.O. Box 114, Lufkin, TX 75902.",
+      "The Angelina County Sheriff's Office runs the county jail at 2311 E. Lufkin Ave. in Lufkin, which opened in 2003. It holds people charged with everything from Class C misdemeanors to capital murder. The jail division's main line is 936-634-2724 and its book-in desk is 936-639-8724, and the Sheriff's Office can be reached at 936-634-3331 or by mail at P.O. Box 114, Lufkin, TX 75902.",
     contactSourceLabel: "Official Sheriff's Office page",
     contactSourceUrl: "https://www.angelinacounty.net/sheriff/",
     sections: [
       {
         title: "Visitation",
-        body: "Visiting hours are split by housing. Men visit Tuesday and Thursday from 7 to 10 p.m., Wednesday from 2 to 5:30 p.m., and Sunday from 8 to 11 a.m. Women visit Tuesday and Thursday from 6 to 7 p.m., Wednesday from 12:30 to 2 p.m., and Sunday from 1 to 2:30 p.m. Sign-up opens 30 minutes before each period and closes 30 minutes before it ends, first come, first served. Visits last 30 minutes, with no more than two visits a week and two visitors in the room at once. Visitors 17 and older need a state-issued ID or driver's license, and anyone younger must come with an adult. There are no contact visits.",
+        body: "Visiting hours are split by housing. Men visit Tuesday and Thursday from 7 to 10 p.m., Wednesday from 2 to 5:30 p.m., and Sunday from 8 to 11 a.m. Women visit Tuesday and Thursday from 6 to 7 p.m., Wednesday from 12:30 to 2 p.m., and Sunday from 1 to 2:30 p.m. Sign-up opens 30 minutes before each period and closes 30 minutes before it ends, first come, first served. Visits last 30 minutes, with no more than two visits a week and two visitors in the room at once. Visitors 17 and older need a state-issued ID or driver's license, and anyone younger must come with an adult. There are no contact visits. Social Security cards, birth certificates, and work or school IDs are no longer accepted as identification. Attorneys and ministers may visit on any day with proper identification, except during meal times.",
         sourceLabel: "Official visitation page",
         sourceUrl: "https://www.angelinacounty.net/jailvisit/"
       },
       {
         title: "Money and commissary",
-        body: "Inmates buy food, hygiene items, clothing, and shoes from the commissary instead of receiving them from home. Money has to reach an inmate's account before 8 a.m. on Tuesday, orders are placed by phone before 10 a.m. Tuesday, and they are handed out on Wednesday. Money found in a letter is taken out and put on the inmate's commissary account. Inmates with less than $50 who buy nothing from commissary can ask for an indigent order.",
+        body: "Inmates buy food, hygiene items, clothing, and shoes from the commissary instead of receiving them from home. Money has to reach an inmate's account before 8 a.m. on Tuesday, orders are placed by phone before 10 a.m. Tuesday, and they are handed out on Wednesday. Money found in a letter is taken out and put on the inmate's commissary account. Inmates with less than $50 who buy nothing from commissary can ask for an indigent order. An indigent order is requested on an Inmate Request Form that carries the inmate's name, S.O. number, and the word indigent, turned in by 8:00 AM the Friday before.",
         sourceLabel: "Official jail information page",
         sourceUrl: "https://www.angelinacounty.net/jailinfo/"
       },
       {
         title: "Phone and mail",
-        body: "Personal mail goes to the inmate's name and SO number, Angelina County Jail, PO Box 591, Longview, TX 75606, where it is scanned and sent to the inmate's kiosk. Letters can be no more than five pages, written on the front only, with one photo per mailing, and need a return address. Packages are not accepted, except a Bible mailed directly from a church. Inmates cannot receive incoming calls, only voicemail. Their outgoing calls cost $0.16 a minute with no connection fee. Prepaid collect accounts are set up with NCIC at 1-800-943-2189.",
+        body: "Personal mail goes to the inmate's name and SO number, Angelina County Jail, PO Box 591, Longview, TX 75606, where it is scanned and sent to the inmate's kiosk. Letters can be no more than five pages, written on the front only, with one photo per mailing, and need a return address. Packages are not accepted, except a Bible mailed directly from a church. Inmates cannot receive incoming calls, only voicemail. Their outgoing calls cost $0.16 a minute with no connection fee. Prepaid collect accounts are set up with NCIC at 1-800-943-2189. Calls to Mexico cost $0.25 a minute and other international calls $0.35 a minute, and three-way calls are prohibited. The county's rate table lists remote video visitation at $0.30 and secure messages at $0.25 each plus $0.35 per attachment. Magazines, newspapers, bulk mail, and books sent to the Longview P.O. box are returned to sender, and legal and medical mail goes to the jail itself.",
         sourceLabel: "Official jail information page",
         sourceUrl: "https://www.angelinacounty.net/jailinfo/"
       },
@@ -2261,6 +2416,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Angelina County Bail Bond Board licenses the bondsmen who can write bonds in the county; its page lists the licensed companies and their phone numbers, most of them on E. Lufkin Ave. near the jail. The bond on each charge appears on the roster, and jail staff at 936-634-2724 can answer questions about a release.",
         sourceLabel: "Official Bail Bond Board page",
         sourceUrl: "https://www.angelinacounty.net/bailbond/"
+      },
+      {
+        title: "Court-appointed lawyer",
+        body: "A person still in jail is taken before the appointing authority on the next working day after arrest to fill out the attorney request form and a sworn financial questionnaire. A person who bonds out first is handed an order to appear at 8:30AM on the next working day to complete the same forms. Forms can also be sent to the judge of the district court or county court at law at P.O. Box 908, Lufkin, Texas 75902-0908. The order appointing a lawyer must be signed by the end of the third working day after the request is received.",
+        sourceLabel:
+          "Texas Indigent Defense Commission: Angelina District Court and County Court Plan",
+        sourceUrl: "https://tidc.tamu.edu/IDPlan/ViewPlan.aspx?PlanID=324"
+      },
+      {
+        title: "District Clerk office and online records",
+        body: "The District Clerk's office is at 215 East Lufkin Ave., Lufkin, Texas 75901, and is open Monday through Friday, 8:00 a.m. to 4:30 p.m. Its records are available online at idocket.com.",
+        sourceLabel: "Angelina County: District Clerk",
+        sourceUrl: "https://www.angelinacounty.net/districtclerk/"
       }
     ],
     faq: [
@@ -2291,7 +2459,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "4382 N US Highway 277, San Angelo, TX 76905",
     phone: "325-659-6597",
     operatedBy: "Tom Green County Sheriff's Office",
-    reviewedAt: "October 15, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Tom Green County Sheriff's Office runs the detention center at 4382 N US Highway 277 in San Angelo. Shannon Medical Center provides inmates' medical care, and the jail's medical department takes calls at 325-659-6434.",
     contactSourceLabel: "Official jail information page",
@@ -2299,19 +2467,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Face-to-face visits go by the first letter of the inmate's last name: A-E on Monday, F-J on Tuesday, K-O on Wednesday, P-R on Thursday, and S-Z on Friday. Sign up from 8:30 to 9:30 a.m. or 6:30 to 7:30 p.m.; visits run 9 to 11 a.m. and 7 to 9 p.m. and last 20 minutes. Bring a driver's license, state ID, or military ID. Visitors under 17 come only to the evening session with an adult. Shorts, sleeveless tops, and phones are not allowed. Video visits from home are booked through NCIC at $0.35 a minute.",
+        body: "Face-to-face visits go by the first letter of the inmate's last name: A-E on Monday, F-J on Tuesday, K-O on Wednesday, P-R on Thursday, and S-Z on Friday. Sign up from 8:30 to 9:30 a.m. or 6:30 to 7:30 p.m.; visits run 9 to 11 a.m. and 7 to 9 p.m. and last 20 minutes. Bring a driver's license, state ID, or military ID. Visitors under 17 come only to the evening session with an adult. Shorts, sleeveless tops, and phones are not allowed. Video visits from home are booked through NCIC at $0.35 a minute. Sign-up slips are set out at 8:00 am and 4:00 pm. The morning session allows four adult visitors; the evening session allows four adults and any number of children. Out-of-town visitors who have not visited the inmate before may come between 8:00 am and 11:00 am, 1:00 pm and 4:00 pm, or 6:00 pm and 8:00 pm. Kitchen trustees are visited on Saturday (evening crew at 9:00 am, morning crew at 1:00 pm) and outside trustees on Sunday at 1:00 pm, with sign-up in the half hour before each. Skirts and dresses must fall below the knees, and strollers, diaper bags, and purses stay in the vehicle. A first rule violation brings a 30-day restriction from face-to-face and online visits, a second 60 days, and a third a permanent ban. Online visits can be scheduled any day from 6:00 am to 11:00 am, 1:00 pm to 5:00 pm, and 7:00 pm to 11:59 pm.",
         sourceLabel: "Official jail information page",
         sourceUrl: "https://www.tomgreencountysheriff.org/jail-information"
       },
       {
         title: "Money and commissary",
-        body: 'Commissary orders are processed on Monday, so money has to be on the account by 10 p.m. Sunday. Deposit online through TouchPay (choose Tom Green, facility 276903), by phone at 866-204-1603 with a Visa or Mastercard, at the kiosk in the jail lobby, or by mailing a money order made out to "Inmate Trust Fund." Care packages can be ordered through iCare. Current prescription medication in its original container can be dropped off at the lobby information window; call 325-659-6434 first.',
+        body: 'Commissary orders are processed on Monday, so money has to be on the account by 10 p.m. Sunday. Deposit online through TouchPay (choose Tom Green, facility 276903), by phone at 866-204-1603 with a Visa or Mastercard, at the kiosk in the jail lobby, or by mailing a money order made out to "Inmate Trust Fund." Care packages can be ordered through iCare. Current prescription medication in its original container can be dropped off at the lobby information window; call 325-659-6434 first. Orders are delivered Tuesday through Friday.',
         sourceLabel: "Official jail information page",
         sourceUrl: "https://www.tomgreencountysheriff.org/jail-information"
       },
       {
         title: "Phone and mail",
-        body: "Personal mail goes to a scanning center, not the jail: the inmate's name and SO number, Tom Green County Jail, PO Box 591, Longview, Texas 75606. Letters are scanned and shown on the kiosk in the inmate's cell. Keep it to 5 pages, one side only, and one photo per envelope, with a return address. Legal and medical mail goes to the detention center itself. Holding-cell phones are collect-call only; NCIC (1-844-724-2076) runs inmate calls and can block a number.",
+        body: "Personal mail goes to a scanning center, not the jail: the inmate's name and SO number, Tom Green County Jail, PO Box 591, Longview, Texas 75606. Letters are scanned and shown on the kiosk in the inmate's cell. Keep it to 5 pages, one side only, and one photo per envelope, with a return address. Legal and medical mail goes to the detention center itself. Holding-cell phones are collect-call only; NCIC (1-844-724-2076) runs inmate calls and can block a number. Calls within the local dialing area are free during booking. Newspapers go to the jail at 4382 N. US HWY 277 with the inmate's name and SO#, while magazines, bulk mail, and books are not accepted at the jail or the P.O. Box. The processing center holds original mail for 30 days and then destroys it.",
         sourceLabel: "Official jail information page",
         sourceUrl: "https://www.tomgreencountysheriff.org/jail-information"
       },
@@ -2320,6 +2488,31 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "A cash bond has to be paid in full at the bonding window in the jail lobby; amounts over $5,000 must be a cashier's check. The lobby kiosk also takes cash, credit, and debit cards for bonds. A surety bond is posted through a bonding company approved by the Tom Green County Bail Bond Board, which charges a fee. Cash bond money is returned only after the case ends and the judge orders it.",
         sourceLabel: "Official jail information page",
         sourceUrl: "https://www.tomgreencountysheriff.org/jail-information"
+      },
+      {
+        title: "Property and money release",
+        body: "An inmate can sign a release that authorizes someone to pick up their personal property. Inmates may also release money from their commissary account to a member of the public once every 30 days; the jail encourages calling the bookkeeper before coming so the release is confirmed. Whoever picks up property or money must show a state-issued photo ID. Prescription glasses without tinted lenses can be dropped off at the lobby information window at the inmate's request, without a case.",
+        sourceLabel: "Tom Green County Sheriff: Jail Information",
+        sourceUrl: "https://www.tomgreencountysheriff.org/jail-information"
+      },
+      {
+        title: "First court appearance and court-appointed lawyers",
+        body: "Tom Green County's justices of the peace rotate the daily magistrate duty, and the justice on duty must start by 1:00 p.m. each day. By 9:00 a.m. the Sheriff gives the magistrate a list of everyone brought into custody in the previous 24 hours. A person must see a magistrate within 24 hours of a misdemeanor arrest and within 48 hours of a felony arrest. The regional plan gives the Concho Valley Public Defender's Office priority for up to 75% of non-capital felony appointments and 85% of misdemeanor appointments, and a judge decides a request for a lawyer by the end of the third working day after the court receives it.",
+        sourceLabel:
+          "Texas Indigent Defense Commission: Coke, Concho, Irion, Runnels, Schleicher, Sterling and Tom Green District Court and County Court Plan",
+        sourceUrl: "https://tidc.tamu.edu/IDPlan/ViewPlan.aspx?PlanID=191"
+      },
+      {
+        title: "Public defender and court records",
+        body: "The Tom Green County District Clerk's contact list gives the Concho Valley Public Defender's Office (CVPDO) number as (325) 229-4671 and links that office's website. The same page links the county's online records search for court cases.",
+        sourceLabel: "Tom Green County: District Clerk",
+        sourceUrl: "https://www.tomgreencountytx.gov/page/dcl.DistrictClerkHome"
+      },
+      {
+        title: "Bail bond companies",
+        body: "The Tom Green County Bail Bond Board posts its list of approved bail bond companies as a PDF on its county page. The Board meets on the 3rd Wednesday of each month in the Commissioners Court Room, 113 W. Beauregard, San Angelo.",
+        sourceLabel: "Tom Green County: Bail Bond Board",
+        sourceUrl: "https://www.tomgreencountytx.gov/page/bb.BailBondBoard"
       }
     ],
     faq: [
@@ -5185,7 +5378,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "5061 Highway 3127, Killona, LA 70057",
     phone: "985-783-1164",
     operatedBy: "St. Charles Parish Sheriff's Office",
-    reviewedAt: "December 16, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The St. Charles Parish Sheriff's Office runs the Nelson Coleman Correctional Center at 5061 Highway 3127 in Killona, open 24 hours a day (985-783-1164). It opened in 2001, holds up to 600 people, and averages about 550. The Sheriff's site does not give mail, deposit, or phone instructions, so call the jail for those.",
     contactSourceLabel: "Official Corrections page",
@@ -5199,21 +5392,39 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Medical care and programs",
-        body: "The jail clinic has doctors, nurses, a dentist, pharmacists, and an x-ray technician. Care it cannot give is sent to a state hospital. More than 80 volunteers lead religious services, and the jail also runs Alcoholics Anonymous classes, outreach crews, and work release.",
+        body: "The jail clinic has doctors, nurses, a dentist, pharmacists, and an x-ray technician. Care it cannot give is sent to a state hospital. More than 80 volunteers lead religious services.",
         sourceLabel: "Official Religious and Medical Services page",
         sourceUrl: "https://www.stcharlessheriff.org/119/Religious-Medical-Services"
       },
       {
         title: "Fines and bond refunds",
-        body: "The Sheriff's Bonds and Fines Section is on the second floor of the courthouse at 15045 River Road, Hahnville, open 8 a.m. to 4:30 p.m. on weekdays (985-783-1151). It takes traffic and criminal fines in person, by mail to P.O. Box 426, Hahnville, LA 70057, or online through nCourt. Bond refunds go out twice a month.",
+        body: "The Sheriff's Bonds and Fines Section is on the second floor of the courthouse at 15045 River Road, Hahnville, open 8 a.m. to 4:30 p.m. on weekdays (985-783-1151). It takes traffic and criminal fines in person, by mail to P.O. Box 426, Hahnville, LA 70057, or online through nCourt. Bond refunds go out twice a month. A voice recording of traffic fine amounts is available 24 hours a day at (985) 783-6437.",
         sourceLabel: "Official Bonds and Fines page",
         sourceUrl: "https://www.stcharlessheriff.org/109/Bonds-Fines"
       },
       {
         title: "Records requests",
-        body: "The Sheriff's Office takes public records requests through an online form, which lists jail and booking records among the record types and sends the records by email; fees may apply. For an incident report, call the Criminal Records Division at 225-687-5100: only the first incident report is public, crash reports go only to the people involved, and reports about juveniles need a court order.",
-        sourceLabel: "Official Public Records Request page",
-        sourceUrl: "https://ibervillesheriff.com/public-records-request/"
+        body: "A public records request to the Sheriff's Office must be in writing and identify the records wanted. Mail it to the St. Charles Parish Sheriff's Office, P.O. Box 426, Hahnville, LA 70057, or deliver it in person at 260 Judge Edward Dufresne Parkway, Luling, LA 70070; a request sent any other way is not treated as received. Initial incident reports and motor vehicle crash reports can be viewed or bought in person at the Records Division on the 3rd floor of the Hahnville courthouse, 15045 River Road. Copies cost $1 per page, and audio or video recordings cost $1 per minute plus $10 per disk. Apart from the initial report, criminal offense records generally are not public until the case is adjudicated, and reports identifying juvenile offenders are released only on a court order. The Legal Affairs Division answers questions at (985) 783-6237, Monday through Friday, 8:00 am to 4:30 pm.",
+        sourceLabel: "St. Charles Parish Sheriff: Public Records and Legal Affairs",
+        sourceUrl: "https://www.stcharlessheriff.org/95/Public-Records-and-Legal-Affairs"
+      },
+      {
+        title: "Classes and work programs",
+        body: "The jail holds regular classes for inmates such as Alcoholics Anonymous. It also has outreach, work, and work release programs, which the Sheriff describes on a separate Outreach and Worker Programs page.",
+        sourceLabel: "St. Charles Parish Sheriff: Programs",
+        sourceUrl: "https://www.stcharlessheriff.org/118/Programs"
+      },
+      {
+        title: "Public defender",
+        body: "St. Charles Parish is District 29 of the state public defender system. The district's main office is at 13309 River Road, Luling, LA 70070, phone (985) 331-5170, fax (985) 785-6831. It is open Monday through Thursday 8:30am to 4:00pm and Friday 8:30am to 1:00pm.",
+        sourceLabel: "Louisiana Office of the State Public Defender: District 29",
+        sourceUrl: "https://www.statepublicdefender.la.gov/district-offices/district-29/"
+      },
+      {
+        title: "Clerk of Court and District Attorney",
+        body: "The state corrections department lists the St. Charles Parish Clerk of Court at (985) 783-6632, P.O. Box 424, Hahnville, LA 70057. It lists the District Attorney at (985) 783-6263, P.O. Box 680, Hahnville, LA 70057-0680.",
+        sourceLabel: "Louisiana Department of Public Safety and Corrections: St. Charles Parish",
+        sourceUrl: "https://doc.la.gov/location/st-charles-parish"
       }
     ],
     faq: [
@@ -5238,7 +5449,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "100 Deputy Barton Granier Dr., LaPlace, LA 70068",
     phone: "985-359-8622",
     operatedBy: "St. John the Baptist Parish Sheriff's Office",
-    reviewedAt: "December 16, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The St. John the Baptist Parish Sheriff's Office runs the Lt. Sherman Walker Correctional Facility at 100 Deputy Barton Granier Drive in LaPlace. It opened in February 1997 as a 300-bed jail. The Corrections Division and booking desk answer at 985-359-8622. The Sheriff's site does not give visiting, phone, mail, or bond instructions, so call the jail for those.",
     contactSourceLabel: "Official Parish Prison page",
@@ -5258,15 +5469,33 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Victim notification",
-        body: "The Sheriff points victims to Louisiana's victim notification program, LAVNS, at 1-866-528-6748 or through VINE. For help, call 985-652-9513, extension 8702.",
+        body: "The Sheriff points victims to Louisiana's victim notification program, LAVNS, at 1-866-528-6748 or through VINE. For help, call 985-652-9513, extension 8702. A forgotten LAVNS PIN can be retrieved in person, with identification, at the Sheriff's Data Processing Division, Monday through Friday, 8:30am to 4:30pm, excluding holidays.",
         sourceLabel: "Official Victim Notification page",
         sourceUrl: "https://stjohnsheriff.org/louisiana-victims-notification-program/"
       },
       {
         title: "Records requests",
-        body: "A record check costs $10 a person. Printed documents up to five pages cost $25, a CD costs $50, and mailing adds $10.",
+        body: "A record check costs $10 a person. Printed documents up to five pages cost $25, a CD costs $50, and mailing adds $10. Six or more printed pages cost $25.00 plus $1.00 for each page over five, and fingerprinting, when it is required, adds a $10.00 processing fee. Someone asking for a check on another person must provide that person's signed release.",
         sourceLabel: "Official Public Records page",
         sourceUrl: "https://stjohnsheriff.org/public-records-request-cost-requirements/"
+      },
+      {
+        title: "Bonds, fines, and records offices",
+        body: "Tickets, bonds, and fines are handled by the Sheriff's Administrative Civil Services in the Percy Hebert Building, 1801 West Airline Highway, LaPlace; the division's number is (985) 652-9513. The Records Division is in the same building at (985) 359-8873, fax 985-652-7916.",
+        sourceLabel: "St. John the Baptist Parish Sheriff: Division Directory",
+        sourceUrl: "https://stjohnsheriff.org/about-us/division-directory/"
+      },
+      {
+        title: "Clerk of Court",
+        body: "The Clerk of Court has an office at the Edgard Courthouse, 2393 Highway 18, Edgard, LA 70049, and one at 1811 W. Airline Hwy., LaPlace, LA 70068. Hours are Monday through Friday, 8:30 a.m. to 4:30 p.m., and the LaPlace office closes from 12 to 1 each day. The phone numbers are 985.497.3331 in Edgard and 985.652.8041 in LaPlace, and mail goes to P.O. Box 280, Edgard, LA 70049. For an expungement, the form has to be filled out before it is brought in, because the clerk's staff cannot help complete it, and the Sheriff's Office supplies the fingerprints and arrest report that go with it.",
+        sourceLabel: "St. John the Baptist Parish Clerk of Court: Criminal",
+        sourceUrl: "https://www.sjbparishclerk.gov/criminal"
+      },
+      {
+        title: "Public defender",
+        body: "The District 40 public defender office serves the parish from 75 Dominican Drive, Suite 202, La Place, LA 70068, phone (985) 651-6677. Office hours are Monday through Thursday 9:00am to 4:30 pm and Friday 9:00am to 12:30pm.",
+        sourceLabel: "Louisiana Office of the State Public Defender: District 40",
+        sourceUrl: "https://www.statepublicdefender.la.gov/district-offices/district-40/"
       }
     ],
     faq: [
@@ -5292,7 +5521,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "59605 Bayou Road, Plaquemine, LA 70765",
     phone: "225-687-3553",
     operatedBy: "Iberville Parish Sheriff's Office",
-    reviewedAt: "December 23, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Iberville Parish Sheriff's Office runs the Iberville Parish Jail on Bayou Road in south Plaquemine. It holds up to 120 men and women, books people arrested in the parish, and handles their bonds. Inmate records and the jail commissary answer at 225-687-3553. The Sheriff's site does not give visiting, phone, mail, or deposit instructions, so call the jail for those.",
     contactSourceLabel: "Louisiana Department of Corrections parish page",
@@ -5300,7 +5529,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Jail contacts",
-        body: "Inmate records at the jail answer at 225-687-3553; the jail's fax is 225-687-5295. The Sheriff's main office is at 58050 Meriam Street in Plaquemine and answers at 225-687-5100 or 1-800-577-4873.",
+        body: "Inmate records at the jail answer at 225-687-3553. The Sheriff's main office is at 58050 Meriam Street in Plaquemine and answers at 225-687-5100 or 1-800-577-4873. The same list gives separate lines for warrants, 225-687-5120, and criminal records, 225-687-5125.",
         sourceLabel: "Official Contact Us page",
         sourceUrl: "https://ibervillesheriff.com/contact-us/"
       },
@@ -5321,6 +5550,18 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The jail commissary answers at 225-687-3553. The Sheriff's site does not name a deposit company or kiosk or list fees, so call that number before you send money.",
         sourceLabel: "Official Contact Us page",
         sourceUrl: "https://ibervillesheriff.com/contact-us/"
+      },
+      {
+        title: "State listing: jail fax, clerk, and district attorney",
+        body: "The state corrections department lists the jail's fax as (225) 687-5295 and its address as P.O. Box 449, 59605 Bayou Road, Plaquemine, LA 70765. The listing does not say whether letters to inmates should use the P.O. box. It gives the Clerk of Court at (225) 687-5160, P.O. Box 423, Plaquemine, LA 70764, and the District Attorney at (225) 687-5210, P.O. Drawer 880, Plaquemine, LA 70765-0880.",
+        sourceLabel: "Louisiana Department of Public Safety and Corrections: Iberville Parish",
+        sourceUrl: "https://doc.la.gov/location/iberville-parish"
+      },
+      {
+        title: "Public defender",
+        body: "Public defense in Iberville Parish comes from District 18, which also covers Pointe Coupee and West Baton Rouge parishes. The Iberville Parish office is at 58065 Meriam Street, Plaquemine, LA 70764, phone (225) 238-5080, open Monday through Friday 9:00am to 5:00pm.",
+        sourceLabel: "Louisiana Office of the State Public Defender: District 18",
+        sourceUrl: "https://www.statepublicdefender.la.gov/district-offices/district-18/"
       }
     ],
     faq: [
@@ -5345,7 +5586,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "233 Highway 1008, Napoleonville, LA 70390",
     phone: "985-369-7283",
     operatedBy: "Assumption Parish Sheriff's Office",
-    reviewedAt: "December 23, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Assumption Parish Sheriff's Office runs the Assumption Parish Detention Center at 233 Highway 1008 in Napoleonville (985-369-7283). It is a medium-security jail for 128 people, and everyone arrested in the parish by state or local officers is booked there. Some inmates work on a trustee detail that maintains the jail and parish property. The Sheriff's site does not give visiting, phone, mail, deposit, or bond instructions, so call the jail for those.",
     contactSourceLabel: "Official Contact Us page",
@@ -5365,7 +5606,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Victim notification and state prisoners",
-        body: "The Louisiana Automated Victim Notification System tells registered victims when a person's custody status changes; it answers at 866-528-6748. People serving state sentences are found through the Department of Corrections offender locator at 225-383-4580, which is updated every 24 hours and does not cover people awaiting trial or serving parish sentences.",
+        body: "The Louisiana Automated Victim Notification System tells registered victims when a person's custody status changes; it answers at 866-528-6748. People serving state sentences are found through the Department of Corrections offender locator at 225-383-4580, which is updated every 24 hours and does not cover people awaiting trial or serving parish sentences. Callers to the locator need the person's DOC number or their name and date of birth, and it gives the housing assignment, the facility's address, a contact phone number, and the projected release date. LAVNS is also online at vinelink.com, where many local jurisdictions show a person's custody and case status until the person is sentenced to state custody.",
         sourceLabel: "Official Locate a DOC Inmate page",
         sourceUrl: "https://www.assumptionsheriff.com/services/locate-a-doc-inmate/"
       },
@@ -5374,6 +5615,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's Civil and Administrative Division collects fines and keeps criminal records. The Sheriff's site gives no payment steps or request form for either; call the administrative office at 985-369-7281.",
         sourceLabel: "Official Divisions page",
         sourceUrl: "https://www.assumptionsheriff.com/about-us/divisions/"
+      },
+      {
+        title: "Public defender",
+        body: "Assumption Parish belongs to public defender District 23, along with Ascension and St. James parishes. The district lists an Assumption location at the Assumption Parish Courthouse, 4809 Highway 1, 2nd Floor, Napoleonville, LA 70390. The only phone number on the district's page, (225) 647-9673, is given for its Gonzales office at the Ascension Parish Courthouse Annex.",
+        sourceLabel: "Louisiana Office of the State Public Defender: District 23",
+        sourceUrl: "https://www.statepublicdefender.la.gov/district-offices/district-23/"
+      },
+      {
+        title: "Clerk of Court and District Attorney",
+        body: "The state corrections department's listing for Assumption Parish gives the Clerk of Court at (985) 369-6653, fax (985) 369-2032, P.O. Box 249, Napoleonville, LA 70390. The District Attorney is listed at (225) 473-6777, 305 Chetimatches Street, Donaldsonville, LA 70346.",
+        sourceLabel:
+          "Louisiana Department of Public Safety and Corrections: Assumption Parish jails and offices",
+        sourceUrl: "https://doc.la.gov/location/assumption-jails-offices/"
       }
     ],
     faq: [

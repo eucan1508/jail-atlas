@@ -579,7 +579,14 @@
     "note": ""
    }
   ],
-  "contradictions": [],
+  "contradictions": [
+   {
+    "published": "All visits are by video through City Tele-Coin, seven days a week during daytime hours",
+    "official": "The Jail Division page does say 'during daytime hours', but the Information page the section cites posts 'Inmate Visitation Hours' of 9:00 am–11:20 am, 12:00 pm–3:30 pm and 6:30 pm–9:30 pm, so there is an evening block too. Publish the posted hours instead of 'daytime hours'.",
+    "url": "https://www.jasoks.org/divisions/jail-division/information/",
+    "level": "D"
+   }
+  ],
   "confirmedCount": 13,
   "newFacts": [
    {
@@ -1010,7 +1017,14 @@
     "note": ""
    }
   ],
-  "contradictions": [],
+  "contradictions": [
+   {
+    "published": "by a USPS money order made out to Clermont County Jail with the inmate's name on it",
+    "official": "The FAQ says money orders are 'sent via the U.S. Postal Service to the inmate in care of the Clermont County Jail. Place the inmates name on the money order' and mail it to Clermont County Jail, (Inmate Name), 4700 East Filager Road. It does not say to make the money order out to the jail; the payee wording is not on the page.",
+    "url": "https://clermontsheriff.org/corrections-frequently-asked-questions",
+    "level": "D"
+   }
+  ],
   "confirmedCount": 13,
   "newFacts": [
    {
@@ -1253,42 +1267,542 @@
    "public defender office for Licking County",
    "arraignment schedule",
    "state jail inspection report (drc.ohio.gov returned 404)",
-   "VINE page"
+   "VINE page",
+   "VINE participation page for this jail"
   ]
  },
  "ohio/lake-county": {
-  "reachability": [],
+  "reachability": [
+   {
+    "url": "https://www.lakecountyohio.gov/sheriff/corrections-division/",
+    "status": "blocked",
+    "note": "HTTP 403 (Cloudflare block page) on lakecountyohio.gov / wpassets.lakecountyohio.gov"
+   },
+   {
+    "url": "https://www.lakecountyohio.gov/sheriff/inmate-visiting/",
+    "status": "blocked",
+    "note": "HTTP 403 (Cloudflare block page) on lakecountyohio.gov / wpassets.lakecountyohio.gov"
+   },
+   {
+    "url": "https://wpassets.lakecountyohio.gov/wp-content/uploads/sites/46/2023/01/30151009/2023-Jails-Most-Frequently-Asked-Questions.pdf",
+    "status": "blocked",
+    "note": "HTTP 403 (Cloudflare block page) on lakecountyohio.gov / wpassets.lakecountyohio.gov"
+   },
+   {
+    "url": "https://wpassets.lakecountyohio.gov/wp-content/uploads/sites/46/2021/12/30151102/Inmate-Mail-Change-August-2021.pdf",
+    "status": "blocked",
+    "note": "HTTP 403 (Cloudflare block page) on lakecountyohio.gov / wpassets.lakecountyohio.gov"
+   },
+   {
+    "url": "https://drc.ohio.gov/about/resource/reports/bureau-of-adult-detention",
+    "status": "not-found",
+    "note": "drc.ohio.gov answered HTTP 404 \"Page not found\" for every URL tried, including the home page and jail-inspection report pages listed by search; Bureau of Adult Detention inspection reports could not be opened"
+   },
+   {
+    "url": "https://painesvillemunicipalcourt-ohio.gov/index.php",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://painesvillemunicipalcourt-ohio.gov/bond.php",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://painesvillemunicipalcourt-ohio.gov/pdf/bondPosting-20250512.pdf",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://painesvillemunicipalcourt-ohio.gov/about.php",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://painesvillemunicipalcourt-ohio.gov/crimtraf.php",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://painesvillemunicipalcourt-ohio.gov/pdf/financialDisclosureInstructions-20250219.pdf",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.willoughbycourt.com/",
+    "status": "ok",
+    "note": ""
+   }
+  ],
   "contradictions": [],
   "confirmedCount": 0,
-  "newFacts": [],
-  "notFound": []
+  "newFacts": [
+   {
+    "topic": "court",
+    "fact": "Lake County has more than one municipal court. Painesville Municipal Court (7 Richmond St., P.O. Box 601, Painesville, OH 44077; criminal & traffic (440) 392-5900, fax (440) 352-0028) handles misdemeanors, traffic and ordinance violations and preliminary hearings in felony cases for Concord Township, Fairport Harbor Village, Grand River Village, Leroy Township, Madison Township, Madison Village, North Perry Village, Painesville City, Painesville Township, Perry Township and Perry Village. Hours: Monday–Wednesday 8:00 a.m.–4:30 p.m., Thursday–Friday 8:00 a.m.–4:00 p.m.",
+    "sourceLabel": "Painesville Municipal Court: Home / About the Court",
+    "url": "https://painesvillemunicipalcourt-ohio.gov/about.php",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Willoughby Municipal Court (4000 Erie Street, Willoughby, OH 44094; phone 440-953-4150, fax 440-953-4149; Monday–Friday 8:00 a.m.–4:30 p.m.) tries misdemeanors, ordinance violations and traffic cases for 10 communities including the cities of Eastlake, Kirtland, Wickliffe, Willoughby, Willoughby Hills and Willowick.",
+    "sourceLabel": "Willoughby Municipal Court: Home",
+    "url": "https://www.willoughbycourt.com/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "Posting bond at Painesville Municipal Court: accepted forms are cash, cashier's check, debit, money order or credit card; picture ID is required to post in your own name. Bond posting hours: Monday, Tuesday, Wednesday 8:00 am–4:00 pm; Thursday and Friday 8:00 am–3:30 pm; bond desk phone (440) 392-5901.",
+    "sourceLabel": "Painesville Municipal Court: Bond Posting Information (PDF, 5/25)",
+    "url": "https://painesvillemunicipalcourt-ohio.gov/pdf/bondPosting-20250512.pdf",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "Painesville Municipal Court's sheet explains that a bond posted in your own name is refunded by check at the end of the case less 10% and state fees (its example: bond $5,000 cash/surety or 10% plus $64 state fees — you post $564 and $450 comes back), after first being applied to anything you yourself owe the court; if the defendant misses court you are liable for the balance. A bond posted in the defendant's name is applied to fines and costs first. To collect the refund bring the original bond receipt and picture ID. If the case is bound over, the money moves to the Lake County Court of Common Pleas.",
+    "sourceLabel": "Painesville Municipal Court: Bond Posting Information (PDF, 5/25)",
+    "url": "https://painesvillemunicipalcourt-ohio.gov/pdf/bondPosting-20250512.pdf",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "Painesville Municipal Court bond schedule, non-traffic misdemeanors (Ohio resident / non-Ohio resident): M-1 and M-2 $5,000 - 10% / $7,500 - 10%; M-3 and M-4 $2,500 - 10% / $5,000 - 10%; drug paraphernalia (M-4) $1,750 - 10% / $3,000 - 10%; minor misdemeanors $1,500 - 10% / $2,000 - 10%; state fees are added. OVI, leaving the scene, driving under suspension and drag racing: $5,000 - 10% plus state fees for Lake County and Ohio residents, $7,500 - 10% for non-Ohio residents. Any bond may instead be personal recognizance at the discretion of the arresting authority.",
+    "sourceLabel": "Painesville Municipal Court: Bond Schedule",
+    "url": "https://painesvillemunicipalcourt-ohio.gov/bond.php",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Lake County Public Defender: 100 W. Erie Street, Painesville, OH 44077, (440) 350-3200. At Painesville Municipal Court you apply with the Financial Disclosure Form (also posted in Spanish); there is a $25 application fee, a deputy clerk reviews it, and the court asks you to wait 3 business days before calling the Public Defender's Office.",
+    "sourceLabel": "Painesville Municipal Court: Financial Disclosure Form instructions (PDF)",
+    "url": "https://painesvillemunicipalcourt-ohio.gov/pdf/financialDisclosureInstructions-20250219.pdf",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "Painesville Municipal Court fines can be paid online, by phone at (866) 895-0198, or by mail; the court's site has a record search and a daily hearing schedule.",
+    "sourceLabel": "Painesville Municipal Court: Home",
+    "url": "https://painesvillemunicipalcourt-ohio.gov/index.php",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "everything on lakecountyohio.gov (403): sheriff, Clerk of Courts, Common Pleas, Public Defender pages",
+   "Mentor Municipal Court site (no response)",
+   "whether bond can be posted at the jail after court hours",
+   "state jail inspection report (drc.ohio.gov returned 404)",
+   "release hours",
+   "property pickup",
+   "VINE participation page for this jail"
+  ]
  },
  "ohio/tuscarawas-county": {
-  "reachability": [],
+  "reachability": [
+   {
+    "url": "https://www.co.tuscarawas.oh.us/government/sheriff/divisions/jail/jail_overview.php",
+    "status": "blocked",
+    "note": "HTTP 403 on co.tuscarawas.oh.us"
+   },
+   {
+    "url": "https://drc.ohio.gov/about/resource/reports/bureau-of-adult-detention",
+    "status": "not-found",
+    "note": "drc.ohio.gov answered HTTP 404 \"Page not found\" for every URL tried, including the home page and jail-inspection report pages listed by search; Bureau of Adult Detention inspection reports could not be opened"
+   },
+   {
+    "url": "https://npmunicipalcourt.org/",
+    "status": "timeout",
+    "note": "New Philadelphia Municipal Court site gave no response (www and bare host)"
+   }
+  ],
   "contradictions": [],
   "confirmedCount": 0,
-  "newFacts": [],
-  "notFound": []
+  "newFacts": [
+   {
+    "topic": "court",
+    "fact": "Search results show the New Philadelphia Municipal Court publishes on its own site (npmunicipalcourt.org) a clerk page, FAQ, fines page, local rules (localRules-20260101.pdf) and dated bond schedule PDFs (latest seen in results: bondSchedule-20231219.pdf). The site did not answer, so nothing on it was read.",
+    "sourceLabel": "New Philadelphia Municipal Court (search result listing only)",
+    "url": "https://npmunicipalcourt.org/",
+    "level": "S",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "everything: county/sheriff site co.tuscarawas.oh.us returned 403 and the New Philadelphia Municipal Court site did not answer",
+   "how/where bond is posted",
+   "public defender office (only third-party directory listings seen; not reported)",
+   "clerk of courts contact",
+   "state jail inspection report (drc.ohio.gov returned 404)",
+   "VINE participation page for this jail"
+  ]
  },
  "ohio/knox-county": {
-  "reachability": [],
+  "reachability": [
+   {
+    "url": "https://www.co.knox.oh.us/327/Jail-Division",
+    "status": "blocked",
+    "note": "HTTP 403 on co.knox.oh.us"
+   },
+   {
+    "url": "https://drc.ohio.gov/about/resource/reports/bureau-of-adult-detention",
+    "status": "not-found",
+    "note": "drc.ohio.gov answered HTTP 404 \"Page not found\" for every URL tried, including the home page and jail-inspection report pages listed by search; Bureau of Adult Detention inspection reports could not be opened"
+   },
+   {
+    "url": "https://www.mountvernonmunicipalcourt.org/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.mountvernonmunicipalcourt.org/168/Criminal-Traffic-Division",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.mountvernonmunicipalcourt.org/101/Clerk-of-Court",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.mountvernonmunicipalcourt.org/9/Resources",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.mountvernonmunicipalcourt.org/DocumentCenter/View/191/Mount-Vernon-Municipal-Court-Bail-Schedule-6126-PDF",
+    "status": "ok",
+    "note": "scanned PDF, read as page images"
+   }
+  ],
   "contradictions": [],
   "confirmedCount": 0,
-  "newFacts": [],
-  "notFound": []
+  "newFacts": [
+   {
+    "topic": "court",
+    "fact": "Mount Vernon Municipal Court's Criminal and Traffic Division has jurisdiction over misdemeanor and traffic violations within Knox County and also conducts bond and preliminary hearings for felony cases. Court: 5 North Gay Street, Third Floor, Mount Vernon, Ohio 43050, phone 740-393-9510, fax 740-393-5349.",
+    "sourceLabel": "Mount Vernon Municipal Court: Criminal & Traffic Division",
+    "url": "https://www.mountvernonmunicipalcourt.org/168/Criminal-Traffic-Division",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Clerk of Court (Lisa Mazza) hours: Monday through Friday 8 am to 4 pm, closed all federal holidays. Payments are taken in the Clerk's Office Monday–Friday 8:00am–4:00pm by credit card, cash, check or money order, by mail (check or money order payable to the Mount Vernon Municipal Court), or online by credit card. The court's site has a Case Search and links to the Knox County Clerk of Courts e-services for felony cases.",
+    "sourceLabel": "Mount Vernon Municipal Court: Clerk of Court / Criminal & Traffic Division",
+    "url": "https://www.mountvernonmunicipalcourt.org/101/Clerk-of-Court",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "Mount Vernon Municipal Court bail schedule effective June 1, 2026 (misdemeanors, including traffic): personal recognizance is the rule; where it is insufficient the schedule amounts are, for Knox County residents / out-of-county / out-of-state: M1 $1,000.00 / $5,000.00 / $7,500.00; M2 $750.00 / $5,000.00 / $7,500.00; M3 $500.00 / $2,500.00 / $5,000.00; M4 $250.00 / $1,000.00 / $2,500.00. A 'Knox County resident' includes a full-time student at a school in Knox County.",
+    "sourceLabel": "Mount Vernon Municipal Court: Bail Schedule (eff. 06/01/26) (PDF)",
+    "url": "https://www.mountvernonmunicipalcourt.org/DocumentCenter/View/191/Mount-Vernon-Municipal-Court-Bail-Schedule-6126-PDF",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "Domestic violence, protection-order violations and offenses of violence against a family or household member (Mount Vernon Municipal Court schedule eff. June 1, 2026): if any 'Amy's Law' factor applies, the person is held with no bond if the court will be open again within two court days; otherwise bond is $5,000.00 cash/surety without the 10% privilege ($7,500.00 out-of-county, $10,000.00 out-of-state). If no factor applies, bond is $1,000.00 cash/surety without the 10% privilege. Conditions: no contact with the alleged victim or the victim's residence and no alcohol or illegal drugs.",
+    "sourceLabel": "Mount Vernon Municipal Court: Bail Schedule (eff. 06/01/26) (PDF)",
+    "url": "https://www.mountvernonmunicipalcourt.org/DocumentCenter/View/191/Mount-Vernon-Municipal-Court-Bail-Schedule-6126-PDF",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "The schedule lets the jail administrator hold someone otherwise eligible for schedule bond for a bond hearing when, for example, the person has a history of failing to appear, is currently on bond, parole or probation for another charge, or is judged a flight risk. If the person would be jailed more than 48 hours before the Court is open again, the jail administrator must contact the City Law Director to review the case and set an appropriate bond.",
+    "sourceLabel": "Mount Vernon Municipal Court: Bail Schedule (eff. 06/01/26) (PDF)",
+    "url": "https://www.mountvernonmunicipalcourt.org/DocumentCenter/View/191/Mount-Vernon-Municipal-Court-Bail-Schedule-6126-PDF",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "everything on the sheriff/county site co.knox.oh.us (403), including Knox County Clerk of Courts",
+   "how bond is physically posted (court vs jail) and accepted payment forms for bond",
+   "public defender office for Knox County",
+   "state jail inspection report (drc.ohio.gov returned 404)",
+   "arraignment times",
+   "VINE participation page for this jail"
+  ]
  },
  "ohio/ashland-county": {
-  "reachability": [],
+  "reachability": [
+   {
+    "url": "https://www.ashlandcountysheriff.org/corrections",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://drc.ohio.gov/about/resource/reports/bureau-of-adult-detention",
+    "status": "not-found",
+    "note": "drc.ohio.gov answered HTTP 404 \"Page not found\" for every URL tried, including the home page and jail-inspection report pages listed by search; Bureau of Adult Detention inspection reports could not be opened"
+   },
+   {
+    "url": "https://www.ashlandmunicourt.com/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.ashlandmunicourt.com/court-services/criminal-traffic-bonds/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.ashlandmunicourt.com/contact/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.ashlandmunicourt.com/wp-content/uploads/2026/12/2027-01-04-Updated-Court-Schedules_Part1-1.pdf",
+    "status": "ok",
+    "note": "scanned PDF, read as page images"
+   },
+   {
+    "url": "https://www.ashlandcountycpcourt.org/",
+    "status": "blocked",
+    "note": "HTTP 403 (guessed Common Pleas Court domain)"
+   }
+  ],
   "contradictions": [],
-  "confirmedCount": 0,
-  "newFacts": [],
-  "notFound": []
+  "confirmedCount": 19,
+  "newFacts": [
+   {
+    "topic": "visiting",
+    "fact": "The Sheriff's page posts video visitation times under 'OFF-SITE VISITS (SAT & SUN)': 8:00am–11:25am, 1:00pm–2:05pm, 3:30pm–4:35pm and 6:00pm–10:00pm; and under 'ON-SITE VISITS (SAT & SUN)': 6:00pm–8:50pm. Visits can also be scheduled on the registration computer in the night lobby; bring your visitor code for an on-site kiosk visit.",
+    "sourceLabel": "Ashland County Sheriff's Office: Corrections",
+    "url": "https://www.ashlandcountysheriff.org/corrections",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "An inmate who is sentenced, pleads guilty or is held on a probation violation is charged a $40.00 booking fee. Medical fees and haircuts may also be charged to the inmate account. If an inmate owes money from a previous booking, 100% of newly deposited funds go to that debt first.",
+    "sourceLabel": "Ashland County Sheriff's Office: Corrections",
+    "url": "https://www.ashlandcountysheriff.org/corrections",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "release",
+    "fact": "Money left on an inmate's account at release is returned on a debit card; if the inmate is transferred, the jail sends the money to the new facility.",
+    "sourceLabel": "Ashland County Sheriff's Office: Corrections",
+    "url": "https://www.ashlandcountysheriff.org/corrections",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "property",
+    "fact": "The jail accepts no drop-off items except medical items, and no 'whites' (underclothes, shirts, socks), which are bought on commissary. To release an inmate's property to family or a friend, the inmate must state in writing who gets it and what is to be released. Paperwork to be signed or notarized by an inmate must go through the inmate's attorney.",
+    "sourceLabel": "Ashland County Sheriff's Office: Corrections",
+    "url": "https://www.ashlandcountysheriff.org/corrections",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "phone",
+    "fact": "All inmate calls display 419-685-9191; the first minute of an inmate's first call to a number is free. A 30-second voicemail for an inmate costs $1.00 (call 419-685-9191 with the inmate's ID # and your prepaid account PIN). Collect calls go only to traditional wire-line numbers. Tablets have a free side and a pay side at $0.05 per minute.",
+    "sourceLabel": "Ashland County Sheriff's Office: Corrections",
+    "url": "https://www.ashlandcountysheriff.org/corrections",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "programs",
+    "fact": "The Sheriff's page states 'The Work Release Program has been suspended indefinitely.' Listed programs: alcohol and drug counseling, anger management, Parenting Plus, G.E.D. education, Bible study and religious counseling, community service projects and life skills training.",
+    "sourceLabel": "Ashland County Sheriff's Office: Corrections",
+    "url": "https://www.ashlandcountysheriff.org/corrections",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Sheriff's Office says the jail (opened February 24th, 2001; capacity 127) has a current average daily population of 110 with about 1,750 bookings a year, complies with all minimum standards of the Bureau of Adult Detention, and 'has maintained a 100% rating with that bureau for the last 8 years'.",
+    "sourceLabel": "Ashland County Sheriff's Office: Corrections",
+    "url": "https://www.ashlandcountysheriff.org/corrections",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Jail Administrator: (419) 281-9009 or corrections@ashlandcountysheriff.org. Non-emergency/deputy 24/7: (419) 289-3911; main reception Monday–Friday 8am–4pm: (419) 289-6552; fax (419) 281-2060. The page offers a Spanish-language version link.",
+    "sourceLabel": "Ashland County Sheriff's Office: Corrections",
+    "url": "https://www.ashlandcountysheriff.org/corrections",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "visiting",
+    "fact": "Attorneys, public defenders and clergy may visit at all reasonable times, daytime and evenings; attorneys check in with a State of Ohio Bar Association card. Attorney video visits are recorded; an attorney can ask the Jail Administrator on letterhead to have calls to a named number non-recorded.",
+    "sourceLabel": "Ashland County Sheriff's Office: Corrections",
+    "url": "https://www.ashlandcountysheriff.org/corrections",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Ashland Municipal Court, 1209 East Main Street, Ashland, OH 44805 (next to the Sheriff's Office at 1205), phone (419) 289-8137, fax (419) 289-8545, Monday–Friday 8 AM–4:30 PM. Its Criminal/Traffic Division hears all misdemeanor criminal cases, ordinance violations and traffic violations that occur within Ashland County. Online case lookup and payments: https://www.govrec.com/home/ashlandcioh.",
+    "sourceLabel": "Ashland Municipal Court: Home",
+    "url": "https://www.ashlandmunicourt.com/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "The Ashland Municipal Court publishes the list of surety bail bond agencies and agents registered with the court (under ORC 3905.87(C)) on its 'Criminal Traffic: Bonds' page, with bond-office hours Monday–Friday 8:00 AM–4:30 PM and a registration contact at (419) 289-8137, ext. 1247. The court's home page posts the '2027 Traffic, Criminal and Speed Bond and Waiver Schedules' as a PDF.",
+    "sourceLabel": "Ashland Municipal Court: Criminal Traffic: Bonds",
+    "url": "https://www.ashlandmunicourt.com/court-services/criminal-traffic-bonds/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "Ashland Municipal Court Criminal Bond and Waiver Schedule effective January 4, 2027: M-1 bond $5,000.00 (10% option with fees: $554.00); M-2 $3,000.00 ($354.00); M-3 $2,000.00 ($254.00); M-4 $1,000.00 ($154.00); each carries $54.00 in fees (state fees $29.00 plus bond surcharge $25.00). The schedule applies 'if summons to appear or an O.R. bond is not appropriate'.",
+    "sourceLabel": "Ashland Municipal Court: 2027 Traffic, Criminal and Speed Bond and Waiver Schedules (PDF)",
+    "url": "https://www.ashlandmunicourt.com/wp-content/uploads/2026/12/2027-01-04-Updated-Court-Schedules_Part1-1.pdf",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "Under the Ashland Municipal Court schedule effective January 4, 2027, no bond is permitted until a bond hearing by the Court for: Domestic Violence, Aggravated Menacing, Stalking, Unlawful Sexual Contact with a Minor, Sexual Imposition, a 3rd-offense OVI within 10 years, and any other offense where the officer finds danger factors present.",
+    "sourceLabel": "Ashland Municipal Court: 2027 Traffic, Criminal and Speed Bond and Waiver Schedules (PDF)",
+    "url": "https://www.ashlandmunicourt.com/wp-content/uploads/2026/12/2027-01-04-Updated-Court-Schedules_Part1-1.pdf",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "where bond is paid after court hours",
+   "Common Pleas Clerk of Courts contact (site returned 403)",
+   "public defender / appointed counsel office for Ashland County",
+   "arraignment schedule",
+   "state jail inspection report (drc.ohio.gov returned 404)",
+   "weekday visiting hours (page shows only a Sat & Sun heading)",
+   "VINE participation page for this jail"
+  ]
  },
  "ohio/paulding-county": {
-  "reachability": [],
+  "reachability": [
+   {
+    "url": "https://www.pauldingohsheriff.com/corrections/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.pauldingohsheriff.com/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://drc.ohio.gov/about/resource/reports/bureau-of-adult-detention",
+    "status": "not-found",
+    "note": "drc.ohio.gov answered HTTP 404 \"Page not found\" for every URL tried, including the home page and jail-inspection report pages listed by search; Bureau of Adult Detention inspection reports could not be opened"
+   },
+   {
+    "url": "https://www.pauldingohsheriff.com/links-2/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.pauldingohsheriff.com/records-request/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.pauldingcountyoh.com/officials-2/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://pauldingcountycourt.com/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://pauldingcountycourt.com/bond.php",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://pauldingcountycourt.com/victims.php",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.pauldingcountyoh.com/faqs-how-do-i/",
+    "status": "blocked",
+    "note": "HTTP 406 returned, though page text was served; not relied on"
+   }
+  ],
   "contradictions": [],
-  "confirmedCount": 0,
-  "newFacts": [],
-  "notFound": []
+  "confirmedCount": 8,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Sheriff's Office says the jail is equipped to house up to 52 inmates: 40 males, 8 females, and 4 cells for solitary confinement. It reopened as a full-service facility in June 2017 after operating as a 6-hour temporary holding facility since November 20, 2008. Jail Administrator: Captain Chris Dilling.",
+    "sourceLabel": "Paulding County Sheriff's Office: Corrections",
+    "url": "https://www.pauldingohsheriff.com/corrections/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Sheriff's Office: (419) 399-3791 or (888) 399-0171, fax (419) 399-3216; jail (419) 399-2170. Records requests and questions go to Lt. Matt McDougall at 419-399-3791; records and jail fees can be paid online at https://payments.lexisnexis.com/oh/paulding/sherriffsoffice.",
+    "sourceLabel": "Paulding County Sheriff's Office: site header / Records Request",
+    "url": "https://www.pauldingohsheriff.com/records-request/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "Paulding County Municipal Court bond schedule (effective February 17, 2017): fourth-degree misdemeanor $3,000 with 10% ($300.00); third-degree $5,750 with 10% ($575.00); second-degree $8,500 with 10% ($850.00); first-degree $11,250 with 10% ($1,125.00).",
+    "sourceLabel": "Paulding County Municipal Court: Bond Schedule, Waiver Schedule & Costs",
+    "url": "https://pauldingcountycourt.com/bond.php",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Paulding County Municipal Court (Judge Suzanne Shuman Rister) covers all of Paulding County and handles misdemeanor criminal and traffic cases: 201 East Caroline St., Suite 2, Paulding, Ohio 45879, phone (419) 399-5370, fax (419) 399-3421. Lobby hours Monday–Friday 8:30am–4:00pm; phones 8:00am–4:30pm; closed weekends and legal holidays. Personal checks are not accepted. The site has an online Record Search and Online Payments.",
+    "sourceLabel": "Paulding County Municipal Court: Home",
+    "url": "https://pauldingcountycourt.com/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Felony cases: Paulding County Clerk of Courts Sarah J. Harpel, 115 N Williams St, Room 104, Paulding, OH 45879, 419-399-8210 (Legal Division), Monday through Friday 8:00 A.M.–4:30 P.M.; Common Pleas Court site pauldingcommonpleas.com.",
+    "sourceLabel": "Paulding County, Ohio: Officials",
+    "url": "https://www.pauldingcountyoh.com/officials-2/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "Victim's Advocate for Paulding County: 303 West Harrison Street, Paulding, Ohio 45879, (419) 399-4476. The Municipal Court's Victims Assistance Unit describes 24/7 crisis intervention for rape victims and for domestic violence victims seeking shelter, and uses the same number, 419-399-4476. Prosecutor Matt A. Miller: (419) 399-8270, fax (419) 399-2358.",
+    "sourceLabel": "Paulding County Sheriff's Office: Crime Victims' Rights; Paulding County Municipal Court: Victims Assistance Unit",
+    "url": "https://www.pauldingohsheriff.com/links-2/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "visiting hours",
+   "inmate mailing address",
+   "phone rates",
+   "where bond is physically posted (court vs jail)",
+   "public defender / appointed counsel office",
+   "state jail inspection report (drc.ohio.gov returned 404)",
+   "VINE participation page for this jail"
+  ]
  }
 }

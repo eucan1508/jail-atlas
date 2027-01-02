@@ -1925,10 +1925,10 @@ const courts: Readonly<Record<string, CountyCourtProfile>> = {
         name: "Kendall County Clerk",
         office: "County Clerk (misdemeanors)",
         address: "201 E San Antonio St, Ste 127, Boerne, TX 78006-2049",
-        phone: "830-249-9343",
-        hours: null,
-        sourceLabel: "Texas Judicial Directory, Office of Court Administration",
-        sourceUrl: "https://card.txcourts.gov/DirectorySearch.aspx"
+        phone: "830-249-9343, ext. 231",
+        hours: "Monday through Friday, 8:00 a.m. to 4:30 p.m.; closed noon to 1:00 p.m.",
+        sourceLabel: "Kendall County Clerk",
+        sourceUrl: "https://www.kendallcountytx.gov/175/County-Clerk"
       }
     ],
     note: null,

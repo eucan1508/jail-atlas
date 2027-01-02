@@ -45,10 +45,25 @@
     "url": "https://acvcc.alabama.gov/resources/franklin-county-resources/",
     "status": "ok",
     "note": ""
+   },
+   {
+    "url": "https://franklincountyal.org/departments/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.russellvilleal.org/municipal-court",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://franklincountyal.org/records-requests/",
+    "status": "ok",
+    "note": ""
    }
   ],
   "contradictions": [],
-  "confirmedCount": 0,
+  "confirmedCount": 2,
   "newFacts": [
    {
     "topic": "programs",
@@ -75,10 +90,34 @@
     "readOn": "2027-01-02"
    },
    {
-    "topic": "victim-notification",
-    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Franklin. The page does not say whether the county jail itself sends custody notices.",
-    "sourceLabel": "Alabama Attorney General: Victim Notification",
-    "url": "https://www.alabamaag.gov/victim-notification/",
+    "topic": "contact",
+    "fact": "The county's department list gives these direct numbers: Sheriff (256) 332-8811; Jail Administrator (256) 332-8425; Circuit Clerk (256) 332-8861; District Court judge's office (256) 332-8886; Circuit Judge's office (256) 332-8893; District Attorney (256) 332-8870; Community Corrections (256) 332-8856; Juvenile Probation (256) 332-8877.",
+    "sourceLabel": "Franklin County Commission: Departments",
+    "url": "https://franklincountyal.org/departments/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The Secretary of State's lookup lists the Franklin County Circuit Clerk's mailing address as PO Box 160, Russellville, Alabama 35653-0160, phone (256) 332-8861.",
+    "sourceLabel": "Alabama Secretary of State: City and County Lookup, Circuit Clerk",
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Russellville Municipal Court, 400 N Jackson Ave, Russellville, AL 35653, phone (256) 332-8700, handles traffic citations issued by the Russellville Police Department and misdemeanors inside the city limits. Court is typically held on the first Monday of the month (the following Monday if that is a holiday). It accepts cash, money orders and credit cards (4.5% card fee), has an after-hours money-order drop box at the front of the building, and takes payments online at RMCpayment.com or by phone at (938)200-8055.",
+    "sourceLabel": "City of Russellville: Municipal Court",
+    "url": "https://www.russellvilleal.org/municipal-court",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "The Franklin County Commission posts a Records Request Form on its records page; the courthouse is at 410 Jackson Avenue North, Russellville, AL 35653 (mail P.O. Box 1028), phone (256) 332-8850, open Monday to Friday 8:00 AM to 5:00 PM. The page does not mention jail records.",
+    "sourceLabel": "Franklin County Commission: Records Requests",
+    "url": "https://franklincountyal.org/records-requests/",
     "level": "D",
     "readOn": "2027-01-02"
    }
@@ -87,7 +126,9 @@
    "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
    "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
    "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
-   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)",
+   "how to request jail records",
+   "property pickup and release hours (Sheriff's site timed out)"
   ]
  },
  "alabama/chilton-county": {
@@ -141,10 +182,37 @@
     "url": "https://acvcc.alabama.gov/resources/chilton-county-resources/",
     "status": "ok",
     "note": "page opens but lists only officers whose area served is Shelby; nothing usable for Chilton"
+   },
+   {
+    "url": "https://chiltoncounty.org/circuit-court/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://chiltoncounty.org/pay-a-court-fine/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://alada19.com/contact/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.clanton.al.us/",
+    "status": "blocked",
+    "note": "City of Clanton: TLS certificate chain not verifiable; not bypassed"
    }
   ],
-  "contradictions": [],
-  "confirmedCount": 0,
+  "contradictions": [
+   {
+    "published": "Chilton County Circuit Clerk ... phone: 205-755-1551 (courts entry)",
+    "official": "The Secretary of State's circuit clerk lookup lists the Chilton County Circuit Clerk at (205) 755-4275 (500 2nd Avenue North, Clanton; mail PO Box 1946, Clanton 35046-1946). The county's Circuit Court page also gives 205-755-4275 'For Circuit Judges and Circuit Clerk' and shows (205) 755-1551 as the Chilton County Commission's number at 53 Robert Threlkeld Parkway. The entry's own bail section already uses 205-755-4275. The cited chilton.alacourt.gov page could not be opened (TLS error), so this rests on two other official pages.",
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "level": "D"
+   }
+  ],
+  "confirmedCount": 2,
   "newFacts": [
    {
     "topic": "programs",
@@ -163,10 +231,42 @@
     "readOn": "2027-01-02"
    },
    {
-    "topic": "victim-notification",
-    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Chilton. The page does not say whether the county jail itself sends custody notices.",
-    "sourceLabel": "Alabama Attorney General: Victim Notification",
-    "url": "https://www.alabamaag.gov/victim-notification/",
+    "topic": "court",
+    "fact": "The county lists four circuit judges and one district judge for Chilton County. Phone for the circuit judges and the Circuit Clerk is 205-755-4275; for the district judge, 205-755-1558.",
+    "sourceLabel": "Chilton County Commission: Chilton County Circuit Court",
+    "url": "https://chiltoncounty.org/circuit-court/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "Court fines in Chilton County can be paid online at alapay.com; in person at the Circuit Clerk's Office during regular business hours by cash, money order, cashier's check or credit card; or by mail with a money order or cashier's check payable to District/Circuit Court, sent to the Circuit Clerk's office, P.O. Box 1946, Clanton, AL 35046.",
+    "sourceLabel": "Chilton County Commission: Chilton County Circuit Court",
+    "url": "https://chiltoncounty.org/circuit-court/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The Secretary of State's lookup lists the Chilton County Circuit Clerk at 500 2nd Avenue North, Clanton, Alabama 35046; mailing address PO Box 1946, Clanton, Alabama 35046-1946; phone (205) 755-4275.",
+    "sourceLabel": "Alabama Secretary of State: City and County Lookup, Circuit Clerk",
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The county's 'Pay a Court Fine' page gives 205-755-7275 for the Circuit Court Office, which differs by one digit from the 205-755-4275 on the county's Circuit Court page and the Secretary of State's lookup; treat 205-755-4275 as the number two official pages agree on.",
+    "sourceLabel": "Chilton County Commission: Pay a Court Fine",
+    "url": "https://chiltoncounty.org/pay-a-court-fine/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney for the 19th Circuit serves Elmore, Autauga and Chilton counties. The Clanton (Chilton) office is at 500 2nd Ave N, Clanton, AL 35046, phone 205-755-4242; the office says it has full-time caseworkers for crime victims.",
+    "sourceLabel": "Office of the District Attorney, 19th Circuit: Contact",
+    "url": "https://alada19.com/contact/",
     "level": "D",
     "readOn": "2027-01-02"
    }
@@ -175,7 +275,9 @@
    "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
    "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
    "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
-   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)",
+   "Victim Services Officer for Chilton (the state page for Chilton lists only Shelby officers)",
+   "property pickup and release hours (Sheriff's site timed out)"
   ]
  },
  "alabama/st-clair-county": {
@@ -229,10 +331,72 @@
     "url": "https://acvcc.alabama.gov/resources/st-clair-county-resources/",
     "status": "not-found",
     "note": "404"
+   },
+   {
+    "url": "https://www.stclairco.com/m/directory/department?did=15",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.stclairco.com/m/directory/department?did=16",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.stclairco.com/m/directory/department?did=44",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.stclairco.com/149/Circuit-Clerk",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.stclairco.com/m/directory/department?did=5",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.stclairco.com/m/directory/department?did=6",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.stclairco.com/160/District-Attorney",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.stclairco.com/155/Community-Corrections",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.stclairco.com/m/directory/department?did=37",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.pellcity.gov/court",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.stclairco.com/directory.aspx",
+    "status": "ok",
+    "note": "redirects to /m/directory"
    }
   ],
-  "contradictions": [],
-  "confirmedCount": 0,
+  "contradictions": [
+   {
+    "published": "St. Clair County Jail | 100 18th St. North, Pell City, AL 35125 | 205-814-3525",
+    "official": "The county government's staff directory lists 'Pell City Jail' at 1805 1st Ave. N., Pell City, AL 35120, phone 205-884-6842 (nurse 205-814-9837, fax 205-814-0998; facility captain 205-814-3527). The published address and number came from the Sheriff's corrections page, which returned HTTP 403, so the two official sources could not be compared directly; the county directory may be older. Worth confirming with the Sheriff before changing.",
+    "url": "https://www.stclairco.com/m/directory/department?did=44",
+    "level": "D"
+   }
+  ],
+  "confirmedCount": 6,
   "newFacts": [
    {
     "topic": "programs",
@@ -259,10 +423,58 @@
     "readOn": "2027-01-02"
    },
    {
-    "topic": "victim-notification",
-    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes St. Clair. The page does not say whether the county jail itself sends custody notices.",
-    "sourceLabel": "Alabama Attorney General: Victim Notification",
-    "url": "https://www.alabamaag.gov/victim-notification/",
+    "topic": "contact",
+    "fact": "The county directory lists an Ashville Jail phone, 205-594-2149, under the Ashville Sheriff's Office (48 6th Street, Suite 300, Ashville, AL 35953, 205-594-2140), and a Pell City Jail phone, 205-884-6842, under the Pell City Sheriff's Office (1610 Cogswell Avenue, Suite 206, Pell City, AL 35125, 205-884-6840).",
+    "sourceLabel": "St. Clair County, AL: Staff Directory, Ashville Sheriff's Office",
+    "url": "https://www.stclairco.com/m/directory/department?did=15",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The county directory lists a nurse line for the Pell City Jail, 205-814-9837, and a jail fax, 205-814-0998.",
+    "sourceLabel": "St. Clair County, AL: Staff Directory, Pell City Jail",
+    "url": "https://www.stclairco.com/m/directory/department?did=44",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The Circuit Clerk has two offices, both open Monday to Friday 8 a.m. to 5 p.m.: Ashville, 100 6th Avenue, Suite 400, Ashville, AL 35953, 205-594-2184; and Pell City, 1815 Cogswell Avenue, Pell City, AL 35125, 205-338-2511. For questions about traffic citations the Clerk's page gives a toll-free line, 877-252-7294.",
+    "sourceLabel": "St. Clair County, AL: Circuit Clerk",
+    "url": "https://www.stclairco.com/149/Circuit-Clerk",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney has two offices: Pell City, 1815 Cogswell Avenue, Suite 221, Pell City, AL 35125, 205-338-9429 (southern part of the county); and Ashville, P.O. Box 40, Ashville, AL 35953, 205-594-2180 (northern part). The office says its Victim Service Officers assist victims through the criminal process and that it helps collect restitution.",
+    "sourceLabel": "St. Clair County, AL: District Attorney",
+    "url": "https://www.stclairco.com/160/District-Attorney",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "programs",
+    "fact": "St. Clair County Community Corrections, 1815 Cogswell Avenue, Suite B22, Pell City, AL 35125, phone 205-338-5560, fax 205-338-5562, runs Community Corrections and Drug Court. Everyone in either program must be placed there by a judge's order; participants may be required to attend cognitive development or drug treatment classes, complete inpatient rehabilitation, get a job or GED, and take random drug tests.",
+    "sourceLabel": "St. Clair County, AL: Community Corrections",
+    "url": "https://www.stclairco.com/155/Community-Corrections",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The county directory lists judges at the Ashville Courthouse, 100 6th Avenue, Ashville, AL 35953 (205-594-2184), and a second courthouse at 1815 Cogswell Avenue, Pell City, AL 35125.",
+    "sourceLabel": "St. Clair County, AL: Staff Directory, Ashville Courthouse",
+    "url": "https://www.stclairco.com/m/directory/department?did=37",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Pell City Municipal Court, 1905 1st Ave N, Pell City, AL 35125, (205) 338-2244 ext. 113, 114 and 115, hears all city traffic cases and misdemeanors on Tuesdays at 2:00 pm in the Council Chambers at City Hall. The office is open Monday, Wednesday, Thursday and Friday 8 a.m. to 5 p.m.; on Tuesday it closes at 12 noon and reopens in the court chamber at 2:00 p.m.",
+    "sourceLabel": "City of Pell City: Municipal Court",
+    "url": "https://www.pellcity.gov/court",
     "level": "D",
     "readOn": "2027-01-02"
    }
@@ -271,7 +483,9 @@
    "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
    "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
    "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
-   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)",
+   "visiting, phone, mail and deposit rules (Sheriff's site blocked)",
+   "property pickup and release hours"
   ]
  },
  "alabama/jackson-county": {
@@ -325,10 +539,30 @@
     "url": "https://acvcc.alabama.gov/resources/jackson-county-resources/",
     "status": "ok",
     "note": ""
+   },
+   {
+    "url": "https://cityofscottsboro.com/departments/municipal-court/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.jacksoncountysheriffal.org/administration",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.jacksoncountyal.gov/directory.aspx",
+    "status": "ok",
+    "note": "county commission directory; lists no court or jail offices"
+   },
+   {
+    "url": "https://www.jcdao.net/",
+    "status": "blocked",
+    "note": "Jackson County District Attorney: TLS certificate chain not verifiable; not bypassed"
    }
   ],
   "contradictions": [],
-  "confirmedCount": 0,
+  "confirmedCount": 14,
   "newFacts": [
    {
     "topic": "programs",
@@ -355,10 +589,66 @@
     "readOn": "2027-01-02"
    },
    {
-    "topic": "victim-notification",
-    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Jackson. The page does not say whether the county jail itself sends custody notices.",
-    "sourceLabel": "Alabama Attorney General: Victim Notification",
-    "url": "https://www.alabamaag.gov/victim-notification/",
+    "topic": "visiting",
+    "fact": "Beyond the one free visit every 7 days, additional video visits cost $7.50 plus taxes and fees for 30 minutes or $3.75 for 15 minutes. Visits need to be scheduled 24 hours in advance for secure confirmation.",
+    "sourceLabel": "Jackson County Sheriff's Office: FAQs",
+    "url": "https://www.jacksoncountysheriffal.org/faqs",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "other",
+    "fact": "Medical care in the jail is contracted to Southern Health Partners, which provides nursing and doctor staff.",
+    "sourceLabel": "Jackson County Sheriff's Office: Jail Staff",
+    "url": "https://www.jacksoncountysheriffal.org/jail-staff",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "other",
+    "fact": "The Jackson County Jail also houses people arrested by municipal police departments, including Scottsboro, Hollywood, Bridgeport, Section, Pisgah, Woodville, Owens Cross Roads, Gurley, New Hope and Skyline.",
+    "sourceLabel": "Jackson County Sheriff's Office: Jail Staff",
+    "url": "https://www.jacksoncountysheriffal.org/jail-staff",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Scottsboro Municipal Court is at 916 S Broad Street, Scottsboro, AL 35768, phone 256-259-2767, open Monday to Friday 8am to 4:30pm; tickets can be paid online through the city's payment portal. (The Sheriff's FAQ says cash bonds are paid at the Clerk's Office or 'the municipality owed', not at the jail.)",
+    "sourceLabel": "City of Scottsboro: Municipal Court",
+    "url": "https://cityofscottsboro.com/departments/municipal-court/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The Secretary of State's lookup lists the Jackson County Circuit Clerk at 102 East Laurel St., Suite 307, Scottsboro, Alabama 35768, phone (256) 574-9320.",
+    "sourceLabel": "Alabama Secretary of State: City and County Lookup, Circuit Clerk",
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Only the person who filed an incident report (the victim) may get a copy. Copies are available at the Sheriff's Office, 102 East Laurel St., between 8 a.m. and 4:30 p.m., Monday through Friday except state holidays, with photo identification; there is no fee.",
+    "sourceLabel": "Jackson County Sheriff's Office: FAQs",
+    "url": "https://www.jacksoncountysheriffal.org/faqs",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Warrants and Protection from Abuse orders are issued through the Circuit Clerk's Office. For a warrant, an incident report must first be made with a deputy and taken to the District Attorney's Office. For help filling out the protection-order packet, the Sheriff's FAQ points to Crisis Services of North AL, 256-574-5826.",
+    "sourceLabel": "Jackson County Sheriff's Office: FAQs",
+    "url": "https://www.jacksoncountysheriffal.org/faqs",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Sheriff's Office hours are Monday to Friday, 8:00 a.m. to 4:30 p.m.; the non-emergency line 256-574-2610 is answered 24 hours; the jail line is 256-574-1884. The administration office handles arrest paperwork for the courts, warrants and civil process.",
+    "sourceLabel": "Jackson County Sheriff's Office: Administration",
+    "url": "https://www.jacksoncountysheriffal.org/administration",
     "level": "D",
     "readOn": "2027-01-02"
    }
@@ -367,7 +657,10 @@
    "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
    "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
    "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
-   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)",
+   "inmate mailing address and mail rules (still not on the Sheriff's site)",
+   "property pickup and release hours",
+   "medical co-pay or booking fees"
   ]
  },
  "alabama/marshall-county": {
@@ -426,10 +719,60 @@
     "url": "https://acvcc.alabama.gov/resources/marshall-county-resources/",
     "status": "ok",
     "note": ""
+   },
+   {
+    "url": "https://marshallal.gov/courtrelated.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://marshallal.gov/gvillecourthouse.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://marshallal.gov/albcourthouse.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://marshallal.gov/phonedir.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://marshallal.gov/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.mccrsi.com/?page_id=14",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.mccrsi.com/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.mccrsi.com/?page_id=12",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.marshallda.org/",
+    "status": "blocked",
+    "note": "HTTP 406"
+   },
+   {
+    "url": "https://www.guntersvilleal.org/",
+    "status": "blocked",
+    "note": "HTTP 406"
    }
   ],
   "contradictions": [],
-  "confirmedCount": 0,
+  "confirmedCount": 5,
   "newFacts": [
    {
     "topic": "programs",
@@ -464,10 +807,42 @@
     "readOn": "2027-01-02"
    },
    {
-    "topic": "victim-notification",
-    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Marshall. The page does not say whether the county jail itself sends custody notices.",
-    "sourceLabel": "Alabama Attorney General: Victim Notification",
-    "url": "https://www.alabamaag.gov/victim-notification/",
+    "topic": "court",
+    "fact": "Marshall County holds court in two places: the Guntersville Courthouse (second floor), 424 Blount Avenue, Guntersville, AL 35976, and the Albertville Courthouse (ground floor), 200 W Main St, Albertville, AL 35950, (256) 878-4521. The county says all offices in both courthouses are open from 8:00am to 4:30pm.",
+    "sourceLabel": "Marshall County Commission: Court Related",
+    "url": "https://marshallal.gov/courtrelated.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "County court contacts: Circuit Court (256)571-7785; Albertville Circuit Clerk (256)878-4521; Circuit Judge (256)571-7776; District Judge (256)571-7779; District Attorney (256)582-8113; Adult Probation (256)571-7830; Juvenile Probation (256)891-9544.",
+    "sourceLabel": "Marshall County Commission: Court Related",
+    "url": "https://marshallal.gov/courtrelated.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The county phone directory lists Community Corrections at (256)894-9969, Court Referral at (256)571-9130 and Domestic Violence at (256)891-9864. (The county's Court Related page gives a different Court Referral number, (256)571-7776, the same as the Circuit Judge's.)",
+    "sourceLabel": "Marshall County Commission: County Phone Directory",
+    "url": "https://marshallal.gov/phonedir.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "other",
+    "fact": "The county commission posts an 'Indigent Status Form' and a Commission Records Request Form on its home page.",
+    "sourceLabel": "Marshall County Commission: home page",
+    "url": "https://marshallal.gov/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "programs",
+    "fact": "Marshall County Court Referral (MCCRSI) lists its main office and testing laboratory at 109 N. Emmett St., Albertville, AL 35950, phone 256-660-1850 (also the color-code line), fax 256-660-1852. All testing must be done at the Albertville location; lab hours are Monday to Friday 8:00 am to 6:00 pm, closed 12:00 pm to 3:00 pm. It runs an Adult Felony Drug Court Program and a Family Treatment Drug Court Program. (The state directory lists the county's community corrections program at a different address, 119 Sand Mountain Dr. Southwest, Albertville, (256) 894-9969.)",
+    "sourceLabel": "Marshall County Court Referral: Contacts",
+    "url": "https://www.mccrsi.com/?page_id=14",
     "level": "D",
     "readOn": "2027-01-02"
    }
@@ -476,7 +851,8 @@
    "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
    "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
    "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
-   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)",
+   "property pickup and release hours (Sheriff's site timed out)"
   ]
  },
  "alabama/marion-county": {
@@ -550,10 +926,32 @@
     "url": "https://acvcc.alabama.gov/resources/marion-county-resources/",
     "status": "ok",
     "note": ""
+   },
+   {
+    "url": "https://www.marioncountyal.org/home/about/county-courthouse/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.marioncountyal.org/home/contact/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.cityofhamilton.org/",
+    "status": "blocked",
+    "note": "connection reset by peer"
    }
   ],
-  "contradictions": [],
-  "confirmedCount": 0,
+  "contradictions": [
+   {
+    "published": "Marion County Circuit Clerk ... phone: 205-921-7451 (courts entry)",
+    "official": "Official sources disagree: the Secretary of State's circuit clerk lookup lists the Marion County Circuit Clerk at (205) 921-4301 (PO Box 1595, Hamilton, Alabama 35570), while the county's own courthouse page lists 'Circuit Clerk 205-921-7451', matching the entry. The cited marion.alacourt.gov page could not be opened. Not necessarily an error; both numbers may be valid.",
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "level": "D"
+   }
+  ],
+  "confirmedCount": 2,
   "newFacts": [
    {
     "topic": "programs",
@@ -580,10 +978,10 @@
     "readOn": "2027-01-02"
    },
    {
-    "topic": "victim-notification",
-    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Marion. The page does not say whether the county jail itself sends custody notices.",
-    "sourceLabel": "Alabama Attorney General: Victim Notification",
-    "url": "https://www.alabamaag.gov/victim-notification/",
+    "topic": "contact",
+    "fact": "The Marion County Courthouse, 132 Military St S, Hamilton, AL 35570, (205) 921-3172, is open Monday to Friday 8am-4:30pm. Courthouse contacts listed by the county: Circuit Clerk 205-921-7451; District Attorney 205-921-7403; CRO (court referral) 205-921-0177; Community Corrections 205-487-0608 (Winfield) and 205-921-0628 (Hamilton); Probation & Parole 205-921-2064; Juvenile Probation 205-921-4562; three judges' offices at 205-921-2200, 205-489-2400 and 205-921-3181.",
+    "sourceLabel": "Marion County, Alabama: County Courthouse",
+    "url": "https://www.marioncountyal.org/home/about/county-courthouse/",
     "level": "D",
     "readOn": "2027-01-02"
    }
@@ -592,7 +990,10 @@
    "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
    "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
    "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
-   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)",
+   "how to post bond (no official page explains it)",
+   "how to deposit money (Sheriff's site timed out)",
+   "property pickup and release hours"
   ]
  },
  "alabama/dekalb-county": {
@@ -651,10 +1052,30 @@
     "url": "https://acvcc.alabama.gov/resources/dekalb-county-resources/",
     "status": "ok",
     "note": ""
+   },
+   {
+    "url": "https://dekalbcountyal.us/",
+    "status": "ok",
+    "note": "county commission site; no court, jail or bond information"
+   },
+   {
+    "url": "https://www.fortpayne.org/",
+    "status": "timeout",
+    "note": "City of Fort Payne: no data within 30 s"
+   },
+   {
+    "url": "https://www.districtattorney9.com/",
+    "status": "blocked",
+    "note": "District Attorney, 9th Circuit: TLS certificate has expired; not bypassed"
+   },
+   {
+    "url": "https://www.dekalbcro.org/",
+    "status": "blocked",
+    "note": "DeKalb court referral / community corrections: TLS certificate chain not verifiable; not bypassed"
    }
   ],
   "contradictions": [],
-  "confirmedCount": 0,
+  "confirmedCount": 1,
   "newFacts": [
    {
     "topic": "programs",
@@ -689,10 +1110,10 @@
     "readOn": "2027-01-02"
    },
    {
-    "topic": "victim-notification",
-    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes DeKalb. The page does not say whether the county jail itself sends custody notices.",
-    "sourceLabel": "Alabama Attorney General: Victim Notification",
-    "url": "https://www.alabamaag.gov/victim-notification/",
+    "topic": "court",
+    "fact": "The Secretary of State's lookup lists the DeKalb County Circuit Clerk's mailing address as PO Box 681149, Ft Payne, Alabama 35968-1613, phone (256) 845-8525.",
+    "sourceLabel": "Alabama Secretary of State: City and County Lookup, Circuit Clerk",
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
     "level": "D",
     "readOn": "2027-01-02"
    }
@@ -701,7 +1122,10 @@
    "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
    "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
    "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
-   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)",
+   "inmate phone and mail rules (Sheriff's site timed out)",
+   "how and where cash bond is paid",
+   "property pickup and release hours"
   ]
  },
  "alabama/mobile-county": {
@@ -760,10 +1184,77 @@
     "url": "https://acvcc.alabama.gov/resources/mobile-county-resources/",
     "status": "ok",
     "note": ""
+   },
+   {
+    "url": "https://www.mobilecountyal.gov/county-directory/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.mobilecountyal.gov/government/frequently-asked-questions/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.cityofmobile.gov/departments/municipal-courts/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.cityofmobile.gov/government/municipal-courts/municipal-court-magistrates/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.cityofmobile.gov/government/municipal-courts/municipal-court-bond-information/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.cityofmobile.gov/government/municipal-courts/municipal-court-payment-information/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.cityofmobile.gov/government/municipal-courts/indigent-defense-attorneys/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.mobileccc.gov/programs/pretrial-services-and-intake-unit/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.mobileccc.gov/contact/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.mobileccc.gov/fees/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.mobileccc.gov/",
+    "status": "ok",
+    "note": "two program sub-pages (CCP, probation) returned HTTP 522 on the one attempt made"
+   },
+   {
+    "url": "https://mobileda.org/victim-services/",
+    "status": "ok",
+    "note": ""
    }
   ],
-  "contradictions": [],
-  "confirmedCount": 0,
+  "contradictions": [
+   {
+    "published": "450 St. Emmanuel Street, Mobile, AL",
+    "official": "The county directory spells the street 'St Emanuel': 'Mobile Metro Jail | 450 St Emanuel St 36603 | 251-574-4702'. The City of Mobile's magistrates page also writes '450 St Emanuel St, Mobile 36603'. (The Sheriff's own page could not be opened to see its spelling.)",
+    "url": "https://www.mobilecountyal.gov/county-directory/",
+    "level": "D"
+   }
+  ],
+  "confirmedCount": 3,
   "newFacts": [
    {
     "topic": "programs",
@@ -798,10 +1289,98 @@
     "readOn": "2027-01-02"
    },
    {
+    "topic": "contact",
+    "fact": "The county directory lists these Sheriff's Office lines: Mobile Metro Jail, 450 St Emanuel St 36603, 251-574-4702; Central Control/Metro Jail 251-574-2355; Central Control/Metro Jail/Mobile Metro Barracks 251-574-2321; Classification/Records 251-574-2329; Visitation Appointments (8:00 AM to 4:00 PM, Monday-Friday) 251-574-4734; Property 251-574-4782; Warrants 251-574-8657; Chaplain 251-574-7729; Records 251-574-8660; all other divisions and information 251-574-2423 (510 South Royal St 36603).",
+    "sourceLabel": "Mobile County Commission: County Directory",
+    "url": "https://www.mobilecountyal.gov/county-directory/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "County court lines: Circuit Court Criminal Division 251-574-8430; District Criminal 251-574-8511; Circuit Court Clerk 251-574-8786; Court Administrator 251-574-8603; District Attorney main office 251-574-8400. The county FAQ says District Court (251-574-8511) handles tickets issued by the Sheriff's Office or State Troopers, and Municipal Court (251-208-7055) handles City of Mobile Police tickets.",
+    "sourceLabel": "Mobile County Commission: County Directory",
+    "url": "https://www.mobilecountyal.gov/county-directory/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "City of Mobile Municipal Court handles misdemeanor cases that occurred within the city limits. It is on the Second Floor, North Tower of Government Plaza, 205 Government Street, Mobile, AL 36602 (mail PO Box 2446, Mobile, AL 36652), phone 251-208-7055, open 8am to 4:30pm Monday through Friday.",
+    "sourceLabel": "City of Mobile: Municipal Courts",
+    "url": "https://www.cityofmobile.gov/departments/municipal-courts/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "City of Mobile magistrates sit at Mobile Metro Jail, 450 St Emanuel St, 24 hours a day Monday to Saturday (phone 208-1286 or 208-1287). Other magistrate locations: Western Administrative Complex, 4851 Museum Drive (Monday 4:30 AM-2:00 PM, Tuesday-Friday 6:00 AM-2:00 PM; 208-1282 or 208-1285) and Second Precinct, 5441 US-90 #25 (Monday-Friday 8:00-4:30 PM; 208-1283). The court's policy is that a case will not proceed beyond arraignment until the complaining party swears to a complaint.",
+    "sourceLabel": "City of Mobile: Municipal Court Magistrates",
+    "url": "https://www.cityofmobile.gov/government/municipal-courts/municipal-court-magistrates/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "Mobile Municipal Court's posted bond ranges: Class A misdemeanor $300 to $6,000; Class B $300 to $3,000; Class C $300 to $1,000; municipal-ordinance violations $300 to $1,000; DUI $1,000 to $7,500; reckless driving $300 to $1,000; speeding and other traffic violations $300 to $500. Bonds can change based on case information and criminal history. The page also lists the bonding companies the court recognizes.",
+    "sourceLabel": "City of Mobile: Municipal Court Bond Information",
+    "url": "https://www.cityofmobile.gov/government/municipal-courts/municipal-court-bond-information/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "Mobile Municipal Court payments: in person at the Municipal Court Payment Window, ground floor, 205 Government Plaza (exact change required); online at alapay.com for cases from October 6, 2025 on, or through cityofmobile.gov for earlier cases; by phone at 866-222-3291 (earlier cases only); or by mail to Mobile Municipal Court, PO Box 2446, Mobile, AL 36652 (money order or cashier's check only). In-person traffic payments may be by cash, money order, cashier's check, Visa, MasterCard, American Express or Discover.",
+    "sourceLabel": "City of Mobile: Municipal Court Payment Information",
+    "url": "https://www.cityofmobile.gov/government/municipal-courts/municipal-court-payment-information/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "In Mobile Municipal Court, a court-appointed lawyer is appointed by a Municipal Judge; the city posts the contact details of its indigent defense attorneys on its Indigent Defense Attorneys page.",
+    "sourceLabel": "City of Mobile: Indigent Defense Attorneys",
+    "url": "https://www.cityofmobile.gov/government/municipal-courts/indigent-defense-attorneys/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "programs",
+    "fact": "Mobile Community Corrections Center, a department of the Mobile County Commission, is at 111 Canal Street, Mobile, AL 36603 (it has moved to this address). Its Pretrial Services unit 'identifies and assists those persons in jail and unable to post bond' and primarily supervises nonviolent people with cases pending before the District Court, Grand Jury or Circuit Court, after screening, criminal-history check, interview, verification and a recommendation. Pretrial phone: (251) 574-5665.",
+    "sourceLabel": "Mobile Community Corrections Center: Pretrial Services and Intake Unit",
+    "url": "https://www.mobileccc.gov/programs/pretrial-services-and-intake-unit/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Mobile Community Corrections Center lines: information (251) 574-3295; Community Corrections Program (251) 574-5685; Community Service (251) 574-3324; Drug Court (251) 574-5650; Probation (Jail Diversion) (251) 574-3296; Pretrial (251) 574-5665; Accounting (251) 574-6460; drug test line (251) 574-9988.",
+    "sourceLabel": "Mobile Community Corrections Center: Contact",
+    "url": "https://www.mobileccc.gov/contact/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "Mobile Community Corrections Center fees: pretrial services supervision $30.00 a month; CCP, kiosk and probation (jail diversion) supervision $40.00 a month; drug court supervision $150.00 a month; community service administration $30.00 per case; four/five-panel drug test $15.00. Fees can be paid by cash, money order, credit or debit card or cashier's check (no personal checks); court costs, fines and restitution must be paid by cash or money order.",
+    "sourceLabel": "Mobile Community Corrections Center: Fees",
+    "url": "https://www.mobileccc.gov/fees/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
     "topic": "victim-notification",
-    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Mobile. The page does not say whether the county jail itself sends custody notices.",
-    "sourceLabel": "Alabama Attorney General: Victim Notification",
-    "url": "https://www.alabamaag.gov/victim-notification/",
+    "fact": "The Mobile County District Attorney's Victim Assistance Unit can be reached at (251) 574-8400 (mail P.O. Box 2841). Services include court orientation, escorting to court, help with restitution and with Alabama Crime Victims Compensation claims, intimidation protection and victim impact statements.",
+    "sourceLabel": "Mobile County District Attorney: Victim Services",
+    "url": "https://mobileda.org/victim-services/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The Secretary of State's lookup lists the Mobile County Circuit Clerk at 205 Government Street, Room C-913, Mobile, Alabama 36644-2911, phone (251) 574-8806.",
+    "sourceLabel": "Alabama Secretary of State: City and County Lookup, Circuit Clerk",
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
     "level": "D",
     "readOn": "2027-01-02"
    }
@@ -810,7 +1389,10 @@
    "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
    "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
    "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
-   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)",
+   "how to post bond on county (district/circuit court) charges",
+   "Sheriff's inmate handbook (PDF exists on mobileso.com but the host timed out)",
+   "jail capacity from a state source"
   ]
  },
  "alabama/elmore-county": {
@@ -859,10 +1441,25 @@
     "url": "https://acvcc.alabama.gov/resources/elmore-county-resources/",
     "status": "ok",
     "note": ""
+   },
+   {
+    "url": "https://www.elmoreco.org/service-directory",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://alada19.com/contact/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.cityofwetumpka.com/",
+    "status": "blocked",
+    "note": "City of Wetumpka: TLS certificate does not match host name; not bypassed"
    }
   ],
   "contradictions": [],
-  "confirmedCount": 0,
+  "confirmedCount": 3,
   "newFacts": [
    {
     "topic": "programs",
@@ -889,10 +1486,34 @@
     "readOn": "2027-01-02"
    },
    {
-    "topic": "victim-notification",
-    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Elmore. The page does not say whether the county jail itself sends custody notices.",
-    "sourceLabel": "Alabama Attorney General: Victim Notification",
-    "url": "https://www.alabamaag.gov/victim-notification/",
+    "topic": "court",
+    "fact": "Traffic tickets issued by city police are paid at the City Hall of the municipality that issued them; other traffic tickets are paid at the Circuit Clerk's Office in the Elmore County Judicial Complex, 8935 US Highway 231 N, Wetumpka, AL 36092, open Monday through Friday 8:00am to 4:30pm.",
+    "sourceLabel": "Elmore County Commission: Directory & Commonly Asked Questions",
+    "url": "https://www.elmoreco.org/service-directory",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The Secretary of State's lookup lists the Elmore County Circuit Clerk's mailing address as PO Box 310, Wetumpka, Alabama 36093, phone (334) 514-3116 x4407.",
+    "sourceLabel": "Alabama Secretary of State: City and County Lookup, Circuit Clerk",
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The county's directory gives the Elmore County Sheriff's Dispatch Office as (334) 567-5227.",
+    "sourceLabel": "Elmore County Commission: Directory & Commonly Asked Questions",
+    "url": "https://www.elmoreco.org/service-directory",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney for the 19th Circuit serves Elmore, Autauga and Chilton counties. The Wetumpka (Elmore) office is at 8935 US-231, Wetumpka, AL 36092, phone 334-567-2237; the office says it has full-time caseworkers for crime victims.",
+    "sourceLabel": "Office of the District Attorney, 19th Circuit: Contact",
+    "url": "https://alada19.com/contact/",
     "level": "D",
     "readOn": "2027-01-02"
    }
@@ -901,7 +1522,9 @@
    "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
    "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
    "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
-   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)",
+   "how to post bond (Sheriff's site timed out; county site does not cover it)",
+   "property pickup and release hours"
   ]
  },
  "alabama/cherokee-county": {
@@ -960,10 +1583,20 @@
     "url": "https://acvcc.alabama.gov/resources/cherokee-county-resources/",
     "status": "not-found",
     "note": "404"
+   },
+   {
+    "url": "https://centreal.gov/departments/municipal-court/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.districtattorney9.com/",
+    "status": "blocked",
+    "note": "District Attorney, 9th Circuit: TLS certificate has expired; not bypassed"
    }
   ],
   "contradictions": [],
-  "confirmedCount": 0,
+  "confirmedCount": 2,
   "newFacts": [
    {
     "topic": "programs",
@@ -990,11 +1623,35 @@
     "readOn": "2027-01-02"
    },
    {
-    "topic": "victim-notification",
-    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Cherokee. The page does not say whether the county jail itself sends custody notices.",
-    "sourceLabel": "Alabama Attorney General: Victim Notification",
-    "url": "https://www.alabamaag.gov/victim-notification/",
+    "topic": "court",
+    "fact": "Centre Municipal Court handles traffic citations, non-traffic misdemeanors and city ordinance violations within the City of Centre or its police jurisdiction. Court is held on the first Friday of the month at the Centre Police Dept, 999 W. Main St, Centre, AL 35960, with initial appearances set at 9:00 a.m.; review hearings are on the Wednesday of the same week at 3:00 pm. The 2027 dates posted are January 8, February 5, March 5, April 9, May 7, June 4, July 9, August 6, September 10, October 8, November 5 and December 10.",
+    "sourceLabel": "City of Centre: Municipal Court",
+    "url": "https://centreal.gov/departments/municipal-court/",
     "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The Centre Municipal Court office is in City Hall, 350 East Main Street, Centre, AL 35960, open Monday to Friday 8:00 a.m. to 4:00 p.m. (closed 12:00 to 1:00 p.m. for lunch), phone 256-927-2419. It accepts cash, checks, money orders and debit/credit cards; online payment at centreal.govtportal.com covers only traffic and adjudicated cases.",
+    "sourceLabel": "City of Centre: Municipal Court",
+    "url": "https://centreal.gov/departments/municipal-court/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The Secretary of State's lookup lists the Cherokee County Circuit Clerk at 373 E. Main St., Suite 102, Centre, AL 35960, phone (256) 927-3637.",
+    "sourceLabel": "Alabama Secretary of State: City and County Lookup, Circuit Clerk",
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "A search-result snippet of the Circuit Clerk's alacourt.gov site shows the Cherokee County Courthouse at 100 West Main St., Centre, AL 35960, a different street address from the 373 East Main Street used by the Secretary of State and the published entry. The page itself could not be opened.",
+    "sourceLabel": "Cherokee County Circuit Clerk on alacourt.gov (search snippet only)",
+    "url": "https://cherokee.alacourt.gov/",
+    "level": "S",
     "readOn": "2027-01-02"
    }
   ],
@@ -1002,7 +1659,9 @@
    "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
    "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
    "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
-   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)",
+   "the separate inmate mail policy the Sheriff's page refers to (Sheriff's site timed out)",
+   "property pickup and release hours"
   ]
  },
  "alabama/colbert-county": {
@@ -1056,10 +1715,30 @@
     "url": "https://acvcc.alabama.gov/resources/colbert-county-resources/",
     "status": "ok",
     "note": ""
+   },
+   {
+    "url": "https://colbertcounty.org/departments.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://colbertcounty.org/contact.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.cityoftuscumbia.org/",
+    "status": "blocked",
+    "note": "HTTP 511; women are held at the Tuscumbia City Jail per the entry, but the city site could not be opened"
+   },
+   {
+    "url": "https://colbertcc.org/",
+    "status": "ok",
+    "note": ""
    }
   ],
   "contradictions": [],
-  "confirmedCount": 0,
+  "confirmedCount": 2,
   "newFacts": [
    {
     "topic": "programs",
@@ -1086,10 +1765,26 @@
     "readOn": "2027-01-02"
    },
    {
-    "topic": "victim-notification",
-    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Colbert. The page does not say whether the county jail itself sends custody notices.",
-    "sourceLabel": "Alabama Attorney General: Victim Notification",
-    "url": "https://www.alabamaag.gov/victim-notification/",
+    "topic": "contact",
+    "fact": "The Colbert County Commission is at 201 N. Main Street, Tuscumbia, AL 35674, telephone (256) 386-8501. Its departments page links the Circuit Court Clerk (criminal, traffic, child support) to colbert.alacourt.gov and the District Attorney to colbertda.com; neither could be opened today.",
+    "sourceLabel": "Colbert County Commission: Departments",
+    "url": "https://colbertcounty.org/departments.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The Secretary of State's lookup lists the Colbert County Circuit Clerk at 201 N Main Street, Tuscumbia, Alabama 35674-2060; mailing address P.O. Box 740370, Tuscumbia, Alabama 35674; phone (256) 386-8511.",
+    "sourceLabel": "Alabama Secretary of State: City and County Lookup, Circuit Clerk",
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "programs",
+    "fact": "Colbert County Community Corrections, 108 N Water St, Tuscumbia, AL 35674, serves the Circuit, District and Municipal courts of Colbert County as the Court Referral Officer Program and Community Corrections; it also runs ankle monitoring, drug court, veteran's court, drug screening, anger management, defensive driving and a Change Class program. Hours: Monday to Thursday 7:00 a.m. to 4:00 p.m., Friday 8:00 a.m. to 4:00 p.m., closed 11:30 a.m. to 1:00 p.m. daily for lunch. Daily drug-test color codes are posted on its site.",
+    "sourceLabel": "Colbert County Community Corrections: home page",
+    "url": "https://colbertcc.org/",
     "level": "D",
     "readOn": "2027-01-02"
    }
@@ -1098,7 +1793,10 @@
    "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
    "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
    "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
-   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)",
+   "Tuscumbia City Jail rules for women (city site returned HTTP 511)",
+   "current in-person visiting status",
+   "property pickup and release hours"
   ]
  },
  "alabama/pickens-county": {
@@ -1162,10 +1860,20 @@
     "url": "https://acvcc.alabama.gov/resources/pickens-county-resources/",
     "status": "ok",
     "note": ""
+   },
+   {
+    "url": "https://www.pickenscountyal.com/",
+    "status": "ok",
+    "note": "county site is an economic-development site; its Government and Public Services pages carry no jail, court or bond information"
+   },
+   {
+    "url": "https://24thdao.net/",
+    "status": "ok",
+    "note": ""
    }
   ],
   "contradictions": [],
-  "confirmedCount": 0,
+  "confirmedCount": 2,
   "newFacts": [
    {
     "topic": "programs",
@@ -1192,10 +1900,18 @@
     "readOn": "2027-01-02"
    },
    {
-    "topic": "victim-notification",
-    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Pickens. The page does not say whether the county jail itself sends custody notices.",
-    "sourceLabel": "Alabama Attorney General: Victim Notification",
-    "url": "https://www.alabamaag.gov/victim-notification/",
+    "topic": "court",
+    "fact": "The Secretary of State's lookup lists the Pickens County Circuit Clerk at 20 Phoenix Ave., Carrollton, Alabama 35447-0418; mailing address PO Box 418, Carrollton, Alabama 35447-0418; phone (205) 367-2050.",
+    "sourceLabel": "Alabama Secretary of State: City and County Lookup, Circuit Clerk",
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney for the 24th Judicial Circuit serves Fayette, Lamar and Pickens counties. Lines posted by the office: Victim Services 205-932-6349; Restitution Recovery (collects restitution owed by convicted offenders to victims) 205-367-9917; Criminal Investigation Unit 205-367-9915; Child Support 205-367-2070. Its worthless check unit works Pickens County on Wednesdays at 205-367-9915.",
+    "sourceLabel": "Office of the District Attorney, 24th Judicial Circuit: home page",
+    "url": "https://24thdao.net/",
     "level": "D",
     "readOn": "2027-01-02"
    }
@@ -1204,21 +1920,424 @@
    "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
    "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
    "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
-   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)",
+   "how to add money to an inmate's account",
+   "how to post bond",
+   "property pickup and release hours"
   ]
  },
  "florida/walton-county": {
-  "reachability": [],
+  "reachability": [
+   {
+    "url": "https://waltonso.org/jail/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://waltonso.org/deposit-inmate-commissary-funds/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://waltonso.org/inmate-calling/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://waltonso.org/bail-bonds/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://waltonclerkfl.gov/contactus",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.mywaltonfl.gov/",
+    "status": "timeout",
+    "note": "county government site: HTTP 522 (origin did not answer); co.walton.fl.us redirects to the same host"
+   },
+   {
+    "url": "https://www.pd1.fl.gov/",
+    "status": "blocked",
+    "note": "Public Defender, First Judicial Circuit: TLS certificate chain not verifiable; not bypassed"
+   },
+   {
+    "url": "https://www.firstjudicialcircuit.org/",
+    "status": "not-found",
+    "note": "returns an empty page (3 characters) without a browser script engine"
+   },
+   {
+    "url": "https://www.fdc.myflorida.com/statistics-and-publications/florida-county-detention-facilities-average-inmate-population",
+    "status": "not-found",
+    "note": "page shell only (462 characters); report links load by script"
+   },
+   {
+    "url": "https://waltonclerkfl.gov/criminal",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://waltonclerkfl.gov/courtrecords",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://osa1.org/about/locations/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://osa1.org/resources/victim-assistance-program/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://waltonso.org/victims-rights/",
+    "status": "ok",
+    "note": ""
+   }
+  ],
   "contradictions": [],
-  "confirmedCount": 0,
-  "newFacts": [],
-  "notFound": []
+  "confirmedCount": 16,
+  "newFacts": [
+   {
+    "topic": "fees",
+    "fact": "The jail charges inmate accounts a $20.00 initial subsistence fee at booking and a $2.00 daily subsistence fee. No subsistence fees are charged to inmate workers, federal inmates with no local charges, juveniles, overnight holds or weekenders.",
+    "sourceLabel": "Walton County Sheriff's Office: Inmate Handbook (PDF; footer reads 'Updated February 2026')",
+    "url": "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "Medical and service fees charged to inmate accounts: sick call $10.00; nurse visit $10.00; staff doctor visit $20.00; prescriptions $5.00 each; emergency dentist $20.00; lab work $10.00; X-ray/scans $50.00; outside doctor $75.00; psychologist $75.00; emergency room visit $125.00; outpatient care $175.00; hospital inpatient $250.00; haircuts $3.00; copies $0.15 per page. Medical charges apply whether or not the inmate initiated the visit; there is no charge for the required 14-day health appraisal.",
+    "sourceLabel": "Walton County Sheriff's Office: Inmate Handbook (PDF; footer reads 'Updated February 2026')",
+    "url": "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "money",
+    "fact": "Besides commissarydeposit.com, money can be added with cash or a debit card at the kiosk in the jail lobby, by calling Customer Care at 1-800-673-7335, or by money order mailed to the inmate (inmate ID number and 'attention inmate welfare' on the front) or handed in at the front desk during normal business hours. Money orders must be signed by the sender; no cash or payroll checks are accepted. A money order must arrive the working day before the commissary order day to be usable that week.",
+    "sourceLabel": "Walton County Sheriff's Office: Inmate Handbook (PDF; footer reads 'Updated February 2026')",
+    "url": "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "money",
+    "fact": "A percentage of each deposit is collected toward any debt the inmate owes the jail: 50% of money held at booking is taken if there is debt from a previous booking, and on release 100% of the balance is applied to debt. Inmate funds cannot be moved to another inmate or paid out to family, but can be used for court or bond payments. Weekly commissary limits are $150 for food and $150 for hygiene items.",
+    "sourceLabel": "Walton County Sheriff's Office: Inmate Handbook (PDF; footer reads 'Updated February 2026')",
+    "url": "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "release",
+    "fact": "On release, the remaining account balance (minus any debt) is issued on a debit card; on transfer to another facility an agency check is sent with the inmate.",
+    "sourceLabel": "Walton County Sheriff's Office: Inmate Handbook (PDF; footer reads 'Updated February 2026')",
+    "url": "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "property",
+    "fact": "To release property to someone outside, the inmate must release all of it (except clothing needed at release) on a signed Property Release Form. The person collecting must call the jail to schedule a pickup, Monday through Friday 8 AM to 4 PM, show valid ID and sign. Property not picked up within 60 days of release is disposed of; people sentenced to state prison must arrange pickup before transport.",
+    "sourceLabel": "Walton County Sheriff's Office: Inmate Handbook (PDF; footer reads 'Updated February 2026')",
+    "url": "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "visiting",
+    "fact": "One free 15-minute phone call is provided each week when a visitor comes on-site. Visitor dress code: shirt and shoes required, no shorts above mid-thigh, no skirts or dresses above the knee, nothing tight or see-through, no offensive wording or images. Special visit requests go through the Captain or Major.",
+    "sourceLabel": "Walton County Sheriff's Office: Inmate Handbook (PDF; footer reads 'Updated February 2026')",
+    "url": "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "phone",
+    "fact": "For GettingOut phone help at Walton County Jail: leave an inmate a voicemail (up to 3 minutes) at 1-866-516-0115, option 4; block calls from an inmate by calling the same number from that phone, option 5; remote video visit questions, (866) 516-0115, option 2. An inmate's first call to a new number is free for a brief period. Remote visits need no scheduling with the 'Visit Now' feature, and there are no late or missed-visit fees. On-site visits take place in the lobby using tablet video stations.",
+    "sourceLabel": "Walton County Sheriff's Office: Inmate Communications Services",
+    "url": "https://waltonso.org/inmate-calling/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "phone",
+    "fact": "Hearing-impaired inmates get access to a text telephone (TTY) on request. The jail sets no time limit on telephone use. Indigent inmates (balance of $0.50 or less for at least seven days) receive stationery and stamped envelopes for two general letters a week.",
+    "sourceLabel": "Walton County Sheriff's Office: Inmate Handbook (PDF; footer reads 'Updated February 2026')",
+    "url": "https://waltonso.org/wp-content/uploads/2026/09/Inmate-Handbook-9-21-26.pdf",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "Cash bonds can be paid remotely through Cash Bonds Online, 1-888-726-6301 or cashbondsonline.com (specify Walton County Jail, Florida). The Sheriff's deposit page also says commissarydeposit.com takes deposits for bonds, with a fee.",
+    "sourceLabel": "Walton County Sheriff's Office: Bail Bonds",
+    "url": "https://waltonso.org/bail-bonds/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "other",
+    "fact": "A Spanish-language inmate handbook (Manual del Recluso) is posted on the Sheriff's site alongside the English one.",
+    "sourceLabel": "Walton County Sheriff's Office: Jail (site menu link to Manual del Recluso)",
+    "url": "https://waltonso.org/jail/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "other",
+    "fact": "The Florida Corrections Accreditation Commission accredited the Walton County Jail in February 2010. Jail programs listed include GED, heavy equipment, forklift, construction trades, ServSafe, OSHA certification, CDL, farming, an in-house residential substance abuse program ('Living in Balance') and ID services (birth certificates, Social Security cards, Florida ID or driver's license).",
+    "sourceLabel": "Walton County Sheriff's Office: Jail",
+    "url": "https://waltonso.org/jail/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Public records requests to the Sheriff's Office go through its online portal at wcso.justfoia.com (linked as 'Records Request' on the Sheriff's pages).",
+    "sourceLabel": "Walton County Sheriff's Office: Bail Bonds (footer link)",
+    "url": "https://waltonso.org/bail-bonds/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The Clerk's criminal page gives 850-892-8115 as the court date contact. People with a disability who need an accommodation for court should contact the ADA Liaison for Walton County, 571 Highway 90 East, DeFuniak Springs, Florida 32433, phone 850-595-4400, email ADA.Walton@flcourts1.gov, at least 7 days before the court date (hearing or voice impaired: 711).",
+    "sourceLabel": "Walton County Clerk of Courts & Comptroller: Criminal Court",
+    "url": "https://waltonclerkfl.gov/criminal",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The Clerk offers an online Court Records Search (after accepting a disclaimer) that can be searched by name or case number; searches by filing date are limited to a 7-day range.",
+    "sourceLabel": "Walton County Clerk of Courts & Comptroller: Court Records Search",
+    "url": "https://waltonclerkfl.gov/courtrecords",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The State Attorney's DeFuniak Springs office is at 524 East Highway 90, DeFuniak Springs, FL 32435, phone (850)892-8080, open Monday to Thursday 8a-5p and Friday 8a-4p; it is also the local contact for the office's Victim Assistance Program.",
+    "sourceLabel": "Office of the State Attorney, First Judicial Circuit: Locations",
+    "url": "https://osa1.org/about/locations/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Sheriff's victims' rights page lists VINE at vinelink.com or 1-877-846-3435 for custody notifications, alongside the Walton County Jail at (850) 892-8196.",
+    "sourceLabel": "Walton County Sheriff's Office: Victims' Rights",
+    "url": "https://waltonso.org/victims-rights/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "public defender office for Walton County (pd1.fl.gov could not be opened)",
+   "first-appearance schedule",
+   "state jail inspection result (Florida publishes no state inspection reports for county jails that could be opened)",
+   "release hours"
+  ]
  },
  "florida/flagler-county": {
-  "reachability": [],
+  "reachability": [
+   {
+    "url": "https://flaglersheriff.com/divisions/court-and-detention/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://flaglersheriff.com/divisions/court-and-detention/jail-visitation/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://flaglersheriff.com/inmate-funds",
+    "status": "ok",
+    "note": "redirects to a longer path on the same site"
+   },
+   {
+    "url": "https://flaglersheriff.com/inmate-mail",
+    "status": "ok",
+    "note": "redirects to a longer path on the same site"
+   },
+   {
+    "url": "https://flaglersheriff.com/bail-bond-info",
+    "status": "ok",
+    "note": "redirects to a longer path on the same site"
+   },
+   {
+    "url": "https://circuit7.org/clerks-of-the-court",
+    "status": "blocked",
+    "note": "HTTP 403; courts{} entry could not be re-verified"
+   },
+   {
+    "url": "https://www.flaglerclerk.com/",
+    "status": "blocked",
+    "note": "HTTP 403; flaglerclerk.gov also 403"
+   },
+   {
+    "url": "https://www.pd7.org/",
+    "status": "blocked",
+    "note": "Public Defender, Seventh Circuit: connection reset by peer"
+   },
+   {
+    "url": "https://www.sao7.org/",
+    "status": "blocked",
+    "note": "State Attorney, Seventh Circuit: TLS certificate chain not verifiable; not bypassed"
+   },
+   {
+    "url": "https://www.flaglercounty.gov/",
+    "status": "ok",
+    "note": "county government home page; no jail, court or pretrial pages found in its department list"
+   },
+   {
+    "url": "https://flaglersheriff.com/divisions/court-and-corrections/prea/",
+    "status": "not-found",
+    "note": "404 (linked from the site menu)"
+   },
+   {
+    "url": "https://flaglersheriff.com/divisions/court-and-detention/medical/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://flaglersheriff.com/divisions/court-and-detention/inmate-funds/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://flaglersheriff.com/divisions/court-and-detention/inmate-mail/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://flaglersheriff.com/divisions/bail-bond-info/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://flaglersheriff.com/divisions/victims-services/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://flaglersheriff.com/contact-us/records/",
+    "status": "ok",
+    "note": ""
+   }
+  ],
   "contradictions": [],
-  "confirmedCount": 0,
-  "newFacts": [],
-  "notFound": []
+  "confirmedCount": 15,
+  "newFacts": [
+   {
+    "topic": "other",
+    "fact": "Families can call a dedicated 24-hour Jail Medical Hotline, (386) 263-6260, with concerns about an inmate that may need immediate attention. The Inmate Medical Section is at (386) 586-4867 (an answering machine is checked frequently). Staff cannot share medical information without the inmate's written consent.",
+    "sourceLabel": "Flagler County Sheriff's Office: Inmate Medical Services",
+    "url": "https://flaglersheriff.com/divisions/court-and-detention/medical/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "Inmates will not be refused medical care for lack of funds. Provided free of charge: intake screenings, medical histories/physicals, medical emergencies, chronic illnesses, follow-up care, referred illnesses and mental health services. Health care is provided by a contracted health care group.",
+    "sourceLabel": "Flagler County Sheriff's Office: Inmate Medical Services",
+    "url": "https://flaglersheriff.com/divisions/court-and-detention/medical/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "visiting",
+    "fact": "Visits can be scheduled online, by calling 386-586-4871, or in person at the receptionist desk in the front lobby of the Detention Administration and Visitation Center, 1001 Justice Lane; same-day appointments are first-come, first-served. Children of any age may take part when accompanied by an adult. A visit is denied if the visitor is a victim of a violent crime involving the inmate or there is an injunction or no-contact order.",
+    "sourceLabel": "Flagler County Sheriff's Office: Jail Visitation",
+    "url": "https://flaglersheriff.com/divisions/court-and-detention/jail-visitation/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "visiting",
+    "fact": "Private attorneys and public defenders may visit at any time, subject to space. Attorneys who want privileged video visits create a JailATM.com account, submit a Privileged User Request for Flagler County Sheriff's Office, FL, then call the facility at 386-586-4873.",
+    "sourceLabel": "Flagler County Sheriff's Office: Jail Visitation",
+    "url": "https://flaglersheriff.com/divisions/court-and-detention/jail-visitation/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "money",
+    "fact": "The lobby kiosk takes cash only in $5, $10, $20, $50 and $100 bills and posts funds in real time. Mailed money orders must arrive before 4:00 pm on Tuesday to be available for Wednesday commissary purchases, and must carry the sender's name and return address and the inmate's name. CashPayToday walk-in retailers (CVS, Dollar General, Family Dollar, Speedway, Kum & Go, 7-Eleven) accept cash only, using a barcode from cashpaytoday.com; phone deposits at 1-866-345-1884 take Visa and MasterCard.",
+    "sourceLabel": "Flagler County Sheriff's Office: Inmate Funds Acceptance Policy",
+    "url": "https://flaglersheriff.com/divisions/court-and-detention/inmate-funds/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "mail",
+    "fact": "The Jonesboro mail address has applied since Oct. 8, 2025. Mail is processed daily Monday through Saturday (excluding holidays) and inmates can retrieve it the same day. Books, magazines and other publications sent to an inmate or brought to the lobby are refused and returned; cash and personal checks are returned with the letter. Nude or sexually graphic photos or drawings may be rejected.",
+    "sourceLabel": "Flagler County Sheriff's Office: Inmate Mail Policy",
+    "url": "https://flaglersheriff.com/divisions/court-and-detention/inmate-mail/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "The bond amount is either set by a judge or taken from an established bond schedule. A cash bond is refunded when the case ends (less any court costs or fines a judge orders taken out); refunds are made at the Flagler County Clerk of Court's Office at the Flagler County Courthouse. Jail staff cannot recommend a bonding agency.",
+    "sourceLabel": "Flagler County Sheriff's Office: Bail and Bond Information",
+    "url": "https://flaglersheriff.com/divisions/bail-bond-info/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The Court and Detention Services Division's direct line is 386-586-4862; the inmate facility is at (386) 437-4116, fax (386) 586-4888. The Sheriff's Judicial Process and Fugitive Section is at the Kim C. Hammond Justice Center, 1769 E. Moody Blvd Bldg. 1, Bunnell, FL 32110.",
+    "sourceLabel": "Flagler County Sheriff's Office: Court and Detention Services Division",
+    "url": "https://flaglersheriff.com/divisions/court-and-detention/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Sheriff's Victim Services page lists victim advocates at (386) 437-4116 (available 24 hours a day) and the VINE Program at vinelink.com with the number '(800) 846-3435' as printed on the page. Note that the national VINE line shown on other Florida sheriff pages is 1-877-846-3435, so the printed number should be checked before publishing.",
+    "sourceLabel": "Flagler County Sheriff's Office: Victim Services",
+    "url": "https://flaglersheriff.com/divisions/victims-services/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Public records (arrest affidavits, incident reports, body camera recordings and more) are requested through the Sheriff's NextRequest records portal, linked from the Records page.",
+    "sourceLabel": "Flagler County Sheriff's Office: Public Records Requests",
+    "url": "https://flaglersheriff.com/contact-us/records/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The Seventh Judicial Circuit's first-appearance page says a person arrested in the circuit appears before a judge for First Appearance within 24 hours of arrest unless there are exceptional circumstances. The page lists start times by county, but it returned HTTP 403 and the Flagler time was not visible in the snippet.",
+    "sourceLabel": "Seventh Judicial Circuit Court of Florida: First Appearance (search snippet only)",
+    "url": "https://circuit7.org/first-appearance/",
+    "level": "S",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "Flagler first-appearance start time (circuit7.org blocked)",
+   "Clerk of Court hours and bond-payment details (flaglerclerk sites blocked)",
+   "public defender office (pd7.org reset the connection)",
+   "medical co-pay or booking fees",
+   "property pickup and release hours",
+   "state jail inspection result"
+  ]
  }
 }
