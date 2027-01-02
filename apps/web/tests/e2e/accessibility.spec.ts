@@ -31,14 +31,14 @@ test("@a11y skip navigation is the first keyboard stop", async ({ page }) => {
 test("@a11y directory FAQs use native keyboard-accessible disclosures", async ({ page }) => {
   await page.goto("/coverage/iowa/");
 
-  const question = page.getByText("Does the Iowa Department of Corrections replace", {
+  const question = page.getByText("Can I read Iowa criminal court filings online?", {
     exact: false
   });
   await expect(question).toBeVisible();
   await question.focus();
   await page.keyboard.press("Enter");
   await expect(
-    page.getByText("The state corrections system primarily covers", { exact: false })
+    page.getByText("public terminals at the courthouse", { exact: false })
   ).toBeVisible();
 });
 
