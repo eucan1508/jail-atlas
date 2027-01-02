@@ -142,6 +142,13 @@ export default async function CountyCustodyBriefPage({
             </p>
             <h1>{entry.h1}</h1>
             <p>{entry.description}</p>
+            {findJailGuide(entry.state, entry.slug) ? (
+              <p className="county-live-header__guide">
+                <Link href={jailGuidePath(entry.state, entry.slug)}>
+                  Full guide to visits, mail, money, and bail at {pausedProfile.facilityName}
+                </Link>
+              </p>
+            ) : null}
           </div>
         </header>
         <section className="content-section roster-section" aria-labelledby="roster-heading">

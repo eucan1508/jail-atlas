@@ -56,7 +56,11 @@ export default async function CoveragePage() {
   const publishedWisconsin = published.filter(({ entry }) => entry.state === "wisconsin");
   const showWisconsin = publishedWisconsin.length > 0 || coveragePreviewAllowed();
   const stateCount =
-    2 + (showTexas ? 1 : 0) + (showArkansas ? 1 : 0) + (showOklahoma ? 1 : 0) + (showMissouri ? 1 : 0) +
+    2 +
+    (showTexas ? 1 : 0) +
+    (showArkansas ? 1 : 0) +
+    (showOklahoma ? 1 : 0) +
+    (showMissouri ? 1 : 0) +
     (showKansas ? 1 : 0) +
     (showAlabama ? 1 : 0) +
     (showFlorida ? 1 : 0) +
@@ -475,8 +479,8 @@ export default async function CoveragePage() {
           with the charges, warrants, or holds it prints, and the time of the last complete read.
           Rosters are refreshed twice a day. Under the list is a guide to that jail taken from the
           sheriff&apos;s or county&apos;s own pages: the address and phone number, how visits are
-          booked, how to send money, how mail and calls work, and what the official site says
-          about bond. Each part names the official page it comes from.
+          booked, how to send money, how mail and calls work, and what the official site says about
+          bond. Each part names the official page it comes from.
         </p>
         <p>
           Charge text keeps the statute number the jail prints, and every county page links to a
@@ -491,15 +495,15 @@ export default async function CoveragePage() {
         <p>
           Many counties do not publish a roster that can be shown fairly. Some offer only a name
           search, so a full list cannot be read without guessing names. Some put the list behind a
-          CAPTCHA or block automated visits, some cut charge text short or leave most charges
-          blank, and a few forbid reuse of the data. Jail Atlas leaves those counties out instead
-          of working around the restriction or showing an incomplete list.
+          CAPTCHA or block automated visits, some cut charge text short or leave most charges blank,
+          and a few forbid reuse of the data. Jail Atlas leaves those counties out instead of
+          working around the restriction or showing an incomplete list.
         </p>
         <p>
           A county can also drop out for a while. If its roster has not been read successfully for
-          more than 40 hours, because the county site is down for maintenance or its format
-          changed, the page stops listing people until a fresh copy is available. The jail&apos;s
-          contacts and guide stay up in the meantime.
+          more than 40 hours, because the county site is down for maintenance or its format changed,
+          the page stops listing people until a fresh copy is available. The jail&apos;s contacts
+          and guide stay up in the meantime.
         </p>
         <p>
           If your county publishes a full roster that is not listed here, the{" "}

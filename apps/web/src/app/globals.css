@@ -4227,3 +4227,34 @@ textarea {
 .jail-guide__section .guidance-source {
   font-size: 0.875rem;
 }
+
+/* State coverage pages: state-level reference notes under the county list. */
+.state-guide .prose h3 {
+  font-size: 1.15rem;
+  margin-top: var(--space-8);
+}
+
+.state-guide__resources {
+  max-width: 78ch;
+}
+
+.state-guide__resources dd a {
+  font-weight: var(--weight-bold);
+}
+
+.state-guide__resources dd p {
+  color: var(--color-ink-soft);
+  margin: var(--space-1) 0 0;
+}
+
+.state-guide__sources {
+  color: var(--color-ink-soft);
+  font-size: var(--text-sm);
+  margin: 0;
+  max-width: 78ch;
+  padding-left: 1.1rem;
+}
+
+.state-guide__sources li + li {
+  margin-top: var(--space-1);
+}
