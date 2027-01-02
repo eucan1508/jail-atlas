@@ -1,0 +1,27 @@
+local 200
+ƒ  (Dynamic)  server-rendered on demand
+
+home.mobile.json {'performance': 61, 'accessibility': 100, 'best-practices': 79, 'seo': 100} LCP 8.4 s CLS 0 TBT 60 ms
+   failing: ['third-party-cookies', 'label-content-name-mismatch', 'inspector-issues']
+home.desktop.json {'performance': 96, 'accessibility': 100, 'best-practices': 78, 'seo': 100} LCP 1.4 s CLS 0 TBT 0 ms
+   failing: ['third-party-cookies', 'label-content-name-mismatch', 'inspector-issues']
+guides_.mobile.json {'performance': 99, 'accessibility': 100, 'best-practices': 79, 'seo': 100} LCP 2.0 s CLS 0 TBT 80 ms
+   failing: ['third-party-cookies', 'label-content-name-mismatch', 'inspector-issues']
+guides_.desktop.json {'performance': 100, 'accessibility': 100, 'best-practices': 78, 'seo': 100} LCP 0.5 s CLS 0 TBT 0 ms
+   failing: ['third-party-cookies', 'label-content-name-mismatch', 'inspector-issues']
+guides_bail-vs-bond_.mobile.json {'performance': 99, 'accessibility': 100, 'best-practices': 79, 'seo': 100} LCP 2.2 s CLS 0 TBT 40 ms
+   failing: ['third-party-cookies', 'label-content-name-mismatch', 'inspector-issues']
+guides_bail-vs-bond_.desktop.json {'performance': 100, 'accessibility': 100, 'best-practices': 78, 'seo': 100} LCP 0.5 s CLS 0 TBT 0 ms
+   failing: ['third-party-cookies', 'label-content-name-mismatch', 'inspector-issues']
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    print(sys.argv[1], {k:round(v["score"]*100) for k,v in c.items() if v["score"] is not None}, "LCP",a["largest-contentful-paint"]["displayValue"],"CLS",a["cumulative-layout-shift"]["displayValue"],
+                                                                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+KeyError: 'displayValue'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    print(sys.argv[1], {k:round(v["score"]*100) for k,v in c.items() if v["score"] is not None}, "LCP",a["largest-contentful-paint"]["displayValue"],"CLS",a["cumulative-layout-shift"]["displayValue"],
+                                                                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+KeyError: 'displayValue'
+coverage_iowa_.mobile.json {'performance': 98, 'accessibility': 100, 'best-practices': 79, 'seo': 100} LCP 2.3 s CLS 0 TBT 110 ms
+   failing: ['third-party-cookies', 'label-content-name-mismatch', 'inspector-issues']

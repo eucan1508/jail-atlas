@@ -1,0 +1,467 @@
+[
+  {
+    "sentence": "the # runs the county jail in #",
+    "keys": [
+      "texas/washington-county",
+      "arkansas/searcy-county",
+      "oklahoma/ottawa-county",
+      "oklahoma/major-county",
+      "oklahoma/custer-county",
+      "oklahoma/craig-county",
+      "oklahoma/noble-county",
+      "oklahoma/washington-county",
+      "missouri/polk-county",
+      "kansas/coffey-county",
+      "kansas/woodson-county",
+      "ohio/tuscarawas-county"
+    ]
+  },
+  {
+    "sentence": "the roster does not list bond amounts",
+    "keys": [
+      "oklahoma/carter-county",
+      "oklahoma/canadian-county",
+      "oklahoma/sequoyah-county",
+      "oklahoma/muskogee-county",
+      "oklahoma/ottawa-county",
+      "oklahoma/love-county",
+      "oklahoma/greer-county",
+      "oklahoma/major-county",
+      "oklahoma/jackson-county",
+      "oklahoma/custer-county"
+    ]
+  },
+  {
+    "sentence": "the site does not explain how to post bond",
+    "keys": [
+      "iowa/ida-county",
+      "arkansas/poinsett-county",
+      "missouri/stone-county",
+      "missouri/lawrence-county",
+      "missouri/morgan-county",
+      "kansas/jefferson-county",
+      "kansas/woodson-county",
+      "kansas/nemaha-county",
+      "alabama/marion-county"
+    ]
+  },
+  {
+    "sentence": "call the jail at 0 0 0 to ask",
+    "keys": [
+      "iowa/wapello-county",
+      "texas/galveston-county",
+      "arkansas/independence-county",
+      "alabama/elmore-county",
+      "oklahoma/mayes-county",
+      "ohio/tuscarawas-county",
+      "ohio/knox-county",
+      "alabama/pickens-county"
+    ]
+  },
+  {
+    "sentence": "the inmate search does not show bond amounts",
+    "keys": [
+      "oklahoma/canadian-county",
+      "oklahoma/sequoyah-county",
+      "oklahoma/ottawa-county",
+      "oklahoma/love-county",
+      "oklahoma/greer-county",
+      "oklahoma/major-county",
+      "oklahoma/jackson-county"
+    ]
+  },
+  {
+    "sentence": "the sheriff s office lists registered bondsmen a bond that is not filled out or notarized properly will not be accepted by the court clerk and the defendant can be arrested again",
+    "keys": [
+      "oklahoma/sequoyah-county",
+      "oklahoma/ottawa-county",
+      "oklahoma/love-county",
+      "oklahoma/greer-county",
+      "oklahoma/major-county",
+      "oklahoma/jackson-county"
+    ]
+  },
+  {
+    "sentence": "bonds need case numbers once charges are filed",
+    "keys": [
+      "oklahoma/sequoyah-county",
+      "oklahoma/ottawa-county",
+      "oklahoma/love-county",
+      "oklahoma/greer-county",
+      "oklahoma/major-county",
+      "oklahoma/jackson-county"
+    ]
+  },
+  {
+    "sentence": "call 0 0 0 to ask about a bond amount and how to pay it",
+    "keys": [
+      "iowa/ida-county",
+      "arkansas/poinsett-county",
+      "missouri/lawrence-county",
+      "missouri/morgan-county",
+      "kansas/woodson-county"
+    ]
+  },
+  {
+    "sentence": "the roster shows each bond the portal lists",
+    "keys": [
+      "iowa/wapello-county",
+      "texas/upshur-county",
+      "texas/washington-county",
+      "georgia/houston-county"
+    ]
+  },
+  {
+    "sentence": "the sheriff s office does not post bond instructions online",
+    "keys": [
+      "arkansas/randolph-county",
+      "oklahoma/lincoln-county",
+      "oklahoma/pawnee-county",
+      "oklahoma/seminole-county"
+    ]
+  },
+  {
+    "sentence": "each inmate gets one 0 minute visit a week",
+    "keys": [
+      "oklahoma/ottawa-county",
+      "oklahoma/love-county",
+      "oklahoma/custer-county",
+      "kansas/labette-county"
+    ]
+  },
+  {
+    "sentence": "the # runs the # in #",
+    "keys": [
+      "missouri/camden-county",
+      "ohio/licking-county",
+      "kentucky/grayson-county",
+      "indiana/wayne-county"
+    ]
+  },
+  {
+    "sentence": "mail must come through the u s",
+    "keys": [
+      "minnesota/crow-wing-county",
+      "minnesota/nobles-county",
+      "minnesota/benton-county",
+      "minnesota/freeborn-county"
+    ]
+  },
+  {
+    "sentence": "call the detention center at 0 0 0 to ask",
+    "keys": [
+      "georgia/houston-county",
+      "south-carolina/oconee-county",
+      "south-carolina/union-county",
+      "south-carolina/colleton-county"
+    ]
+  },
+  {
+    "sentence": "call the sheriff s office at 0 0 0 to ask",
+    "keys": ["texas/upshur-county", "missouri/polk-county", "minnesota/roseau-county"]
+  },
+  {
+    "sentence": "call the sheriff s office at 0 0 0",
+    "keys": ["texas/upshur-county", "oklahoma/custer-county", "minnesota/clearwater-county"]
+  },
+  {
+    "sentence": "the jail portal lists each charge or warrant with its bond",
+    "keys": ["texas/washington-county", "georgia/douglas-county", "south-carolina/laurens-county"]
+  },
+  {
+    "sentence": "the sheriff s office does not post visiting rules or hours online",
+    "keys": ["arkansas/poinsett-county", "missouri/stone-county", "missouri/lawrence-county"]
+  },
+  {
+    "sentence": "the sheriff s site does not explain how to post bond",
+    "keys": ["arkansas/newton-county", "missouri/polk-county", "alabama/pickens-county"]
+  },
+  {
+    "sentence": "all mail is opened and checked",
+    "keys": ["oklahoma/wagoner-county", "oklahoma/greer-county", "oklahoma/jackson-county"]
+  },
+  {
+    "sentence": "anyone released from this jail cannot visit for six months",
+    "keys": ["oklahoma/pawnee-county", "oklahoma/canadian-county", "oklahoma/noble-county"]
+  },
+  {
+    "sentence": "the # in # runs the county jail",
+    "keys": ["oklahoma/carter-county", "oklahoma/sequoyah-county", "missouri/cape-girardeau-county"]
+  },
+  {
+    "sentence": "call the sheriff s office at 0 0 0 and see the sheriff s list of registered bondsmen if you plan to use one",
+    "keys": ["oklahoma/carter-county", "oklahoma/greer-county", "oklahoma/jackson-county"]
+  },
+  {
+    "sentence": "call the jail at 0 0 0 to ask about a bond",
+    "keys": ["oklahoma/sequoyah-county", "oklahoma/ottawa-county", "kansas/coffey-county"]
+  },
+  {
+    "sentence": "all visits are by video and are recorded through prodigy solutions",
+    "keys": ["oklahoma/ottawa-county", "oklahoma/love-county", "oklahoma/custer-county"]
+  },
+  {
+    "sentence": "sign up on the prodigy website with a valid id and a plain headshot photo and book every visit online or on site at least 0 hours ahead",
+    "keys": ["oklahoma/ottawa-county", "oklahoma/love-county", "oklahoma/custer-county"]
+  },
+  {
+    "sentence": "the site does not explain inmate phone calls call the jail at 0 0 0",
+    "keys": ["oklahoma/ottawa-county", "oklahoma/custer-county", "missouri/andrew-county"]
+  },
+  {
+    "sentence": "visits are by video through prodigy and must be booked 0 hours ahead",
+    "keys": ["oklahoma/ottawa-county", "oklahoma/love-county", "oklahoma/custer-county"]
+  },
+  {
+    "sentence": "the sheriff s office lists the licensed bondsmen in #",
+    "keys": ["oklahoma/craig-county", "oklahoma/noble-county", "oklahoma/washington-county"]
+  },
+  {
+    "sentence": "bonds that are not filled out or notarized properly are not accepted by the court clerk and the bondsman is responsible for the paperwork",
+    "keys": ["oklahoma/craig-county", "oklahoma/noble-county", "oklahoma/washington-county"]
+  },
+  {
+    "sentence": "call 0 0 0 before sending mail or setting up calls",
+    "keys": ["missouri/lewis-county", "kansas/woodson-county", "alabama/dekalb-county"]
+  },
+  {
+    "sentence": "call the jail at 0 0 0 with questions",
+    "keys": ["kansas/coffey-county", "alabama/st-clair-county", "ohio/paulding-county"]
+  },
+  {
+    "sentence": "the sheriff s jail page does not explain how to post bond",
+    "keys": ["alabama/elmore-county", "oklahoma/mayes-county", "missouri/cape-girardeau-county"]
+  },
+  {
+    "sentence": "the sheriff s site does not explain this",
+    "keys": [
+      "louisiana/st-charles-parish",
+      "louisiana/iberville-parish",
+      "louisiana/assumption-parish"
+    ]
+  },
+  {
+    "sentence": "call the jail at 0 0 0 and ask",
+    "keys": [
+      "louisiana/st-charles-parish",
+      "louisiana/iberville-parish",
+      "louisiana/assumption-parish"
+    ]
+  },
+  {
+    "sentence": "call the jail at 0 0 0 to confirm the amount",
+    "keys": ["iowa/cerro-gordo-county", "minnesota/crow-wing-county"]
+  },
+  {
+    "sentence": "the # runs the county jail at 0 s",
+    "keys": ["iowa/johnson-county", "minnesota/kanabec-county"]
+  },
+  {
+    "sentence": "# the inmate s name p o",
+    "keys": ["iowa/clinton-county", "minnesota/benton-county"]
+  },
+  {
+    "sentence": "the roster shows the bond listed for each charge or hold",
+    "keys": ["iowa/clinton-county", "iowa/marshall-county"]
+  },
+  {
+    "sentence": "call the sheriff s office at 0 0 0 to confirm it and ask how to post it",
+    "keys": ["iowa/clinton-county", "arkansas/hempstead-county"]
+  },
+  {
+    "sentence": "the # runs the detention center in #",
+    "keys": ["texas/kleberg-county", "arkansas/poinsett-county"]
+  },
+  {
+    "sentence": "a roster charge or bond label is not a court outcome",
+    "keys": ["texas/kleberg-county", "arkansas/cleburne-county"]
+  },
+  {
+    "sentence": "the # runs the county jail at 0 e",
+    "keys": ["texas/angelina-county", "oklahoma/wagoner-county"]
+  },
+  {
+    "sentence": "the county site does not explain how to put money on an inmate s account",
+    "keys": ["texas/upshur-county", "georgia/houston-county"]
+  },
+  {
+    "sentence": "the jail portal lists each charge or warrant with its bond but the county site does not explain how to post bond",
+    "keys": ["texas/upshur-county", "georgia/houston-county"]
+  },
+  {
+    "sentence": "letters are scanned and delivered to the inmate electronically",
+    "keys": ["texas/upshur-county", "minnesota/washington-county"]
+  },
+  {
+    "sentence": "for how to post it call the sheriff s office at 0 0 0",
+    "keys": ["texas/upshur-county", "texas/washington-county"]
+  },
+  {
+    "sentence": "judges set the bond amount and the sheriff decides whether a bond is sufficient",
+    "keys": ["arkansas/cleburne-county", "arkansas/faulkner-county"]
+  },
+  {
+    "sentence": "box 0 # ar 0",
+    "keys": ["arkansas/st-francis-county", "arkansas/sharp-county"]
+  },
+  {
+    "sentence": "call 0 0 0 to confirm the amount and how to post it",
+    "keys": ["arkansas/hempstead-county", "arkansas/izard-county"]
+  },
+  {
+    "sentence": "the bond for each booking is shown on the roster",
+    "keys": ["arkansas/hempstead-county", "arkansas/izard-county"]
+  },
+  {
+    "sentence": "the sheriff s office does not post mail or phone rules for inmates",
+    "keys": ["arkansas/cross-county", "arkansas/independence-county"]
+  },
+  {
+    "sentence": "call 0 0 0 before you go to ask how and when visits work",
+    "keys": ["arkansas/poinsett-county", "missouri/lawrence-county"]
+  },
+  {
+    "sentence": "the sheriff s site does not post visiting hours or rules",
+    "keys": ["arkansas/newton-county", "arkansas/searcy-county"]
+  },
+  {
+    "sentence": "call the sheriff s office at 0 0 0 before you plan a visit",
+    "keys": ["arkansas/newton-county", "arkansas/searcy-county"]
+  },
+  {
+    "sentence": "the sheriff s site does not explain how to put money on an inmate s account",
+    "keys": ["arkansas/newton-county", "arkansas/searcy-county"]
+  },
+  {
+    "sentence": "the sheriff s site does not post mail rules or explain inmate phone calls",
+    "keys": ["arkansas/newton-county", "arkansas/searcy-county"]
+  },
+  {
+    "sentence": "the sheriff s site does not post visiting rules call 0 0 0",
+    "keys": ["arkansas/newton-county", "arkansas/searcy-county"]
+  },
+  {
+    "sentence": "commissary is run by prodigy solutions",
+    "keys": ["oklahoma/lincoln-county", "oklahoma/craig-county"]
+  },
+  {
+    "sentence": "the jail does not accept money orders",
+    "keys": ["oklahoma/pawnee-county", "oklahoma/seminole-county"]
+  },
+  {
+    "sentence": "money left on the account at release can only be collected by the inmate",
+    "keys": ["oklahoma/canadian-county", "oklahoma/ottawa-county"]
+  },
+  {
+    "sentence": "call the jail at 0 0 0 and see the sheriff s list of registered bondsmen if you plan to use one",
+    "keys": ["oklahoma/sequoyah-county", "oklahoma/ottawa-county"]
+  },
+  {
+    "sentence": "the inmate search does not show bond amounts and the sheriff s site does not explain how to post bond",
+    "keys": ["oklahoma/muskogee-county", "oklahoma/custer-county"]
+  },
+  {
+    "sentence": "the main line is 0 0 0 press 0 for the jail",
+    "keys": ["oklahoma/love-county", "oklahoma/major-county"]
+  },
+  {
+    "sentence": "photos can be no larger than 0 by 0 inches and polaroids are not accepted",
+    "keys": ["oklahoma/love-county", "oklahoma/custer-county"]
+  },
+  {
+    "sentence": "call the jail at 0 0 0 option 0 to ask about a bond",
+    "keys": ["oklahoma/love-county", "oklahoma/major-county"]
+  },
+  {
+    "sentence": "call the jail at 0 0 0 option 0 and see the sheriff s list of registered bondsmen if you plan to use one",
+    "keys": ["oklahoma/love-county", "oklahoma/major-county"]
+  },
+  {
+    "sentence": "messages can also be sent through city tele coin",
+    "keys": ["oklahoma/greer-county", "oklahoma/major-county"]
+  },
+  {
+    "sentence": "for phone calls call the jail at 0 0 0",
+    "keys": ["oklahoma/greer-county", "oklahoma/jackson-county"]
+  },
+  {
+    "sentence": "call the sheriff s office at 0 0 0 to ask about a bond",
+    "keys": ["oklahoma/greer-county", "oklahoma/jackson-county"]
+  },
+  {
+    "sentence": "the sheriff s office answers around the clock at 0 0 0 and administrative hours are 0 a m to 0 p m on weekdays",
+    "keys": ["missouri/polk-county", "kansas/bourbon-county"]
+  },
+  {
+    "sentence": "the office answers at 0 0 0 around the clock",
+    "keys": ["missouri/lawrence-county", "kansas/leavenworth-county"]
+  },
+  {
+    "sentence": "the site does not post phone or mail rules",
+    "keys": ["missouri/lewis-county", "kansas/woodson-county"]
+  },
+  {
+    "sentence": "the office answers at 0 0 0 around the clock administrative hours are 0 a m to 0 p m on weekdays",
+    "keys": ["missouri/morgan-county", "kansas/woodson-county"]
+  },
+  {
+    "sentence": "call 0 0 0 to ask about a bond",
+    "keys": ["kansas/bourbon-county", "kansas/brown-county"]
+  },
+  {
+    "sentence": "call the sheriff s office at 0 0 0 to ask about a bond amount and how to pay it",
+    "keys": ["kansas/jefferson-county", "kansas/nemaha-county"]
+  },
+  {
+    "sentence": "the site does not post mail rules call 0 0 0 before sending mail",
+    "keys": ["kansas/jackson-county", "kansas/brown-county"]
+  },
+  {
+    "sentence": "visitors under 0 need an adult with them",
+    "keys": ["minnesota/renville-county", "georgia/cherokee-county"]
+  },
+  {
+    "sentence": "the sheriff s office does not post how bail is paid so call the jail at 0 0 0 to ask",
+    "keys": ["minnesota/cottonwood-county", "minnesota/redwood-county"]
+  },
+  {
+    "sentence": "cash and money orders are not accepted",
+    "keys": ["alabama/st-clair-county", "indiana/jefferson-county"]
+  },
+  {
+    "sentence": "a person may be released on their own recognizance through a private bonding company on a property bond or on a cash bond",
+    "keys": ["alabama/jackson-county", "alabama/dekalb-county"]
+  },
+  {
+    "sentence": "the sheriff s pages do not explain how to post bond",
+    "keys": ["alabama/mobile-county", "ohio/tuscarawas-county"]
+  },
+  {
+    "sentence": "the # in # runs the county jail and publishes a current inmate roster",
+    "keys": ["missouri/callaway-county", "oklahoma/mayes-county"]
+  },
+  {
+    "sentence": "send them to jailatm com # inmate name and inmate number 0b peachtree st",
+    "keys": ["georgia/cherokee-county", "georgia/athens-clarke-county"]
+  },
+  {
+    "sentence": "jailatm com # inmate name and inmate number 0b peachtree st",
+    "keys": ["georgia/cherokee-county", "georgia/athens-clarke-county"]
+  },
+  {
+    "sentence": "ne box 0 atlanta ga 0",
+    "keys": ["georgia/cherokee-county", "georgia/athens-clarke-county"]
+  },
+  {
+    "sentence": "the detention center answers at 0 0 0",
+    "keys": ["georgia/houston-county", "south-carolina/colleton-county"]
+  },
+  {
+    "sentence": "the sheriff s office non emergency line is 0 0 0",
+    "keys": ["south-carolina/pickens-county", "alabama/colbert-county"]
+  },
+  {
+    "sentence": "the sheriff s office takes public records requests through an online form which lists jail and booking records among the record types and sends the records by email fees may apply",
+    "keys": ["louisiana/st-charles-parish", "louisiana/iberville-parish"]
+  }
+]

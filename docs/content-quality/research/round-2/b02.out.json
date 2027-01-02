@@ -1,0 +1,750 @@
+{
+  "texas/milam-county": {
+    "reachability": [],
+    "contradictions": [],
+    "confirmedCount": 0,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Texas Commission on Jail Standards population report dated December 1, 2026 lists this county jail with a capacity of 160 and a total jail population of 113 on that date (figures are self-reported by the county to the Commission).",
+        "sourceLabel": "Texas Commission on Jail Standards: County Jail Population report (PopReportCurrent.xlsx)",
+        "url": "https://www.tcjs.state.tx.us/wp-content/uploads/2026/12/PopReportCurrent.xlsx",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "capacity-inspection",
+        "fact": "The county does not appear on the Texas Commission on Jail Standards list of non-compliant jails as that page read on January 2, 2027.",
+        "sourceLabel": "Texas Commission on Jail Standards: Non-Compliant Jails",
+        "url": "https://www.tcjs.state.tx.us/non-compliant-jails/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": []
+  },
+  "texas/hutchinson-county": {
+    "reachability": [],
+    "contradictions": [],
+    "confirmedCount": 0,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Texas Commission on Jail Standards population report dated December 1, 2026 lists this county jail with a capacity of 70 and a total jail population of 37 on that date (figures are self-reported by the county to the Commission).",
+        "sourceLabel": "Texas Commission on Jail Standards: County Jail Population report (PopReportCurrent.xlsx)",
+        "url": "https://www.tcjs.state.tx.us/wp-content/uploads/2026/12/PopReportCurrent.xlsx",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "capacity-inspection",
+        "fact": "The county does not appear on the Texas Commission on Jail Standards list of non-compliant jails as that page read on January 2, 2027.",
+        "sourceLabel": "Texas Commission on Jail Standards: Non-Compliant Jails",
+        "url": "https://www.tcjs.state.tx.us/non-compliant-jails/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": []
+  },
+  "texas/kendall-county": {
+    "reachability": [],
+    "contradictions": [],
+    "confirmedCount": 0,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Texas Commission on Jail Standards population report dated December 1, 2026 lists this county jail with a capacity of 153 and a total jail population of 87 on that date (figures are self-reported by the county to the Commission).",
+        "sourceLabel": "Texas Commission on Jail Standards: County Jail Population report (PopReportCurrent.xlsx)",
+        "url": "https://www.tcjs.state.tx.us/wp-content/uploads/2026/12/PopReportCurrent.xlsx",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "capacity-inspection",
+        "fact": "The county does not appear on the Texas Commission on Jail Standards list of non-compliant jails as that page read on January 2, 2027.",
+        "sourceLabel": "Texas Commission on Jail Standards: Non-Compliant Jails",
+        "url": "https://www.tcjs.state.tx.us/non-compliant-jails/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": []
+  },
+  "texas/kleberg-county": {
+    "reachability": [],
+    "contradictions": [],
+    "confirmedCount": 0,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Texas Commission on Jail Standards population report dated December 1, 2026 lists this county jail with a capacity of 160 and a total jail population of 118 on that date (figures are self-reported by the county to the Commission).",
+        "sourceLabel": "Texas Commission on Jail Standards: County Jail Population report (PopReportCurrent.xlsx)",
+        "url": "https://www.tcjs.state.tx.us/wp-content/uploads/2026/12/PopReportCurrent.xlsx",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "capacity-inspection",
+        "fact": "The county does not appear on the Texas Commission on Jail Standards list of non-compliant jails as that page read on January 2, 2027.",
+        "sourceLabel": "Texas Commission on Jail Standards: Non-Compliant Jails",
+        "url": "https://www.tcjs.state.tx.us/non-compliant-jails/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": []
+  },
+  "texas/burleson-county": {
+    "reachability": [],
+    "contradictions": [],
+    "confirmedCount": 0,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Texas Commission on Jail Standards population report dated December 1, 2026 lists this county jail with a capacity of 96 and a total jail population of 65 on that date (figures are self-reported by the county to the Commission).",
+        "sourceLabel": "Texas Commission on Jail Standards: County Jail Population report (PopReportCurrent.xlsx)",
+        "url": "https://www.tcjs.state.tx.us/wp-content/uploads/2026/12/PopReportCurrent.xlsx",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "capacity-inspection",
+        "fact": "The county does not appear on the Texas Commission on Jail Standards list of non-compliant jails as that page read on January 2, 2027.",
+        "sourceLabel": "Texas Commission on Jail Standards: Non-Compliant Jails",
+        "url": "https://www.tcjs.state.tx.us/non-compliant-jails/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": []
+  },
+  "texas/tom-green-county": {
+    "reachability": [],
+    "contradictions": [],
+    "confirmedCount": 0,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Texas Commission on Jail Standards population report dated December 1, 2026 lists this county jail with a capacity of 552 and a total jail population of 479 on that date (figures are self-reported by the county to the Commission).",
+        "sourceLabel": "Texas Commission on Jail Standards: County Jail Population report (PopReportCurrent.xlsx)",
+        "url": "https://www.tcjs.state.tx.us/wp-content/uploads/2026/12/PopReportCurrent.xlsx",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "capacity-inspection",
+        "fact": "The county does not appear on the Texas Commission on Jail Standards list of non-compliant jails as that page read on January 2, 2027.",
+        "sourceLabel": "Texas Commission on Jail Standards: Non-Compliant Jails",
+        "url": "https://www.tcjs.state.tx.us/non-compliant-jails/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": []
+  },
+  "texas/angelina-county": {
+    "reachability": [],
+    "contradictions": [],
+    "confirmedCount": 0,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Texas Commission on Jail Standards population report dated December 1, 2026 lists this county jail with a capacity of 506 and a total jail population of 401 on that date (figures are self-reported by the county to the Commission).",
+        "sourceLabel": "Texas Commission on Jail Standards: County Jail Population report (PopReportCurrent.xlsx)",
+        "url": "https://www.tcjs.state.tx.us/wp-content/uploads/2026/12/PopReportCurrent.xlsx",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "capacity-inspection",
+        "fact": "The county does not appear on the Texas Commission on Jail Standards list of non-compliant jails as that page read on January 2, 2027.",
+        "sourceLabel": "Texas Commission on Jail Standards: Non-Compliant Jails",
+        "url": "https://www.tcjs.state.tx.us/non-compliant-jails/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": []
+  },
+  "texas/robertson-county": {
+    "reachability": [],
+    "contradictions": [],
+    "confirmedCount": 0,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Texas Commission on Jail Standards population report dated December 1, 2026 lists this county jail with a capacity of 92 and a total jail population of 45 on that date (figures are self-reported by the county to the Commission).",
+        "sourceLabel": "Texas Commission on Jail Standards: County Jail Population report (PopReportCurrent.xlsx)",
+        "url": "https://www.tcjs.state.tx.us/wp-content/uploads/2026/12/PopReportCurrent.xlsx",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "capacity-inspection",
+        "fact": "The county does not appear on the Texas Commission on Jail Standards list of non-compliant jails as that page read on January 2, 2027.",
+        "sourceLabel": "Texas Commission on Jail Standards: Non-Compliant Jails",
+        "url": "https://www.tcjs.state.tx.us/non-compliant-jails/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": []
+  },
+  "texas/upshur-county": {
+    "reachability": [],
+    "contradictions": [],
+    "confirmedCount": 0,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Texas Commission on Jail Standards population report dated December 1, 2026 lists this county jail with a capacity of 226 and a total jail population of 121 on that date (figures are self-reported by the county to the Commission).",
+        "sourceLabel": "Texas Commission on Jail Standards: County Jail Population report (PopReportCurrent.xlsx)",
+        "url": "https://www.tcjs.state.tx.us/wp-content/uploads/2026/12/PopReportCurrent.xlsx",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "capacity-inspection",
+        "fact": "The county does not appear on the Texas Commission on Jail Standards list of non-compliant jails as that page read on January 2, 2027.",
+        "sourceLabel": "Texas Commission on Jail Standards: Non-Compliant Jails",
+        "url": "https://www.tcjs.state.tx.us/non-compliant-jails/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": []
+  },
+  "texas/washington-county": {
+    "reachability": [],
+    "contradictions": [],
+    "confirmedCount": 0,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Texas Commission on Jail Standards population report dated December 1, 2026 lists this county jail with a capacity of 177 and a total jail population of 88 on that date (figures are self-reported by the county to the Commission).",
+        "sourceLabel": "Texas Commission on Jail Standards: County Jail Population report (PopReportCurrent.xlsx)",
+        "url": "https://www.tcjs.state.tx.us/wp-content/uploads/2026/12/PopReportCurrent.xlsx",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "capacity-inspection",
+        "fact": "The county does not appear on the Texas Commission on Jail Standards list of non-compliant jails as that page read on January 2, 2027.",
+        "sourceLabel": "Texas Commission on Jail Standards: Non-Compliant Jails",
+        "url": "https://www.tcjs.state.tx.us/non-compliant-jails/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": []
+  },
+  "texas/jefferson-county": {
+    "reachability": [],
+    "contradictions": [],
+    "confirmedCount": 0,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Texas Commission on Jail Standards population report dated December 1, 2026 lists this county jail with a capacity of 1268 and a total jail population of 1096 on that date (figures are self-reported by the county to the Commission).",
+        "sourceLabel": "Texas Commission on Jail Standards: County Jail Population report (PopReportCurrent.xlsx)",
+        "url": "https://www.tcjs.state.tx.us/wp-content/uploads/2026/12/PopReportCurrent.xlsx",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "capacity-inspection",
+        "fact": "The county does not appear on the Texas Commission on Jail Standards list of non-compliant jails as that page read on January 2, 2027.",
+        "sourceLabel": "Texas Commission on Jail Standards: Non-Compliant Jails",
+        "url": "https://www.tcjs.state.tx.us/non-compliant-jails/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": []
+  },
+  "texas/galveston-county": {
+    "reachability": [],
+    "contradictions": [],
+    "confirmedCount": 0,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Texas Commission on Jail Standards population report dated December 1, 2026 lists this county jail with a capacity of 1223 and a total jail population of 1048 on that date (figures are self-reported by the county to the Commission).",
+        "sourceLabel": "Texas Commission on Jail Standards: County Jail Population report (PopReportCurrent.xlsx)",
+        "url": "https://www.tcjs.state.tx.us/wp-content/uploads/2026/12/PopReportCurrent.xlsx",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "capacity-inspection",
+        "fact": "The county does not appear on the Texas Commission on Jail Standards list of non-compliant jails as that page read on January 2, 2027.",
+        "sourceLabel": "Texas Commission on Jail Standards: Non-Compliant Jails",
+        "url": "https://www.tcjs.state.tx.us/non-compliant-jails/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": []
+  },
+  "texas/potter-county": {
+    "reachability": [],
+    "contradictions": [],
+    "confirmedCount": 0,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Texas Commission on Jail Standards population report dated December 1, 2026 lists this county jail with a capacity of 598 and a total jail population of 516 on that date (figures are self-reported by the county to the Commission).",
+        "sourceLabel": "Texas Commission on Jail Standards: County Jail Population report (PopReportCurrent.xlsx)",
+        "url": "https://www.tcjs.state.tx.us/wp-content/uploads/2026/12/PopReportCurrent.xlsx",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "capacity-inspection",
+        "fact": "The county does not appear on the Texas Commission on Jail Standards list of non-compliant jails as that page read on January 2, 2027.",
+        "sourceLabel": "Texas Commission on Jail Standards: Non-Compliant Jails",
+        "url": "https://www.tcjs.state.tx.us/non-compliant-jails/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": []
+  },
+  "louisiana/st-charles-parish": {
+    "reachability": [
+      {
+        "url": "https://www.stcharlessheriff.org/116/Corrections",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.stcharlessheriff.org/119/Religious-Medical-Services",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.stcharlessheriff.org/109/Bonds-Fines",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://ibervillesheriff.com/public-records-request/",
+        "status": "ok",
+        "note": "Reachable, but this is the Iberville Parish Sheriff page, not a St. Charles Parish source"
+      },
+      {
+        "url": "https://www.scpclerkofcourt.com/",
+        "status": "blocked",
+        "note": "HTTP 405 to automated fetch; St. Charles Clerk of Court site not read"
+      }
+    ],
+    "contradictions": [
+      {
+        "published": "Records requests: \"The Sheriff's Office takes public records requests through an online form ... For an incident report, call the Criminal Records Division at 225-687-5100 ...\" (sourceUrl https://ibervillesheriff.com/public-records-request/)",
+        "official": "The cited page belongs to the Iberville Parish Sheriff's Office (Sheriff Brett Stassi); 225-687-5100 is the Iberville headquarters number. It says nothing about St. Charles Parish. The St. Charles Sheriff directory lists its Criminal Records Division and Public Records and Legal Affairs at (985) 783-6237. The statements about only the first incident report being public, crash reports, and juvenile reports do not appear on the cited page at all.",
+        "url": "https://ibervillesheriff.com/public-records-request/",
+        "level": "D"
+      },
+      {
+        "published": "\"the jail also runs Alcoholics Anonymous classes, outreach crews, and work release\" (sourced to Religious and Medical Services page)",
+        "official": "The Religious & Medical Services page covers only medical staff and religious services. AA classes are on the separate Programs page (https://www.stcharlessheriff.org/118/Programs), which only refers to outreach, work, and work release programs as being on another page; the source label/URL for this sentence is wrong, not necessarily the fact.",
+        "url": "https://www.stcharlessheriff.org/118/Programs",
+        "level": "D"
+      }
+    ],
+    "confirmedCount": 14,
+    "newFacts": [
+      {
+        "topic": "contact",
+        "fact": "The Corrections page gives the jail fax as (985) 783-1466 and says the center has a staff of 150 deputies, clerical, and medical personnel; it opened for operation on June 15, 2001.",
+        "sourceLabel": "St. Charles Parish Sheriff: Corrections",
+        "url": "https://www.stcharlessheriff.org/116/Corrections",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "contact",
+        "fact": "The Sheriff's staff directory lists Corrections at (985) 783-1164, Bonds & Fines at (985) 783-1151, the Criminal Records Division and Public Records and Legal Affairs at (985) 783-6237, and Crime Victim Assistance at (985) 783-6230.",
+        "sourceLabel": "St. Charles Parish Sheriff: Staff Directory",
+        "url": "https://www.stcharlessheriff.org/m/directory",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "bond",
+        "fact": "Bonds & Fines also runs a 24-hour recorded line of traffic fine amounts at (985) 783-6437.",
+        "sourceLabel": "St. Charles Parish Sheriff: Bonds & Fines",
+        "url": "https://www.stcharlessheriff.org/109/Bonds-Fines",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "other",
+        "fact": "Religious services at the Correctional Center include Catholic, Baptist, Muslim, and Buddhist services; the on-site clinic lists five doctors, five LPNs, one registered nurse, one dentist, and seven medical assistants. Questions go to (985) 783-1164.",
+        "sourceLabel": "St. Charles Parish Sheriff: Religious & Medical Services",
+        "url": "https://www.stcharlessheriff.org/119/Religious-Medical-Services",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "public-defender",
+        "fact": "The public defender for St. Charles Parish is the District 29 office at 13309 River Road, Luling, LA 70070, phone (985) 331-5170, fax (985) 785-6831, open Monday-Thursday 8:30 a.m.-4:00 p.m. and Friday 8:30 a.m.-1:00 p.m.",
+        "sourceLabel": "Louisiana Office of the State Public Defender: District 29",
+        "url": "https://www.statepublicdefender.la.gov/district-offices/district-29/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "court",
+        "fact": "The state corrections department lists the St. Charles Parish Clerk of Court at (985) 783-6632, P.O. Box 424, Hahnville, LA 70057, and the District Attorney at (985) 783-6263, P.O. Box 680, Hahnville, LA 70057-0680.",
+        "sourceLabel": "Louisiana DPS&C: St. Charles Parish",
+        "url": "https://doc.la.gov/location/st-charles-parish",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "programs",
+        "fact": "The state corrections department lists a St. Charles Parish Transitional Work Program at the same address as the jail, 5061 LA Highway 3127, Killona (the phone number printed on the page is incomplete, so it is not usable).",
+        "sourceLabel": "Louisiana DPS&C: St. Charles Parish",
+        "url": "https://doc.la.gov/location/st-charles-parish",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "records",
+        "fact": "The jail roster is published through the Sheriff's Zuercher portal, linked from the Sheriff's Jail Roster page.",
+        "sourceLabel": "St. Charles Parish Sheriff: Jail Roster",
+        "url": "https://www.stcharlessheriff.org/216/Jail-Roster",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "court",
+        "fact": "Clerk of Court street address 15045 River Rd., Hahnville, LA 70057 (same courthouse as Bonds & Fines).",
+        "sourceLabel": "Louisiana Department of Health directory (search snippet only)",
+        "url": "https://ldh.la.gov/directory/detail/6959",
+        "level": "S",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": [
+      "Visiting schedule, rules, or video-visit vendor (not on any Sheriff page opened)",
+      "Inmate mail address and rules",
+      "Deposit/commissary vendor",
+      "Inmate phone vendor",
+      "How and where to post bond, accepted payment forms (Bonds & Fines page covers fines and refunds only)",
+      "29th Judicial District Court official site, arraignment schedule",
+      "Work release eligibility or application steps",
+      "St. Charles Sheriff public-records request procedure (own page not located)",
+      "State jail inspection results (Louisiana publishes no per-jail inspection page that was found)"
+    ]
+  },
+  "louisiana/st-john-the-baptist-parish": {
+    "reachability": [
+      {
+        "url": "https://stjohnsheriff.org/crime-arrests/parish-prison/",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://stjohnsheriff.org/inmate_money_and_commissary/",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://stjohnsheriff.org/about-us/division-directory/",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://stjohnsheriff.org/louisiana-victims-notification-program/",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://stjohnsheriff.org/public-records-request-cost-requirements/",
+        "status": "ok",
+        "note": ""
+      }
+    ],
+    "contradictions": [],
+    "confirmedCount": 17,
+    "newFacts": [
+      {
+        "topic": "money",
+        "fact": "The lobby kiosk accepts all bills but no credit or debit cards. Mailed deposits must be money orders only (no cash) and need the inmate's name as booked and CCN number. The page does not give a mailing address or payee for money orders.",
+        "sourceLabel": "St. John the Baptist Parish Sheriff: Inmate Money and Commissary",
+        "url": "https://stjohnsheriff.org/inmate_money_and_commissary/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "bond",
+        "fact": "The Sheriff's Tickets, Bonds & Fines desk is in the Percy Hebert Building, 1801 West Airline Highway, LaPlace; the directory lists (985) 359-8783 and (985) 359-8712.",
+        "sourceLabel": "St. John the Baptist Parish Sheriff: Division Directory",
+        "url": "https://stjohnsheriff.org/about-us/division-directory/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "records",
+        "fact": "The Records Division is in the Percy Hebert Building, 1801 W. Airline Hwy., LaPlace, at (985) 359-8873 (fax 985-652-7916); expungement questions go to (985) 359-8746. Printed records of 6 or more pages cost $25.00 plus $1.00 per page over 5, fingerprinting has a $10.00 processing fee, and fees are paid before a record is processed. A person asking for someone else's record check needs a signed release from that person.",
+        "sourceLabel": "St. John the Baptist Parish Sheriff: Public Records cost and requirements",
+        "url": "https://stjohnsheriff.org/public-records-request-cost-requirements/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "victim-notification",
+        "fact": "Help registering for LAVNS or retrieving a PIN is available from the Sheriff's Data Processing Division at 985-652-9513 ext. 8702, Monday-Friday 8:30 a.m.-4:30 p.m. except holidays; the LAVNS hotline 1-866-528-6748 runs around the clock.",
+        "sourceLabel": "St. John the Baptist Parish Sheriff: Louisiana Victims Notification Program",
+        "url": "https://stjohnsheriff.org/louisiana-victims-notification-program/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "court",
+        "fact": "The 40th Judicial District Court has three divisions (A, B, C). All jury and bench trials are heard at the Edgard courthouse, 2393 Highway 18, Edgard, LA 70049, (985) 497-3331; felony motions are held monthly in Edgard, and the court says there is currently no court in LaPlace because of Hurricane Ida damage. The court site has a language-access (interpreter) page in English, Spanish, and Vietnamese.",
+        "sourceLabel": "40th Judicial District Court",
+        "url": "http://40thjdc.org/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "court",
+        "fact": "The Clerk of Court's criminal department is reached at 985-497-3331 (Edgard) or 985-652-8041 (LaPlace), criminal fax 985-497-6941, Monday-Friday 8:30 a.m.-4:30 p.m. Offices: Edgard Courthouse, 2393 Highway 18, Edgard, and 1811 W. Airline Hwy., LaPlace; mail to P.O. Box 280, Edgard, LA 70049. Expungement filings need fingerprints and the arrest report from the Sheriff's Office, and the clerk cannot help fill out the forms.",
+        "sourceLabel": "St. John the Baptist Parish Clerk of Court: Criminal",
+        "url": "https://www.sjbparishclerk.gov/criminal",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "public-defender",
+        "fact": "The public defender for St. John the Baptist Parish is the District 40 office at 75 Dominican Drive, Suite 202, LaPlace, LA 70068, phone (985) 651-6677, open Monday-Thursday 9:00 a.m.-4:30 p.m. and Friday 9:00 a.m.-12:30 p.m.",
+        "sourceLabel": "Louisiana Office of the State Public Defender: District 40",
+        "url": "https://www.statepublicdefender.la.gov/district-offices/district-40/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "contact",
+        "fact": "The parish prison page names the facility warden and a medical care supervisor and gives the Sheriff's main line as (985) 652-9513; the District Attorney is listed by the state at (985) 652-9757, 1342 LA Hwy 44, Reserve, LA 70084.",
+        "sourceLabel": "Louisiana DPS&C: St. John the Baptist Parish",
+        "url": "https://doc.la.gov/location/st-john-the-baptist-parish",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": [
+      "Visiting schedule and rules",
+      "Inmate mail address",
+      "Inmate phone vendor",
+      "Where and how to post bond, bond hours, payment forms",
+      "Deposit fees; money-order mailing address and payee",
+      "Arraignment / first-appearance schedule (court-schedule page not opened)",
+      "State jail inspection results"
+    ]
+  },
+  "louisiana/iberville-parish": {
+    "reachability": [
+      {
+        "url": "https://doc.la.gov/location/iberville-parish",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://ibervillesheriff.com/contact-us/",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://ibervillesheriff.com/department/corrections-parish-jail/",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://ibervillesheriff.com/public-records-request/",
+        "status": "ok",
+        "note": ""
+      }
+    ],
+    "contradictions": [
+      {
+        "published": "Jail contacts section (sourced to the Sheriff Contact Us page): \"the jail's fax is 225-687-5295\"",
+        "official": "The Contact Us page lists no fax number. The fax (225) 687-5295 is on the state DPS&C Iberville Parish page, so the fact stands but its source is the DOC page, not the cited one.",
+        "url": "https://ibervillesheriff.com/contact-us/",
+        "level": "D"
+      }
+    ],
+    "confirmedCount": 13,
+    "newFacts": [
+      {
+        "topic": "mail",
+        "fact": "The state corrections department lists the jail's mailing address as P.O. Box 449, Plaquemine, LA 70765 (street address 59605 Bayou Road). The page does not say whether inmate letters use this address.",
+        "sourceLabel": "Louisiana DPS&C: Iberville Parish",
+        "url": "https://doc.la.gov/location/iberville-parish",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "contact",
+        "fact": "The Sheriff's contact list names separate lines: Jail Commissary 225-687-3553, Inmate Records 225-687-3553, Warrants 225-687-5120, Criminal Records 225-687-5125 / 225-687-5100, Civil Process 225-687-5132.",
+        "sourceLabel": "Iberville Parish Sheriff: Contact Us",
+        "url": "https://ibervillesheriff.com/contact-us/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "records",
+        "fact": "The inmate roster is published through the Sheriff's Zuercher portal, and the free Iberville Parish Sheriff app offers inmate lookups and recent arrests. Tickets are paid online through a Paystar link on the Sheriff's home page; ticket questions go to 225-687-5100.",
+        "sourceLabel": "Iberville Parish Sheriff: home page",
+        "url": "https://ibervillesheriff.com/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "court",
+        "fact": "The Clerk of Court is at 58050 Meriam Street, P.O. Box 423, Plaquemine, LA 70764, phone 225-687-5160, fax 225-687-5260. Its Criminal Records Department keeps all criminal proceedings of the District Court. A criminal record search costs $20.00 per name, paid by money order or cashier's check.",
+        "sourceLabel": "Iberville Parish Clerk of Court: Criminal Records Department",
+        "url": "https://ibervilleclerk.com/criminal-records-department/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "court",
+        "fact": "Expungement costs per arrest date: $200.00 to the Clerk of Court, $250.00 to the Louisiana State Police, $50.00 to the District Attorney, and $50.00 to the Iberville Parish Sheriff; a DWI charge adds $50.00 payable to the Department of Public Safety and Corrections.",
+        "sourceLabel": "Iberville Parish Clerk of Court: Criminal Records Department",
+        "url": "https://ibervilleclerk.com/criminal-records-department/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "court",
+        "fact": "Civil and criminal court records can be viewed online through Clerk Connect, linked from the Clerk of Court site.",
+        "sourceLabel": "Iberville Parish Clerk of Court",
+        "url": "https://www.ibervilleclerk.com/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "public-defender",
+        "fact": "The public defender for Iberville Parish is the District 18 office at 58065 Meriam Street, Plaquemine, LA 70764, phone (225) 238-5080, open Monday-Friday 9:00 a.m.-5:00 p.m. District 18 also covers Pointe Coupee and West Baton Rouge parishes.",
+        "sourceLabel": "Louisiana Office of the State Public Defender: District 18",
+        "url": "https://www.statepublicdefender.la.gov/district-offices/district-18/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "contact",
+        "fact": "The state lists the District Attorney for Iberville Parish at (225) 687-5210, P.O. Drawer 880, Plaquemine, LA 70765-0880.",
+        "sourceLabel": "Louisiana DPS&C: Iberville Parish",
+        "url": "https://doc.la.gov/location/iberville-parish",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": [
+      "Visiting schedule and rules",
+      "Inmate phone vendor",
+      "Deposit/commissary vendor, kiosk, fees",
+      "Bond hours, payment forms, bond desk number",
+      "Whether inmate mail uses P.O. Box 449; mail rules",
+      "Arraignment schedule for the 18th Judicial District Court",
+      "State jail inspection results",
+      "Warden phone (two Sheriff pages give different numbers, 225-687-5974 and 225-659-9951, so neither is reported as a fact)"
+    ]
+  },
+  "louisiana/assumption-parish": {
+    "reachability": [
+      {
+        "url": "https://www.assumptionsheriff.com/contact-us/",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.assumptionsheriff.com/about-us/divisions/",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.assumptionsheriff.com/services/locate-a-doc-inmate/",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.assumptionclerk.com/",
+        "status": "blocked",
+        "note": "TLS certificate error; Clerk of Court site not read"
+      },
+      {
+        "url": "https://doc.la.gov/location/assumption-parish",
+        "status": "not-found",
+        "note": "404; correct page is https://doc.la.gov/location/assumption-jails-offices/"
+      }
+    ],
+    "contradictions": [],
+    "confirmedCount": 16,
+    "newFacts": [
+      {
+        "topic": "records",
+        "fact": "The Sheriff's public portal has a Current Inmates list and a Current Warrants list (portal.la-assumption-so.centralsquarecloud.com), linked from the Corrections Services and Public Portal pages.",
+        "sourceLabel": "Assumption Parish Sheriff: Corrections Services",
+        "url": "https://www.assumptionsheriff.com/services/corrections-services/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "other",
+        "fact": "The Detention Center holds sentenced state and local inmates as well as people awaiting the outcome of their cases.",
+        "sourceLabel": "Assumption Parish Sheriff: Divisions",
+        "url": "https://www.assumptionsheriff.com/about-us/divisions/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "victim-notification",
+        "fact": "The DOC offender locator (225-383-4580) needs the person's DOC number or name and date of birth and returns housing assignment, facility address, a contact number, and projected release date. LAVNS (866-528-6748, vinelink.com) can show local custody and case status only until the person is sentenced to state custody.",
+        "sourceLabel": "Assumption Parish Sheriff: Locate a DOC Inmate",
+        "url": "https://www.assumptionsheriff.com/services/locate-a-doc-inmate/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "victim-notification",
+        "fact": "The Sheriff's crime victims assistance contact is listed at 985-526-1627, at the Criminal Investigation Division, 2635 Hwy 1, Labadieville, LA 70372.",
+        "sourceLabel": "Assumption Parish Sheriff: Crime Victims Assistance",
+        "url": "https://www.assumptionsheriff.com/services/crime-victims-assistance/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "public-defender",
+        "fact": "Assumption Parish is served by the District 23 public defender (Ascension, Assumption, St. James). Its Assumption location is the Assumption Parish Courthouse, 4809 Highway 1, 2nd Floor, Napoleonville, LA 70390; the district phone is (225) 647-9673 and fax (225) 647-9683.",
+        "sourceLabel": "Louisiana Office of the State Public Defender: District 23",
+        "url": "https://www.statepublicdefender.la.gov/district-offices/district-23/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "court",
+        "fact": "The state lists the Assumption Parish Clerk of Court at (985) 369-6653, fax (985) 369-2032, P.O. Box 249, Napoleonville, LA 70390, and the District Attorney at (225) 473-6777, 305 Chetimatches Street, Donaldsonville, LA 70346.",
+        "sourceLabel": "Louisiana DPS&C: Assumption Parish jails and offices",
+        "url": "https://doc.la.gov/location/assumption-jails-offices/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": [
+      "Visiting schedule and rules",
+      "Inmate phone vendor",
+      "Mail address format and rules",
+      "Deposit/commissary vendor",
+      "Where and how to post bond",
+      "Which neighboring-parish facilities hold women arrested in Assumption Parish",
+      "Fine payment steps",
+      "Arraignment schedule for the 23rd Judicial District Court",
+      "State jail inspection results"
+    ]
+  }
+}

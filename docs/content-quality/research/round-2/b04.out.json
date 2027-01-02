@@ -1,0 +1,1686 @@
+{
+  "minnesota/clay-county": {
+    "reachability": [
+      {
+        "url": "https://claycountymn.gov/223/Correctional-Facility",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://claycountymn.gov/1501/Schedule-an-Inmate-Visit-or-Video-Visita",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://claycountymn.gov/1498/Find-Inmate-Contact-Funds-Visiting-and-P",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://claycountymn.gov/1493/How-to-Post-Bail-at-the-Correctional-Fac",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.mncourts.gov/Find-Courts/Clay.aspx",
+        "status": "blocked",
+        "note": "HTTP 403 (Minnesota Judicial Branch site refuses automated fetches)"
+      },
+      {
+        "url": "https://mn.gov/law-library/research-links/legal-referrals/clay.jsp",
+        "status": "ok",
+        "note": "Opened once; later mn.gov HTML pages redirected to a bot-validation page"
+      },
+      {
+        "url": "https://mn.gov/doc/assets/Clay%20County%20Jail_2024_tcm1089-609880.pdf",
+        "status": "ok",
+        "note": "DOC inspection report PDF"
+      },
+      {
+        "url": "https://www.pubdef.state.mn.us/",
+        "status": "timeout",
+        "note": "HTTP 522"
+      },
+      {
+        "url": "https://claycountymn.gov/Faq.aspx?TID=19",
+        "status": "ok",
+        "note": ""
+      }
+    ],
+    "contradictions": [
+      {
+        "published": "Visiting runs Monday through Thursday from 9 a.m. to 7:30 p.m. and Friday from 9 a.m. to 4:30 p.m.",
+        "official": "The county's own Correctional Facility FAQ says 'Visitation is offered Monday through Friday, starting at 8:00 a.m.' with the last visit beginning at 8:30 p.m. The dedicated visitation page (the published source) still says Mon-Thu 9:00 a.m.-7:30 p.m. and Fri 9:00 a.m.-4:30 p.m., so the two official pages disagree; the published text matches its cited page.",
+        "url": "https://claycountymn.gov/Faq.aspx?TID=19",
+        "level": "D"
+      }
+    ],
+    "confirmedCount": 30,
+    "newFacts": [
+      {
+        "topic": "fees",
+        "fact": "A $20.00 booking fee is charged to the inmate's account at booking. Work Release inmates pay a $20.00 Huber fee for each day out to work; anyone serving 10 days or less must pay the Huber fee at booking. Program Release participants pay a $15.00 drug screen up front and each time they are tested, and must pay the booking fee before going out on any Program Release.",
+        "sourceLabel": "Clay County: Reporting to the Correctional Facility",
+        "url": "https://claycountymn.gov/1495/Reporting-to-the-Correctional-Facility",
+        "readOn": "2027-01-02",
+        "level": "D"
+      },
+      {
+        "topic": "other",
+        "fact": "People reporting to serve a sentence go to the front lobby at Door 1 and use the phone there to tell staff they are reporting. The court sets the report date and time and correctional staff cannot change it; reporting late or under the influence can cost STS or Work Release privileges. Prescription medication must come in its original bottle with the person's name on the label.",
+        "sourceLabel": "Clay County: Reporting to the Correctional Facility",
+        "url": "https://claycountymn.gov/1495/Reporting-to-the-Correctional-Facility",
+        "readOn": "2027-01-02",
+        "level": "D"
+      },
+      {
+        "topic": "fees",
+        "fact": "A $5.00 fee is assessed for each nurse, doctor or dentist visit request. A doctor visits weekly and nurses work business hours Monday through Friday, with on-call coverage after hours and on weekends.",
+        "sourceLabel": "Clay County: Correctional Facility Programs",
+        "url": "https://claycountymn.gov/1448/Programs",
+        "readOn": "2027-01-02",
+        "level": "D"
+      },
+      {
+        "topic": "programs",
+        "fact": "Sentence to Service (STS) is run by the Minnesota Department of Corrections for inmates the court has authorized; inmates work off fines at $10.00 per hour and must give a negative drug screen before starting. Work Release/Huber is for sentenced inmates with court-authorized work, school or treatment release; they should report to the facility directly after court or call the Program Director for paperwork, because not setting it up in advance may delay release privileges.",
+        "sourceLabel": "Clay County: Correctional Facility Programs",
+        "url": "https://claycountymn.gov/1448/Programs",
+        "readOn": "2027-01-02",
+        "level": "D"
+      },
+      {
+        "topic": "programs",
+        "fact": "Release Advance Planning (RAP) is a voluntary re-entry planning program open to all Clay County residents who are inmates. The Behavioral Health Unit is run with Lakeland Mental Health professionals and offers therapy, screening, medication recommendations and discharge planning.",
+        "sourceLabel": "Clay County: Correctional Facility Programs",
+        "url": "https://claycountymn.gov/1448/Programs",
+        "readOn": "2027-01-02",
+        "level": "D"
+      },
+      {
+        "topic": "bond",
+        "fact": "Bail paid at the Turnkey kiosk in the public lobby carries a Turnkey fee of $2.00 for each cash transaction and $8.95 for each credit card transaction.",
+        "sourceLabel": "Clay County: How to Post Bail at the Correctional Facility",
+        "url": "https://claycountymn.gov/1493/How-to-Post-Bail-at-the-Correctional-Fac",
+        "readOn": "2027-01-02",
+        "level": "D"
+      },
+      {
+        "topic": "property",
+        "fact": "Items that can be dropped off for an inmate: prescription eyeglasses (no sunglasses), prescription medication in the original labeled pharmacy bottle (no pill boxes or liquids), up to 3 sets of work release clothing, up to 2 sets of jury trial clothing, photo ID, and medical equipment such as wheelchairs, prosthetic limbs, dentures, nebulizers and CPAP machines. Property left after release is held for 90 days and then destroyed.",
+        "sourceLabel": "Clay County: Find Inmate Contact, Funds, Visiting, and Property Info",
+        "url": "https://claycountymn.gov/1498/Find-Inmate-Contact-Funds-Visiting-and-P",
+        "readOn": "2027-01-02",
+        "level": "D"
+      },
+      {
+        "topic": "phone",
+        "fact": "Each inmate gets one free call at booking; later personal calls are fee-based. An inmate can ask to rent a texting device.",
+        "sourceLabel": "Clay County: Find Inmate Contact, Funds, Visiting, and Property Info",
+        "url": "https://claycountymn.gov/1498/Find-Inmate-Contact-Funds-Visiting-and-P",
+        "readOn": "2027-01-02",
+        "level": "D"
+      },
+      {
+        "topic": "visiting",
+        "fact": "Inmate Workers and Trustees get three visits a week instead of two. A visitor may visit only one inmate per day, and check-in closes 10 minutes before the scheduled time. A child visiting must be with an adult who is the child's legal guardian.",
+        "sourceLabel": "Clay County: Schedule an Inmate Visit or Video Visitation",
+        "url": "https://claycountymn.gov/1501/Schedule-an-Inmate-Visit-or-Video-Visita",
+        "readOn": "2027-01-02",
+        "level": "D"
+      },
+      {
+        "topic": "court",
+        "fact": "The county's Court Schedule page links the Clay County weekly public court calendar (7th Judicial District Clay Alpha Roster Report, PDF) and the Clay County District Court page on the Minnesota Judicial Branch site.",
+        "sourceLabel": "Clay County: Court Schedule",
+        "url": "https://claycountymn.gov/1494/Court-Schedule",
+        "readOn": "2027-01-02",
+        "level": "D"
+      },
+      {
+        "topic": "public-defender",
+        "fact": "The Seventh Judicial District Public Defender's Moorhead Office is listed at 1505 Center Avenue West, Dilworth, MN 56529, phone (218) 236-3893; it provides legal services by court appointment for low-income people in criminal and juvenile delinquency cases.",
+        "sourceLabel": "Minnesota State Law Library: Clay County Legal Referrals",
+        "url": "https://mn.gov/law-library/research-links/legal-referrals/clay.jsp",
+        "readOn": "2027-01-02",
+        "level": "D"
+      },
+      {
+        "topic": "court",
+        "fact": "The Clay County Law Library is on the lower level of the Clay County Courthouse, 807 11th Street North, Moorhead, phone (218) 299-7522. A Clay County Self Help Clinic meets there on the 1st and 3rd Tuesdays of each month from 1:00 to 3:00 pm and every Thursday from 10:00 am to 12:00 pm.",
+        "sourceLabel": "Minnesota State Law Library: Clay County Legal Referrals",
+        "url": "https://mn.gov/law-library/research-links/legal-referrals/clay.jsp",
+        "readOn": "2027-01-02",
+        "level": "D"
+      },
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Minnesota Department of Corrections inspected the Clay County Jail on 02/08/2024 (biennial inspection). Facility type: Jail; approved capacity 204 secure coed beds, operational capacity 93% (189.72 beds). Mandatory-rule compliance was 99.21% (1 of 126 rules not in compliance) and essential-rule compliance 100%. The jail is on biennial inspection status with authority to operate from 04/01/2024 to 03/31/2026, and it has no approval to hold delinquent juveniles.",
+        "sourceLabel": "Minnesota Department of Corrections: Clay County Jail Facility Inspection Report 2024",
+        "url": "https://mn.gov/doc/assets/Clay%20County%20Jail_2024_tcm1089-609880.pdf",
+        "readOn": "2027-01-02",
+        "level": "D"
+      },
+      {
+        "topic": "victim-notification",
+        "fact": "Clay County's Victim Information page directs victims to Minnesota VINE: register for phone or email notice of custody changes at 877-MN4-VINE (877-664-8463) or through vinelink.com.",
+        "sourceLabel": "Clay County: Victim Information",
+        "url": "https://claycountymn.gov/1496/Victim-Information",
+        "readOn": "2027-01-02",
+        "level": "D"
+      },
+      {
+        "topic": "contact",
+        "fact": "To volunteer at the facility, contact the Facility Programmers at 218-299-7574. The facility fax is 218-299-7696.",
+        "sourceLabel": "Clay County: Correctional Facility Programs",
+        "url": "https://claycountymn.gov/1448/Programs",
+        "readOn": "2027-01-02",
+        "level": "D"
+      },
+      {
+        "topic": "other",
+        "fact": "People reporting to the facility use door number 1 on the north entrance of the building; a lobby phone is used to tell jail staff you have arrived. Public fingerprinting is by appointment at the facility; questions go to 218-299-7267.",
+        "sourceLabel": "Clay County: Correctional Facility FAQs",
+        "url": "https://claycountymn.gov/Faq.aspx?TID=19",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": [
+      "First-appearance / in-custody court schedule (not posted on county pages; mncourts.gov blocked)",
+      "Court Administration office hours",
+      "Electronic monitoring program",
+      "How to request jail records",
+      "Hours for posting bail in the lobby"
+    ]
+  },
+  "minnesota/winona-county": {
+    "reachability": [
+      {
+        "url": "https://www.winonacounty.gov/314/Jail",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.winonacounty.gov/316/Inmate-Visiting-Mailing-Procedures",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.winonacounty.gov/Faq.aspx?QID=152",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.winonacounty.gov/FAQ.aspx",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.winonacounty.gov/319/Work-Release",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.winonacounty.gov/619/Jail-Programs",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.winonacounty.gov/617/Court-Ordered-Bookings-Suspense-Files",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.winonacounty.gov/DocumentCenter/View/3331",
+        "status": "ok",
+        "note": "PDF dated March 2023; text extracted locally, heading partly garbled"
+      },
+      {
+        "url": "https://mn.gov/doc/assets/Winona%20Cty%202025_tcm1089-718042.pdf",
+        "status": "ok",
+        "note": "DOC inspection report PDF"
+      },
+      {
+        "url": "https://mn.gov/law-library/research-links/legal-referrals/winona.jsp",
+        "status": "blocked",
+        "note": "mn.gov HTML pages redirected to a bot-validation (ShieldSquare) page; not pursued"
+      },
+      {
+        "url": "https://www.mncourts.gov/Find-Courts/Winona.aspx",
+        "status": "blocked",
+        "note": "mncourts.gov returned 403 on every page tried in this batch; this URL not separately retried"
+      }
+    ],
+    "contradictions": [
+      {
+        "published": "runs a Sentence-to-Serve program, with Huber work release still being set up",
+        "official": "The county's Work Release page says 'Work Release is now available for inmates at Winona County' for inmates ordered Huber privileges by the court who are in good standing, pass a drug screen (UA) and are on a GPS monitor at their own expense. (The main Jail page, the published source, still says Huber is 'in the working stages', so the county's two pages disagree.)",
+        "url": "https://www.winonacounty.gov/319/Work-Release",
+        "level": "D"
+      }
+    ],
+    "confirmedCount": 19,
+    "newFacts": [
+      {
+        "topic": "programs",
+        "fact": "Work Release (Huber) is available to inmates the court has ordered Huber privileges for, who are in good standing with the jail, pass a drug screen (UA) and wear a GPS monitor at their own expense. The Work Release Program Coordinator is at 507-457-6592. The page links a Work Release Checklist and a Work Release Handbook (2023).",
+        "sourceLabel": "Winona County: Work Release",
+        "url": "https://www.winonacounty.gov/319/Work-Release",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "fees",
+        "fact": "The jail's Huber release checklist (2023) says a clean UA must be provided in custody before release for work, at a fee of $10 per UA. It also requires court paperwork authorizing release, employer documentation on letterhead (work schedule, start date, hourly pay, workers' comp insurer and policy number), and a valid driver's license and insurance for any vehicle used.",
+        "sourceLabel": "Winona County Detention Center: Huber Release Checklist (PDF)",
+        "url": "https://www.winonacounty.gov/DocumentCenter/View/3331",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "programs",
+        "fact": "Programs offered to inmates include AA, NA, CMA, GED/Adult Basic Education, employment classes, financial literacy, Decision Points, peer support, an in-house MN Adult and Teen Challenge outpatient group, and Bible study groups. The jail accepts donations of books (including books in Spanish) and coloring supplies.",
+        "sourceLabel": "Winona County: Jail Programs",
+        "url": "https://www.winonacounty.gov/619/Jail-Programs",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "other",
+        "fact": "People charged with a crime but never booked (court-ordered bookings and suspense files) must make an appointment online to be booked, fingerprinted and photographed at the Detention Center. Slots are Tuesdays 10 a.m. to noon, Saturdays noon to 2 p.m. and Sundays 4 to 6 p.m.; bring all court paperwork; there is no fee.",
+        "sourceLabel": "Winona County: Court Ordered Bookings & Suspense Files",
+        "url": "https://www.winonacounty.gov/617/Court-Ordered-Bookings-Suspense-Files",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "contact",
+        "fact": "Jail Administrator: 507-457-6377. Program Coordinator: 507-457-6592. Sheriff's non-emergency line: 507-457-6491. Sheriff's Records Division (report copies) and Civil Division: 507-457-6368; written record requests go to 201 W 3rd Street, Winona, MN 55987.",
+        "sourceLabel": "Winona County: Jail / FAQs",
+        "url": "https://www.winonacounty.gov/314/Jail",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "court",
+        "fact": "Court fines are paid at Court Administration on the 2nd floor of the Courthouse; questions about citation fines go to Winona County Court Administration at 507-615-5183. Restraining orders and orders for protection start at Court Administration, and the Sheriff's Civil Division serves the papers.",
+        "sourceLabel": "Winona County: FAQs",
+        "url": "https://www.winonacounty.gov/FAQ.aspx",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "victim-notification",
+        "fact": "The county's FAQ points victims to VINE (Victim Information and Notification Everyday) at 877-MN4-VINE (877-664-8463) to check an offender's custody status and register for notification.",
+        "sourceLabel": "Winona County: FAQs",
+        "url": "https://www.winonacounty.gov/FAQ.aspx",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "phone",
+        "fact": "People in custody may rent an iPod for personal use.",
+        "sourceLabel": "Winona County: Inmate Visiting / Mailing Procedures",
+        "url": "https://www.winonacounty.gov/316/Inmate-Visiting-Mailing-Procedures",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Minnesota Department of Corrections inspected the Winona County Jail (203 W Third Street) on 12/30/2025 (annual inspection). Facility type: Jail; designed capacity 86, approved capacity 74 secure coed beds (effective 12/12/2023), operational capacity 95% (70.3 beds). Mandatory-rule compliance 99.22% (1 of 128 not in compliance), essential 99.10%. Authority to operate runs 01/01/2026 to 12/31/2026 and the report says the jail will move to biennial inspections. The jail may hold a delinquent juvenile up to 24 hours excluding weekends and holidays.",
+        "sourceLabel": "Minnesota Department of Corrections: Winona County Jail Facility Inspection Report (Dec. 2025)",
+        "url": "https://mn.gov/doc/assets/Winona%20Cty%202025_tcm1089-718042.pdf",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": [
+      "How to deposit money on an inmate's account (still not posted on any county page opened)",
+      "Accepted forms of payment for bail",
+      "Public defender office serving Winona County (state law library and public defender sites unreachable)",
+      "First-appearance schedule",
+      "Property pickup and release-time rules",
+      "Court Administration hours"
+    ]
+  },
+  "minnesota/hennepin-county": {
+    "reachability": [
+      {
+        "url": "https://www.hennepinsheriff.org/jail-warrants/jail",
+        "status": "blocked",
+        "note": "HTTP 403"
+      },
+      {
+        "url": "https://www.hennepinsheriff.org/contact",
+        "status": "blocked",
+        "note": "HTTP 403"
+      },
+      {
+        "url": "https://www.hennepin.us/en/adult-representation-services",
+        "status": "blocked",
+        "note": "HTTP 403"
+      },
+      {
+        "url": "https://www.hennepincounty.gov/services/justice-safety/adult-corrections/adult-corrections-facility",
+        "status": "blocked",
+        "note": "HTTP 403"
+      },
+      {
+        "url": "https://www.hennepinpublicdefender.org/",
+        "status": "timeout",
+        "note": "TLS certificate error ('unable to verify the first certificate')"
+      },
+      {
+        "url": "https://mncourts.gov/mncourtsgov/media/fourth_district/documents/Criminal/CRM-Standing-Order-re-Preappearance-Release-by-the-Public-Safety-Facility.pdf",
+        "status": "blocked",
+        "note": "HTTP 403"
+      },
+      {
+        "url": "https://mn.gov/doc/assets/Hennepin%20ADC%20Inspection%20Report%202025_tcm1089-699482.pdf",
+        "status": "ok",
+        "note": "DOC inspection report PDF"
+      }
+    ],
+    "contradictions": [],
+    "confirmedCount": 1,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Minnesota Department of Corrections inspected the Hennepin County Adult Detention Center (401 Fourth Avenue S, Minneapolis) on 07/07/2025 to 07/08/2025 (annual inspection). Facility type: Adult Detention Center; approved capacity 835 secure coed beds (effective 3/28/2005), operational capacity 95% (793.25 beds). The report notes that a Conditional License Order has limited the facility's population to 700, with special conditions for weekends. Mandatory-rule compliance 96.83% (4 of 126 not in compliance), essential 98.02% (2 of 101). Authority to operate runs 10/01/2025 to 09/30/2026; the facility remains on annual inspections and has no approval to hold delinquent juveniles.",
+        "sourceLabel": "Minnesota Department of Corrections: Hennepin County ADC Facility Inspection Report 2025",
+        "url": "https://mn.gov/doc/assets/Hennepin%20ADC%20Inspection%20Report%202025_tcm1089-699482.pdf",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "public-defender",
+        "fact": "Hennepin County Public Defender main office: 701 Fourth Avenue South, Suite 1400, Minneapolis, MN 55415, 612-348-7530 (14th-floor reception for adult felony and Minneapolis misdemeanor cases; juvenile on the 10th floor). A person facing possible jail time can apply for a public defender at the first appearance by filling out an application.",
+        "sourceLabel": "Hennepin County Public Defender (search snippet; site returned a certificate error)",
+        "url": "https://www.hennepinpublicdefender.org/",
+        "level": "S",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "property",
+        "fact": "A detainee's property can be picked up or dropped off at the property room in the Public Safety Facility, 401 South 4th Avenue, open 7 days a week (hours not shown in the snippet).",
+        "sourceLabel": "Hennepin County Sheriff: Pick up / drop off property (search snippet; site returned 403)",
+        "url": "https://www.hennepinsheriff.org/jail-warrants/jail/Slide-out-group/pick-up-drop-off-property",
+        "level": "S",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "bond",
+        "fact": "The district court's criminal FAQ says bail and/or bonds may be posted at the Jail or any Criminal Court location.",
+        "sourceLabel": "Minnesota Judicial Branch: Hennepin Criminal Division FAQs (search snippet; site returned 403)",
+        "url": "https://www.mncourts.gov/Find-Courts/Hennepin/Criminal-Division-FAQs.aspx",
+        "level": "S",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": [
+      "Everything on the Sheriff's own pages (site returned 403, so published text could not be re-verified)",
+      "First-appearance schedule",
+      "Court clerk contact and hours (mncourts.gov blocked)",
+      "Fees charged to inmates",
+      "VINE page specific to Hennepin"
+    ]
+  },
+  "minnesota/nobles-county": {
+    "reachability": [
+      {
+        "url": "https://www.co.nobles.mn.us/departments/sheriff/nobles-county-jail/",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.co.nobles.mn.us/contact/",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.co.nobles.mn.us/departments/sheriff/inmate-listing/",
+        "status": "ok",
+        "note": "no explanatory text returned"
+      },
+      {
+        "url": "https://www.co.nobles.mn.us/wp-content/uploads/2016/12/Brochure.pdf",
+        "status": "ok",
+        "note": "Older jail brochure still linked from the jail page; it names a former sheriff/administrator and conflicts with the current page (message line 507-376-4203, 1-hour scheduling cutoff, photos and approved books allowed). The published text follows the current web page."
+      },
+      {
+        "url": "https://mn.gov/doc/assets/Nobles%20County%20Inspection%20Report%202026_tcm1089-759669.pdf",
+        "status": "ok",
+        "note": "DOC inspection report PDF (2026)"
+      },
+      {
+        "url": "https://mn.gov/doc/assets/Nobles%20Inspection%20Report%202025_tcm1089-704698.pdf",
+        "status": "ok",
+        "note": "DOC inspection report PDF (2025)"
+      },
+      {
+        "url": "https://www.mncourts.gov/Find-Courts/Nobles.aspx",
+        "status": "blocked",
+        "note": "mncourts.gov returned 403 on every page tried in this batch; not separately retried"
+      }
+    ],
+    "contradictions": [],
+    "confirmedCount": 27,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Minnesota Department of Corrections inspected the Nobles County Jail (1530 Airport Road, Worthington) on 06/30/2026 (biennial inspection). Facility type: Jail; approved capacity 88 secure coed beds (effective 8/22/2017), operational capacity 90% (79.2 beds). Mandatory-rule compliance 96.83% (4 of 126 not in compliance), essential 98.99%. Authority to operate runs 09/01/2026 to 08/31/2028, and the jail was moved from annual to biennial inspections. It may hold a delinquent juvenile up to 24 hours excluding weekends and holidays.",
+        "sourceLabel": "Minnesota Department of Corrections: Nobles County Jail Facility Inspection Report 2026",
+        "url": "https://mn.gov/doc/assets/Nobles%20County%20Inspection%20Report%202026_tcm1089-759669.pdf",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "capacity-inspection",
+        "fact": "The prior DOC inspection on 07/22/2025 (annual) found 7 of 126 mandatory rules not in compliance (94.44%) and noted water damage in the shower areas of inmate housing; the jail was placed on annual inspections at that time.",
+        "sourceLabel": "Minnesota Department of Corrections: Nobles County Jail Facility Inspection Report 2025",
+        "url": "https://mn.gov/doc/assets/Nobles%20Inspection%20Report%202025_tcm1089-704698.pdf",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "phone",
+        "fact": "Video calling uses the Reliance Connect app (Google Play or Apple App Store); fund it with the 'Fund Inmate Texting Account' option at reliancetelephone.com. Reliance customer service is available Monday through Friday, 8:00 a.m. to 5:00 p.m. CST, at (800) 896-3201.",
+        "sourceLabel": "Nobles County: Nobles County Jail",
+        "url": "https://www.co.nobles.mn.us/departments/sheriff/nobles-county-jail/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "mail",
+        "fact": "Inmates buy stamps and envelopes through the jail canteen; the jail does not accept stamps, envelopes or mail left by visitors. Religious material is inspected by staff.",
+        "sourceLabel": "Nobles County: Nobles County Jail",
+        "url": "https://www.co.nobles.mn.us/departments/sheriff/nobles-county-jail/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "contact",
+        "fact": "The jail's email is jailpod@co.nobles.mn.us. At the Prairie Justice Center, 1530 Airport Rd, Worthington: County Attorney 507-295-5298; Rock-Nobles Community Corrections (probation) 507-295-5310; Court Administration (5th Judicial District) 507-295-5170; Sheriff 507-295-5400.",
+        "sourceLabel": "Nobles County: Contact",
+        "url": "https://www.co.nobles.mn.us/contact/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "victim-notification",
+        "fact": "The jail page lists VINE at 877-MN4-VINE (877-664-8463) with a mobile app, and for federal immigration cases points to the ICE/HSI Victim Notification Program. Sexual-abuse (PREA) reports can go to the Worthington Police Department at (507) 295-5400 or the Southwest Crisis Center at (800) 376-4311.",
+        "sourceLabel": "Nobles County: Nobles County Jail",
+        "url": "https://www.co.nobles.mn.us/departments/sheriff/nobles-county-jail/",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": [
+      "How and where bail is posted (not on the jail page, brochure, or contact page)",
+      "Public defender office for Nobles County",
+      "Court Administration hours and first-appearance schedule",
+      "Fees charged to inmates, Huber/work release, STS",
+      "Property pickup and release rules"
+    ]
+  },
+  "minnesota/benton-county": {
+    "reachability": [
+      {
+        "url": "https://www.bentoncountymn.gov/220/Jail-Division",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.bentoncountymn.gov/189/Court-Administration",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.bentoncountymn.gov/190/Court-Calendars",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.bentoncountymn.gov/197/Paying-Fines",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.bentoncountymn.gov/227/Minnesota-State-Victim-Notification-Serv",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.bentoncountymn.gov/Faq.aspx",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.bentoncountymn.gov/237/Forms",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://mn.gov/doc/assets/Benton%20County%20Jail%202024_tcm1089-623446.pdf",
+        "status": "ok",
+        "note": "DOC inspection report PDF"
+      }
+    ],
+    "contradictions": [],
+    "confirmedCount": 22,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Minnesota Department of Corrections inspected the Benton County Jail (581 Hwy 23 NE, Foley) on 04/30/2024 (biennial inspection). Facility type: Jail; approved capacity 102 secure coed beds, operational capacity 95% (96.9 beds). Mandatory-rule compliance 99.21% (1 of 126 not in compliance), essential 100%. Authority to operate runs 07/01/2024 to 06/30/2026; the jail stays on biennial inspections. Juvenile hold approval is 6 hours. The inspector noted the intake area lacks enough individual holding cells and property storage space.",
+        "sourceLabel": "Minnesota Department of Corrections: Benton County Jail Facility Inspection Report 2024",
+        "url": "https://mn.gov/doc/assets/Benton%20County%20Jail%202024_tcm1089-623446.pdf",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "court",
+        "fact": "Benton County Court Administration is in the Courts Facility Building, 615 Highway 23 E, Foley, MN 56329 (mail: P.O. Box 189), phone 320-968-5205, fax 320-968-5353. The counter takes in-person payments Monday through Friday, 8 a.m. to 4:30 p.m., excluding holidays.",
+        "sourceLabel": "Benton County: Paying Fines",
+        "url": "https://www.bentoncountymn.gov/197/Paying-Fines",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "court",
+        "fact": "The county posts the current court calendar as a PDF from the Minnesota Judicial Branch and advises calling the Court Administrator at 320-968-5205 to confirm a hearing before coming to court. Questions about a fine balance or changing a court date also go to Court Administration at 320-968-5205.",
+        "sourceLabel": "Benton County: Court Calendars",
+        "url": "https://www.bentoncountymn.gov/190/Court-Calendars",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "court",
+        "fact": "Fines can be paid by mail with a check or money order payable to 'Minnesota Court Payment Center', P.O. Box 898, Willmar, MN 56201 (include the file or citation number), online through the state court web-pay site, or in person at the Courts Facility Building.",
+        "sourceLabel": "Benton County: Paying Fines",
+        "url": "https://www.bentoncountymn.gov/197/Paying-Fines",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "programs",
+        "fact": "Misdemeanor and gross-misdemeanor probation is handled by Benton County Corrections at the Court Facility Building, 615 Highway 23 E, Foley, 320-818-6020; adult felony supervision is by the Minnesota Department of Corrections, 300 E Saint Germain Street, St. Cloud, 320-223-7948. The court may allow community service in place of part of a fine; Benton County Corrections arranges the paperwork and work site.",
+        "sourceLabel": "Benton County: FAQs (Probation)",
+        "url": "https://www.bentoncountymn.gov/Faq.aspx",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "victim-notification",
+        "fact": "The Sheriff's Office page for Minnesota VINE gives 877-664-8463 (toll-free) and vinelink.com for checking an offender's custody status and registering for phone or email alerts.",
+        "sourceLabel": "Benton County Sheriff: Minnesota State Victim Notification Service (VINE)",
+        "url": "https://www.bentoncountymn.gov/227/Minnesota-State-Victim-Notification-Serv",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "visiting",
+        "fact": "The visitor dress code bars cutoffs, tube tops, see-through or mesh clothing, and shorts that do not reach mid-thigh. The adult bringing a minor must also be on the inmate's visitor list and bring a birth certificate naming the minor each visit.",
+        "sourceLabel": "Benton County: Jail Division",
+        "url": "https://www.bentoncountymn.gov/220/Jail-Division",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "records",
+        "fact": "Sheriff's Office data requests use the Information Disclosure Request form on the Sheriff's Forms page; the page also posts data access policies for data subjects and for members of the public. The County Attorney's office is at 320-968-5175.",
+        "sourceLabel": "Benton County Sheriff: Forms",
+        "url": "https://www.bentoncountymn.gov/237/Forms",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": [
+      "How and where bonds are paid",
+      "Public defender office for Benton County",
+      "First-appearance schedule",
+      "Fees charged to inmates, Huber/work release, STS",
+      "Property and release rules",
+      "Court Administration office hours beyond the payment counter hours"
+    ]
+  },
+  "minnesota/freeborn-county": {
+    "reachability": [
+      {
+        "url": "https://www.freeborncountymn.gov/296/Adult-Detention-Center",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.freeborncountymn.gov/DocumentCenter/View/9666/Detainee-Visitation",
+        "status": "ok",
+        "note": "PDF, text extracted locally"
+      },
+      {
+        "url": "https://www.freeborncountymn.gov/DocumentCenter/View/7335/Detainee-Money",
+        "status": "ok",
+        "note": "Still served, but the jail page now links a newer sheet at /DocumentCenter/View/10814/Detainee-Money (dated Dec. 2026) that names team3.inmatecanteen.com for online deposits and does not mention a processing fee"
+      },
+      {
+        "url": "https://www.freeborncountymn.gov/DocumentCenter/View/10814/Detainee-Money",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.freeborncountymn.gov/DocumentCenter/View/7328/Arrest-Release-Process",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.freeborncountymn.gov/DocumentCenter/View/7329/Court-Times-For-New-Arrests",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.freeborncountymn.gov/DocumentCenter/View/7333/Detainee-Mail",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.freeborncountymn.gov/DocumentCenter/View/8137/Detainee-Phones",
+        "status": "ok",
+        "note": "PDF contains two versions of the sheet: an older voicemail number 507-377-5093 and the current 507-391-9296"
+      },
+      {
+        "url": "https://www.freeborncountymn.gov/DocumentCenter/View/7326/Programs",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.freeborncountymn.gov/DocumentCenter/View/7330/What-is-Contraband",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.freeborncountymn.gov/438/Jail-Roster",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://mn.gov/doc/assets/Freeborn%202026_tcm1089-728157.pdf",
+        "status": "ok",
+        "note": "DOC inspection report PDF"
+      },
+      {
+        "url": "https://www.mncourts.gov/Find-Courts/Freeborn/FreebornContact.aspx",
+        "status": "blocked",
+        "note": "mncourts.gov returns 403; only search snippets seen"
+      }
+    ],
+    "contradictions": [
+      {
+        "published": "Card deposits can also be made online through Inmate Canteen (secure.inmatecanteen.com), which charges a processing fee.",
+        "official": "The Detainee Money sheet now linked from the jail page (View/10814, dated December 2026) says: 'For more information or to deposit money by credit card, please visit: Turnkey Corrections team3.inmatecanteen.com' and does not mention a processing fee. The older sheet (View/7335) is still online but is no longer the one the jail page links.",
+        "url": "https://www.freeborncountymn.gov/DocumentCenter/View/10814/Detainee-Money",
+        "level": "D"
+      }
+    ],
+    "confirmedCount": 26,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Minnesota Department of Corrections inspected the Freeborn County Jail (411 Broadway S, Albert Lea) on 02/18/2026 (biennial inspection). Facility type: Jail; approved capacity 148 secure coed beds (effective 10/8/2010), operational capacity 90% (133.2 beds). Mandatory-rule compliance 98.33% (2 of 120 not in compliance), essential 98.94%. Authority to operate runs 03/01/2026 to 02/29/2028; the jail is on biennial inspections and may hold a delinquent juvenile up to 24 hours excluding weekends and holidays.",
+        "sourceLabel": "Minnesota Department of Corrections: Freeborn County Jail Facility Inspection Report 2026",
+        "url": "https://mn.gov/doc/assets/Freeborn%202026_tcm1089-728157.pdf",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "release",
+        "fact": "Detainees may be released after posting bail, serving their sentence or being released by the court; the arresting officer may also release a detainee before the first appearance with a future court date. People who have completed a sentence are released during the morning of their last day.",
+        "sourceLabel": "Freeborn County Sheriff's Office: The Arrest Process / The Release Process (PDF)",
+        "url": "https://www.freeborncountymn.gov/DocumentCenter/View/7328/Arrest-Release-Process",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "other",
+        "fact": "At booking a person is read the Tennessen Warning, fingerprinted and photographed, and allowed an initial phone call after booking. Property is inventoried and stored, money is put in the person's account, and the person is held in a classification unit until the initial court appearance.",
+        "sourceLabel": "Freeborn County Sheriff's Office: The Arrest Process / The Release Process (PDF)",
+        "url": "https://www.freeborncountymn.gov/DocumentCenter/View/7328/Arrest-Release-Process",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "visiting",
+        "fact": "For visiting eligibility in the Intake Unit, 'Riverside hearings do not qualify as a first appearance'. Children age 10 or younger may not be allowed to wear shorts during visits. Problems setting up an online visiting account go to Turnkey Corrections.",
+        "sourceLabel": "Freeborn County Sheriff's Office: Detainee Visitation (PDF)",
+        "url": "https://www.freeborncountymn.gov/DocumentCenter/View/9666/Detainee-Visitation",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "programs",
+        "fact": "Programs listed for detainees include Alcoholics/Narcotics Anonymous, anger management, English Language Learners, GED preparation and GED testing (District 241), job skills, law library, Money Smart, parenting, Minnesota Teen Challenge, and Bible study in English and Spanish.",
+        "sourceLabel": "Freeborn County Sheriff's Office: Programs (PDF)",
+        "url": "https://www.freeborncountymn.gov/DocumentCenter/View/7326/Programs",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "contact",
+        "fact": "Jail fax numbers: Detention Center 507-377-4463, Master Control 507-377-4462, Intake 507-377-4461. Transport Coordinator: 507-379-2974. The Sheriff's Office main number on jail handouts is 507-377-5205.",
+        "sourceLabel": "Freeborn County: Adult Detention Center",
+        "url": "https://www.freeborncountymn.gov/296/Adult-Detention-Center",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "other",
+        "fact": "The county's roster page states that the inmate population includes federal ICE detainees and points to the ICE online locator (locator.ice.gov) for anyone in ICE custody or released within the past 60 days.",
+        "sourceLabel": "Freeborn County: Jail Roster",
+        "url": "https://www.freeborncountymn.gov/438/Jail-Roster",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "court",
+        "fact": "Freeborn County District Court is at the Government Center, 411 South Broadway, Albert Lea; main number (507) 668-6014. The court's contact page lists the public defender at (507) 455-5887.",
+        "sourceLabel": "Minnesota Judicial Branch: Freeborn County District Court (search snippet; site returned 403)",
+        "url": "https://www.mncourts.gov/Find-Courts/Freeborn/FreebornContact.aspx",
+        "level": "S",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": [
+      "How and where bail is paid and accepted forms of payment",
+      "Fees charged to detainees, Huber/work release terms",
+      "Property pickup rules",
+      "Court Administration hours (mncourts.gov blocked)",
+      "Public defender office [D]"
+    ]
+  },
+  "minnesota/cottonwood-county": {
+    "reachability": [
+      {
+        "url": "https://www.cottonwoodcountymn.gov/departments/courts___legal/sheriff/jail.php",
+        "status": "blocked",
+        "note": "HTTP 403"
+      },
+      {
+        "url": "https://www.cottonwoodcountymn.gov/departments/courts___legal/sheriff/jail_roster.php",
+        "status": "blocked",
+        "note": "HTTP 403"
+      },
+      {
+        "url": "https://www.cottonwoodcountymn.gov/departments/courts___legal/court_administration/index.php",
+        "status": "blocked",
+        "note": "HTTP 403"
+      },
+      {
+        "url": "https://mn.gov/doc/assets/Cottonwood%20County%202024_tcm1089-647883.pdf",
+        "status": "ok",
+        "note": "DOC inspection report PDF"
+      }
+    ],
+    "contradictions": [],
+    "confirmedCount": 1,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Minnesota Department of Corrections inspected the Cottonwood County Jail (902 Fifth Avenue, PO Box 124, Windom) on 09/04/2024 (biennial inspection). Facility type: Jail; approved capacity 21 secure coed beds (effective 11/28/2001), operational capacity 80% (16.8 beds). Mandatory-rule compliance 97.62% (3 of 126 not in compliance), essential 98.97%. Authority to operate runs 11/01/2024 to 10/31/2026; the jail remains on biennial inspections and may hold a delinquent juvenile up to 24 hours excluding weekends and holidays.",
+        "sourceLabel": "Minnesota Department of Corrections: Cottonwood County Jail Facility Inspection Report 2024",
+        "url": "https://mn.gov/doc/assets/Cottonwood%20County%202024_tcm1089-647883.pdf",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": [
+      "All county-site topics: the whole cottonwoodcountymn.gov site returned 403, so published text could not be re-verified and no new sheriff, court or bail facts could be read",
+      "Public defender office",
+      "How bail is paid",
+      "A 2026 DOC inspection report (none indexed)"
+    ]
+  },
+  "minnesota/clearwater-county": {
+    "reachability": [
+      {
+        "url": "https://clearwatercountymn.gov/sheriff",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://clearwatercountymn.gov/index.asp?SEC=4EDE8BC4-9827-4EA4-A98B-0F31978FDB51",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://clearwatercountymn.gov/inmate-list",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://clearwatercountymn.gov/index.asp?SEC=0AB98DEC-468C-4AD9-BB4B-9F4694C64A93",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.clearwatercountymn.gov/contact",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://clearwatercountymn.gov/attorney",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://mn.gov/doc/assets/Clearwater%20County%202025_tcm1089-681915.pdf",
+        "status": "ok",
+        "note": "DOC inspection report PDF"
+      },
+      {
+        "url": "https://www.mncourts.gov/Find-Courts/Clearwater.aspx",
+        "status": "blocked",
+        "note": "mncourts.gov returns 403; only search snippets seen"
+      }
+    ],
+    "contradictions": [],
+    "confirmedCount": 18,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Minnesota Department of Corrections inspected the Clearwater County Jail (213 Main Avenue N, Suite 101, Bagley) on 04/15/2025 (biennial inspection). Facility type: Jail; approved capacity 38 secure coed beds (effective 6/1/2002), operational capacity 85% (32.3 beds). Mandatory-rule compliance 97.52% (3 of 121 not in compliance), essential 98.94%. Authority to operate runs 06/01/2025 to 05/31/2027; the jail was moved to biennial inspections and may hold a delinquent juvenile up to 24 hours excluding weekends and holidays.",
+        "sourceLabel": "Minnesota Department of Corrections: Clearwater County Jail Facility Inspection Report 2025",
+        "url": "https://mn.gov/doc/assets/Clearwater%20County%202025_tcm1089-681915.pdf",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "contact",
+        "fact": "Clearwater County phone list: Court Administration 218.694.6177; County Attorney 218.694.6566; Probation 218.694.2200; Sheriff's Office 218.694.6226. All are at the courthouse, 213 Main Ave North, Bagley, MN 56621; the Sheriff's Office is Dept. 102 on the first floor, open Monday through Friday 8:00 a.m. to 4:30 p.m.",
+        "sourceLabel": "Clearwater County: Contact",
+        "url": "https://www.clearwatercountymn.gov/contact",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "victim-notification",
+        "fact": "The County Attorney's office (213 Main Avenue North, Dept. 301, 218.694.6566) has a Victims Advocate and lists the County Jail at 218-694-6226 for release notification and custody information, plus the Minnesota Crime Victims Support Line 866-385-2699 and the DOC Victim Assistance Program 800-657-3830.",
+        "sourceLabel": "Clearwater County: County Attorney",
+        "url": "https://clearwatercountymn.gov/attorney",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "visiting",
+        "fact": "A visitor may not visit two or more inmates on the same day unless they are immediate family. Food, beverages and pets are not allowed.",
+        "sourceLabel": "Clearwater County: Clearwater County Jail",
+        "url": "https://clearwatercountymn.gov/index.asp?SEC=4EDE8BC4-9827-4EA4-A98B-0F31978FDB51",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "phone",
+        "fact": "Reliance phone cards ($20, $50 or $100) can be bought for any inmate and are delivered to the inmate; Visa, MasterCard, Discover and American Express are accepted.",
+        "sourceLabel": "Clearwater County: Clearwater County Jail",
+        "url": "https://clearwatercountymn.gov/index.asp?SEC=4EDE8BC4-9827-4EA4-A98B-0F31978FDB51",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "other",
+        "fact": "The county's online inmate list is set to refresh every 60 minutes and shows booking date/time and charges; it has no bail column. The Jail Administrator is listed on the Sheriff's Office page.",
+        "sourceLabel": "Clearwater County: Inmate List",
+        "url": "https://clearwatercountymn.gov/inmate-list",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "programs",
+        "fact": "People ordered to Sentence To Serve (STS) or Community Service Work arrange it through the probation office and must report to the STS office before 8:00 a.m. on scheduled days; absences must be called in to the Crew Leader (218-358-0294) by 7:30 a.m. If the Crew Leader has not arrived by 7:15 a.m. the crew is canceled, and workers who showed up get 2 hours of credit if they call and leave a voicemail by 9:00 a.m.",
+        "sourceLabel": "Clearwater County: Sentence To Serve",
+        "url": "https://clearwatercountymn.gov/index.asp?SEC=0AB98DEC-468C-4AD9-BB4B-9F4694C64A93",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "court",
+        "fact": "Clearwater County District Court administration is listed at the Clearwater County Courthouse, 213 Main Avenue #303, Bagley, MN 56621, Mon-Fri 8 a.m.-4:30 p.m., phone (218) 935-4020 or 833-202-3535 on the state court site (the county's own list gives 218.694.6177).",
+        "sourceLabel": "Minnesota Judicial Branch: Clearwater County District Court (search snippet; site returned 403)",
+        "url": "https://www.mncourts.gov/Find-Courts/Clearwater.aspx",
+        "level": "S",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": [
+      "How bail is posted and paid (no county page covers it)",
+      "Public defender office",
+      "First-appearance schedule",
+      "Fees charged to inmates, Huber/work release",
+      "Property and release rules"
+    ]
+  },
+  "minnesota/roseau-county": {
+    "reachability": [
+      {
+        "url": "https://www.roseaucountymn.gov/offices/sheriff/index.php",
+        "status": "blocked",
+        "note": "HTTP 403"
+      },
+      {
+        "url": "https://www.roseaucountymn.gov/government/offices/sheriff/detention_center.php",
+        "status": "blocked",
+        "note": "HTTP 403"
+      },
+      {
+        "url": "https://www.roseaucountymn.gov/offices/court_administrator/index.php",
+        "status": "blocked",
+        "note": "HTTP 403"
+      },
+      {
+        "url": "https://www.roseaucountymn.gov/",
+        "status": "blocked",
+        "note": "HTTP 403"
+      },
+      {
+        "url": "https://mn.gov/doc/assets/Roseau%20County%20Jail%202025_tcm1089-701005.pdf",
+        "status": "ok",
+        "note": "DOC inspection report PDF"
+      }
+    ],
+    "contradictions": [],
+    "confirmedCount": 1,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Minnesota Department of Corrections inspected the Roseau County Jail (604 Fifth Avenue SW, Roseau) on 07/08/2025 (annual inspection). Facility type: Jail, remote podular design; approved capacity 52 secure coed beds (effective 1/1/2008), operational capacity 90% (46.8 beds). Mandatory-rule compliance 94.96% (6 of 119 not in compliance), essential 100%. Authority to operate runs 08/01/2025 to 07/31/2026; the jail remains on annual inspections and may hold a delinquent juvenile up to 24 hours excluding weekends and holidays.",
+        "sourceLabel": "Minnesota Department of Corrections: Roseau County Jail Facility Inspection Report 2025",
+        "url": "https://mn.gov/doc/assets/Roseau%20County%20Jail%202025_tcm1089-701005.pdf",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": [
+      "All county-site topics: the whole roseaucountymn.gov site returned 403, so published text could not be re-verified and the visiting, money, phone and mail gaps could not be filled",
+      "Public defender office",
+      "A 2026 DOC inspection report (none indexed)"
+    ]
+  },
+  "minnesota/hubbard-county": {
+    "reachability": [
+      {
+        "url": "https://www.hubbardcounty.gov/index.asp?SEC={52FD1C53-B8D1-4691-B7AF-47DE85E0125D}",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.hubbardcounty.gov/index.asp?SEC={1C2B4DEC-A734-443D-AA00-469BFD79D542}",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.hubbardcounty.gov/index.asp?SEC={31F85513-D597-42E5-8B62-A2A03C3B068C}",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.hubbardcounty.gov/index.asp?SEC={D5D3F883-3B75-4025-BC5F-91BFF9F87B77}",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.hubbardcounty.gov/index.asp?SEC={E17333A0-C576-4828-9075-8A04AD64DE56}",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.hubbardcounty.gov/index.asp?SEC={12BB8B49-8F69-4BEF-955A-CDD1E185801B}",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://mn.gov/doc/assets/Hubbard%20County%20Jail_2024_tcm1089-619878.pdf",
+        "status": "ok",
+        "note": "DOC inspection report PDF"
+      },
+      {
+        "url": "https://co.hubbard.mn.us/government/district_court/index.php",
+        "status": "blocked",
+        "note": "HTTP 403"
+      }
+    ],
+    "contradictions": [
+      {
+        "published": "address: 203 Court Avenue, Park Rapids, MN 56470 / 'in the Law Enforcement Center at 203 Court Avenue in Park Rapids, north of the Government Center'",
+        "official": "The Detention Center page (contactSourceUrl) does not contain '203 Court Avenue' or the 'north of the Government Center' wording anywhere; the only street address on it is the footer 'Hubbard County Government Center 301 Court Ave Park Rapids, MN 56470'. The county's correspondence page gives the jail's address as 301 Court Ave, and the Minnesota DOC inspection report lists the jail at '301 Court Street, Park Rapids, MN 56470'. The 203 Court Avenue address could not be found on any official page opened.",
+        "url": "https://www.hubbardcounty.gov/index.asp?SEC={52FD1C53-B8D1-4691-B7AF-47DE85E0125D}",
+        "level": "D"
+      }
+    ],
+    "confirmedCount": 24,
+    "newFacts": [
+      {
+        "topic": "fees",
+        "fact": "Pay-to-stay (county policy effective 2/21/17): convicted inmates are charged $15 per day, including days credited against the sentence; Huber inmates pay $25 per day instead. The jail also bills medical and dental costs not covered by insurance, though care is not denied for inability to pay. Unpaid balances are invoiced at release and may go to collection (including Revenue Recapture) after 30 days.",
+        "sourceLabel": "Hubbard County: Serving Time At HCDC",
+        "url": "https://www.hubbardcounty.gov/index.asp?SEC={12BB8B49-8F69-4BEF-955A-CDD1E185801B}",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "programs",
+        "fact": "Huber/work release requires the court to grant the privilege and the person to meet jail criteria: a clean urine test at the person's expense, all past fees owed to the jail paid in full, and possibly GPS monitoring paid directly to the vendor. Huber costs $25 per day, paid 2 weeks in advance or Huber release is denied.",
+        "sourceLabel": "Hubbard County: Serving Time At HCDC",
+        "url": "https://www.hubbardcounty.gov/index.asp?SEC={12BB8B49-8F69-4BEF-955A-CDD1E185801B}",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "other",
+        "fact": "People sentenced to serve time must contact the jail before the court-mandated date to set up a report date. Report times are 10:00 AM and 2:00 PM, Tuesday through Sunday; the jail assigns the day and time.",
+        "sourceLabel": "Hubbard County: Serving Time At HCDC",
+        "url": "https://www.hubbardcounty.gov/index.asp?SEC={12BB8B49-8F69-4BEF-955A-CDD1E185801B}",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "programs",
+        "fact": "Sentenced To Serve (STS) lets inmates work in the community to offset court-assessed fines; the court must grant it and the person must pay for and provide a clean urine test. STS Coordinator/Crew Leader: 218-732-2516.",
+        "sourceLabel": "Hubbard County: Serving Time At HCDC",
+        "url": "https://www.hubbardcounty.gov/index.asp?SEC={12BB8B49-8F69-4BEF-955A-CDD1E185801B}",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "phone",
+        "fact": "Staff do not relay messages; leave one on the Inmate Message Line at 218-366-0199 (not confidential). To get inmates' calls your phone must accept collect calls; set up a prepaid collect account with Reliance Telephone at 800-896-3201 or buy a phone card at reliancetelephone.com. Card PINs must be given to the inmate privately, and all calls are recorded and monitored.",
+        "sourceLabel": "Hubbard County: Inmate Correspondence",
+        "url": "https://www.hubbardcounty.gov/index.asp?SEC={D5D3F883-3B75-4025-BC5F-91BFF9F87B77}",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "mail",
+        "fact": "Mailed money orders, certified cashier's checks and cash go to the inmate's account or property; personal and third-party checks are not accepted. Appropriate non-Polaroid photos are scanned and delivered electronically. Envelopes with drawings or markings other than the addresses are not delivered. Books become jail property; books from Amazon partners or affiliates are refused. Indigent inmates may get two postcards per week.",
+        "sourceLabel": "Hubbard County: Inmate Correspondence",
+        "url": "https://www.hubbardcounty.gov/index.asp?SEC={D5D3F883-3B75-4025-BC5F-91BFF9F87B77}",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "bond",
+        "fact": "Bail at the Detention Center must be paid in person, in cash only. Bondsmen must be approved by the 9th Judicial District; the page links the Minnesota Courts bail bond agent search. To post bail for someone held in another county on a Hubbard County charge, go in person to the Detention Center.",
+        "sourceLabel": "Hubbard County: Bail",
+        "url": "https://www.hubbardcounty.gov/index.asp?SEC={E17333A0-C576-4828-9075-8A04AD64DE56}",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "visiting",
+        "fact": "The lobby kiosk across from the Control window takes cash only. Visitors may be patted down or screened with a metal detector; refusing a search means the visit is denied. Dress code: a sleeved shirt covering the torso, pants or shorts/skirts no more than 6 inches above the knee, and shoes. Minors must be on the visitor list but can share a line with the parent or guardian.",
+        "sourceLabel": "Hubbard County: Visitor Information",
+        "url": "https://www.hubbardcounty.gov/index.asp?SEC={1C2B4DEC-A734-443D-AA00-469BFD79D542}",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "contact",
+        "fact": "Jail Administrator 218-732-2514; Assistant Jail Administrator 218-732-2510; Jail Programmer 218-732-2593; jail email hcjail@co.hubbard.mn.us; toll-free Sheriff's Office number 1-888-732-3332; Government Center main line (218) 732-2300.",
+        "sourceLabel": "Hubbard County: Detention Center",
+        "url": "https://www.hubbardcounty.gov/index.asp?SEC={52FD1C53-B8D1-4691-B7AF-47DE85E0125D}",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "other",
+        "fact": "The Detention Center holds adult male and female pretrial and sentenced inmates, houses inmates for other counties, and can hold juveniles for up to 24 hours (excluding weekends and holidays).",
+        "sourceLabel": "Hubbard County: Detention Center",
+        "url": "https://www.hubbardcounty.gov/index.asp?SEC={52FD1C53-B8D1-4691-B7AF-47DE85E0125D}",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Minnesota Department of Corrections inspected the Hubbard County Jail (301 Court Street, Park Rapids) on 03/28/2024 (biennial inspection). Facility type: Jail; approved capacity 116 secure coed beds, operational capacity 90% (104.4 beds). Mandatory-rule compliance 95.97% (5 of 124 not in compliance), essential 96%. Authority to operate runs 05/01/2024 to 04/30/2026; the jail is on biennial inspections.",
+        "sourceLabel": "Minnesota Department of Corrections: Hubbard County Jail Facility Inspection Report 2024",
+        "url": "https://mn.gov/doc/assets/Hubbard%20County%20Jail_2024_tcm1089-619878.pdf",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": [
+      "Court Administration phone and hours from an official page (county court page 403; mncourts.gov blocked)",
+      "Public defender office",
+      "First-appearance schedule",
+      "Release times and property pickup",
+      "A 2026 DOC inspection report (none indexed)"
+    ]
+  },
+  "minnesota/kanabec-county": {
+    "reachability": [
+      {
+        "url": "https://www.kanabeccountymn.gov/departments/jail.php",
+        "status": "blocked",
+        "note": "HTTP 403"
+      },
+      {
+        "url": "https://www.kanabeccounty.org/departments/jail.php",
+        "status": "blocked",
+        "note": "HTTP 403"
+      },
+      {
+        "url": "https://mn.gov/doc/assets/Kanabec%20County%20Jail-2024_tcm1089-609549.pdf",
+        "status": "ok",
+        "note": "DOC inspection report PDF (2024); its authority-to-operate period ended 02/28/2026 but no newer report was found by search"
+      }
+    ],
+    "contradictions": [
+      {
+        "published": "licensed and inspected every year by the Minnesota Department of Corrections",
+        "official": "The DOC's 2024 inspection report for the Kanabec County Jail lists 'Inspection Type: Biennial' and 'Placed on Biennial Status: Yes', with an annual compliance form due in the off year (02/28/2025). So the state inspects every two years, not every year. (The county jail page that the published sentence came from could not be opened: 403.)",
+        "url": "https://mn.gov/doc/assets/Kanabec%20County%20Jail-2024_tcm1089-609549.pdf",
+        "level": "D"
+      }
+    ],
+    "confirmedCount": 1,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Minnesota Department of Corrections inspected the Kanabec County Jail (100 S Vine, Mora) on 02/01/2024 (biennial inspection). Facility type: Jail; approved capacity 60 secure coed beds, operational capacity 85% (51 beds). Mandatory-rule compliance 96.03% (5 of 126 not in compliance), essential 100%. Authority to operate ran 03/01/2024 to 02/28/2026 on biennial status; the jail may hold a delinquent juvenile up to 24 hours excluding weekends and holidays. The certificate holder is the Kanabec County Sheriff's Office.",
+        "sourceLabel": "Minnesota Department of Corrections: Kanabec County Jail Facility Inspection Report 2024",
+        "url": "https://mn.gov/doc/assets/Kanabec%20County%20Jail-2024_tcm1089-609549.pdf",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": [
+      "All county-site topics: both county domains returned 403, so published text could not be re-verified",
+      "How bail is paid on new charges (published text covers warrants only)",
+      "Public defender office",
+      "Court Administration hours",
+      "The 2026 DOC inspection report (not indexed by search; DOC index page is behind a bot check)"
+    ]
+  },
+  "minnesota/meeker-county": {
+    "reachability": [
+      {
+        "url": "https://www.meekercountymn.gov/303/Jail",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.meekercountymn.gov/311/Visitation",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.meekercountymn.gov/315/Writing-to-Inmates",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.meekercountymn.gov/305/Inmate-Release-Times",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.meekercountymn.gov/304/Huber-Work-Release",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.meekercountymn.gov/309/Pay-for-Stay",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.meekercountymn.gov/314/What-to-Bring-When-Reporting-In",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.meekercountymn.gov/310/Victim-Information-Notification-Everyday",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.meekercountymn.gov/307/Out-of-County-Housing-Fees",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.meekercountymn.gov/Directory.aspx?DID=17",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.meekercountymn.gov/DocumentCenter/View/6856/Work-Release-Rules-and-Application",
+        "status": "ok",
+        "note": "PDF dated Dec. 2023, text extracted locally"
+      },
+      {
+        "url": "https://mn.gov/doc/assets/Meeker%20County%202026_tcm1089-757624.pdf",
+        "status": "ok",
+        "note": "DOC inspection report PDF (2026)"
+      },
+      {
+        "url": "https://mn.gov/law-library/research-links/legal-referrals/meeker.jsp",
+        "status": "blocked",
+        "note": "mn.gov HTML pages redirected to a bot-validation page; this URL not separately retried"
+      }
+    ],
+    "contradictions": [
+      {
+        "published": "Inmates cannot receive calls, but you can leave a short voicemail at 320-434-1240. Calls, texts, and video messages are recorded. (sourced to the 'Official writing to inmates page')",
+        "official": "The Writing to Inmates page as read today contains only the mailing address example and 'All inmate mail is screened prior to delivery to the inmate, with the exception of legal mail.' No voicemail number and no recording statement were found there, nor on the Visitation, Jail, or What to Bring pages. This is an unverified statement, not a proven error: the number may sit on a page or widget not captured.",
+        "url": "https://www.meekercountymn.gov/315/Writing-to-Inmates",
+        "level": "D"
+      }
+    ],
+    "confirmedCount": 15,
+    "newFacts": [
+      {
+        "topic": "fees",
+        "fact": "Pay for Stay: people convicted of a crime and confined in the Meeker County Jail may be charged $25 per day for room and board under Minn. Stat. 641.12; payment arrangements are made before release.",
+        "sourceLabel": "Meeker County: Pay for Stay",
+        "url": "https://www.meekercountymn.gov/309/Pay-for-Stay",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "fees",
+        "fact": "People reporting in to serve time should bring $25 for the booking fee, plus cash for canteen and phone, texting or video calling cards. Prescription medication must be in its valid, current prescription bottle. Personal belongings are not allowed in the jail, and CBD or THC products (medical or recreational) are prohibited.",
+        "sourceLabel": "Meeker County: What to Bring When Reporting In",
+        "url": "https://www.meekercountymn.gov/314/What-to-Bring-When-Reporting-In",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "programs",
+        "fact": "Anyone granted Huber/work release must meet with the Program Director at least 5 days before starting jail time, or they will be held until employment and paperwork are verified. Program Director: 320-693-1742, Monday through Friday, 9 a.m. to 5 p.m. The Huber page links the Work Release Rules and the Work Release Application.",
+        "sourceLabel": "Meeker County: Huber-Work Release",
+        "url": "https://www.meekercountymn.gov/304/Huber-Work-Release",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "programs",
+        "fact": "Work release rules: you must have been employed at least 1 month with two paycheck stubs and work full time (40 hours a week, some exceptions); cash jobs, temp-service jobs and serving alcohol do not qualify. Limits are 60 work hours a week, at least one full day in jail each week, and a maximum 1-hour drive to the job. Applications go to the Work Release Coordinator, Meeker County Jail, 326 Ramsey Avenue North, Litchfield, MN 55355, at least 5 days before the report date; questions to 320-693-5415 or 320-693-1742. Participants pay their own medical and dental costs and are subject to breath or urine testing at any time.",
+        "sourceLabel": "Meeker County Jail: Release Rules and Application Information (PDF)",
+        "url": "https://www.meekercountymn.gov/DocumentCenter/View/6856/Work-Release-Rules-and-Application",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "phone",
+        "fact": "Phone, text and video visitation are provided by Reliance Telephone Services. Inmates may send up to 5 free messages per 24 hours to ask for funds, and may also make collect calls. Inappropriate behavior on a video visit can end the call and cost the inmate video visiting privileges.",
+        "sourceLabel": "Meeker County: Visitation",
+        "url": "https://www.meekercountymn.gov/311/Visitation",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "release",
+        "fact": "Release times depend on jail activity; the county asks people picking someone up to be patient with the release process.",
+        "sourceLabel": "Meeker County: Inmate Release Times",
+        "url": "https://www.meekercountymn.gov/305/Inmate-Release-Times",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "victim-notification",
+        "fact": "The jail's VINE page gives 877-664-8463 and vinelink.com, describing VINE as a free, anonymous service that gives victims custody information and notification.",
+        "sourceLabel": "Meeker County: Victim Information & Notification Everyday (VINE)",
+        "url": "https://www.meekercountymn.gov/310/Victim-Information-Notification-Everyday",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "contact",
+        "fact": "Sheriff's Office main line 320-693-5400 (toll-free 866-333-3336); Jail Administrator 320-693-5417; the staff directory lists the Law Enforcement Center at 326 N Ramsey Avenue, Litchfield, MN 55355. Out-of-county boarding is charged to other agencies at $100 per day ($150 for special management inmates).",
+        "sourceLabel": "Meeker County: Sheriff staff directory / Out-of-County Housing Fees",
+        "url": "https://www.meekercountymn.gov/Directory.aspx?DID=17",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Minnesota Department of Corrections inspected the Meeker County Jail (326 N Ramsey Avenue, Litchfield) on 06/05/2026 (biennial inspection). Facility type: Jail; approved capacity 69 secure coed beds (effective 8/30/2001), operational capacity 90% (62 beds). Mandatory-rule compliance 99.21% (1 of 126 not in compliance), essential 99.01%. Authority to operate runs 08/01/2026 to 07/31/2028; the jail remains on biennial inspections and may hold a delinquent juvenile up to 24 hours excluding weekends and holidays.",
+        "sourceLabel": "Minnesota Department of Corrections: Meeker County Jail Facility Inspection Report 2026",
+        "url": "https://mn.gov/doc/assets/Meeker%20County%202026_tcm1089-757624.pdf",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": [
+      "How and where bail is posted",
+      "How to deposit commissary money other than through Reliance",
+      "Public defender office",
+      "Court Administration hours and first-appearance schedule",
+      "Property pickup rules"
+    ]
+  },
+  "minnesota/wilkin-county": {
+    "reachability": [
+      {
+        "url": "https://wilkincounty.gov/countyjail",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://wilkincounty.gov/index.asp?SEC=C191A376-6F7C-4F43-B862-2E9E73F48ABC",
+        "status": "ok",
+        "note": "Jail sub-page 'Inmate Contact, Funds, Visiting, and Property Info' - covers the mail, phone, money and property topics the published entry says are not posted"
+      },
+      {
+        "url": "https://wilkincounty.gov/index.asp?SEC=7595339F-951E-4553-A234-ADF4FB7E6A0A",
+        "status": "ok",
+        "note": "Jail Fees page"
+      },
+      {
+        "url": "https://wilkincounty.gov/index.asp?SEC=327CD54F-6050-413D-AA5B-BAB59F1BD2B8",
+        "status": "ok",
+        "note": "Jail Programs page"
+      },
+      {
+        "url": "https://mn.gov/doc/assets/Wilkin%20County%20Jail%202024_tcm1089-640756.pdf",
+        "status": "ok",
+        "note": "DOC inspection report PDF"
+      },
+      {
+        "url": "https://mn.gov/law-library/research-links/legal-referrals/wilkin.jsp",
+        "status": "blocked",
+        "note": "mn.gov HTML pages redirected to a bot-validation page; this URL not separately retried"
+      }
+    ],
+    "contradictions": [
+      {
+        "published": "The jail page does not post mail rules. Call 218-643-1205 before sending anything to an inmate at 515 Dacotah Ave",
+        "official": "A jail sub-page linked from the Jail page ('Inmate Contact, Funds, Visiting, and Property Info') does post them: address mail to the inmate's full name, C/O Wilkin County Jail, 515 Dacotah Ave, Breckenridge, MN; U.S. mail only, return address required, all mail searched; soft-cover books only direct from a known retailer and subject to staff approval; no clippings, Polaroids or inappropriate material; scented mail or envelopes with markings/stickers are held in property until release.",
+        "url": "https://wilkincounty.gov/index.asp?SEC=C191A376-6F7C-4F43-B862-2E9E73F48ABC",
+        "level": "D"
+      },
+      {
+        "published": "Money and commissary: The jail page links Inmate Canteen, the same service used for visits. Call the jail at 218-643-1205 with questions about an inmate's account.",
+        "official": "The same sub-page gives the deposit rules: online at inmatecanteen.com or at the Turnkey kiosk in the jail's public hallway; $2.00 per cash transaction and 10% per credit card transaction at the kiosk; checks not accepted; money orders may be mailed; deposits first pay any fees the inmate owes.",
+        "url": "https://wilkincounty.gov/index.asp?SEC=C191A376-6F7C-4F43-B862-2E9E73F48ABC",
+        "level": "D"
+      }
+    ],
+    "confirmedCount": 8,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The county describes the jail as a 17,000-square-foot facility completed in August 2006 with a rated capacity of 21 beds, housing minimum, medium and maximum-security men and women and licensed by the Minnesota Department of Corrections. It also houses inmates under agreements with Ransom County and Richland County, North Dakota, and the U.S. Marshals Service.",
+        "sourceLabel": "Wilkin County: Wilkin County Jail",
+        "url": "https://wilkincounty.gov/countyjail",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Minnesota Department of Corrections inspected the Wilkin County Jail (515 Dacotah Avenue, Breckenridge) from 07/25/2024 to 08/01/2024 (biennial inspection). Facility type: Jail; approved capacity 21 secure coed beds, operational capacity 80% (16.8 beds). Mandatory-rule compliance 97.62% (3 of 126 not in compliance), essential 98.96%. Authority to operate runs 10/01/2024 to 09/30/2026; the jail was moved to biennial inspections and may hold a delinquent juvenile up to 24 hours excluding weekends and holidays.",
+        "sourceLabel": "Minnesota Department of Corrections: Wilkin County Jail Facility Inspection Report 2024",
+        "url": "https://mn.gov/doc/assets/Wilkin%20County%20Jail%202024_tcm1089-640756.pdf",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "fees",
+        "fact": "Jail fees: booking fee $25.00; pay for stay $45 per day for in-county inmates and $100 per day for out-of-county; work release $45 per day in-county and $100 per day out-of-county; work release UA $15; public fingerprinting $20. Inmate medical fees are billed under Minn. Stat. 641.12 and 641.15.",
+        "sourceLabel": "Wilkin County: Jail Fees",
+        "url": "https://wilkincounty.gov/index.asp?SEC=7595339F-951E-4553-A234-ADF4FB7E6A0A",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "mail",
+        "fact": "Mail: inmate's full name, C/O Wilkin County Jail, 515 Dacotah Ave, Breckenridge, MN. U.S. mail only, with a return address; all mail is searched. Soft-cover books may come directly from a known retailer if staff approve the content. Clippings, Polaroids and inappropriate material are not allowed; scented mail or envelopes with markings or stickers are held in the inmate's property until release.",
+        "sourceLabel": "Wilkin County: Inmate Contact, Funds, Visiting, and Property Info",
+        "url": "https://wilkincounty.gov/index.asp?SEC=C191A376-6F7C-4F43-B862-2E9E73F48ABC",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "money",
+        "fact": "Deposit online at inmatecanteen.com or at the Turnkey kiosk in the public hallway of the jail. The kiosk charges $2.00 per cash transaction and 10% per credit card transaction. Checks are not accepted; money orders may be mailed (the jail is not responsible for mailed cash). Deposits first go toward any fees the inmate owes.",
+        "sourceLabel": "Wilkin County: Inmate Contact, Funds, Visiting, and Property Info",
+        "url": "https://wilkincounty.gov/index.asp?SEC=C191A376-6F7C-4F43-B862-2E9E73F48ABC",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "phone",
+        "fact": "Turnkey Corrections provides phone, text and video visiting; buy phone time from Turnkey at 667-265-8182 and set up collect calls at inmatecanteen.com. Each inmate gets one free call at booking and a tablet for texting through Inmate Canteen. Calls are generally allowed 7:00 a.m. to 10:30 p.m. daily. To block unwanted calls, call the jail at 218-643-1205. Calls, mail, texts and video visits are recorded.",
+        "sourceLabel": "Wilkin County: Inmate Contact, Funds, Visiting, and Property Info",
+        "url": "https://wilkincounty.gov/index.asp?SEC=C191A376-6F7C-4F43-B862-2E9E73F48ABC",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "property",
+        "fact": "Items that can be dropped off: prescription eyeglasses (no sunglasses), prescription medication in the original labeled pharmacy bottle (no pill boxes or liquids), up to 3 sets of work release clothing, up to 2 sets of jury trial clothing, photo ID, and medical equipment such as wheelchairs, prosthetics, dentures, nebulizers and CPAP machines. Property left after release is held 90 days and then destroyed.",
+        "sourceLabel": "Wilkin County: Inmate Contact, Funds, Visiting, and Property Info",
+        "url": "https://wilkincounty.gov/index.asp?SEC=C191A376-6F7C-4F43-B862-2E9E73F48ABC",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "programs",
+        "fact": "Work Release/Huber: sentenced people with court-authorized work, school or treatment release should report to the jail directly after court or call the jail for paperwork at least 48 hours ahead to avoid delays. The Sentence to Service/Community Service (STSCS) program lets people sentenced to jail work down pay-to-stay charges and community service hours; it requires an application and a UA drug screen. Contact for both: 218-643-1205.",
+        "sourceLabel": "Wilkin County: Jail Programs",
+        "url": "https://wilkincounty.gov/index.asp?SEC=327CD54F-6050-413D-AA5B-BAB59F1BD2B8",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "programs",
+        "fact": "The I.G.N.I.T.E program offers education, career exploration and job information for inmates, and the jail's Behavioral Health Unit, run with Freedom Behavioral Health, Inc., offers therapy, screening, medication recommendations and discharge planning.",
+        "sourceLabel": "Wilkin County: Jail Programs",
+        "url": "https://wilkincounty.gov/index.asp?SEC=327CD54F-6050-413D-AA5B-BAB59F1BD2B8",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "contact",
+        "fact": "Jail fax: 218-643-9115. Wilkin County Courthouse: 300 South 5th Street, Breckenridge, MN 56520, 218-643-7100. Public fingerprinting at the jail is Monday through Friday 8:00-12:00 and 1:00-4:00 for $20.00 in exact cash; call the jail 24 to 48 hours ahead.",
+        "sourceLabel": "Wilkin County: Wilkin County Jail",
+        "url": "https://wilkincounty.gov/countyjail",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": [
+      "How and where bail is posted (no jail page covers it)",
+      "Inmate voicemail line number (the county page has a blank where the number should be)",
+      "Public defender office",
+      "Court Administration hours and first-appearance schedule",
+      "Fee for online deposits"
+    ]
+  },
+  "minnesota/redwood-county": {
+    "reachability": [
+      {
+        "url": "https://redwoodcounty-mn.gov/departments/sheriffs-office/",
+        "status": "blocked",
+        "note": "HTTP 403"
+      },
+      {
+        "url": "https://redwoodcounty-mn.gov/departments/sheriffs-office/in-custody/",
+        "status": "blocked",
+        "note": "HTTP 403"
+      },
+      {
+        "url": "https://redwoodcounty-mn.gov/departments/court-administrator/",
+        "status": "blocked",
+        "note": "HTTP 403"
+      },
+      {
+        "url": "https://mn.gov/doc/assets/Redwood%20County%20Jail%202024_tcm1089-663334.pdf",
+        "status": "ok",
+        "note": "DOC inspection report PDF"
+      }
+    ],
+    "contradictions": [],
+    "confirmedCount": 2,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Minnesota Department of Corrections inspected the Redwood County Jail (303 E Third Street, PO Box 47, Redwood Falls) on 12/13/2024 (biennial inspection). Facility type: Jail; approved capacity 21 secure coed beds (effective 10/1/2002), operational capacity 80% (16.8 beds). Mandatory-rule compliance 99.21% (1 of 126 not in compliance), essential 100%. Authority to operate runs 02/01/2025 to 01/31/2027; the jail remains on biennial inspections and may hold a delinquent juvenile up to 24 hours excluding weekends and holidays.",
+        "sourceLabel": "Minnesota Department of Corrections: Redwood County Jail Facility Inspection Report 2024",
+        "url": "https://mn.gov/doc/assets/Redwood%20County%20Jail%202024_tcm1089-663334.pdf",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "mail",
+        "fact": "The DOC inspection report lists the jail's address as 303 E Third Street, PO Box 47, Redwood Falls, MN 56283, which matches the P.O. Box the published entry gives for the Sheriff's Office.",
+        "sourceLabel": "Minnesota Department of Corrections: Redwood County Jail Facility Inspection Report 2024",
+        "url": "https://mn.gov/doc/assets/Redwood%20County%20Jail%202024_tcm1089-663334.pdf",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": [
+      "All county-site topics: the whole redwoodcounty-mn.gov site returned 403, so published text could not be re-verified",
+      "How bail is paid",
+      "How to address inmate mail (confirmed only that the jail's official address includes PO Box 47)",
+      "Public defender office",
+      "Court Administration hours"
+    ]
+  },
+  "minnesota/watonwan-county": {
+    "reachability": [
+      {
+        "url": "https://www.watonwancountymn.gov/204/The-County-Jail",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.watonwancountymn.gov/342/Inmate-Visitation",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.watonwancountymn.gov/DocumentCenter/View/6439",
+        "status": "ok",
+        "note": "PDF opened; local text extraction recovered the kiosk/JailATM, no-checks, message-system, commissary, iPod and mail-address text but not the fee amounts or the last digits of the message line, so the $3.25 / 10 percent fees and 507-229-0122 were not re-verified"
+      },
+      {
+        "url": "https://www.watonwancountymn.gov/138/Court-Administration",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.watonwancountymn.gov/142/Criminal-Traffic-Division",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.watonwancountymn.gov/Faq.aspx?TID=17",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.watonwancountymn.gov/200/Sheriff",
+        "status": "ok",
+        "note": ""
+      },
+      {
+        "url": "https://www.watonwancountymn.gov/DocumentCenter/View/4446/Work-Release-Packet",
+        "status": "ok",
+        "note": "Scanned-image PDF; text not readable"
+      },
+      {
+        "url": "https://mn.gov/doc/assets/Watonwan%20County%20Jail%202024_tcm1089-614939.pdf",
+        "status": "ok",
+        "note": "DOC inspection report PDF"
+      }
+    ],
+    "contradictions": [
+      {
+        "published": "Visiting hours are Tuesday and Thursday from 6:30 to 8:30 p.m.",
+        "official": "The Inmate Visitation page lists Tuesday and Thursday 6:30 to 8:30 p.m. and also weekend hours: Saturday 2 to 4 p.m. (plus a second Saturday block shown as 6:30 to 8 p.m.) and Sunday 2 to 4 p.m. The published text and FAQ omit the Saturday and Sunday hours.",
+        "url": "https://www.watonwancountymn.gov/342/Inmate-Visitation",
+        "level": "D"
+      },
+      {
+        "published": "address: 710 2nd Avenue S, St. James, MN 56081",
+        "official": "The County Jail page gives the jail's physical address as '715 Third Avenue S, Watonwan County Courthouse, St. James, MN 56081' (mailing: P.O. Box 168), and the Minnesota DOC inspection report lists the jail at '715 Third Avenue S, PO BOX 168, St. James, MN 56081'. 710 2nd Avenue S is the courthouse address used by the Sheriff's Office and Court Administration pages.",
+        "url": "https://www.watonwancountymn.gov/204/The-County-Jail",
+        "level": "D"
+      }
+    ],
+    "confirmedCount": 17,
+    "newFacts": [
+      {
+        "topic": "capacity-inspection",
+        "fact": "The Minnesota Department of Corrections classifies the Watonwan County Jail (715 Third Avenue S, St. James) as a '90 Day Lockup' with an approved capacity of 20 secure coed beds and an operational capacity of 80% (16 beds). It was inspected on 02/28/2024 (biennial): mandatory-rule compliance 98.43% (2 of 127 not in compliance), essential 98%. Authority to operate ran 04/01/2024 to 03/31/2026 on biennial status; it may hold a delinquent juvenile up to 24 hours excluding weekends and holidays.",
+        "sourceLabel": "Minnesota Department of Corrections: Watonwan County Jail Facility Inspection Report 2024",
+        "url": "https://mn.gov/doc/assets/Watonwan%20County%20Jail%202024_tcm1089-614939.pdf",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "visiting",
+        "fact": "Weekend visiting: Saturday 2 to 4 p.m. and Sunday 2 to 4 p.m. (the page also shows a Saturday block of 6:30 to 8 p.m.). Inmates are allowed 2 visits per visiting session. The inmate submits a visitor list (full name, address, relationship, ages of children under 18) and may change it only on the 1st and 3rd Monday of each month. Inmates in disciplinary lockdown lose visits except with attorneys.",
+        "sourceLabel": "Watonwan County: Inmate Visitation",
+        "url": "https://www.watonwancountymn.gov/342/Inmate-Visitation",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "contact",
+        "fact": "Jail administrative office hours are Monday through Friday, 7:00 a.m. to 3:00 p.m.; jail fax 507-942-1006; the jail's mailing address is P.O. Box 168, St. James, MN 56081. The Sheriff's Office administrative hours are Monday through Friday 7:55 a.m. to 2:55 p.m.; civil papers and data requests must be brought in person during those hours.",
+        "sourceLabel": "Watonwan County: The County Jail / Sheriff",
+        "url": "https://www.watonwancountymn.gov/204/The-County-Jail",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "bond",
+        "fact": "The court's FAQ says a person with a warrant can post bail at a local law enforcement agency or at the Watonwan County Sheriff's Department and receive a new court date there, or turn themselves in and wait to be brought before the judge. Court staff will not say by phone whether someone else has a warrant; a public terminal at the courthouse can be used to check.",
+        "sourceLabel": "Watonwan County Court Administration: Criminal/Traffic Division FAQs",
+        "url": "https://www.watonwancountymn.gov/Faq.aspx?TID=17",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "court",
+        "fact": "Court Administration (Criminal and Civil Divisions) is at the Watonwan County Courthouse, 710 2nd Avenue S, St. James, MN 56081 (mail: P.O. Box 518), phone 507-621-6005; courthouse hours are Monday through Friday 8:00 a.m. to 4:30 p.m. Traffic citations are paid through the Minnesota Court Payment Center, 651-281-3219 or 800-657-3611.",
+        "sourceLabel": "Watonwan County: Court Administration",
+        "url": "https://www.watonwancountymn.gov/138/Court-Administration",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "court",
+        "fact": "A court date is assigned by the officer who issues the citation or set at the first court appearance. Court Administration can postpone an arraignment, Rule 5 or Rule 8 hearing once, for one week; further changes need the prosecutor's agreement and court approval, requested in writing. Arraignments can be postponed 30 days to allow time to pay a fine. Copies of filed documents cost $8 each and certified copies $14 each.",
+        "sourceLabel": "Watonwan County Court Administration: Criminal/Traffic Division FAQs",
+        "url": "https://www.watonwancountymn.gov/Faq.aspx?TID=17",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "phone",
+        "fact": "iPods can be given to an inmate after booking once a user agreement is signed; family can put money on an inmate's iPod to text them, and those messages are not confidential. Inmates can buy phone cards at the kiosks in their cell or on their iPod, and buy stamps and envelopes through commissary.",
+        "sourceLabel": "Watonwan County Jail: Inmate Funds/Telephones/Commissary/iPods/Inmate Mail (PDF)",
+        "url": "https://www.watonwancountymn.gov/DocumentCenter/View/6439",
+        "level": "D",
+        "readOn": "2027-01-02"
+      },
+      {
+        "topic": "programs",
+        "fact": "The jail page links a Work Release Packet (scanned PDF) and a Spanish-language visiting hours page (Horas de visita), and civil fingerprint information in English and Spanish.",
+        "sourceLabel": "Watonwan County: The County Jail",
+        "url": "https://www.watonwancountymn.gov/204/The-County-Jail",
+        "level": "D",
+        "readOn": "2027-01-02"
+      }
+    ],
+    "notFound": [
+      "Bail payment forms and hours at the Sheriff's Office",
+      "Work release terms and fees (packet is a scanned image)",
+      "Public defender office",
+      "First-appearance schedule",
+      "Property and release rules",
+      "A 2026 DOC inspection report (none indexed)"
+    ]
+  }
+}

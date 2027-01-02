@@ -174,3 +174,32 @@ Not done, and why:
 - Nine older charge guides were not re-researched.
 - The review fixes to the guides have not had a second independent reading.
 - Core Web Vitals were not measured.
+
+## Round 2 (started 2027-01-02, interrupted by a usage limit)
+
+Done and merged to main (not deployed): #327 Next.js 16.4.2 to 16.4.6 (seven advisories fixed in
+16.4.5); #328 contact address written between Cloudflare `email_off` comments.
+
+In `research/round-2/` (raw, not yet applied to any page):
+
+- `bNN.out.json`: county research per batch. b01, b04, b05 finished; b02, b03 may be partial; b06 to
+  b11 were still running when work stopped.
+- `fresh-review.json`: independent cold review of the 13 guides and policy pages, 69 findings, none
+  applied yet. Verdicts: hold jail-holds-and-detainers; fix bail-vs-bond (bondsman fee is not
+  refundable bail); editorial policy and methodology must say plainly that no person reviewed the
+  text; only the mail guide passed as written.
+- `WRITER.md`, `apply.mts`: how verified county facts become edits (`bNN.apply.json`) and how they
+  are applied to `county-guides.ts`. No apply file had been produced yet.
+- `lighthouse-summary.txt`: home mobile performance 61 (LCP 8.4 s, text paragraph, render delay with
+  AdSense and GTM scripts loading); guides 99 to 100; accessibility 100 and SEO 100 on pages run;
+  one accessibility note (footer brand link label) and third-party cookie notes from AdSense.
+- 18 links in a real browser from Turkey: opened: coms.doc.state.mn.us, drc.ohio.gov (3), fcc.gov
+  (redirects to /consumers/guides/incarcerated-peoples-communications-services; page last updated
+  September 12, 2024 and shows the older interim caps), dccourts.gov (redirects to
+  /superior-court/superior-court-case-search), tn.gov foil. Refused or no answer: courts.mo.gov,
+  casesearch.kscourts.gov, ag.ks.gov, nccourts.gov, web.mo.gov (403), scvine.sc.gov (certificate),
+  revisor.mo.gov, ilga.gov (2), arkleg.state.ar.us, websrv.myfloridacounty.com (no answer).
+
+Still to do: apply county facts after second reading; the 89 shared sentences; apply and re-check
+the fresh review; charge guide audit; update the six reports; page-count explanation (259 crawled,
+256 answered; "about 215 improved" was a loose count).
