@@ -1488,7 +1488,7 @@ const courts: Readonly<Record<string, CountyCourtProfile>> = {
         office: "Circuit Clerk",
         address: "102 E. Broadway Street, Room 14, Bolivar, MO 65613",
         phone: "417-326-4912",
-        hours: "8 a.m. to 4:45 p.m. Monday through Friday, excluding state holidays",
+        hours: "8 a.m. to 4 p.m. Monday through Friday, excluding state holidays",
         sourceLabel: "Missouri Courts, Find a Court: Polk County",
         sourceUrl:
           "https://www.courts.mo.gov/mcw/findacourt/getCountyCourtData.htm?searchCourtDropDownFooter=Polk"

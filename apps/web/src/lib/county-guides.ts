@@ -2576,7 +2576,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "113 East Jefferson, Bolivar, MO 65613",
     phone: "417-777-9020",
     operatedBy: "Polk County Sheriff's Office",
-    reviewedAt: "November 2, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Polk County Sheriff's Office runs the county jail in Bolivar. The Sheriff's Office answers around the clock at 417-777-9020, and administrative hours are 8 a.m. to 4 p.m. on weekdays.",
     contactSourceLabel: "Official corrections division page",
@@ -2635,7 +2635,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "1620 E. Main St., Warsaw, MO 65355",
     phone: "660-438-6135",
     operatedBy: "Benton County Sheriff's Office",
-    reviewedAt: "November 2, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Benton County Sheriff's Office runs the Benton County Detention Facility at 1620 E. Main St. in Warsaw. The detention facility answers at 660-438-6135; the Sheriff's Office line, 660-438-5252, is answered around the clock, and administrative hours are 8 a.m. to 5 p.m. on weekdays.",
     contactSourceLabel: "Official detention facility page",
@@ -2664,6 +2664,18 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's site does not explain how to post bond; call the detention facility at 660-438-6135. For court dates, contact the Benton County Circuit Court at 660-438-7712 or search Missouri Case.net.",
         sourceLabel: "Official detention facility page",
         sourceUrl: "https://www.bentoncountysheriffmo.org/detention-facility"
+      },
+      {
+        title: "Courthouse hours",
+        body: "The Benton County courthouse, 316 Van Buren in Warsaw, is open from 8:00 AM to 4:30 PM, Monday through Friday, and closes from noon to 1:00 PM for lunch. It is also closed on government holidays; the county posts the dates on its courthouse calendar.",
+        sourceLabel: "Benton County, MO: Frequently Asked Questions",
+        sourceUrl: "https://www.bentoncomo.com/faq.html"
+      },
+      {
+        title: "Victim advocate",
+        body: "Benton County has a Victim Advocate's Office at 310 Commercial, Ste. A, in Warsaw. Its phone is (660) 438-5209 and its cell line is (660) 317-8121. Mail goes to P.O. Box 937, Warsaw, MO 65355.",
+        sourceLabel: "Benton County, MO: Victim Advocate",
+        sourceUrl: "https://www.bentoncomo.com/offices/victimadvocate.html"
       }
     ],
     faq: [
@@ -5374,7 +5386,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       "Sheriff's Office: Fayette County Criminal Justice Center, 705 Justice Drive, Somerville, TN 38068",
     phone: "901-465-3456",
     operatedBy: "Fayette County Sheriff's Office",
-    reviewedAt: "December 9, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Fayette County Sheriff's Office runs the Fayette County Jail. The Sheriff's Office is at the Fayette County Criminal Justice Center, 705 Justice Drive, Somerville; its main line is 901-465-3456, and booking answers at 901-465-5247.",
     contactSourceLabel: "Official County Jail page",
@@ -5394,15 +5406,34 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Phone calls and tablets are set up at web.connectnetwork.com. Mail has been scanned since 2025: address it to Fayette County Jail, TN, the person's name and inmate ID, P.O. Box 247, Phoenix, MD 21131.",
+        body: "Phone calls and tablets are set up at web.connectnetwork.com. Mail has been scanned since 2025: address it to Fayette County Jail, TN, the person's name and inmate ID, P.O. Box 247, Phoenix, MD 21131. No physical mail, newspapers, books, or magazines are allowed, and inmates read their scanned mail on a ViaPath tablet.",
         sourceLabel: "Official County Jail page",
         sourceUrl: "https://fcsotn.org/county-jail"
       },
       {
         title: "Bail and court records",
-        body: "Bond is set throughout the day; people booked after 8 PM have bond set the next day. The jail portal shows the bond. Cash bonds up to a set limit can be paid at the lobby kiosk Monday through Friday, 8:30 AM to 4:30 PM.",
+        body: "Bond is set throughout the day; people booked after 8 PM have bond set the next day. The jail portal shows the bond. Cash bonds up to a set limit can be paid at the lobby kiosk Monday through Friday, 8:30 AM to 4:30 PM. The Sheriff's Office says to contact Booking to verify the correct amount before posting a bond. Bonding companies certified to post bonds at the Fayette County Detention Center are on a list that is available to inmates.",
         sourceLabel: "Official County Jail page",
         sourceUrl: "https://fcsotn.org/county-jail"
+      },
+      {
+        title: "Booking on a misdemeanor citation",
+        body: "Someone issued a misdemeanor citation who reports to the jail for booking must bring a $10 booking fee in cash, exact change only. A person without the fee is not processed and is turned away, and there is no ATM in the jail lobby or anywhere at the Criminal Justice Center. The Sheriff's Office asks people to call Booking before reporting. Government-issued photo identification and a copy of the citation are listed as optional.",
+        sourceLabel: "Fayette County Sheriff's Office: County Jail",
+        sourceUrl: "https://fcsotn.org/county-jail"
+      },
+      {
+        title: "What not to send to the Phoenix, MD address",
+        body: "The jail's mail notice limits the Phoenix, MD address to personal mail such as letters, pictures, and drawings. Checks, money orders, and attorney-client privileged mail must not be sent there; the notice says to follow the facility's own guidelines for those. Mail should carry the complete facility name and state with no abbreviations, the inmate's full name and identifier, and the sender's full name and physical address. Mail delivery problems go to TextBehind support at info@TextBehind.com.",
+        sourceLabel: "Fayette County Sheriff's Office: FCDC Inmate Mail Notice (PDF)",
+        sourceUrl:
+          "https://fcsotn.org/images/document/12959550/FCDC_Inmate_Mail_Notice_2Jan2025.pdf"
+      },
+      {
+        title: "Court clerk and online payments",
+        body: "Fayette County's Circuit & General Sessions Court page lists the General Sessions Court Clerk at 705 Justice Drive, Somerville, TN 38068, the same address as the Criminal Justice Center, phone 901-465-5205. The office is open Monday to Friday, 8:30 a.m. to 4:30 p.m. Court fines, fees, and costs can be paid online at courtfeepay.com by selecting Make a Payment, then choosing Tennessee and Fayette County. Court records can be searched by case or party name at fayette.tncrtinfo.com.",
+        sourceLabel: "Fayette County, Tennessee: Circuit & General Sessions Court",
+        sourceUrl: "https://fayettetn.us/departments/circuit-general-sessions-court/"
       }
     ],
     faq: [
@@ -6285,9 +6316,9 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "1525 Missouri Drive, Mt. Vernon, MO 65712",
     phone: "417-466-2131",
     operatedBy: "Lawrence County Sheriff's Office",
-    reviewedAt: "November 4, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
-      "The Lawrence County Sheriff's Office runs the county jail in Mt. Vernon. Everyone arrested in the county is booked there except on Aurora and Monett city charges. It holds men and women awaiting trial, serving sentences, or waiting for transfer to the Missouri Department of Corrections. The office answers at 417-466-2131 around the clock.",
+      "The Lawrence County Sheriff's Office runs the county jail in Mt. Vernon. The jail is inside the Law Enforcement Center at 1525 Missouri Drive, which the Sheriff's Office has occupied since December 2024 and which replaced the jail built in 1986. Everyone arrested in the county is booked there except on Aurora and Monett city charges. It holds men and women awaiting trial, serving sentences, or waiting for transfer to the Missouri Department of Corrections. The office answers at 417-466-2131 around the clock.",
     contactSourceLabel: "Official jail division page",
     contactSourceUrl: "https://www.lawrencecosheriff.com/jail-division",
     sections: [
@@ -6459,7 +6490,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "400 East Main Street, Savannah, MO 64485",
     phone: "816-324-4114",
     operatedBy: "Andrew County Sheriff's Office",
-    reviewedAt: "November 10, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Andrew County Sheriff's Office runs an 84-bed jail at 400 East Main Street in Savannah, open 24 hours a day. Besides Andrew County inmates, it holds people for nearby cities and counties, including Holt, Clinton, and Jackson counties in Missouri and Wyandotte County, Kansas. The jail administrator answers at 816-324-4114.",
     contactSourceLabel: "Official jail page",
@@ -6488,6 +6519,12 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The jail page lists local bonding agents for Andrew and Buchanan counties, and a full list of qualified bonding agents is available from the Office of State Courts Administrator in Jefferson City.",
         sourceLabel: "Official jail page",
         sourceUrl: "https://www.andrewcountysheriff.org/jail"
+      },
+      {
+        title: "Court days",
+        body: "The Andrew County Associate Division calls its criminal and traffic docket every Tuesday. Its civil docket is called every Monday and Friday, and municipal court for the City of Savannah and Country Club Village is held every first Tuesday of the month. The county's Circuit Court page gives this as a standing schedule and does not tie it to a year. Court clerks are on the 2nd floor of the Andrew County Court House, 411 Court St. in Savannah. The building is open 8 AM to 4:20 PM, and the county notes that individual offices have differing hours.",
+        sourceLabel: "Andrew County MO: Andrew County Circuit Court",
+        sourceUrl: "https://andrewcounty.org/offices/circuit-court/"
       }
     ],
     faq: [
@@ -6517,7 +6554,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "Sheriff's Office: 1201 State Road O, Fulton, MO 65251",
     phone: "573-642-7291",
     operatedBy: "Callaway County Sheriff's Office",
-    reviewedAt: "November 15, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Callaway County Sheriff's Office in Fulton runs the county jail and publishes a current inmate roster. The Sheriff's Office answers 573-642-7291 around the clock; its administrative office is open 8:00 a.m. to 5:00 p.m.",
     contactSourceLabel: "Official Sheriff's Office contact",
@@ -6546,6 +6583,12 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Inmates allowed a cash or surety bond can call a bonding agent of their choice collect; jail staff cannot recommend one. Cash bonds must be cash or a certified bank check, and the jail does not take cards. On 13th Circuit Court charges, the bonding agent must be one approved by that court.",
         sourceLabel: "Official bonding page",
         sourceUrl: "https://www.callawaysheriff.org/inmate-bonding"
+      },
+      {
+        title: "Public defender and finding a courtroom",
+        body: "Callaway County's FAQ page places the Public Defender's Office at 2800 Cardinal Dr, Fulton, MO 65251, phone 573-592-4155. On the day of court, lists are posted on the courtroom doors. Someone whose name is not on a list should go to the Circuit Clerk's Office in the Justice Center, 5 E. 2nd Street, Fulton; for details of an earlier court date the page gives 573-642-0780.",
+        sourceLabel: "Callaway County, Missouri: County FAQ",
+        sourceUrl: "https://callawaycounty.org/county-faq/"
       }
     ],
     faq: [
@@ -6576,7 +6619,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "Sheriff's Office: 1915 W. Arrow St., Marshall, MO 65340",
     phone: "660-886-5512",
     operatedBy: "Saline County Sheriff's Office",
-    reviewedAt: "November 15, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Saline County Sheriff's Office in Marshall runs the county jail, which has eight men's pods, one women's pod, and three holding cells. The Sheriff's Office answers 660-886-5512 around the clock.",
     contactSourceLabel: "Official jail page",
@@ -6605,6 +6648,14 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Bonds are taken 24 hours a day, 7 days a week. Cash bonds must be the exact amount in cash, with a valid ID; cards and checks are not accepted. Bondsmen must be approved by the Saline County Court, and the list of approved bondsmen is kept at the Sheriff's front window.",
         sourceLabel: "Official jail page",
         sourceUrl: "https://www.salinecountysheriff.com/jail"
+      },
+      {
+        title: "Bond money and criminal court days",
+        body: "The 15th Judicial Circuit's local court rules, effective January 1, 2024, allow a bond to be posted with the clerk of the court or with the local sheriff, in the form of payment approved by the office that receives it. All bond money is treated as the defendant's funds, and the receipt is issued in the defendant's name. When the case is disposed of, the clerk first deducts and keeps any unpaid fines and costs, then refunds the balance to the defendant or to a payee the defendant designates. Criminal law days for Saline County (Division IV) are the 2nd and 4th Monday of the month unless the Circuit Judge designates other days. Arraignments, pleas, sentencings, and probation-revocation hearings can be set on law days.",
+        sourceLabel:
+          "15th Judicial Circuit: Local Court Rules (posted by the Saline County Circuit Clerk), Rules 2.3, 2.4 and 67.1",
+        sourceUrl:
+          "https://www.salinecountymo.gov/_files/ugd/7b400b_a954ff8c48c54fb3be52a444355294b1.pdf"
       }
     ],
     faq: [
@@ -6634,7 +6685,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "Sheriff's Office: 216 North Missouri, Jackson, MO 63755",
     phone: "573-243-3551",
     operatedBy: "Cape Girardeau County Sheriff's Office",
-    reviewedAt: "November 17, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Cape Girardeau County Sheriff's Office in Jackson runs the county jail. The Jail Division answers at 573-243-3551 (option 1) and by email at contactjail@capecountysheriff.org; the Sheriff's Office line is answered 24 hours a day.",
     contactSourceLabel: "Official jail information page",
@@ -6663,6 +6714,18 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's jail page does not explain how to post bond. Call the Jail Division at 573-243-3551 (option 1).",
         sourceLabel: "Official jail information page",
         sourceUrl: "https://www.capecountysheriff.org/inmate-facility-information"
+      },
+      {
+        title: "Circuit Clerk phone lines",
+        body: "The Circuit Clerk's office is in Suite 129 of the Cape Girardeau County Courthouse, 203 N High in Jackson, and answers on separate lines by case type. Criminal Divisions I & II are at (573) 243-1755, Misdemeanors/Traffic at (573) 243-8446, and the Civil Division at (573) 335-8253.",
+        sourceLabel: "Cape Girardeau County: Circuit Clerk",
+        sourceUrl: "https://www.capecounty.us/circuit-clerk/"
+      },
+      {
+        title: "Public defender",
+        body: "The county's FAQ page says the Public Defender can be reached by calling 243-3949. The page prints its local numbers without an area code, and the number is given here as printed. For which courtroom a case is in, the same page sends callers to the Circuit Clerk's Office at 243-8446.",
+        sourceLabel: "Cape Girardeau County: Frequently Asked Questions (FAQ)",
+        sourceUrl: "https://www.capecounty.us/faq"
       }
     ],
     faq: [
@@ -6693,7 +6756,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "280 W. Main Street, Kingston, MO 64650",
     phone: "816-586-5245",
     operatedBy: "Caldwell County Sheriff's Department",
-    reviewedAt: "November 20, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Caldwell County Sheriff's Department runs the 178-bed Caldwell County Detention Center in Kingston, opened in 2004 for people held before trial and short sentences. It holds men and women from Caldwell County, other local counties, and the U.S. Marshals Service.",
     contactSourceLabel: "Official Detention Center page",
@@ -6719,9 +6782,27 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Cash bonds can be posted at the Detention Center or through its lobby kiosk, open 24 hours (cash, credit, or debit). For bond information call 816-586-5245 or check the case on courts.mo.gov.",
+        body: "Cash bonds can be posted at the Detention Center or through its lobby kiosk, open 24 hours (cash, credit, or debit). For bond information call 816-586-5245 or check the case on courts.mo.gov. The search linked from the Sheriff's bonds page is for people held on Caldwell County charges. To find out whether someone is held at the Detention Center on another county's charges or on federal charges, the page says to contact the detention center at (816) 586-5245.",
         sourceLabel: "Official bonds page",
         sourceUrl: "https://www.caldwellcosdmo.gov/bonds"
+      },
+      {
+        title: "Board bills after release",
+        body: "People jailed on Caldwell County charges are billed for the cost of their imprisonment, including medical and prescription fees; the Sheriff's Department cites RSMo 221.070 and RSMo 221.120. After release the person is expected to contact the Sheriff's Department immediately to get the bill and arrange payment. An unpaid debt may be forwarded to the courts for judgment or to a collection agency. Bills can be paid in person at the Sheriff's office, 54 N. Franklin Street, Kingston, Monday through Friday, 8:00 am to 4:00 pm, with cash, a cashier's check, or a money order. Payments by mail must be a cashier's check or money order made out to the Caldwell County Sheriff's Department, PO Box 158, Kingston, MO 64650. Do not mail cash, and personal checks are not accepted. Board bill questions go to the Office Administrator at (816) 586-2681.",
+        sourceLabel: "Caldwell County Sheriff's Department: Board Bill Services",
+        sourceUrl: "https://www.caldwellcosdmo.gov/board-bill-services"
+      },
+      {
+        title: "Getting property back",
+        body: "Clothing and other personal property that was on a person at arrest, and is not part of a criminal investigation, is turned over to the jail; ask the Detention Center about it at (816) 586-5245. Property classified as evidence stays with the Sheriff's Department until the case has been adjudicated and all court proceedings are complete, or the statute of limitations has expired. The Property & Evidence Officer then sends the owner on file a Property / Evidence Return letter. The owner calls the officer at (816) 586-2681 for an appointment and brings a valid state ID and the letter; some items also need proof of ownership. Medications, tobacco, food, and beverages are not returned, and unclaimed property can be forfeited or disposed of after 30 days.",
+        sourceLabel: "Caldwell County Sheriff's Department: Property & Evidence",
+        sourceUrl: "https://www.caldwellcosdmo.gov/property-evidence"
+      },
+      {
+        title: "Victim's Advocate",
+        body: "The Caldwell County Victim's Advocate works from the 2nd floor of the Caldwell County Courthouse, 49 East Main Street, Kingston, and answers at (816) 586-2142. Office hours are Monday through Friday, 8 am to 12 pm and 1 pm to 4:30 pm. The office helps people who have been physically abused or stalked complete Order of Protection applications, gives victims information and support through the court process, and acts as a liaison with the Prosecutor's office. An advocate can go to court with a victim but cannot give legal advice.",
+        sourceLabel: "Caldwell County Sheriff's Department: Victim's Advocate",
+        sourceUrl: "https://www.caldwellcosdmo.gov/victims-advocate"
       }
     ],
     faq: [
@@ -6744,6 +6825,11 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         question: "What is the Caldwell County Detention Center phone number?",
         answer:
           "The Detention Center is at 816-586-5245. Use it for bond information, and before planning a visit or sending mail, because the Sheriff's site has not published visiting or mail rules. Questions about inmate banking can go to Stellar Services at (870) 627-5476."
+      },
+      {
+        question: "Will the Caldwell County Sheriff's Department call me to collect a payment?",
+        answer:
+          "No. The Sheriff's Department says no member of the department will ever contact you by phone to ask for payment information. Many fines and court costs can be paid online through Missouri Courts at courts.mo.gov, where paying by credit or debit card adds a convenience fee based on the amount."
       }
     ]
   },
@@ -6752,7 +6838,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "212 Third Street, Steelville, MO 65565",
     phone: "573-775-2825",
     operatedBy: "Crawford County Sheriff's Office",
-    reviewedAt: "November 1, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Crawford County Sheriff's Office runs the Crawford County Detention Center in Steelville, which holds up to 126 people, including state, city, and federal pretrial detainees. The Sheriff's Office answers at 573-775-2825 around the clock; office hours are 8 a.m. to 4 p.m. on weekdays.",
     contactSourceLabel: "Official contact page",
@@ -6781,6 +6867,12 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Bond can be posted 24 hours a day, and every bond condition, including a working GPS monitor, must be met before release. Cash-only bonds take cash or a cashier's check, never a personal check; surety bonds need a professional bond agent. Bonds for people in custody can also be paid online at allpaid.com with the case number and bond amount, for a service fee, and every bond carries a $10 fee.",
         sourceLabel: "Official jail division page",
         sourceUrl: "https://www.crawfordcountyso.org/jail-division"
+      },
+      {
+        title: "Paying court costs",
+        body: "Crawford County court balances can be checked and paid through the PayByWeb feature in Case.net, where the county falls under the 42nd Circuit. The Circuit Clerk's site lists a .50 flat fee for an electronic check there; debit and credit card transactions start at $1.25 for transactions up to $50.00, and transactions over $100.00 have a fee of 2.35%. The court also takes debit and credit cards directly, by phone with a card in the caller's own name or at missouripayments.com. On those payments the processor charges a convenience fee of $2.00 up to $50.00 and 4% of the payment above $50.00. The case number is required so the payment is applied to the right fees.",
+        sourceLabel: "Crawford County Circuit Clerk: home page",
+        sourceUrl: "https://crawfordcountymocircuitclerk.com/"
       }
     ],
     faq: [
@@ -6803,6 +6895,11 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         question: "How do I post bond in Crawford County?",
         answer:
           "Bond can be posted around the clock with cash or a cashier's check, through a bond agent, or online at allpaid.com with the case number."
+      },
+      {
+        question: "Which building is Crawford County criminal court in?",
+        answer:
+          "The Circuit Clerk's site says the Criminal Division is in the annex that holds Associate Division III, at 111 Third Street in Steelville, next to the Crawford County Courthouse on its east side. The clerk describes it as the building with the green awning. The criminal line there is 573.775.2149."
       }
     ]
   },

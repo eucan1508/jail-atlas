@@ -1,0 +1,600 @@
+{
+ "missouri/crawford-county": {
+  "rereadPages": [
+   "https://crawfordcountymo.net/sheriff/",
+   "https://crawfordcountymocircuitclerk.com/",
+   "https://crawfordcountymocircuitclerk.com/general-information/"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Paying court costs",
+    "body": "Crawford County court balances can be checked and paid through the PayByWeb feature in Case.net, where the county falls under the 42nd Circuit. The Circuit Clerk's site lists a .50 flat fee for an electronic check there; debit and credit card transactions start at $1.25 for transactions up to $50.00, and transactions over $100.00 have a fee of 2.35%. The court also takes debit and credit cards directly, by phone with a card in the caller's own name or at www.missouripayments.com. On those payments the processor charges a convenience fee of $2.00 up to $50.00 and 4% of the payment above $50.00. The case number is required so the payment is applied to the right fees.",
+    "sourceLabel": "Crawford County Circuit Clerk: home page",
+    "sourceUrl": "https://crawfordcountymocircuitclerk.com/"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [
+   {
+    "question": "Which building is Crawford County criminal court in?",
+    "answer": "The Circuit Clerk's site says the Criminal Division is in the annex that holds Associate Division III, at 111 Third Street in Steelville, next to the Crawford County Courthouse on its east side. The clerk describes it as the building with the green awning. The criminal line there is 573.775.2149."
+   }
+  ],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Circuit court divisions, addresses, clerk phone lines and office hours",
+    "reason": "already published"
+   },
+   {
+    "fact": "County page's split of case types between Divisions I/II and III",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Prosecuting Attorney address and phone",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "Sheriff's Office phone: the guide publishes 573-775-2825 (phone field, overview). The county government's Sheriff page (https://crawfordcountymo.net/sheriff/, re-read 2027-01-02) prints 'P: (573) 775-2125'. Only this one official page disagrees and the Sheriff's own contact page timed out, so nothing was changed. Confirm by phone which number is current.",
+   "Public defender office for Crawford County: not found on any page that could be opened."
+  ]
+ },
+ "missouri/camden-county": {
+  "rereadPages": [
+   "https://camdencountymo.gov/departments/circuit-clerk/"
+  ],
+  "edits": [],
+  "addSections": [],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Circuit Clerk address and phone, criminal filings, Case.net",
+    "reason": "already published"
+   },
+   {
+    "fact": "Prosecuting Attorney contact and administration building hours",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Missouri State Public Defender office for this county (office-locator search snippet only; publicdefender.mo.gov timed out)",
+    "reason": "S only"
+   }
+  ],
+  "open": [
+   "county-courts.ts (cannot be edited in this format): the county's Circuit Clerk page prints the clerk's phone as '573-346-4440, EXT 3130'; the courts block has 573-346-4440 with no extension. Source: https://camdencountymo.gov/departments/circuit-clerk/",
+   "How and where bond is posted, and the inmate mailing address: the Sheriff's site timed out; ask on the corrections line."
+  ]
+ },
+ "missouri/polk-county": {
+  "rereadPages": [
+   "https://polkcountymo.gov/circuit-clerk/",
+   "http://www.polkcountymocourts.com/contact/",
+   "http://www.polkcountymocourts.com/judge-schedules/",
+   "http://www.polkcountymocourts.com/wp-content/uploads/2025/12/2026-Judge-Porter-Criminal-Days.pdf",
+   "http://www.polkcountymocourts.com/wp-content/uploads/2026/02/2026-Judge-Blosch-Criminal-Docket.pdf"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Criminal court days",
+    "body": "The Polk County court posts a calendar for each judge, one year at a time, on its Judge Schedules page. When the page was read on January 2, 2027 it carried only 2026 calendars, so the days below describe 2026 and may change for 2027. In 2026 Judge Porter's criminal dockets fell on Wednesdays, with pro se tickets at 9:00 am, the attorney docket at 10:00 am, and hearings and pleas at 1:30 pm. Judge Blosch's 2026 criminal docket was held one Thursday a month at 1:00 PM.",
+    "sourceLabel": "Polk County MO Courts: Judge Schedules",
+    "sourceUrl": "http://www.polkcountymocourts.com/judge-schedules/"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Circuit Clerk address, phone and fax",
+    "reason": "already published"
+   },
+   {
+    "fact": "Court email for traffic tickets or criminal matters (polk.criminal@courts.mo.gov)",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Names of the circuit and associate judges",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Order of Protection filing hours and after-hours route through the Sheriff's Department",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Prosecuting Attorney contact",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Missouri State Public Defender office for this county (office-locator search snippet only; publicdefender.mo.gov timed out)",
+    "reason": "S only"
+   }
+  ],
+  "open": [
+   "county-courts.ts correction to make by hand (this format cannot edit that file): Polk County Circuit Clerk hours are published as '8 a.m. to 4:45 p.m. Monday through Friday, excluding state holidays'. Two official pages re-read on 2027-01-02 both give 8:00 to 4:00: https://polkcountymo.gov/circuit-clerk/ ('Office Hours: Monday thru Friday, 8:00 am - 4:00 pm', 'observes state holidays') and http://www.polkcountymocourts.com/contact/ ('Monday - Friday 8:00 AM - 4:00 PM Closed on All State Holidays'). Change hours to '8 a.m. to 4 p.m. Monday through Friday, excluding state holidays' and cite https://polkcountymo.gov/circuit-clerk/. The 4:45 PM figure appears on the county page only as the cut-off for filing an Order of Protection.",
+   "2027 judge calendars were not posted on 2027-01-02; re-check http://www.polkcountymocourts.com/judge-schedules/ and update the 'Criminal court days' section when they are.",
+   "How to post bond and the inmate mailing address: the Sheriff's site timed out."
+  ]
+ },
+ "missouri/benton-county": {
+  "rereadPages": [
+   "https://www.bentoncomo.com/faq.html",
+   "https://www.bentoncomo.com/offices/victimadvocate.html"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Courthouse hours",
+    "body": "The Benton County courthouse, 316 Van Buren in Warsaw, is open from 8:00 AM to 4:30 PM, Monday through Friday, and closes from noon to 1:00 PM for lunch. It is also closed on government holidays; the county posts the dates on its courthouse calendar.",
+    "sourceLabel": "Benton County, MO: Frequently Asked Questions",
+    "sourceUrl": "https://www.bentoncomo.com/faq.html"
+   },
+   {
+    "title": "Victim advocate",
+    "body": "Benton County has a Victim Advocate's Office at 310 Commercial, Ste. A, in Warsaw. Its phone is (660) 438-5209 and its cell line is (660) 317-8121. Mail goes to P.O. Box 937, Warsaw, MO 65355.",
+    "sourceLabel": "Benton County, MO: Victim Advocate",
+    "sourceUrl": "https://www.bentoncomo.com/offices/victimadvocate.html"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Circuit Clerk mailing address and phone",
+    "reason": "already published"
+   },
+   {
+    "fact": "Prosecuting Attorney contact",
+    "reason": "not useful"
+   },
+   {
+    "fact": "County page's single contact for the Sheriff's Office and Jail",
+    "reason": "already published"
+   },
+   {
+    "fact": "Missouri State Public Defender office for this county (office-locator search snippet only; publicdefender.mo.gov timed out)",
+    "reason": "S only"
+   }
+  ],
+  "open": [
+   "county-courts.ts has no hours for the Benton County Circuit Clerk. The county FAQ gives courthouse hours only (8:00 AM to 4:30 PM, closed noon to 1:00 PM); confirm with the clerk at 660-438-7712 that the clerk's window keeps the same hours before filling that field.",
+   "How to post bond at the Benton County Detention Facility: the Sheriff's site timed out."
+  ]
+ },
+ "missouri/stone-county": {
+  "rereadPages": [],
+  "edits": [],
+  "addSections": [],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Circuit Clerk phone and floor from the county's Circuit Court page",
+    "reason": "S only"
+   },
+   {
+    "fact": "Missouri State Public Defender office for this county (office-locator search snippet only; publicdefender.mo.gov timed out)",
+    "reason": "S only"
+   }
+  ],
+  "open": [
+   "No official Stone County or Sheriff page answered, so nothing in this guide was re-checked. Visiting rules, bond steps and the published contact details should be confirmed by phone at 417-357-6652."
+  ]
+ },
+ "missouri/lawrence-county": {
+  "rereadPages": [
+   "https://www.lawrencecountymo.org/proposed-jail-sheriff-s-office"
+  ],
+  "edits": [
+   {
+    "find": "The Lawrence County Sheriff's Office runs the county jail in Mt. Vernon.",
+    "replace": "The Lawrence County Sheriff's Office runs the county jail in Mt. Vernon. The jail is inside the Law Enforcement Center at 1525 Missouri Drive, which the Sheriff's Office has occupied since December 2024 and which replaced the jail built in 1986.",
+    "why": "gap answered",
+    "sourceUrl": "https://www.lawrencecountymo.org/proposed-jail-sheriff-s-office"
+   }
+  ],
+  "addSections": [],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "120-bed capacity, 52-bed former jail, two planned 90-bed expansions",
+    "reason": "not useful"
+   },
+   {
+    "fact": "$23 million cost, square footage and the 3/8-cent sales tax vote",
+    "reason": "not useful"
+   },
+   {
+    "fact": "County's increased use of electronic monitoring (no application process described)",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Missouri State Public Defender office for this county (office-locator search snippet only; publicdefender.mo.gov timed out)",
+    "reason": "S only"
+   }
+  ],
+  "open": [
+   "Visiting rules and how to post bond: the Sheriff's site timed out and the county page does not cover them."
+  ]
+ },
+ "missouri/lewis-county": {
+  "rereadPages": [],
+  "edits": [],
+  "addSections": [],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Circuit Court Clerk address, mailing box and phone",
+    "reason": "already published"
+   },
+   {
+    "fact": "Prosecuting Attorney contact and courthouse main line",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "Inmate phone and mail rules, and the public defender office for Lewis County: not found on any page that could be opened."
+  ]
+ },
+ "missouri/morgan-county": {
+  "rereadPages": [],
+  "edits": [],
+  "addSections": [],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Prosecuting Attorney phone from the county page",
+    "reason": "S only"
+   },
+   {
+    "fact": "Missouri State Public Defender office for this county (office-locator search snippet only; publicdefender.mo.gov timed out)",
+    "reason": "S only"
+   }
+  ],
+  "open": [
+   "No official Morgan County or Sheriff page answered, so nothing in this guide was re-checked. Bond steps and current video visiting times should be confirmed by phone at 573-378-5481."
+  ]
+ },
+ "missouri/andrew-county": {
+  "rereadPages": [
+   "https://andrewcounty.org/offices/circuit-court/"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Court days",
+    "body": "The Andrew County Associate Division calls its criminal and traffic docket every Tuesday. Its civil docket is called every Monday and Friday, and municipal court for the City of Savannah and Country Club Village is held every first Tuesday of the month. The county's Circuit Court page gives this as a standing schedule and does not tie it to a year. Court clerks are on the 2nd floor of the Andrew County Court House, 411 Court St. in Savannah. The building is open 8 AM to 4:20 PM, and the county notes that individual offices have differing hours.",
+    "sourceLabel": "Andrew County MO: Andrew County Circuit Court",
+    "sourceUrl": "https://andrewcounty.org/offices/circuit-court/"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Circuit Clerk mailing address and phone",
+    "reason": "already published"
+   },
+   {
+    "fact": "County directory numbers for Associate Circuit Court, Probation, Juvenile Office and Jury Director",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Prosecuting Attorney contact and hours",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Current jail opened in September 2012",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "county-courts.ts: the county's Circuit Court page prints the clerk's phone as '816-324-3624 Ext 1' (the courts block has no extension) and gives only building hours, 8 AM to 4:20 PM. Source: https://andrewcounty.org/offices/circuit-court/",
+   "Inmate phone provider and rates, and the public defender office for Andrew County: not found."
+  ]
+ },
+ "missouri/callaway-county": {
+  "rereadPages": [
+   "https://callawaycounty.org/county-faq/"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Public defender and finding a courtroom",
+    "body": "Callaway County's FAQ page places the Public Defender's Office at 2800 Cardinal Dr, Fulton, MO 65251, phone 573-592-4155. On the day of court, lists are posted on the courtroom doors. Someone whose name is not on a list should go to the Circuit Clerk's Office in the Justice Center, 5 E. 2nd Street, Fulton; for details of an earlier court date the page gives 573-642-0780.",
+    "sourceLabel": "Callaway County, Missouri: County FAQ",
+    "sourceUrl": "https://callawaycounty.org/county-faq/"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Circuit Clerk address and phone; 13th Judicial Circuit shared with Boone County",
+    "reason": "already published"
+   },
+   {
+    "fact": "Traffic ticket contacts (Circuit Clerk's Traffic Clerk, City of Fulton)",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "How to put money on an inmate's account: the Sheriff's site timed out; the published text still says the Sheriff's pages do not explain it."
+  ]
+ },
+ "missouri/saline-county": {
+  "rereadPages": [
+   "https://www.salinecountymo.gov/circuit-clerk",
+   "https://www.salinecountymo.gov/_files/ugd/7b400b_a954ff8c48c54fb3be52a444355294b1.pdf"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Bond money and criminal court days",
+    "body": "The 15th Judicial Circuit's local court rules, effective January 1, 2024, allow a bond to be posted with the clerk of the court or with the local sheriff, in the form of payment approved by the office that receives it. All bond money is treated as the defendant's funds, and the receipt is issued in the defendant's name. When the case is disposed of, the clerk first deducts and keeps any unpaid fines and costs, then refunds the balance to the defendant or to a payee the defendant designates. Criminal law days for Saline County (Division IV) are the 2nd and 4th Monday of the month unless the Circuit Judge designates other days. Arraignments, pleas, sentencings, and probation-revocation hearings can be set on law days.",
+    "sourceLabel": "15th Judicial Circuit: Local Court Rules (posted by the Saline County Circuit Clerk), Rules 2.3, 2.4 and 67.1",
+    "sourceUrl": "https://www.salinecountymo.gov/_files/ugd/7b400b_a954ff8c48c54fb3be52a444355294b1.pdf"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Circuit Clerk room, hours, phone and fax",
+    "reason": "already published"
+   },
+   {
+    "fact": "Rules on written bond motions and qualification of bond agents in Lafayette County",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Webex link and meeting number for Division VI virtual hearings",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Prosecuting Attorney contact",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Jail and Justice Center renovation cost and completion date",
+    "reason": "not useful"
+   },
+   {
+    "fact": "County page's Sheriff's Department phone, fax, mailing address and office hours",
+    "reason": "already published"
+   }
+  ],
+  "open": [
+   "county-courts.ts: the county's Circuit Clerk page places the office in Room 205 of the courthouse at 19 E. Arrow Street; the courts block gives no room. Source: https://www.salinecountymo.gov/circuit-clerk",
+   "Public defender office for Saline County: not found."
+  ]
+ },
+ "missouri/cape-girardeau-county": {
+  "rereadPages": [
+   "https://www.capecounty.us/circuit-clerk/",
+   "https://www.capecounty.us/faq"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Circuit Clerk phone lines",
+    "body": "The Circuit Clerk's office is in Suite 129 of the Cape Girardeau County Courthouse, 203 N High in Jackson, and answers on separate lines by case type. Criminal Divisions I & II are at (573) 243-1755, Misdemeanors/Traffic at (573) 243-8446, and the Civil Division at (573) 335-8253.",
+    "sourceLabel": "Cape Girardeau County: Circuit Clerk",
+    "sourceUrl": "https://www.capecounty.us/circuit-clerk/"
+   },
+   {
+    "title": "Public defender",
+    "body": "The county's FAQ page says the Public Defender can be reached by calling 243-3949. The page prints its local numbers without an area code, and the number is given here as printed. For which courtroom a case is in, the same page sends callers to the Circuit Clerk's Office at 243-8446.",
+    "sourceLabel": "Cape Girardeau County: Frequently Asked Questions (FAQ)",
+    "sourceUrl": "https://www.capecounty.us/faq"
+   }
+  ],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Traffic ticket and order of protection contacts from the county FAQ",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Prosecuting Attorney address and phone",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "Public Defender number: the county FAQ prints '243-3949' with no area code. Confirm the full number (presumably area code 573) by phone before adding an area code.",
+   "How to post bond, and whether lobby video visits have resumed: the Sheriff's site timed out."
+  ]
+ },
+ "missouri/caldwell-county": {
+  "rereadPages": [
+   "https://www.caldwellcosdmo.gov/board-bill-services",
+   "https://www.caldwellcosdmo.gov/bonds",
+   "https://www.caldwellcosdmo.gov/property-evidence",
+   "https://www.caldwellcosdmo.gov/victims-advocate",
+   "https://www.caldwellcosdmo.gov/online-ticket-pay",
+   "https://www.caldwellcosdmo.gov/contact"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Board bills after release",
+    "body": "People jailed on Caldwell County charges are billed for the cost of their imprisonment, including medical and prescription fees; the Sheriff's Department cites RSMo 221.070 and RSMo 221.120. After release the person is expected to contact the Sheriff's Department immediately to get the bill and arrange payment. An unpaid debt may be forwarded to the courts for judgment or to a collection agency. Bills can be paid in person at the Sheriff's office, 54 N. Franklin Street, Kingston, Monday through Friday, 8:00 am to 4:00 pm, with cash, a cashier's check, or a money order. Payments by mail must be a cashier's check or money order made out to the Caldwell County Sheriff's Department, PO Box 158, Kingston, MO 64650. Do not mail cash, and personal checks are not accepted. Board bill questions go to the Office Administrator at (816) 586-2681.",
+    "sourceLabel": "Caldwell County Sheriff's Department: Board Bill Services",
+    "sourceUrl": "https://www.caldwellcosdmo.gov/board-bill-services"
+   },
+   {
+    "title": "Getting property back",
+    "body": "Clothing and other personal property that was on a person at arrest, and is not part of a criminal investigation, is turned over to the jail; ask the Detention Center about it at (816) 586-5245. Property classified as evidence stays with the Sheriff's Department until the case has been adjudicated and all court proceedings are complete, or the statute of limitations has expired. The Property & Evidence Officer then sends the owner on file a Property / Evidence Return letter. The owner calls the officer at (816) 586-2681 for an appointment and brings a valid state ID and the letter; some items also need proof of ownership. Medications, tobacco, food, and beverages are not returned, and unclaimed property can be forfeited or disposed of after 30 days.",
+    "sourceLabel": "Caldwell County Sheriff's Department: Property & Evidence",
+    "sourceUrl": "https://www.caldwellcosdmo.gov/property-evidence"
+   },
+   {
+    "title": "Victim's Advocate",
+    "body": "The Caldwell County Victim's Advocate works from the 2nd floor of the Caldwell County Courthouse, 49 East Main Street, Kingston, and answers at (816) 586-2142. Office hours are Monday through Friday, 8 am to 12 pm and 1 pm to 4:30 pm. The office helps people who have been physically abused or stalked complete Order of Protection applications, gives victims information and support through the court process, and acts as a liaison with the Prosecutor's office. An advocate can go to court with a victim but cannot give legal advice.",
+    "sourceLabel": "Caldwell County Sheriff's Department: Victim's Advocate",
+    "sourceUrl": "https://www.caldwellcosdmo.gov/victims-advocate"
+   }
+  ],
+  "appendToSection": [
+   {
+    "title": "Bail and court records",
+    "text": "The search linked from the Sheriff's bonds page is for people held on Caldwell County charges. To find out whether someone is held at the Detention Center on another county's charges or on federal charges, the page says to contact the detention center at (816) 586-5245.",
+    "sourceUrl": "https://www.caldwellcosdmo.gov/bonds"
+   }
+  ],
+  "addFaq": [
+   {
+    "question": "Will the Caldwell County Sheriff's Department call me to collect a payment?",
+    "answer": "No. The Sheriff's Department says no member of the department will ever contact you by phone to ask for payment information. Many fines and court costs can be paid online through Missouri Courts at www.courts.mo.gov, where paying by credit or debit card adds a convenience fee based on the amount."
+   }
+  ],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Separate addresses, mailing boxes and phones for the Sheriff's Department office and the Detention Center",
+    "reason": "already published"
+   },
+   {
+    "fact": "Records request procedure, response time and fees",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Courthouse rules for people attending a hearing (Bailiff page)",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Prosecuting Attorney contact",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Checking for a warrant in person with ID",
+    "reason": "not useful"
+   },
+   {
+    "fact": "jailatm.com options not available, weekly commissary orders, accepted payment forms",
+    "reason": "already published"
+   }
+  ],
+  "open": [
+   "Circuit Clerk phone: county-courts.ts publishes 816-586-2581 (source Missouri Courts, which refuses automated access). The Sheriff's Online Ticket Pay page (https://www.caldwellcosdmo.gov/online-ticket-pay, re-read 2027-01-02) says to contact 'the Caldwell County Circuit Clerk at (816) 586-2771'. Only this one official page disagrees, so nothing was changed. Confirm by phone which number reaches the clerk.",
+   "Visiting rules and inmate phone and mail rules: the Sheriff's visitation and communication pages said only 'Coming Soon...' when the researcher read them.",
+   "Public defender office for Caldwell County: not found."
+  ]
+ },
+ "tennessee/fayette-county": {
+  "rereadPages": [
+   "https://fcsotn.org/county-jail",
+   "https://fcsotn.org/images/document/12959550/FCDC_Inmate_Mail_Notice_2Jan2025.pdf",
+   "https://fayettetn.us/departments/circuit-general-sessions-court/"
+  ],
+  "edits": [],
+  "addSections": [
+   {
+    "title": "Booking on a misdemeanor citation",
+    "body": "Someone issued a misdemeanor citation who reports to the jail for booking must bring a $10 booking fee in cash, exact change only. A person without the fee is not processed and is turned away, and there is no ATM in the jail lobby or anywhere at the Criminal Justice Center. The Sheriff's Office asks people to call Booking before reporting. Government-issued photo identification and a copy of the citation are listed as optional.",
+    "sourceLabel": "Fayette County Sheriff's Office: County Jail",
+    "sourceUrl": "https://fcsotn.org/county-jail"
+   },
+   {
+    "title": "What not to send to the Phoenix, MD address",
+    "body": "The jail's mail notice limits the Phoenix, MD address to personal mail such as letters, pictures, and drawings. Checks, money orders, and attorney-client privileged mail must not be sent there; the notice says to follow the facility's own guidelines for those. Mail should carry the complete facility name and state with no abbreviations, the inmate's full name and identifier, and the sender's full name and physical address. Mail delivery problems go to TextBehind support at info@TextBehind.com.",
+    "sourceLabel": "Fayette County Sheriff's Office: FCDC Inmate Mail Notice (PDF)",
+    "sourceUrl": "https://fcsotn.org/images/document/12959550/FCDC_Inmate_Mail_Notice_2Jan2025.pdf"
+   },
+   {
+    "title": "Court clerk and online payments",
+    "body": "Fayette County's Circuit & General Sessions Court page lists the General Sessions Court Clerk at 705 Justice Drive, Somerville, TN 38068, the same address as the Criminal Justice Center, phone 901-465-5205. The office is open Monday to Friday, 8:30 a.m. to 4:30 p.m. Court fines, fees, and costs can be paid online at courtfeepay.com by selecting Make a Payment, then choosing Tennessee and Fayette County. Court records can be searched by case or party name at fayette.tncrtinfo.com.",
+    "sourceLabel": "Fayette County, Tennessee: Circuit & General Sessions Court",
+    "sourceUrl": "https://fayettetn.us/departments/circuit-general-sessions-court/"
+   }
+  ],
+  "appendToSection": [
+   {
+    "title": "Bail and court records",
+    "text": "The Sheriff's Office says to contact Booking to verify the correct amount before posting a bond. Bonding companies certified to post bonds at the Fayette County Detention Center are on a list that is available to inmates.",
+    "sourceUrl": "https://fcsotn.org/county-jail"
+   },
+   {
+    "title": "Phone and mail",
+    "text": "No physical mail, newspapers, books, or magazines are allowed, and inmates read their scanned mail on a ViaPath tablet.",
+    "sourceUrl": "https://fcsotn.org/county-jail"
+   }
+  ],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "Second Booking number printed in the Bonding paragraph, (901) 466-5247",
+    "reason": "not useful (the same page prints two Booking numbers; listed under open, neither new number published)"
+   },
+   {
+    "fact": "Proof of incarceration for former inmates",
+    "reason": "not useful"
+   },
+   {
+    "fact": "PREA hotline, mailing address and online report form",
+    "reason": "not useful"
+   },
+   {
+    "fact": "County directory numbers (General Sessions Judge's office, Drug Court Coordinator, Juvenile Court, Jail Administrator)",
+    "reason": "not useful"
+   },
+   {
+    "fact": "25th Judicial District and District Attorney's Somerville office",
+    "reason": "not useful"
+   }
+  ],
+  "open": [
+   "Booking phone: the Sheriff's jail page (https://fcsotn.org/county-jail) prints two different numbers. Its Bonding paragraph says 'Contact Booking at (901) 466-5247' and its Booking block says 'Phone: (901) 465-5247'. The guide already publishes 901-465-5247, which the county government's Sheriff page also gives per the researcher; no new number was published. Confirm by phone and ask the Sheriff's Office which is correct.",
+   "Dollar limit for cash bonds at the lobby kiosk (the page says only 'up to a certain amount'), visiting hours, and General Sessions criminal docket days: not posted.",
+   "Public defender office for the 25th Judicial District: not found on an official page."
+  ]
+ },
+ "north-carolina/catawba-county": {
+  "rereadPages": [],
+  "edits": [],
+  "addSections": [],
+  "appendToSection": [],
+  "addFaq": [],
+  "removeFaq": [],
+  "dropped": [
+   {
+    "fact": "NC SAVAN statewide victim notification service",
+    "reason": "not useful"
+   },
+   {
+    "fact": "NC DHSR Jails and Detention Unit semiannual inspections (no report for this jail posted)",
+    "reason": "not useful"
+   },
+   {
+    "fact": "Catawba County Justice Center address and main line from nccourts.gov",
+    "reason": "S only"
+   },
+   {
+    "fact": "Bed count rising from 259 to 579 (county news release)",
+    "reason": "S only"
+   }
+  ],
+  "open": [
+   "No Catawba County or NC court page answered, so nothing in this guide was re-checked. Bond payment at the magistrate's office, the public defender office, first-appearance schedule and property pickup were not found."
+  ]
+ }
+}
