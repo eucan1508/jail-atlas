@@ -1280,7 +1280,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "The Sheriff's Office lets families post bond online through eBONDS with a credit card. For district-court filings and case records, the Kleberg County District Clerk lists 361-595-8561. A roster charge or bond label is not a court outcome.",
+        body: "The Sheriff's Office lets families post bond online through eBONDS with a credit card. For district-court filings and case records, the Kleberg County District Clerk lists 361-595-8561.",
         sourceLabel: "Official posting bond page",
         sourceUrl: "https://www.klebergcoso.org/posting-bond"
       }
@@ -9007,7 +9007,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: 'Most warrants carry a bond set by the court; "No Bond" warrants mean the person stays in custody until seeing a judge. The Sheriff\'s Office lists cash bonds, surety bonds from a licensed bail bond company, and other court-authorized forms of release as ways to meet a bond. Release on recognizance and property bonds are subject to legal requirements, according to the FAQ. A roster charge is not a court outcome.',
+        body: 'Most warrants carry a bond set by the court; "No Bond" warrants mean the person stays in custody until seeing a judge. The Sheriff\'s Office lists cash bonds, surety bonds from a licensed bail bond company, and other court-authorized forms of release as ways to meet a bond. Release on recognizance and property bonds are subject to legal requirements, according to the FAQ.',
         sourceLabel: "Official Sheriff's Office FAQ",
         sourceUrl: "https://www.jeffcoso.org/faq"
       },
@@ -9208,7 +9208,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Judges set the bond amount and the sheriff decides whether a bond is sufficient. Bond can be posted in full in cash or through a licensed bail bonding company; the Cleburne County Sheriff's Office does not accept so-called sheriff's bonds. A roster charge or bond label is not a court outcome. A bonding company's fee is not refunded and does not count toward fines, costs or restitution the court orders later. The FAQ says release on a person's own recognizance is rarely authorized for anything but very minor offenses. It also describes Rule 5.2 pretrial release, which is left to the Sheriff for misdemeanors and requires a recommendation from the Prosecuting Attorney for felonies.",
+        body: "Judges set the bond amount and the sheriff decides whether a bond is sufficient. Bond can be posted in full in cash or through a licensed bail bonding company; the Cleburne County Sheriff's Office does not accept so-called sheriff's bonds. A bonding company's fee is not refunded and does not count toward fines, costs or restitution the court orders later. The FAQ says release on a person's own recognizance is rarely authorized for anything but very minor offenses. It also describes Rule 5.2 pretrial release, which is left to the Sheriff for misdemeanors and requires a recommendation from the Prosecuting Attorney for felonies.",
         sourceLabel: "Official Sheriff's Office FAQ",
         sourceUrl: "https://www.cleburnearso.gov/faqs"
       },
