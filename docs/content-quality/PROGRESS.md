@@ -37,8 +37,8 @@ answers, metadata problems, broken links, and orphans. Results are kept in `audi
 | 1   | 404s and stale-data handling                | Merged      | #320         |
 | 2   | State page duplication                      | Merged      | #321         |
 | 3   | Charge-terms glossaries                     | In review   |              |
-| 4   | Repeated FAQ content                        | Not started |              |
-| 5   | Editorial quality system and flexible tests | Not started |              |
+| 4   | Repeated FAQ content                        | In review   |              |
+| 5   | Editorial quality system and flexible tests | In review   |              |
 | 6   | Guides hub and 10-12 guides                 | Not started |              |
 | 7   | County pages, in groups of 15-20            | Not started |              |
 | 8   | Internal linking and technical SEO          | Not started |              |
@@ -113,6 +113,26 @@ Changes:
 Left out because the source could not be confirmed (see `research/charge-terms-*.md`): Tennessee
 Class E felony fine, Arkansas fines, Kentucky DUI penalties, the current heading of Louisiana R.S.
 14:98, Missouri parole percentages, per-offense Oklahoma felony classes.
+
+## Phase 4 notes
+
+The repeated FAQ answers that remained after phase 2 all came from four templated questions added to
+every county page ("How do I find out if someone is in ...", "Who runs ...", "How current is ...",
+"Which court handles ..."). Each restated the facts table or court table directly above it with the
+county name filled in. They are removed; the county FAQ now holds only the questions written for
+that county. Measured with phases 3 to 5 in `audit/phase5-local.json`.
+
+## Phase 5 notes
+
+- `tests/unit/county-guides.test.ts` no longer requires exactly four sections. It checks that a
+  guide names the facility, operator, address, and phone; that each section has an official source
+  and real text; that review dates are real; that no stock phrase appears; and that search titles
+  are distinct. A hand-kept list of 166 county keys is replaced by the catalog.
+- Two ratchets in `tests/unit/content-baseline.json`: sentences shared between counties (94 today)
+  and one-line FAQ answers (64 today). A change may lower them, never raise them.
+- `scripts/check-external-links.mjs` and the "External link check" workflow request each cited
+  official page once from GitHub's network and fail on a missing page.
+- `CHECKLIST.md` states what a new county or guide must pass; `CLAUDE.md` points to it.
 
 ## Open items for the owner
 

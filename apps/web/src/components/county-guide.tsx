@@ -1,66 +1,12 @@
 import Link from "next/link";
-import { FaqList, type FaqItem } from "./faq-list";
+import { FaqList } from "./faq-list";
 import { JsonLd } from "./json-ld";
 import type { CountyCoverageBrief } from "@/lib/coverage-catalog";
 import { findCountyGuide, type CountyGuideProfile } from "@/lib/county-guides";
-import { findCountyCourts, type CountyCourtProfile } from "@/lib/county-courts";
+import { findCountyCourts } from "@/lib/county-courts";
 import { guidanceQuestion, reviewedDateIso } from "@/lib/county-summary";
 import type { PublishedCountyCoverage } from "@/lib/published-coverage";
 import { absoluteUrl } from "@/lib/site";
-
-function countyFaqItems({
-  entry,
-  profile,
-  recordCount,
-  capturedLabel,
-  rosterPaused
-}: {
-  entry: CountyCoverageBrief;
-  profile: CountyGuideProfile;
-  recordCount: number | null;
-  capturedLabel: string | undefined;
-  rosterPaused: boolean;
-}): readonly FaqItem[] {
-  const facility = profile.facilityName;
-  const listed =
-    recordCount === null ? null : `${recordCount} ${recordCount === 1 ? "person" : "people"}`;
-  return [
-    {
-      question: `How do I find out if someone is in ${facility}?`,
-      answer:
-        listed && capturedLabel
-          ? `Search the ${listed} on the ${entry.officialSourceLabel} at the top of this page, captured ${capturedLabel}. Anyone booked after that time will not appear yet, so call ${facility} at ${profile.phone} if the person is not listed.`
-          : rosterPaused
-            ? `The ${entry.officialSourceLabel} is not shown right now because it could not be refreshed recently. Call ${facility} at ${profile.phone} to confirm whether someone is held there.`
-            : `The ${entry.officialSourceLabel} is not published on this page yet. Call ${facility} at ${profile.phone} to confirm whether someone is held there.`
-    },
-    {
-      question: `Who runs ${facility}?`,
-      answer: `${facility}, at ${profile.address}, is run by the ${profile.operatedBy}. Call ${profile.phone} for current procedures.`
-    },
-    {
-      question: `How current is the ${entry.county} roster?`,
-      answer:
-        listed && capturedLabel
-          ? `JailAtlas reads the ${entry.officialSourceLabel} twice a day. The copy on this page was captured ${capturedLabel} and lists ${listed}.`
-          : `JailAtlas reads the ${entry.officialSourceLabel} twice a day and shows it here only while the latest copy is fresh. The list returns after the next successful refresh.`
-    }
-  ];
-}
-
-function courtFaqItems(
-  entry: CountyCoverageBrief,
-  courtProfile: CountyCourtProfile | undefined
-): readonly FaqItem[] {
-  const court = courtProfile?.courts[0];
-  if (!court) return [];
-  return [
-    {
-      question: `Which court handles criminal cases in ${entry.county}?`,
-      answer: `The ${court.name}. Its ${court.office.toLowerCase()} is at ${court.address} and answers at ${court.phone}; call there for court dates, case files, and the charges filed.`
-    }
-  ];
-}
 
 function sectionAnchor(index: number): string {
   return `guidance-${index + 1}`;
@@ -164,17 +110,9 @@ export function CountyGuide({
     timeZoneName: "short"
   });
   const courtProfile = findCountyCourts(entry.state, entry.slug);
-  const faqItems = [
-    ...profile.faq,
-    ...courtFaqItems(entry, courtProfile),
-    ...countyFaqItems({
-      entry,
-      profile,
-      recordCount: rosterPublished ? recordCount : null,
-      capturedLabel: rosterPublished ? capturedLabel : undefined,
-      rosterPaused
-    })
-  ];
+  // Only the questions written for this county. Generic answers that restated the facts table
+  // above on every page were removed; see docs/content-quality/PROGRESS.md, phase 4.
+  const faqItems = profile.faq;
   const guidanceSources = [...new Set(profile.sections.map((section) => section.sourceLabel))];
   const pagePath = `/${entry.state}/${entry.slug}/custody/`;
   const reviewedIso = reviewedDateIso(profile.reviewedAt);
@@ -387,7 +325,7 @@ export function CountyGuide({
         <div className="section-heading-row">
           <div>
             <p className="eyebrow">Common questions</p>
-            <h2 id="county-faq-heading">{entry.county} jail roster FAQ</h2>
+            <h2 id="county-faq-heading">{facility} questions</h2>
           </div>
         </div>
         <FaqList items={faqItems} />
