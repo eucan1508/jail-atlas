@@ -1,0 +1,2518 @@
+{
+ "oklahoma/wagoner-county": {
+  "reachability": [
+   {
+    "url": "https://www.wagonercountyso.org/jail",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.wagonercountyso.org/visitation-mail-policies",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.wagonercountyso.org/commissary-web-deposits",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.wagonercountyso.org/bondsmen",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://wagonercounty.ok.gov/Directory.aspx?did=19",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.wagonercountyso.org/medical-services",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.wagonercountyso.org/records",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.wagonercountyso.org/jail-faqs",
+    "status": "moved",
+    "note": "302 redirect; no jail FAQ content"
+   },
+   {
+    "url": "https://www.wagonercountyso.org/forms-downloads",
+    "status": "not-found",
+    "note": "HTTP 500"
+   },
+   {
+    "url": "https://wagonercounty.ok.gov/267/Court-Clerk",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://wagonercounty.ok.gov/Faq.aspx?TID=19",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/wagoner.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-27.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/health/services/licensing-inspections/health-resources-development-service/jails.html",
+    "status": "ok",
+    "note": "links to the Box folder of inspection reports"
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2456717574900",
+    "status": "ok",
+    "note": "OSDH inspection report PDF in the official Box folder"
+   },
+   {
+    "url": "https://www.oscn.net/courts/wagoner",
+    "status": "timeout",
+    "note": "oscn.net (Oklahoma State Courts Network) timed out after 30s on three separate attempts; court pages, judges' dockets and bond schedules there could not be read"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 22,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Oklahoma State Department of Health made an unannounced annual inspection of the Wagoner County Detention Facility (307 E Cherokee St) on September 1, 2026: no deficient practice was cited and the facility was deemed in substantial compliance. The census that day was 97; the report says the rated capacity has not been determined by the State Fire Marshal.",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder, linked from the OSDH Jails page)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2456717574900",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "Medical fees are taken from the inmate's commissary account unless the inmate is indigent (then they are added to court costs and fines). Posted fees: office visit with the physician $8.00; medical procedure $12.00; prescription $4.00/week; over-the-counter medication $4.00/week; daily care $10.00/month; detox protocol $12.00. There is no charge to be seen by the medical assistant or nurse, and Department of Corrections inmates are not billed.",
+    "sourceLabel": "Wagoner County Sheriff's Office: Inmate Medical Services",
+    "url": "https://www.wagonercountyso.org/medical-services",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Jail medical staff can be reached at 918-485-7734; medical service is on site 24/7. Outside medications are given only once approved by medical staff and must be in the original prescription bottle with the inmate's name on the label. Staff cannot discuss an inmate's medical condition without the inmate's written consent.",
+    "sourceLabel": "Wagoner County Sheriff's Office: Inmate Medical Services",
+    "url": "https://www.wagonercountyso.org/medical-services",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Jail fax: 918-485-7795. Sheriff's Office administrative fax: 918-485-4938.",
+    "sourceLabel": "Wagoner County Sheriff's Office: Jail",
+    "url": "https://www.wagonercountyso.org/jail",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Sheriff's records can be requested in person Monday-Friday 9 AM-3 PM. Fees: public incident reports $0.25 per page; document review and redactions $20.00/hour; video review and redaction $30/hour; thumb drive $10 each. The first copy of a report is free to a victim with a state-issued ID.",
+    "sourceLabel": "Wagoner County Sheriff's Office: Records Requests",
+    "url": "https://www.wagonercountyso.org/records",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The Court Clerk's page posts a bondsman list (PDF) and a form to 'Extend Time to Pay Fines and Costs'. Copies from a case file cost $1 for the first page and $.50 per page after that, by check or money order made to WC.C.C.; the office does not accept fax filing.",
+    "sourceLabel": "Wagoner County Court Clerk (county website) and Court Clerk FAQs",
+    "url": "https://wagonercounty.ok.gov/267/Court-Clerk",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Court-appointed defense in Wagoner County is handled by the Oklahoma Indigent Defense System (OIDS) through a contract attorney, not a local public defender office. OIDS lists the contractor for Wagoner County as Lauren Blake, 7122 S Sheridan Rd, Suite 2-5002, Tulsa, OK 74133, tel. 918-888-4022. OIDS Non-Capital Trial main office: 111 N Peters Ave, Suite 500, Norman, OK 73069, 405-801-2655.",
+    "sourceLabel": "Oklahoma Indigent Defense System: NCT Coverage Map, Wagoner",
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/wagoner.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "To ask for a court-appointed (OIDS) lawyer in a Wagoner County case, fill out an application for court-appointed counsel and file it with the Court Clerk at the county courthouse; there is a $40.00 application fee that goes to the Court Fund, and the applicant may ask that it be deferred until the end of the case. OIDS says people in custody can ask jail staff for the form and ask them to deliver it to the Court Clerk, and that it cannot appoint a lawyer by phone or letter.",
+    "sourceLabel": "Oklahoma Indigent Defense System: How Do I",
+    "url": "https://oklahoma.gov/oids/how-do-i.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney's office that prosecutes Wagoner County cases (District 27, Jack Thorp) is at the Wagoner County Courthouse, 307 E. Cherokee, Wagoner, Oklahoma 74467; phone (918) 485-2119, fax (918) 485-4220.",
+    "sourceLabel": "Oklahoma District Attorneys Council: District 27",
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-27.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "first-appearance / arraignment schedule and judges' dockets (OSCN, the state courts site, timed out on every attempt)",
+   "how and where a cash bond is paid at the court, and accepted forms of payment",
+   "release hours and property pickup rules",
+   "a page naming this county jail as a VINE participant (the Attorney General's OK VINE page gives the statewide number 1-877-654-8463 and vinelink.com but does not list counties)",
+   "visiting hours or Cidnet rates (not on the Sheriff's pages)"
+  ]
+ },
+ "oklahoma/lincoln-county": {
+  "reachability": [
+   {
+    "url": "https://lincolncountysheriffok.gov/contact-us",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://lincolncountysheriffok.gov/visitation",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://lincolncountysheriffok.gov/commissary",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.lincolncountyok.gov/courtclerk",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://lincolncountysheriffok.gov/records",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.lincolncountyok.gov/sheriff",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.lincolncountyok.gov/districtattorney",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/lincoln.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-23.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/health/services/licensing-inspections/health-resources-development-service/jails.html",
+    "status": "ok",
+    "note": "links to the Box folder of inspection reports"
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2258001282620",
+    "status": "ok",
+    "note": "OSDH inspection report PDF in the official Box folder"
+   },
+   {
+    "url": "https://www.oscn.net/courts/lincoln",
+    "status": "timeout",
+    "note": "oscn.net (Oklahoma State Courts Network) timed out after 30s on three separate attempts; court pages, judges' dockets and bond schedules there could not be read"
+   }
+  ],
+  "contradictions": [
+   {
+    "published": "Remote video visits are available from 6 a.m. to 10 p.m.",
+    "official": "The page still says 'Remote Visitation is available from 6:00 AM to 10:00 PM' but now also lists, above that, 'Remote visitation is not allowed during the following hours: 12:00 a.m. to 7:00 a.m.; 11:00 a.m. to 1:00 p.m.; 5:00 p.m. to 7:00 p.m.' The published text (and the FAQ answer) omits these blocked windows, and the page's two statements disagree about 6-7 a.m.",
+    "url": "https://lincolncountysheriffok.gov/visitation",
+    "level": "D"
+   }
+  ],
+  "confirmedCount": 21,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Oklahoma State Department of Health made an unannounced annual inspection of the Lincoln County Detention Facility (811 Manvel, Suite #14, Chandler) on May 22, 2026: no deficient practice was cited and the facility was deemed in substantial compliance. The census was 74; the rated capacity has not been determined by the State Fire Marshal.",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder, linked from the OSDH Jails page)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2258001282620",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "capacity-inspection",
+    "fact": "The county says the Lincoln County Jail 'averages 70-85 inmates'; the Jail Administrator is Cassie West.",
+    "sourceLabel": "Lincoln County, OK: Sheriff",
+    "url": "https://www.lincolncountyok.gov/sheriff",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "phone",
+    "fact": "Depositing to a phone account through Prodigy's live-operator call center (866-797-5578) carries a $5.95 deposit fee. Prepaid collect funds expire 6 months from the date last used (a refund may be requested). If an inmate calls a number that cannot be billed, one complimentary call is allowed.",
+    "sourceLabel": "Lincoln County Sheriff's Office: Inmate Visitation & Phones",
+    "url": "https://lincolncountysheriffok.gov/visitation",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "visiting",
+    "fact": "On-site visits have a 10-minute cool-down period between the two 20-minute daily visits, visitors must arrive 5 minutes early, and there is a written dress code (no hats except religious headgear; skirts and shorts no more than six inches above the kneecap when seated; no sheer, spandex, leggings or tank tops).",
+    "sourceLabel": "Lincoln County Sheriff's Office: Inmate Visitation & Phones",
+    "url": "https://lincolncountysheriffok.gov/visitation",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Sheriff's records can be requested in person Monday-Friday 8:30 AM-4:30 PM, or by email to KDervin@lincolncountyok.gov stating the records wanted, whether the use is business or personal, and the requester's name, mailing address and phone. To file a non-emergency report call (405) 258-9933.",
+    "sourceLabel": "Lincoln County Sheriff's Office: Records and Contact Us",
+    "url": "https://lincolncountysheriffok.gov/records",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Court-appointed defense in Lincoln County is handled by the Oklahoma Indigent Defense System (OIDS) through a contract attorney, not a local public defender office. OIDS lists the contractor for Lincoln County as Shelley L. Levisay, 318 N Broadway Ave, Shawnee, OK 74801, tel. 405-273-6510. OIDS Non-Capital Trial main office: 111 N Peters Ave, Suite 500, Norman, OK 73069, 405-801-2655.",
+    "sourceLabel": "Oklahoma Indigent Defense System: NCT Coverage Map, Lincoln",
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/lincoln.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "To ask for a court-appointed (OIDS) lawyer in a Lincoln County case, fill out an application for court-appointed counsel and file it with the Court Clerk at the county courthouse; there is a $40.00 application fee that goes to the Court Fund, and the applicant may ask that it be deferred until the end of the case. OIDS says people in custody can ask jail staff for the form and ask them to deliver it to the Court Clerk, and that it cannot appoint a lawyer by phone or letter.",
+    "sourceLabel": "Oklahoma Indigent Defense System: How Do I",
+    "url": "https://oklahoma.gov/oids/how-do-i.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney's office that prosecutes Lincoln County cases (District 23, Daniel McClure) is at the Lincoln County Courthouse, 811 Manvel Avenue, Suite 1, Chandler, Oklahoma 74834; phone (405) 258-1674, fax (405) 258-3136.",
+    "sourceLabel": "Oklahoma District Attorneys Council: District 23",
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-23.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The county's own District Attorney page gives the Chandler office hours as 9a-5p Monday-Friday (811 Manvel Ave Suite 1, 405.258.1674).",
+    "sourceLabel": "Lincoln County, OK: District Attorney",
+    "url": "https://www.lincolncountyok.gov/districtattorney",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "first-appearance / arraignment schedule and judges' dockets (OSCN, the state courts site, timed out on every attempt)",
+   "how and where a cash bond is paid at the court, and accepted forms of payment",
+   "release hours and property pickup rules",
+   "a page naming this county jail as a VINE participant (the Attorney General's OK VINE page gives the statewide number 1-877-654-8463 and vinelink.com but does not list counties)",
+   "inmate mail rules or mailing address (still not posted by the Sheriff)",
+   "bond instructions"
+  ]
+ },
+ "oklahoma/pawnee-county": {
+  "reachability": [
+   {
+    "url": "https://www.pawneecountysook.gov/contact-us",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.pawneecountysook.gov/visitation",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.pawneecountysook.gov/commissary",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.pawneecountysook.gov/faqs",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.pawneecountysook.gov/records",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://pawneecountyok.org/court-clerk",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.pawneecountysook.gov/dmxConnect/api/FAQS/Read.php",
+    "status": "ok",
+    "note": "the FAQ page loads its questions from this endpoint; the static page shows none"
+   },
+   {
+    "url": "https://pawneecountyok.org/pawnee-county-sheriff",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/pawnee.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-10.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/health/services/licensing-inspections/health-resources-development-service/jails.html",
+    "status": "ok",
+    "note": "links to the Box folder of inspection reports"
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2161717729680",
+    "status": "ok",
+    "note": "OSDH inspection report PDF in the official Box folder"
+   },
+   {
+    "url": "https://www.oscn.net/courts/pawnee",
+    "status": "timeout",
+    "note": "oscn.net (Oklahoma State Courts Network) timed out after 30s on three separate attempts; court pages, judges' dockets and bond schedules there could not be read"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 24,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Oklahoma State Department of Health made an unannounced annual inspection of the Pawnee County Detention Facility (500 Harrison, Pawnee) on February 24, 2026: no deficient practice was cited and the facility was deemed in substantial compliance. The census was 54; the rated capacity has not been determined by the State Fire Marshal.",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder, linked from the OSDH Jails page)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2161717729680",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "At the Pawnee County Court Clerk's office, fines and costs can be paid in person with cash, cashier's checks or money orders; by credit/debit card over the phone at (918) 762-2547; or online through ODCR (odcr.com) or OSCN ePayments (pay.oscn.net/epayments) by choosing Pawnee and entering the case or citation number. A canceled or stopped payment adds a $35 fee to the case.",
+    "sourceLabel": "Pawnee County Court Clerk (county website)",
+    "url": "https://pawneecountyok.org/court-clerk",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Court record requests can be emailed to ila.potts@oscn.net or shelly.davis@oscn.net and may take 1 to 2 weeks; copies are $1.00 per page and $.50 for certification. The Court Clerk's staff cannot give legal advice or help fill out paperwork.",
+    "sourceLabel": "Pawnee County Court Clerk (county website)",
+    "url": "https://pawneecountyok.org/court-clerk",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Courtroom rules posted by the Court Clerk: no shorts, tank tops or hats; no food, beverages or gum in the courtroom.",
+    "sourceLabel": "Pawnee County Court Clerk (county website)",
+    "url": "https://pawneecountyok.org/court-clerk",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "Sheriff's Office fees: fingerprints $10 for 2 cards; handgun fingerprints $25. The office fax is (918) 762-3335.",
+    "sourceLabel": "Pawnee County Sheriff's Office: Records and Contact Us",
+    "url": "https://www.pawneecountysook.gov/records",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Court-appointed defense in Pawnee County is handled by the Oklahoma Indigent Defense System (OIDS) through a contract attorney, not a local public defender office. OIDS lists the contractor for Pawnee County as Valerie Blackstock, P.O. Box 160, Cleveland, OK 74020, tel. 918-956-9040. OIDS Non-Capital Trial main office: 111 N Peters Ave, Suite 500, Norman, OK 73069, 405-801-2655.",
+    "sourceLabel": "Oklahoma Indigent Defense System: NCT Coverage Map, Pawnee",
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/pawnee.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "To ask for a court-appointed (OIDS) lawyer in a Pawnee County case, fill out an application for court-appointed counsel and file it with the Court Clerk at the county courthouse; there is a $40.00 application fee that goes to the Court Fund, and the applicant may ask that it be deferred until the end of the case. OIDS says people in custody can ask jail staff for the form and ask them to deliver it to the Court Clerk, and that it cannot appoint a lawyer by phone or letter.",
+    "sourceLabel": "Oklahoma Indigent Defense System: How Do I",
+    "url": "https://oklahoma.gov/oids/how-do-i.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney's office that prosecutes Pawnee County cases (District 10, Mike Fisher) is at the Pawnee County Courthouse, 500 Harrison, Pawnee, Oklahoma 74058; phone (918) 762-2555, fax (918) 762-3638.",
+    "sourceLabel": "Oklahoma District Attorneys Council: District 10",
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-10.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "first-appearance / arraignment schedule and judges' dockets (OSCN, the state courts site, timed out on every attempt)",
+   "how and where a cash bond is paid at the court, and accepted forms of payment",
+   "release hours and property pickup rules",
+   "a page naming this county jail as a VINE participant (the Attorney General's OK VINE page gives the statewide number 1-877-654-8463 and vinelink.com but does not list counties)",
+   "phone account rules",
+   "bond instructions"
+  ]
+ },
+ "oklahoma/seminole-county": {
+  "reachability": [
+   {
+    "url": "https://www.seminolecosheriff.com/contact-us",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.seminolecosheriff.com/visitation",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.seminolecosheriff.com/commissary",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.seminolecosheriff.com/inmate-mail",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.seminolecosheriff.com/faqs",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://seminolecountyok.com/court-clerk",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.seminolecosheriff.com/dmxConnect/api/FAQS/Read.php",
+    "status": "ok",
+    "note": "the FAQ page loads its questions from this endpoint"
+   },
+   {
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/seminole.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-22.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/health/services/licensing-inspections/health-resources-development-service/jails.html",
+    "status": "ok",
+    "note": "links to the Box folder of inspection reports"
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2159008725194",
+    "status": "ok",
+    "note": "OSDH inspection report PDF in the official Box folder"
+   },
+   {
+    "url": "https://www.oscn.net/courts/seminole",
+    "status": "timeout",
+    "note": "oscn.net (Oklahoma State Courts Network) timed out after 30s on three separate attempts; court pages, judges' dockets and bond schedules there could not be read"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 22,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Oklahoma State Department of Health made an unannounced annual inspection (with a complaint investigation) of the Seminole County Detention Facility (211 East 2nd, Wewoka) on February 25, 2026: no deficient practice was cited and the facility was deemed in substantial compliance. The census was 145; the rated capacity has not been determined by the State Fire Marshal.",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder, linked from the OSDH Jails page)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2159008725194",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Court-appointed defense in Seminole County is handled by the Oklahoma Indigent Defense System (OIDS) through a contract attorney, not a local public defender office. OIDS lists the contractor for Hughes and Seminole counties as Zack Pyron, P.O. Box 1663, Seminole, OK 74818, tel. 405-382-3750. OIDS Non-Capital Trial main office: 111 N Peters Ave, Suite 500, Norman, OK 73069, 405-801-2655.",
+    "sourceLabel": "Oklahoma Indigent Defense System: NCT Coverage Map, Seminole",
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/seminole.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "To ask for a court-appointed (OIDS) lawyer in a Seminole County case, fill out an application for court-appointed counsel and file it with the Court Clerk at the county courthouse; there is a $40.00 application fee that goes to the Court Fund, and the applicant may ask that it be deferred until the end of the case. OIDS says people in custody can ask jail staff for the form and ask them to deliver it to the Court Clerk, and that it cannot appoint a lawyer by phone or letter.",
+    "sourceLabel": "Oklahoma Indigent Defense System: How Do I",
+    "url": "https://oklahoma.gov/oids/how-do-i.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney's office that prosecutes Seminole County cases (District 22, Erik Johnson) is at the Seminole County Courthouse, P.O. Box 1300, Wewoka, Oklahoma 74884; phone (405) 257-3368, fax (405) 257-6965.",
+    "sourceLabel": "Oklahoma District Attorneys Council: District 22",
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-22.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Court Clerk's fax: (405) 257-2631.",
+    "sourceLabel": "Seminole County Court Clerk (county website)",
+    "url": "https://seminolecountyok.com/court-clerk",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "first-appearance / arraignment schedule and judges' dockets (OSCN, the state courts site, timed out on every attempt)",
+   "how and where a cash bond is paid at the court, and accepted forms of payment",
+   "release hours and property pickup rules",
+   "a page naming this county jail as a VINE participant (the Attorney General's OK VINE page gives the statewide number 1-877-654-8463 and vinelink.com but does not list counties)",
+   "visiting hours (only shown inside NCIC's scheduler)",
+   "phone rules",
+   "bond instructions",
+   "the Court Clerk's street address (the county page gives only PO Box 130)"
+  ]
+ },
+ "oklahoma/carter-county": {
+  "reachability": [
+   {
+    "url": "https://www.cartercountysheriff.us/contact-us",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.cartercountysheriff.us/visitation",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.cartercountysheriff.us/commissary",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.cartercountysheriff.us/inmate-phones-mail",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.cartercountysheriff.us/bondsmen",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://cartercountyok.us/departments/court_clerk/index.php",
+    "status": "blocked",
+    "note": "HTTP 403; the published Court Clerk address, phone and hours could not be re-checked"
+   },
+   {
+    "url": "https://www.cartercountysheriff.us/records",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.cartercountysheriff.us/dmxConnect/api/FAQS/Read.php",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/carter.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-20.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/health/services/licensing-inspections/health-resources-development-service/jails.html",
+    "status": "ok",
+    "note": "links to the Box folder of inspection reports"
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2566675291153",
+    "status": "ok",
+    "note": "OSDH inspection report PDF in the official Box folder"
+   },
+   {
+    "url": "https://www.oscn.net/courts/carter",
+    "status": "timeout",
+    "note": "oscn.net (Oklahoma State Courts Network) timed out after 30s on three separate attempts; court pages, judges' dockets and bond schedules there could not be read"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 20,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Oklahoma State Department of Health made an unannounced annual inspection of the Carter County Detention Facility (100 South Washington, Ardmore) on October 29, 2026: no deficient practice was cited and the facility was deemed in substantial compliance. The census was 122 and the rated capacity determined by the State Fire Marshal is 186.",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder, linked from the OSDH Jails page)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2566675291153",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Sheriff's records: call the main line (580) 223-6014 on a weekday to request a form, which can be emailed or faxed. Records are not faxed or emailed and must be picked up in person at 100 South Washington, Ardmore. The fee is $5.00 per report; a victim's first copy of their incident report is free (in person, with ID).",
+    "sourceLabel": "Carter County Sheriff's Office: Records",
+    "url": "https://www.cartercountysheriff.us/records",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Court-appointed defense in Carter County is handled by the Oklahoma Indigent Defense System (OIDS) through a contract attorney, not a local public defender office. OIDS lists the contractor for Carter, Johnston, Love, Marshall, and Murray counties as Melanie Blackburn, 333 W Main St, Suite 475, Ardmore, OK 73401, tel. 580-223-2599. OIDS Non-Capital Trial main office: 111 N Peters Ave, Suite 500, Norman, OK 73069, 405-801-2655.",
+    "sourceLabel": "Oklahoma Indigent Defense System: NCT Coverage Map, Carter",
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/carter.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "To ask for a court-appointed (OIDS) lawyer in a Carter County case, fill out an application for court-appointed counsel and file it with the Court Clerk at the county courthouse; there is a $40.00 application fee that goes to the Court Fund, and the applicant may ask that it be deferred until the end of the case. OIDS says people in custody can ask jail staff for the form and ask them to deliver it to the Court Clerk, and that it cannot appoint a lawyer by phone or letter.",
+    "sourceLabel": "Oklahoma Indigent Defense System: How Do I",
+    "url": "https://oklahoma.gov/oids/how-do-i.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney's office that prosecutes Carter County cases (District 20, James Gilmartin) is at Carter County Annex #1, 107 1st Ave. SW, Ardmore, Oklahoma 73401; phone (580) 223-9674, fax (580) 221-5504.",
+    "sourceLabel": "Oklahoma District Attorneys Council: District 20",
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-20.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "first-appearance / arraignment schedule and judges' dockets (OSCN, the state courts site, timed out on every attempt)",
+   "how and where a cash bond is paid at the court, and accepted forms of payment",
+   "release hours and property pickup rules",
+   "a page naming this county jail as a VINE participant (the Attorney General's OK VINE page gives the statewide number 1-877-654-8463 and vinelink.com but does not list counties)",
+   "the mailing address for inmate letters (the mail page lists rules but no address)",
+   "visiting hours and NCIC rates"
+  ]
+ },
+ "oklahoma/canadian-county": {
+  "reachability": [
+   {
+    "url": "https://ccsheriff.net/jail-information",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://ccsheriff.net/inmate-mail-visitation",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://ccsheriff.net/inmate-commissary",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.canadiancounty.org/157/Court-Clerk",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.canadiancounty.org/1074/Criminal",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.canadiancounty.org/Directory.aspx?did=33",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://ccsheriff.net/records",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://ccsheriff.net/jail-faqs",
+    "status": "ok",
+    "note": "page loads but its FAQ list is empty"
+   },
+   {
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/canadian.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-4.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/health/services/licensing-inspections/health-resources-development-service/jails.html",
+    "status": "ok",
+    "note": "links to the Box folder of inspection reports"
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2376447731128",
+    "status": "ok",
+    "note": "OSDH inspection report PDF in the official Box folder"
+   },
+   {
+    "url": "https://www.oscn.net/courts/canadian",
+    "status": "timeout",
+    "note": "oscn.net (Oklahoma State Courts Network) timed out after 30s on three separate attempts; court pages, judges' dockets and bond schedules there could not be read"
+   }
+  ],
+  "contradictions": [
+   {
+    "published": "The Canadian County Jail in El Reno has 194 beds",
+    "official": "The Sheriff's jail page still says 'a capacity of 194 inmate beds', but the Oklahoma State Department of Health's July 13, 2026 annual inspection report gives 'the rated capacity determined by the Oklahoma State Fire Marshal is 192'.",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2376447731128",
+    "level": "D"
+   },
+   {
+    "published": "It has long held more people than it has beds for, so some inmates are housed in other counties' jails, such as Grant, Dewey, Washita, Ellis, and Pottawatomie.",
+    "official": "The Sheriff's page supports this only with 2017 figures ('average daily population of approximately 300 inmates in 2017'). The OSDH inspection of July 13, 2026 recorded a census of 153 against a rated capacity of 192, so the present-tense overcrowding statement is not supported by the latest official count.",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2376447731128",
+    "level": "D"
+   }
+  ],
+  "confirmedCount": 27,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Oklahoma State Department of Health made an unannounced annual inspection (with four complaint/incident investigations) of the Canadian County Detention Facility (304 N Evans, El Reno) on July 13, 2026: no deficient practice was cited and the facility was deemed in substantial compliance. The census was 153 and the rated capacity determined by the State Fire Marshal is 192.",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder, linked from the OSDH Jails page)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2376447731128",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "The Court Clerk's criminal page says a cash-only bond for an inmate must be paid in actual cash: 'We do not accept cashier's checks, money orders or credit cards for cash bonds', and all cash bonds must be posted before 3:30 PM. The Court Clerk's office makes no financial transactions after 4:15 PM daily.",
+    "sourceLabel": "Canadian County Court Clerk: Criminal Department and Court Clerk pages",
+    "url": "https://www.canadiancounty.org/1074/Criminal",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Fines, fees and court costs in criminal cases are paid at the Court Clerk's Cost Administration Department in the Judicial Building, Monday-Friday 8:00 AM-4:00 PM, by money order, cashier's check, Discover, Visa, Mastercard or American Express (card payments are also taken by phone). Assessments are due on the day of sentencing unless a payout plan is approved; there are no appointments, and defendants are seen first-come, first-served.",
+    "sourceLabel": "Canadian County Court Clerk: Criminal Department",
+    "url": "https://www.canadiancounty.org/1074/Criminal",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "visiting",
+    "fact": "Attorney visits are not held during shift change, meal times, or between 7:00 p.m. and 7:00 a.m., and must be scheduled at least 24 hours ahead through Judicial Services. The attorney must show photo ID and an Oklahoma Bar Association card; paralegals and investigators need a letter on the attorney's letterhead.",
+    "sourceLabel": "Canadian County Sheriff's Office: Inmate Mail and Visitation",
+    "url": "https://ccsheriff.net/inmate-mail-visitation",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "other",
+    "fact": "The jail contracts with a private medical vendor that provides a full-time nurse, regular doctor visits and primary mental health services. The Jail Administrator is Major Kristie Carter.",
+    "sourceLabel": "Canadian County Sheriff's Office: Jail Information",
+    "url": "https://ccsheriff.net/jail-information",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Sheriff's records must be picked up in person (not mailed, emailed or faxed); for help call 405-422-3187. Fees: copies $.25/page, research $20.00/hour, audio/video $5.00/USB, background checks $10.00, fingerprints $5.00/card.",
+    "sourceLabel": "Canadian County Sheriff's Office: Records Requests",
+    "url": "https://ccsheriff.net/records",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Court-appointed defense in Canadian County is handled by the Oklahoma Indigent Defense System's El Reno Non-Capital Trial office (counties covered: Canadian): 220 N Admire Ave, El Reno, OK 73036, tel. 405-295-2782. OIDS main office in Norman: 405-801-2655.",
+    "sourceLabel": "Oklahoma Indigent Defense System: NCT Coverage Map, Canadian",
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/canadian.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "To ask for a court-appointed (OIDS) lawyer in a Canadian County case, fill out an application for court-appointed counsel and file it with the Court Clerk at the county courthouse; there is a $40.00 application fee that goes to the Court Fund, and the applicant may ask that it be deferred until the end of the case. OIDS says people in custody can ask jail staff for the form and ask them to deliver it to the Court Clerk, and that it cannot appoint a lawyer by phone or letter.",
+    "sourceLabel": "Oklahoma Indigent Defense System: How Do I",
+    "url": "https://oklahoma.gov/oids/how-do-i.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney's office that prosecutes Canadian County cases (District 4, Tommy Humphries) is at the Canadian County Courthouse, 303 N. Choctaw, El Reno, Oklahoma 73036; phone (405) 262-0177.",
+    "sourceLabel": "Oklahoma District Attorneys Council: District 4",
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-4.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "first-appearance / arraignment schedule and judges' dockets (OSCN timed out)",
+   "release hours and property pickup rules",
+   "a page naming this county jail as a VINE participant"
+  ]
+ },
+ "oklahoma/sequoyah-county": {
+  "reachability": [
+   {
+    "url": "https://scsok.org/contact-us",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://scsok.org/inmate-mail-visitation",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://scsok.org/inmate-commissary",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://scsok.org/bondsmen",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://sequoyah.okcounties.org/offices/court-clerk",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://scsok.org/victim-services",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://scsok.org/records",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://scsok.org/dmxConnect/api/FAQS/jailFAQ.php",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://sequoyah.okcounties.org/offices/district-attorney",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/sequoyah.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-27.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/health/services/licensing-inspections/health-resources-development-service/jails.html",
+    "status": "ok",
+    "note": "links to the Box folder of inspection reports"
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2415325552224",
+    "status": "ok",
+    "note": "OSDH inspection report PDF in the official Box folder"
+   },
+   {
+    "url": "https://www.oscn.net/courts/sequoyah",
+    "status": "timeout",
+    "note": "oscn.net (Oklahoma State Courts Network) timed out after 30s on three separate attempts; court pages, judges' dockets and bond schedules there could not be read"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 25,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Oklahoma State Department of Health made an unannounced annual inspection of the Sequoyah County Detention Facility (119 B South Oak St, Sallisaw) on August 13, 2026 and found it not in substantial compliance, citing one standard (74 O.S. 192.3(A)(2), uniform, safe and sensible security measures). The census was 85 and the rated capacity determined by the State Fire Marshal is 114.",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder, linked from the OSDH Jails page)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2415325552224",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "mail",
+    "fact": "Inmates may receive soft-covered books sent directly from a publisher or bookstore, with a limit of three books in their possession at a time. Periodicals need prior approval through an Inmate Request Form and must be paid for by family or friends. Items sold in commissary (stamps, paper, envelopes) are not accepted by mail.",
+    "sourceLabel": "Sequoyah County Sheriff's Office: Inmate Mail and Visitation",
+    "url": "https://scsok.org/inmate-mail-visitation",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "mail",
+    "fact": "Indigent inmates (personal account balance under $15.00 for the thirty days before the request) get free writing supplies and postage on request, issued every Friday.",
+    "sourceLabel": "Sequoyah County Sheriff's Office: Inmate Mail and Visitation",
+    "url": "https://scsok.org/inmate-mail-visitation",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Sheriff's Office points victims to VINELink (vinelink.vineapps.com/state/OK) for custody-status updates on an offender held in a county jail. Its Victim Service Specialist is reached at (918) 817-9229; the District 27 District Attorney's Victim/Witness Coordinator is at 120 E Chickasaw Ave., Sallisaw, (918) 775-9131.",
+    "sourceLabel": "Sequoyah County Sheriff's Office: Victim Services",
+    "url": "https://scsok.org/victim-services",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Sheriff's records can be requested in person Monday-Friday 9 AM-3 PM. Office fax: (918) 775-1219. The Jail Administrator is listed as Keysha Phelps.",
+    "sourceLabel": "Sequoyah County Sheriff's Office: Records Requests and Contact Us",
+    "url": "https://scsok.org/records",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Court-appointed defense in Sequoyah County is handled by the Oklahoma Indigent Defense System (OIDS) through a contract attorney, not a local public defender office. OIDS lists the contractor for Sequoyah County as Jeff Jones, P.O. Box 1387, Stillwell, OK 74960, tel. 918-931-0010. OIDS Non-Capital Trial main office: 111 N Peters Ave, Suite 500, Norman, OK 73069, 405-801-2655.",
+    "sourceLabel": "Oklahoma Indigent Defense System: NCT Coverage Map, Sequoyah",
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/sequoyah.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "To ask for a court-appointed (OIDS) lawyer in a Sequoyah County case, fill out an application for court-appointed counsel and file it with the Court Clerk at the county courthouse; there is a $40.00 application fee that goes to the Court Fund, and the applicant may ask that it be deferred until the end of the case. OIDS says people in custody can ask jail staff for the form and ask them to deliver it to the Court Clerk, and that it cannot appoint a lawyer by phone or letter.",
+    "sourceLabel": "Oklahoma Indigent Defense System: How Do I",
+    "url": "https://oklahoma.gov/oids/how-do-i.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney's office that prosecutes Sequoyah County cases (District 27, Jack Thorp) is at the Sequoyah County Courthouse, 120 E. Chickasaw, Suite 204, Sallisaw, Oklahoma 74955; phone (918) 775-9131, fax (918) 775-1215.",
+    "sourceLabel": "Oklahoma District Attorneys Council: District 27",
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-27.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The county site gives the District Attorney's Sallisaw office hours as Mon-Fri 8:00-4:00.",
+    "sourceLabel": "Sequoyah County: District Attorney",
+    "url": "https://sequoyah.okcounties.org/offices/district-attorney",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "first-appearance / arraignment schedule and judges' dockets (OSCN timed out)",
+   "how and where a cash bond is paid",
+   "release hours and property pickup rules",
+   "the jail's mailing address for letters (not printed on the mail page)"
+  ]
+ },
+ "oklahoma/muskogee-county": {
+  "reachability": [
+   {
+    "url": "https://www.muskogeeso.org/contact-us",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.muskogeeso.org/visitation",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.muskogeeso.org/commissary",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.muskogeeso.org/inmate-mail",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://muskogee.okcounties.org/offices/court-clerk",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.muskogeeso.org/records",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://muskogee.okcounties.org/offices/associate-district-judge",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://muskogee.okcounties.org/offices/district-attorney",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/muskogee.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-15.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/health/services/licensing-inspections/health-resources-development-service/jails.html",
+    "status": "ok",
+    "note": "links to the Box folder of inspection reports"
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2229979451380",
+    "status": "ok",
+    "note": "OSDH inspection report PDF in the official Box folder"
+   },
+   {
+    "url": "https://www.oscn.net/courts/muskogee",
+    "status": "timeout",
+    "note": "oscn.net (Oklahoma State Courts Network) timed out after 30s on three separate attempts; court pages, judges' dockets and bond schedules there could not be read"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 27,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Oklahoma State Department of Health made an unannounced annual inspection (with one incident investigation) of the Muskogee County Detention Facility (122 South 3rd St) on April 28, 2026 and found it not in substantial compliance, citing security measures (74 O.S. 192.3(A)(2)), sanitation (192.3(A)(3)) and OSDH notification (192.5(B)). The census was 301 and the rated capacity is 282 as determined by the State Fire Marshal.",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder, linked from the OSDH Jails page)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2229979451380",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The county site says Associate District Judge Norman Thygesen handles the criminal docket (with divorce, probate and juvenile) and presides over criminal jury trials; his office is at 220 State St., Muskogee, 918.683.7786, hours 8:30-5:00.",
+    "sourceLabel": "Muskogee County: Associate District Judge",
+    "url": "https://muskogee.okcounties.org/offices/associate-district-judge",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "mail",
+    "fact": "Mail sent to the Longview, Texas processing address is destroyed after it is scanned, photographs included; nothing is returned. Scanned letters are read on a kiosk inside the jail.",
+    "sourceLabel": "Muskogee County Sheriff's Office: Inmate Mail Policy",
+    "url": "https://www.muskogeeso.org/inmate-mail",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Sheriff's Office fax: (918) 687-9658.",
+    "sourceLabel": "Muskogee County Sheriff's Office: Contact Us",
+    "url": "https://www.muskogeeso.org/contact-us",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Court-appointed defense in Muskogee County is handled by the Oklahoma Indigent Defense System (OIDS) through a contract attorney, not a local public defender office. OIDS lists the contractor for Haskell and Muskogee counties as Ben Hilfiger, P.O. Box 791, Muskogee, OK 74402, tel. 918-683-4445. OIDS Non-Capital Trial main office: 111 N Peters Ave, Suite 500, Norman, OK 73069, 405-801-2655.",
+    "sourceLabel": "Oklahoma Indigent Defense System: NCT Coverage Map, Muskogee",
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/muskogee.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "To ask for a court-appointed (OIDS) lawyer in a Muskogee County case, fill out an application for court-appointed counsel and file it with the Court Clerk at the county courthouse; there is a $40.00 application fee that goes to the Court Fund, and the applicant may ask that it be deferred until the end of the case. OIDS says people in custody can ask jail staff for the form and ask them to deliver it to the Court Clerk, and that it cannot appoint a lawyer by phone or letter.",
+    "sourceLabel": "Oklahoma Indigent Defense System: How Do I",
+    "url": "https://oklahoma.gov/oids/how-do-i.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney's office that prosecutes Muskogee County cases (District 15, Janet Hutson) is at the Muskogee County Courthouse, 220 State Street, Muskogee, Oklahoma 74401; phone (918) 682-3374, fax (918) 687-3347.",
+    "sourceLabel": "Oklahoma District Attorneys Council: District 15",
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-15.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "first-appearance / arraignment schedule and judges' dockets (OSCN, the state courts site, timed out on every attempt)",
+   "how and where a cash bond is paid at the court, and accepted forms of payment",
+   "release hours and property pickup rules",
+   "a page naming this county jail as a VINE participant (the Attorney General's OK VINE page gives the statewide number 1-877-654-8463 and vinelink.com but does not list counties)",
+   "bond instructions",
+   "records fees (the records page says to contact the office)"
+  ]
+ },
+ "oklahoma/ottawa-county": {
+  "reachability": [
+   {
+    "url": "https://www.ottawacountysook.gov/contact-us",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.ottawacountysook.gov/visitation",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.ottawacountysook.gov/commissary",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.ottawacountysook.gov/inmate-mail",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.ottawacountysook.gov/bondsmen",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://ottawaok.gov/offices/court-clerk",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.ottawacountysook.gov/records",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://ottawaok.gov/offices/district-attorney",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://ottawaok.gov/offices/judges",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2098301082498",
+    "status": "ok",
+    "note": "December 29, 2025 OSDH report"
+   },
+   {
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/ottawa.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-13.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/health/services/licensing-inspections/health-resources-development-service/jails.html",
+    "status": "ok",
+    "note": "links to the Box folder of inspection reports"
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2661440402010",
+    "status": "ok",
+    "note": "OSDH inspection report PDF in the official Box folder"
+   },
+   {
+    "url": "https://www.oscn.net/courts/ottawa",
+    "status": "timeout",
+    "note": "oscn.net (Oklahoma State Courts Network) timed out after 30s on three separate attempts; court pages, judges' dockets and bond schedules there could not be read"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 26,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Oklahoma State Department of Health's latest posted annual inspection of the Ottawa County Jail (28 B Street SE, Miami) is dated 12/09/2026, with an inmate census of 81. The report is a scanned checklist; no overall compliance finding was read from it.",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder, linked from the OSDH Jails page)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2661440402010",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "capacity-inspection",
+    "fact": "At the previous annual inspection on December 29, 2025, the Oklahoma State Department of Health found the Ottawa detention facility not in substantial compliance, citing security measures (74 O.S. 192.3(A)(2), missed hourly sight checks), sanitation (192.3(A)(3)) and showers (192.3(A)(5)). The census was 66.",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2025 folder)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2098301082498",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Sheriff's website links to VINELink (vinelink.com) among its resources for tracking custody status.",
+    "sourceLabel": "Ottawa County Sheriff's Office: website links",
+    "url": "https://www.ottawacountysook.gov/contact-us",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Sheriff's open-records requests are made in person Monday-Thursday 9AM-5PM; there is no charge for a victim's first copy of an incident report, and requesters are told not to send money before being notified of the exact fee.",
+    "sourceLabel": "Ottawa County Sheriff's Office: Records",
+    "url": "https://www.ottawacountysook.gov/records",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The county lists the Ottawa County judges (District Judge Jennifer McAffery, Associate District Judge R Matt Whalen, Special Judge Andrew Meloy) at 102 E. Central, Miami, OK 74354, phone 918.542.3121. Court Clerk fax: 918.542.8482.",
+    "sourceLabel": "Ottawa County: Judges",
+    "url": "https://ottawaok.gov/offices/judges",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Court-appointed defense in Ottawa County is handled by the Oklahoma Indigent Defense System (OIDS) through a contract attorney, not a local public defender office. OIDS lists the contractor for Ottawa County as Ken Gallon, 16 E Central Ave, Miami, OK 74354, tel. 918-540-1818. OIDS Non-Capital Trial main office: 111 N Peters Ave, Suite 500, Norman, OK 73069, 405-801-2655.",
+    "sourceLabel": "Oklahoma Indigent Defense System: NCT Coverage Map, Ottawa",
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/ottawa.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "To ask for a court-appointed (OIDS) lawyer in a Ottawa County case, fill out an application for court-appointed counsel and file it with the Court Clerk at the county courthouse; there is a $40.00 application fee that goes to the Court Fund, and the applicant may ask that it be deferred until the end of the case. OIDS says people in custody can ask jail staff for the form and ask them to deliver it to the Court Clerk, and that it cannot appoint a lawyer by phone or letter.",
+    "sourceLabel": "Oklahoma Indigent Defense System: How Do I",
+    "url": "https://oklahoma.gov/oids/how-do-i.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney's office that prosecutes Ottawa County cases (District 13, Douglas S. Pewitt) is at the Ottawa County Courthouse, 102 E. Central Avenue, Suite 201, Miami, Oklahoma 74354 (hours Monday-Friday 9:00am-5:00pm per the county site); phone (918) 542-5547, fax (918) 542-3034.",
+    "sourceLabel": "Oklahoma District Attorneys Council: District 13",
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-13.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "first-appearance / arraignment schedule and judges' dockets (OSCN timed out)",
+   "how and where a cash bond is paid",
+   "release hours and property pickup rules",
+   "inmate phone account rules",
+   "rated capacity (not stated in either OSDH report read)"
+  ]
+ },
+ "oklahoma/love-county": {
+  "reachability": [
+   {
+    "url": "https://www.lovecosheriff.com/contact-us",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.lovecosheriff.com/visitation",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.lovecosheriff.com/commissary",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.lovecosheriff.com/inmate-mail",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.lovecosheriff.com/bondsmen",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://love.okcounties.org/offices/court-clerk",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.lovecosheriff.com/records",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://love.okcounties.org/offices/county-sheriff",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/love.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-20.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/health/services/licensing-inspections/health-resources-development-service/jails.html",
+    "status": "ok",
+    "note": "links to the Box folder of inspection reports"
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2440014383070",
+    "status": "ok",
+    "note": "OSDH inspection report PDF in the official Box folder"
+   },
+   {
+    "url": "https://www.oscn.net/courts/love",
+    "status": "timeout",
+    "note": "oscn.net (Oklahoma State Courts Network) timed out after 30s on three separate attempts; court pages, judges' dockets and bond schedules there could not be read"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 25,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Oklahoma State Department of Health made an unannounced annual inspection (with a complaint investigation) of the Love County Detention Facility (8339 US Hwy 77, Marietta) on August 25, 2026 and found it not in substantial compliance, citing one standard (74 O.S. 192.3(A)(2), uniform, safe and sensible security measures). The census was 27; the rated capacity has not been determined by the State Fire Marshal.",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder, linked from the OSDH Jails page)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2440014383070",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "mail",
+    "fact": "Inmates may have at most two personal books and two religious books at a time; hardcover books are held in the inmate's property until release, and excess books must be picked up from the facility or are disposed of. Book processing can take up to 48 hours (excluding weekends and holidays). Blank paper, envelopes and stamps can be bought through commissary.",
+    "sourceLabel": "Love County Sheriff's Office: Inmate Mail Policy",
+    "url": "https://www.lovecosheriff.com/inmate-mail",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Court-appointed defense in Love County is handled by the Oklahoma Indigent Defense System (OIDS) through a contract attorney, not a local public defender office. OIDS lists the contractor for Carter, Johnston, Love, Marshall, and Murray counties as Melanie Blackburn, 333 W Main St, Suite 475, Ardmore, OK 73401, tel. 580-223-2599. OIDS Non-Capital Trial main office: 111 N Peters Ave, Suite 500, Norman, OK 73069, 405-801-2655.",
+    "sourceLabel": "Oklahoma Indigent Defense System: NCT Coverage Map, Love",
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/love.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "To ask for a court-appointed (OIDS) lawyer in a Love County case, fill out an application for court-appointed counsel and file it with the Court Clerk at the county courthouse; there is a $40.00 application fee that goes to the Court Fund, and the applicant may ask that it be deferred until the end of the case. OIDS says people in custody can ask jail staff for the form and ask them to deliver it to the Court Clerk, and that it cannot appoint a lawyer by phone or letter.",
+    "sourceLabel": "Oklahoma Indigent Defense System: How Do I",
+    "url": "https://oklahoma.gov/oids/how-do-i.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney's office that prosecutes Love County cases (District 20, James Gilmartin) is at the Love County Courthouse, 405 W. Main, Suite 301, Marietta, Oklahoma 73448; phone (580) 276-9441, fax (580) 276-9442.",
+    "sourceLabel": "Oklahoma District Attorneys Council: District 20",
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-20.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The county site lists the Sheriff's Office at 8339 US Highway 77, Marietta, as open 24 hours a day, fax 580.276.2822.",
+    "sourceLabel": "Love County: County Sheriff",
+    "url": "https://love.okcounties.org/offices/county-sheriff",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "first-appearance / arraignment schedule and judges' dockets (OSCN, the state courts site, timed out on every attempt)",
+   "how and where a cash bond is paid at the court, and accepted forms of payment",
+   "release hours and property pickup rules",
+   "a page naming this county jail as a VINE participant (the Attorney General's OK VINE page gives the statewide number 1-877-654-8463 and vinelink.com but does not list counties)",
+   "inmate phone rules",
+   "records fees (the fee table on the records page is empty)"
+  ]
+ },
+ "oklahoma/greer-county": {
+  "reachability": [
+   {
+    "url": "https://www.greercountysheriff.org/contact-us",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.greercountysheriff.org/mail-visitation-rules",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.greercountysheriff.org/commissary-web-deposits",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.greercountysheriff.org/bondsmen",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://greer.okcounties.org/offices/court-clerk",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.greercountysheriff.org/jail",
+    "status": "ok",
+    "note": "confirms the 1920 and 43-inmate statements in the overview"
+   },
+   {
+    "url": "https://www.greercountysheriff.org/victim-services",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.greercountysheriff.org/records",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/greer.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-3.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/health/services/licensing-inspections/health-resources-development-service/jails.html",
+    "status": "ok",
+    "note": "links to the Box folder of inspection reports"
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2174089279004",
+    "status": "ok",
+    "note": "OSDH inspection report PDF in the official Box folder"
+   },
+   {
+    "url": "https://www.oscn.net/courts/greer",
+    "status": "timeout",
+    "note": "oscn.net (Oklahoma State Courts Network) timed out after 30s on three separate attempts; court pages, judges' dockets and bond schedules there could not be read"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 24,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Oklahoma State Department of Health made an unannounced annual inspection (with one investigation) of the Greer County Detention Facility (105 South Penn, Mangum) on March 11, 2026 and found it not in substantial compliance, citing security measures (74 O.S. 192.3(A)(2)) and sanitation (192.3(A)(3)). The census was 22; the report says the rated capacity has not been determined by the State Fire Marshal (the Sheriff's own page says the jail can house up to 43).",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder, linked from the OSDH Jails page)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2174089279004",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Sheriff's Office points victims to VINELink (vinelink.vineapps.com/state/OK) for custody-status updates on an offender held in a county jail. The District 3 District Attorney's Victim/Witness Coordinator is at 106 E. Jefferson, Room 6, Mangum, (580) 782-3653.",
+    "sourceLabel": "Greer County Sheriff's Office: Victim Services",
+    "url": "https://www.greercountysheriff.org/victim-services",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Sheriff's records can be requested in person Monday-Friday 8AM-4PM or by email to administration@greercountysheriff.org. The Jail Administrator is Chad Dennis; office fax (580) 782-2302.",
+    "sourceLabel": "Greer County Sheriff's Office: Records, Jail and Contact Us",
+    "url": "https://www.greercountysheriff.org/records",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Court-appointed defense in Greer County is handled by the Oklahoma Indigent Defense System's Altus Non-Capital Trial office (counties covered: Jackson, Tillman, Kiowa, Greer, and Harmon): 123 W Commerce St, Suite 100, Altus, OK 73521, tel. 580-782-2429 (fax 580-782-9260). OIDS main office in Norman: 405-801-2655.",
+    "sourceLabel": "Oklahoma Indigent Defense System: NCT Coverage Map, Greer",
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/greer.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "To ask for a court-appointed (OIDS) lawyer in a Greer County case, fill out an application for court-appointed counsel and file it with the Court Clerk at the county courthouse; there is a $40.00 application fee that goes to the Court Fund, and the applicant may ask that it be deferred until the end of the case. OIDS says people in custody can ask jail staff for the form and ask them to deliver it to the Court Clerk, and that it cannot appoint a lawyer by phone or letter.",
+    "sourceLabel": "Oklahoma Indigent Defense System: How Do I",
+    "url": "https://oklahoma.gov/oids/how-do-i.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney's office that prosecutes Greer County cases (District 3, Dan Jacobsma) is at the Greer County Courthouse, 106 E. Jefferson, Room 6, Mangum, Oklahoma 73554; phone (580) 782-3653, fax (580) 782-3502.",
+    "sourceLabel": "Oklahoma District Attorneys Council: District 3",
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-3.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Court Clerk's fax: 580.782.4026.",
+    "sourceLabel": "Greer County: Court Clerk",
+    "url": "https://greer.okcounties.org/offices/court-clerk",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "first-appearance / arraignment schedule and judges' dockets (OSCN timed out)",
+   "how and where a cash bond is paid",
+   "release hours and property pickup rules",
+   "inmate phone rules and City Tele Coin rates"
+  ]
+ },
+ "oklahoma/major-county": {
+  "reachability": [
+   {
+    "url": "https://www.majorcosheriff.com/contact-us",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.majorcosheriff.com/visitation",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.majorcosheriff.com/inmate-commissary",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.majorcosheriff.com/bondsmen",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://majorcountyok.org/court-clerk/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.majorcosheriff.com/medical-services",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.majorcosheriff.com/victim-services",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.majorcosheriff.com/records",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.majorcosheriff.com/dmxConnect/api/FAQS/Read.php",
+    "status": "ok",
+    "note": "FAQ data endpoint used by the FAQ page"
+   },
+   {
+    "url": "https://majorcountyok.org/sheriff-department/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/major.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-26.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/health/services/licensing-inspections/health-resources-development-service/jails.html",
+    "status": "ok",
+    "note": "links to the Box folder of inspection reports"
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2257976716180",
+    "status": "ok",
+    "note": "OSDH inspection report PDF in the official Box folder"
+   },
+   {
+    "url": "https://www.oscn.net/courts/major",
+    "status": "timeout",
+    "note": "oscn.net (Oklahoma State Courts Network) timed out after 30s on three separate attempts; court pages, judges' dockets and bond schedules there could not be read"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 24,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Oklahoma State Department of Health made an unannounced annual inspection of the Major County Detention Facility (500 E Broadway, Fairview) on April 27, 2026 and found it not in substantial compliance. It cited 13 standards, including right of entry for inspectors (74 O.S. 193(A)), security measures, showers, adequate medical care, and missing written policies (emergencies, inmate conduct, grievances, sanitation, fire, food, mail/visitation, staff training). The census was 11; the rated capacity has not been determined by the State Fire Marshal.",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder, linked from the OSDH Jails page)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2257976716180",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "Medical fees are taken from the inmate's commissary account unless the inmate is indigent (then they are added to court costs and fines). Posted fees: office visit with the physician $93; prescription $5-10; over-the-counter medication $0.35. There is no charge to be seen by the medical assistant or nurse. Outside medications must be approved by medical staff and be in the original prescription bottle with the inmate's name.",
+    "sourceLabel": "Major County Sheriff's Office: Inmate Medical Services",
+    "url": "https://www.majorcosheriff.com/medical-services",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "release",
+    "fact": "Money left in an inmate's account at release may be put on a debit card; there are no cash withdrawals. Personal items cannot be brought to an inmate; allowed items are bought through commissary.",
+    "sourceLabel": "Major County Sheriff's Office: FAQs",
+    "url": "https://www.majorcosheriff.com/faqs",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Sheriff's Office has a victim advocate (Victim Services, (580) 227-4471) who can accompany victims to interviews and court dates and provide transportation to court, and it points victims to VINELink for custody-status updates. The District 26 Victim/Witness Coordinator is at 500 E. Broadway, Fairview, (580) 227-4665.",
+    "sourceLabel": "Major County Sheriff's Office: Victim Services",
+    "url": "https://www.majorcosheriff.com/victim-services",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "visiting",
+    "fact": "Special visits need approval of the Jail Lieutenant or Administrator. No camouflage or clothing resembling security uniforms. Blank paper, envelopes and stamps can be bought through commissary rather than mailed in.",
+    "sourceLabel": "Major County Sheriff's Office: Inmate Visitation",
+    "url": "https://www.majorcosheriff.com/visitation",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Sheriff's records can be requested in person Monday-Friday 9 AM-3 PM; a victim's first copy is free.",
+    "sourceLabel": "Major County Sheriff's Office: Records",
+    "url": "https://www.majorcosheriff.com/records",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Court-appointed defense in Major County is handled by the Oklahoma Indigent Defense System's Woodward Non-Capital Trial office (counties covered: Woodward, Woods, Major, and Dewey): 1111 Hillcrest Dr, Woodward, OK 73801, tel. 580-331-6305. OIDS main office in Norman: 405-801-2655.",
+    "sourceLabel": "Oklahoma Indigent Defense System: NCT Coverage Map, Major",
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/major.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "To ask for a court-appointed (OIDS) lawyer in a Major County case, fill out an application for court-appointed counsel and file it with the Court Clerk at the county courthouse; there is a $40.00 application fee that goes to the Court Fund, and the applicant may ask that it be deferred until the end of the case. OIDS says people in custody can ask jail staff for the form and ask them to deliver it to the Court Clerk, and that it cannot appoint a lawyer by phone or letter.",
+    "sourceLabel": "Oklahoma Indigent Defense System: How Do I",
+    "url": "https://oklahoma.gov/oids/how-do-i.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney's office that prosecutes Major County cases (District 26, Christopher Boring) is at the Major County Courthouse, 500 E. Broadway, Fairview, Oklahoma 73737; phone (580) 227-4665, fax (580) 227-3243.",
+    "sourceLabel": "Oklahoma District Attorneys Council: District 26",
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-26.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "first-appearance / arraignment schedule and judges' dockets (OSCN timed out)",
+   "how and where a cash bond is paid",
+   "inmate phone rules",
+   "a separate mailing address for inmate letters"
+  ]
+ },
+ "oklahoma/jackson-county": {
+  "reachability": [
+   {
+    "url": "https://www.jacksoncountyso.com/contact-us",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.jacksoncountyso.com/inmate-mail-visitation",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.jacksoncountyso.com/commissary-web-deposits",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.jacksoncountyso.com/bondsmen",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://jacksoncountyok.com/government/court_clerk/index.php",
+    "status": "blocked",
+    "note": "HTTP 403; the published Court Clerk mailing address, phone and hours could not be re-checked"
+   },
+   {
+    "url": "https://www.jacksoncountyso.com/dmxConnect/api/FAQS/jailFAQ.php",
+    "status": "ok",
+    "note": "data endpoint of the Jail FAQ page"
+   },
+   {
+    "url": "https://www.jacksoncountyso.com/records",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/jackson.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-3.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/health/services/licensing-inspections/health-resources-development-service/jails.html",
+    "status": "ok",
+    "note": "links to the Box folder of inspection reports"
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2191828976618",
+    "status": "ok",
+    "note": "OSDH inspection report PDF in the official Box folder"
+   },
+   {
+    "url": "https://www.oscn.net/courts/jackson",
+    "status": "timeout",
+    "note": "oscn.net (Oklahoma State Courts Network) timed out after 30s on three separate attempts; court pages, judges' dockets and bond schedules there could not be read"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 22,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Oklahoma State Department of Health made an unannounced annual inspection (with three investigations) of the Jackson County Detention Facility (600 S Main, Altus) on March 23, 2026 and found it not in substantial compliance, citing security measures (74 O.S. 192.3(A)(2)), usable beds (192.3(A)(5)), adequate medical care (192.3(A)(12)) and medical records (192.8(A)(6)). The census was 140; the rated capacity has not been determined by the State Fire Marshal.",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder, linked from the OSDH Jails page)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2191828976618",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "The Sheriff's Jail FAQ says bail can be posted by visiting the jail or the courthouse and following the bail posting procedures, or through a bail bondsman.",
+    "sourceLabel": "Jackson County Sheriff's Office: Jail FAQs",
+    "url": "https://www.jacksoncountyso.com/jail-faqs",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Sheriff's Jail FAQ says the jail sends custody information to VINELink, which can be used to receive updates on whether someone is still incarcerated.",
+    "sourceLabel": "Jackson County Sheriff's Office: Jail FAQs",
+    "url": "https://www.jacksoncountyso.com/jail-faqs",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Sheriff's records can be requested in person Monday-Friday 9 AM-3 PM; a victim's first copy is free. Office fax: (580) 482-2505.",
+    "sourceLabel": "Jackson County Sheriff's Office: Records Requests",
+    "url": "https://www.jacksoncountyso.com/records",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Court-appointed defense in Jackson County is handled by the Oklahoma Indigent Defense System's Altus Non-Capital Trial office (counties covered: Jackson, Tillman, Kiowa, Greer, and Harmon): 123 W Commerce St, Suite 100, Altus, OK 73521, tel. 580-782-2429 (fax 580-782-9260). OIDS main office in Norman: 405-801-2655.",
+    "sourceLabel": "Oklahoma Indigent Defense System: NCT Coverage Map, Jackson",
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/jackson.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "To ask for a court-appointed (OIDS) lawyer in a Jackson County case, fill out an application for court-appointed counsel and file it with the Court Clerk at the county courthouse; there is a $40.00 application fee that goes to the Court Fund, and the applicant may ask that it be deferred until the end of the case. OIDS says people in custody can ask jail staff for the form and ask them to deliver it to the Court Clerk, and that it cannot appoint a lawyer by phone or letter.",
+    "sourceLabel": "Oklahoma Indigent Defense System: How Do I",
+    "url": "https://oklahoma.gov/oids/how-do-i.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney's office that prosecutes Jackson County cases (District 3, Dan Jacobsma) is at the Jackson County Courthouse, 101 N. Main Street, Suite 104, Altus, Oklahoma 73521; phone (580) 482-5334, fax (580) 482-5346.",
+    "sourceLabel": "Oklahoma District Attorneys Council: District 3",
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-3.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "first-appearance / arraignment schedule and judges' dockets (OSCN timed out)",
+   "accepted forms of payment for a cash bond",
+   "release hours and property pickup rules",
+   "the Court Clerk's street address (county site returned 403)"
+  ]
+ },
+ "oklahoma/custer-county": {
+  "reachability": [
+   {
+    "url": "https://custercountysheriffok.gov/contact-us",
+    "status": "ok",
+    "note": "page body prints 'Main Line: (580) 232-1616' while the header on the same page, and the commissary page, print (580) 323-1616"
+   },
+   {
+    "url": "https://custercountysheriffok.gov/visitation",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://custercountysheriffok.gov/commissary",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://custercountysheriffok.gov/inmate-mail",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://custer.okcounties.org/offices/court-clerk",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://custer.okcounties.org/offices/county-sheriff",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/custer.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-2.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/health/services/licensing-inspections/health-resources-development-service/jails.html",
+    "status": "ok",
+    "note": "links to the Box folder of inspection reports"
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2134018628761",
+    "status": "ok",
+    "note": "OSDH inspection report PDF in the official Box folder"
+   },
+   {
+    "url": "https://www.oscn.net/courts/custer",
+    "status": "timeout",
+    "note": "oscn.net (Oklahoma State Courts Network) timed out after 30s on three separate attempts; court pages, judges' dockets and bond schedules there could not be read"
+   }
+  ],
+  "contradictions": [
+   {
+    "published": "The Sheriff's Office is at 580-323-1616",
+    "official": "The contact page is inconsistent with itself: its header shows 'Office: (580) 323-1616' but the body shows 'Main Line: (580) 232-1616'. The Sheriff's commissary page also prints 580-323-1616. The published number matches the header and commissary page but not the contact page's body line; it should be re-confirmed.",
+    "url": "https://custercountysheriffok.gov/contact-us",
+    "level": "D"
+   }
+  ],
+  "confirmedCount": 25,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Oklahoma State Department of Health made an unannounced annual inspection (with one investigation) of the Custer County Detention Facility (300 N 7th St, Arapaho) on February 5, 2026 and found it not in substantial compliance, citing security measures (74 O.S. 192.3(A)(2): hourly visual safety checks and the fire alarm/smoke detection system) and sanitation (192.3(A)(3)). The census was 134; no rated capacity is stated in the report.",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder, linked from the OSDH Jails page)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2134018628761",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "money",
+    "fact": "Inmates cannot release or transfer funds from their account. No mail or money orders are accepted through reception.",
+    "sourceLabel": "Custer County Sheriff's Office: Inmate Commissary",
+    "url": "https://custercountysheriffok.gov/commissary",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Court-appointed defense in Custer County is handled by the Oklahoma Indigent Defense System's Clinton Non-Capital Trial office (counties covered: Custer, Washita, Beckham, Roger Mills, and Ellis): 823 Frisco Ave, Clinton, OK 73601, tel. 580-323-2951 (fax 580-323-0982). OIDS main office in Norman: 405-801-2655.",
+    "sourceLabel": "Oklahoma Indigent Defense System: NCT Coverage Map, Custer",
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/custer.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "To ask for a court-appointed (OIDS) lawyer in a Custer County case, fill out an application for court-appointed counsel and file it with the Court Clerk at the county courthouse; there is a $40.00 application fee that goes to the Court Fund, and the applicant may ask that it be deferred until the end of the case. OIDS says people in custody can ask jail staff for the form and ask them to deliver it to the Court Clerk, and that it cannot appoint a lawyer by phone or letter.",
+    "sourceLabel": "Oklahoma Indigent Defense System: How Do I",
+    "url": "https://oklahoma.gov/oids/how-do-i.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney's office that prosecutes Custer County cases (District 2, Angela Marsee) is at the Custer County Courthouse, P.O. Box 36, Arapaho, Oklahoma 73620; phone (580) 323-3232, fax (580) 323-9377.",
+    "sourceLabel": "Oklahoma District Attorneys Council: District 2",
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-2.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The county site lists the Sheriff's mailing address as PO Box 40, Arapaho, OK 73620 (fax 580.323.6262) and the Court Clerk's fax as 580.331.1121.",
+    "sourceLabel": "Custer County: County Sheriff and Court Clerk",
+    "url": "https://custer.okcounties.org/offices/county-sheriff",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "first-appearance / arraignment schedule and judges' dockets (OSCN, the state courts site, timed out on every attempt)",
+   "how and where a cash bond is paid at the court, and accepted forms of payment",
+   "release hours and property pickup rules",
+   "a page naming this county jail as a VINE participant (the Attorney General's OK VINE page gives the statewide number 1-877-654-8463 and vinelink.com but does not list counties)",
+   "inmate phone rules",
+   "bond instructions",
+   "commissary order deadline"
+  ]
+ },
+ "oklahoma/craig-county": {
+  "reachability": [
+   {
+    "url": "https://craigcountyso.com/contact-us",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://craigcountyso.com/inmate-mail-visitation",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://craigcountyso.com/inmate-commissary",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://craigcountyso.com/bondsmen",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://craigcountyso.com/records",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://craigcountyso.com/dmxConnect/api/FAQS/jailFAQ.php",
+    "status": "ok",
+    "note": "data endpoint of the Jail FAQ page"
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2134006818919",
+    "status": "ok",
+    "note": "January 12, 2026 OSDH report"
+   },
+   {
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/craig.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-12.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/health/services/licensing-inspections/health-resources-development-service/jails.html",
+    "status": "ok",
+    "note": "links to the Box folder of inspection reports"
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2689653667041",
+    "status": "ok",
+    "note": "OSDH inspection report PDF in the official Box folder"
+   },
+   {
+    "url": "https://www.oscn.net/courts/craig",
+    "status": "timeout",
+    "note": "oscn.net (Oklahoma State Courts Network) timed out after 30s on three separate attempts; court pages, judges' dockets and bond schedules there could not be read"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 17,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Oklahoma State Department of Health's latest posted annual inspection of the Craig County Jail (210 W. Delaware Ave, Vinita) is dated 12/14/26, with an inmate census of 53. The report is a scanned checklist; no overall compliance finding was read from it.",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder, linked from the OSDH Jails page)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2689653667041",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "capacity-inspection",
+    "fact": "At the annual inspection on January 12, 2026 (with a complaint investigation), the Oklahoma State Department of Health cited no deficient practice at the Craig County Detention Facility and deemed it in substantial compliance; the census was 72.",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder, linked from the OSDH Jails page)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2134006818919",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "State records place the jail at the courthouse address, 210 W Delaware, Vinita, OK 74301 (the published entry gives only 'Vinita, OK 74301').",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2134006818919",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "mail",
+    "fact": "Legal and commercial mail still goes to the Craig County Jail itself; only non-legal, non-commercial mail goes to the JailATM scanning address. The inmate ID number can be found on jailATM.com or the Sheriff's inmate search.",
+    "sourceLabel": "Craig County Sheriff's Office: Inmate Mail and Visitation",
+    "url": "https://craigcountyso.com/inmate-mail-visitation",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "Jail booking reports and accident reports may be requested by email (sheriff@craigcountyso.com); all other Sheriff's records must be requested in person and in writing. Requests are not accepted by phone, fax or U.S. Mail. Sheriff's Office fax: 918.256.7351.",
+    "sourceLabel": "Craig County Sheriff's Office: Record Requests",
+    "url": "https://craigcountyso.com/records",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Court-appointed defense in Craig County is handled by the Oklahoma Indigent Defense System (OIDS) through a contract attorney, not a local public defender office. OIDS lists the contractor for Craig and Nowata counties as Carly Wilson, 1000 W Wilshire Blvd, Suite 362, Oklahoma City, OK 73116, tel. 918-607-3790. OIDS Non-Capital Trial main office: 111 N Peters Ave, Suite 500, Norman, OK 73069, 405-801-2655.",
+    "sourceLabel": "Oklahoma Indigent Defense System: NCT Coverage Map, Craig",
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/craig.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "To ask for a court-appointed (OIDS) lawyer in a Craig County case, fill out an application for court-appointed counsel and file it with the Court Clerk at the county courthouse; there is a $40.00 application fee that goes to the Court Fund, and the applicant may ask that it be deferred until the end of the case. OIDS says people in custody can ask jail staff for the form and ask them to deliver it to the Court Clerk, and that it cannot appoint a lawyer by phone or letter.",
+    "sourceLabel": "Oklahoma Indigent Defense System: How Do I",
+    "url": "https://oklahoma.gov/oids/how-do-i.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney's office that prosecutes Craig County cases (District 12, Matt Ballard) is at the Craig County Courthouse, 210 W. Delaware, 2nd Floor, Vinita, Oklahoma 74301; phone (918) 256-3320, fax (918) 256-9935.",
+    "sourceLabel": "Oklahoma District Attorneys Council: District 12",
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-12.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The county judges' page for neighbouring Mayes County states that District Judge Shawn Taylor is the District 12 judge for Craig, Rogers and Mayes counties.",
+    "sourceLabel": "Mayes County: District Judge",
+    "url": "https://mayes.okcounties.org/offices/district-judge",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "the Craig County Court Clerk's address, phone and hours on an official page (no official county website found; OSCN timed out; only directory sites in search results)",
+   "first-appearance / arraignment schedule",
+   "how and where a cash bond is paid",
+   "release hours and property pickup rules",
+   "rated capacity"
+  ]
+ },
+ "oklahoma/noble-county": {
+  "reachability": [
+   {
+    "url": "https://www.noblecosook.gov/contact-us",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.noblecosook.gov/visitation",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.noblecosook.gov/commissary",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.noblecosook.gov/bondsmen",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://noblecountyok.com/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.noblecosook.gov/records",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.noblecosook.gov/dmxConnect/api/FAQS/Read.php",
+    "status": "ok",
+    "note": "FAQ list is empty"
+   },
+   {
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/noble.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-8.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/health/services/licensing-inspections/health-resources-development-service/jails.html",
+    "status": "ok",
+    "note": "links to the Box folder of inspection reports"
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2566626114668",
+    "status": "ok",
+    "note": "OSDH inspection report PDF in the official Box folder"
+   },
+   {
+    "url": "https://www.oscn.net/courts/noble",
+    "status": "timeout",
+    "note": "oscn.net (Oklahoma State Courts Network) timed out after 30s on three separate attempts; court pages, judges' dockets and bond schedules there could not be read"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 16,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Oklahoma State Department of Health made an unannounced annual inspection of the Noble County Detention Facility (721 Cedar St) on October 5, 2026: no deficient practice was cited and the facility was deemed in substantial compliance. The census was 22 and the rated capacity determined by the State Fire Marshal is 96.",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder, linked from the OSDH Jails page)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2566626114668",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "visiting",
+    "fact": "Special inmate visits are allowed only with approval of the Sheriff, Undersheriff or Jail Major.",
+    "sourceLabel": "Noble County Sheriff's Office: Inmate Visitation",
+    "url": "https://www.noblecosook.gov/visitation",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "All Sheriff's records requests must be made in person at the Sheriff's office during business hours (8 AM-4:30 PM), and the records must be picked up and signed for in person by the person who made the request.",
+    "sourceLabel": "Noble County Sheriff's Office: Records",
+    "url": "https://www.noblecosook.gov/records",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Court-appointed defense in Noble County is handled by the Oklahoma Indigent Defense System (OIDS) through a contract attorney, not a local public defender office. OIDS lists the contractor for Noble County as Sarah Kennedy, P.O. Box 674, Perry, OK 73077, tel. 580-336-9244. OIDS Non-Capital Trial main office: 111 N Peters Ave, Suite 500, Norman, OK 73069, 405-801-2655.",
+    "sourceLabel": "Oklahoma Indigent Defense System: NCT Coverage Map, Noble",
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/noble.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "To ask for a court-appointed (OIDS) lawyer in a Noble County case, fill out an application for court-appointed counsel and file it with the Court Clerk at the county courthouse; there is a $40.00 application fee that goes to the Court Fund, and the applicant may ask that it be deferred until the end of the case. OIDS says people in custody can ask jail staff for the form and ask them to deliver it to the Court Clerk, and that it cannot appoint a lawyer by phone or letter.",
+    "sourceLabel": "Oklahoma Indigent Defense System: How Do I",
+    "url": "https://oklahoma.gov/oids/how-do-i.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney's office that prosecutes Noble County cases (District 8, Brian Hermanson) is at the Noble County Courthouse, 300 Courthouse Drive, Suite 6, Perry, Oklahoma 73077; phone (580) 336-4044, fax (580) 336-3024.",
+    "sourceLabel": "Oklahoma District Attorneys Council: District 8",
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-8.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "first-appearance / arraignment schedule and judges' dockets (OSCN, the state courts site, timed out on every attempt)",
+   "how and where a cash bond is paid at the court, and accepted forms of payment",
+   "release hours and property pickup rules",
+   "a page naming this county jail as a VINE participant (the Attorney General's OK VINE page gives the statewide number 1-877-654-8463 and vinelink.com but does not list counties)",
+   "inmate mail rules or mailing address (still not posted)",
+   "Court Clerk's office hours (the county homepage lists only a name and phone; OSCN timed out)",
+   "commissary order deadline"
+  ]
+ },
+ "oklahoma/washington-county": {
+  "reachability": [
+   {
+    "url": "https://www.washingtoncosheriff.com/contact-us",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.washingtoncosheriff.com/visitation",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.washingtoncosheriff.com/commissary",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.washingtoncosheriff.com/inmate-mail",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.washingtoncosheriff.com/bondsmen",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://washingtoncountyok.gov/court-clerk",
+    "status": "blocked",
+    "note": "HTTP 403; the published Court Clerk address and phone could not be re-checked"
+   },
+   {
+    "url": "https://www.washingtoncosheriff.com/records",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/washington.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-11.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/health/services/licensing-inspections/health-resources-development-service/jails.html",
+    "status": "ok",
+    "note": "links to the Box folder of inspection reports"
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2159051010346",
+    "status": "ok",
+    "note": "OSDH inspection report PDF in the official Box folder"
+   },
+   {
+    "url": "https://www.oscn.net/courts/washington",
+    "status": "timeout",
+    "note": "oscn.net (Oklahoma State Courts Network) timed out after 30s on three separate attempts; court pages, judges' dockets and bond schedules there could not be read"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 20,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Oklahoma State Department of Health made an unannounced annual inspection (with a complaint investigation) of the Washington County Detention Facility (611 SW Adams Blvd, Bartlesville) on February 17, 2026: no deficient practice was cited and the facility was deemed in substantial compliance. The census was 131; no rated capacity is stated in the report.",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder, linked from the OSDH Jails page)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2159051010346",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "visiting",
+    "fact": "Besides video and in-house visits, the Sheriff lists 'Phone Visitation': each inmate gets one free 15-minute visit each calendar month, for which the visitor comes to the Sheriff's Office front lobby on a Saturday or Sunday; the inmate is responsible for scheduling it.",
+    "sourceLabel": "Washington County Sheriff's Office: Inmate Visitation",
+    "url": "https://www.washingtoncosheriff.com/visitation",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "visiting",
+    "fact": "For in-house visits, visitors are not allowed in the lobby until five minutes before the scheduled time and must wash their hands in the lobby bathroom and use hand sanitizer first.",
+    "sourceLabel": "Washington County Sheriff's Office: Inmate Visitation",
+    "url": "https://www.washingtoncosheriff.com/visitation",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Court-appointed defense in Washington County is handled by the Oklahoma Indigent Defense System (OIDS) through a contract attorney, not a local public defender office. OIDS lists the contractor for Washington County as Mark Kane, P.O. Box 2566, Bartlesville, OK 74005, tel. 918-336-2310. OIDS Non-Capital Trial main office: 111 N Peters Ave, Suite 500, Norman, OK 73069, 405-801-2655.",
+    "sourceLabel": "Oklahoma Indigent Defense System: NCT Coverage Map, Washington",
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/washington.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "To ask for a court-appointed (OIDS) lawyer in a Washington County case, fill out an application for court-appointed counsel and file it with the Court Clerk at the county courthouse; there is a $40.00 application fee that goes to the Court Fund, and the applicant may ask that it be deferred until the end of the case. OIDS says people in custody can ask jail staff for the form and ask them to deliver it to the Court Clerk, and that it cannot appoint a lawyer by phone or letter.",
+    "sourceLabel": "Oklahoma Indigent Defense System: How Do I",
+    "url": "https://oklahoma.gov/oids/how-do-i.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney's office that prosecutes Washington County cases (District 11, Will Drake) is at the Washington County Courthouse, 420 S. Johnstone, Room 222, Bartlesville, Oklahoma 74003; phone (918) 337-2860, fax (918) 337-2896.",
+    "sourceLabel": "Oklahoma District Attorneys Council: District 11",
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-11.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "first-appearance / arraignment schedule and judges' dockets (OSCN, the state courts site, timed out on every attempt)",
+   "how and where a cash bond is paid at the court, and accepted forms of payment",
+   "release hours and property pickup rules",
+   "a page naming this county jail as a VINE participant (the Attorney General's OK VINE page gives the statewide number 1-877-654-8463 and vinelink.com but does not list counties)",
+   "Court Clerk's office hours (county site returned 403; OSCN timed out)",
+   "commissary order deadline",
+   "bond instructions"
+  ]
+ },
+ "oklahoma/mayes-county": {
+  "reachability": [
+   {
+    "url": "https://www.mayessheriff.org/jail",
+    "status": "timeout",
+    "note": "connection timed out after 30s on three attempts (site root also timed out); none of the four published sections, all sourced to this page, could be re-checked"
+   },
+   {
+    "url": "https://mayes.okcounties.org/offices/court-clerk",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://mayes.okcounties.org/offices/county-sheriff",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://mayes.okcounties.org/offices/associate-district-judge",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://mayes.okcounties.org/offices/district-attorney",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/mayes.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-12.html",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://oklahoma.gov/health/services/licensing-inspections/health-resources-development-service/jails.html",
+    "status": "ok",
+    "note": "links to the Box folder of inspection reports"
+   },
+   {
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2110904577275",
+    "status": "ok",
+    "note": "OSDH inspection report PDF in the official Box folder"
+   },
+   {
+    "url": "https://www.oscn.net/courts/mayes",
+    "status": "timeout",
+    "note": "oscn.net (Oklahoma State Courts Network) timed out after 30s on three separate attempts; court pages, judges' dockets and bond schedules there could not be read"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 5,
+  "newFacts": [
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Oklahoma State Department of Health made an unannounced annual inspection (with one incident investigation) of the Mayes County Detention Facility on January 20, 2026: no deficient practice was cited and the facility was deemed in substantial compliance. The census was 116; no rated capacity is stated in the report.",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder, linked from the OSDH Jails page)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2110904577275",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The state inspection report gives the detention facility's street address as 34 N Adair, Pryor, OK 74361 (the published entry lists only the Sheriff's Office at 1 Court Place, Suite 150).",
+    "sourceLabel": "Oklahoma State Department of Health: Jail Inspection Results by Year (2026 folder)",
+    "url": "https://healthokgov.app.box.com/s/6tetisj6sah6iz6jee8jtkw46amkj7ww/file/2110904577275",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The county site says Associate District Judge Rebecca Gore handles the criminal docket (with divorce, probate and juvenile) and presides over criminal jury trials: One Court Place, Suite 210, Pryor, Oklahoma 74361, 918.825.6386, 8:30 a.m. to 5:00 p.m. District Judge Shawn Taylor (District 12: Craig, Rogers and Mayes) is at Suite 240, 918.825.0960; Special Judge Jacqueline Stout is at Suite 230, 918.825.3404.",
+    "sourceLabel": "Mayes County: Associate District Judge, District Judge, Special Judge",
+    "url": "https://mayes.okcounties.org/offices/associate-district-judge",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The county site lists the Sheriff's Office at One Court Place, Suite 150, Pryor, OK 74361, office hours 8:00-4:30, fax 918.825.2059.",
+    "sourceLabel": "Mayes County: County Sheriff",
+    "url": "https://mayes.okcounties.org/offices/county-sheriff",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Court-appointed defense in Mayes County is handled by the Oklahoma Indigent Defense System's Claremore Non-Capital Trial office (counties covered: Mayes and Rogers): 16382 East State Highway 20, Claremore, OK 74019, tel. 918-965-3800. OIDS main office in Norman: 405-801-2655.",
+    "sourceLabel": "Oklahoma Indigent Defense System: NCT Coverage Map, Mayes",
+    "url": "https://oklahoma.gov/oids/about/nct-coverage-map/mayes.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "To ask for a court-appointed (OIDS) lawyer in a Mayes County case, fill out an application for court-appointed counsel and file it with the Court Clerk at the county courthouse; there is a $40.00 application fee that goes to the Court Fund, and the applicant may ask that it be deferred until the end of the case. OIDS says people in custody can ask jail staff for the form and ask them to deliver it to the Court Clerk, and that it cannot appoint a lawyer by phone or letter.",
+    "sourceLabel": "Oklahoma Indigent Defense System: How Do I",
+    "url": "https://oklahoma.gov/oids/how-do-i.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The District Attorney's office that prosecutes Mayes County cases (District 12, Matt Ballard) is at the Mayes County Courthouse, 1 Court Place, 2nd Floor (#250), Pryor Creek, Oklahoma 74361 (the county site gives hours 9:00 a.m. to 5:00 p.m., closed 12:00-1:00); phone (918) 825-2171, fax (918) 825-6698.",
+    "sourceLabel": "Oklahoma District Attorneys Council: District 12",
+    "url": "https://oklahoma.gov/dac/district-attorneys/district-12.html",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "inmate mail rules (Sheriff's site unreachable)",
+   "bond instructions",
+   "first-appearance / arraignment schedule (OSCN timed out)",
+   "release hours and property pickup rules",
+   "a page naming this county jail as a VINE participant"
+  ]
+ }
+}

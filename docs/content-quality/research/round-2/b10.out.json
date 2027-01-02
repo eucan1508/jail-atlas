@@ -1,0 +1,1224 @@
+{
+ "alabama/franklin-county": {
+  "reachability": [
+   {
+    "url": "https://www.franklinsheriff.org/detention-center",
+    "status": "timeout",
+    "note": "no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://franklin.alacourt.gov/",
+    "status": "blocked",
+    "note": "TLS certificate chain could not be verified (curl error 60); certificate check not bypassed, page not opened. The courts{} entry sourced to it was cross-checked against the Secretary of State circuit clerk lookup instead."
+   },
+   {
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "status": "ok",
+    "note": "state lookup of circuit clerks, all counties on one page"
+   },
+   {
+    "url": "https://oids.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Office of Indigent Defense Services: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://victims.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Victim Notification System: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "status": "ok",
+    "note": "statewide page; does not list county jails"
+   },
+   {
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/?jsf=jet-data-table:ccp-dir-query&pagenum=2",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://paroles.alabama.gov/locations/russellville-field-office/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://acvcc.alabama.gov/resources/franklin-county-resources/",
+    "status": "ok",
+    "note": ""
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "programs",
+    "fact": "The state's Community Corrections Program directory lists a program for Franklin County at 410 North Jackson Avenue, P.O. Box 790, Russellville, AL 35653, phone (256) 332-8856. The Department of Corrections says a judge may sentence a defendant directly to a community corrections program as a prison diversion, or to one after a period of incarceration.",
+    "sourceLabel": "Alabama Department of Corrections: Community Corrections Program Directory",
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/?jsf=jet-data-table:ccp-dir-query&pagenum=2",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "State probation and parole supervision for Franklin County is handled by the Alabama Bureau of Pardons and Paroles Russellville Field Office, Byars Building, Suite 8, 501 North Jackson Avenue, Russellville, AL 35653; main phone 256.332.3071; hours M-F: 8:00 A.M.- 5:00 P.M.; closed all state and federal holidays.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Russellville Field Office",
+    "url": "https://paroles.alabama.gov/locations/russellville-field-office/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Crime Victims Compensation Commission lists the Victim Services Officer for Franklin County (in the District Attorney's office) at 256-332-8870, 410 N. Jackson Ave.. The Commission's own line for victims is 1-800-541-9388.",
+    "sourceLabel": "Alabama Crime Victims Compensation Commission: Franklin County Resources",
+    "url": "https://acvcc.alabama.gov/resources/franklin-county-resources/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Franklin. The page does not say whether the county jail itself sends custody notices.",
+    "sourceLabel": "Alabama Attorney General: Victim Notification",
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
+   "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
+   "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+  ]
+ },
+ "alabama/chilton-county": {
+  "reachability": [
+   {
+    "url": "https://www.chiltoncountyso.org/corrections",
+    "status": "timeout",
+    "note": "no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://chilton.alacourt.gov/",
+    "status": "blocked",
+    "note": "TLS certificate chain could not be verified (curl error 60); certificate check not bypassed, page not opened. The courts{} entry sourced to it was cross-checked against the Secretary of State circuit clerk lookup instead."
+   },
+   {
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "status": "ok",
+    "note": "state lookup of circuit clerks, all counties on one page"
+   },
+   {
+    "url": "https://oids.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Office of Indigent Defense Services: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://victims.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Victim Notification System: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "status": "ok",
+    "note": "statewide page; does not list county jails"
+   },
+   {
+    "url": "https://www.chiltonccs.org/",
+    "status": "not-found",
+    "note": "community corrections site returned an empty page (1 character)"
+   },
+   {
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://paroles.alabama.gov/locations/clanton-field-office/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://acvcc.alabama.gov/resources/chilton-county-resources/",
+    "status": "ok",
+    "note": "page opens but lists only officers whose area served is Shelby; nothing usable for Chilton"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "programs",
+    "fact": "The state's Community Corrections Program directory lists a program for Chilton County at 215 6th Street North, P.O. Box 1019, Clanton, AL 35046, phone (205) 280-1030. The Department of Corrections says a judge may sentence a defendant directly to a community corrections program as a prison diversion, or to one after a period of incarceration.",
+    "sourceLabel": "Alabama Department of Corrections: Community Corrections Program Directory",
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "State probation and parole supervision for Chilton County is handled by the Alabama Bureau of Pardons and Paroles Clanton Field Office, 232 Town Mart, Clanton, AL 35045; main phone 205.280.0914; hours M-F: 8:00 A.M. – 5:00 P.M. (closed from 12:00 P.M. – 1:00 P.M. for lunch); closed all state and federal holidays.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Clanton Field Office",
+    "url": "https://paroles.alabama.gov/locations/clanton-field-office/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Chilton. The page does not say whether the county jail itself sends custody notices.",
+    "sourceLabel": "Alabama Attorney General: Victim Notification",
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
+   "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
+   "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+  ]
+ },
+ "alabama/st-clair-county": {
+  "reachability": [
+   {
+    "url": "https://www.stclairsheriff.org/corrections",
+    "status": "blocked",
+    "note": "HTTP 403, Cloudflare \"Sorry, you have been blocked\" page; the site home page gives the same 403"
+   },
+   {
+    "url": "https://stclair.alacourt.gov/",
+    "status": "blocked",
+    "note": "TLS certificate chain could not be verified (curl error 60); certificate check not bypassed, page not opened. The courts{} entry sourced to it was cross-checked against the Secretary of State circuit clerk lookup instead."
+   },
+   {
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "status": "ok",
+    "note": "state lookup of circuit clerks, all counties on one page"
+   },
+   {
+    "url": "https://oids.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Office of Indigent Defense Services: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://victims.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Victim Notification System: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "status": "ok",
+    "note": "statewide page; does not list county jails"
+   },
+   {
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/?jsf=jet-data-table:ccp-dir-query&pagenum=3",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://paroles.alabama.gov/locations/pell-city-field-office/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://paroles.alabama.gov/locations/ashville-field-office/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://acvcc.alabama.gov/resources/st-clair-county-resources/",
+    "status": "not-found",
+    "note": "404"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "programs",
+    "fact": "The state's Community Corrections Program directory lists a program for St. Clair County at 1815 Cogswell Ave, Suite B-22, Pell City, AL 35125, phone (205) 338-5560. The Department of Corrections says a judge may sentence a defendant directly to a community corrections program as a prison diversion, or to one after a period of incarceration.",
+    "sourceLabel": "Alabama Department of Corrections: Community Corrections Program Directory",
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/?jsf=jet-data-table:ccp-dir-query&pagenum=3",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "State probation and parole supervision for St. Clair County is handled by the Alabama Bureau of Pardons and Paroles Pell City Field Office (listed as the main office for St. Clair), 111 20th Street North, Pell City, AL 35125; main phone 205.338.9718; hours M-F: 8:00 A.M. – 5:00 P.M.; closed all state and federal holidays.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Pell City Field Office",
+    "url": "https://paroles.alabama.gov/locations/pell-city-field-office/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "State probation and parole supervision for St. Clair County is handled by the Alabama Bureau of Pardons and Paroles Ashville Field Office, 35755 US Hwy 231, Ashville, AL 35953; main phone 256.344.9140; hours M-F: 8:00 A.M. – 5:00 P.M.; closed all state and federal holidays.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Ashville Field Office",
+    "url": "https://paroles.alabama.gov/locations/ashville-field-office/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes St. Clair. The page does not say whether the county jail itself sends custody notices.",
+    "sourceLabel": "Alabama Attorney General: Victim Notification",
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
+   "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
+   "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+  ]
+ },
+ "alabama/jackson-county": {
+  "reachability": [
+   {
+    "url": "https://jackson.alacourt.gov/",
+    "status": "blocked",
+    "note": "TLS certificate chain could not be verified (curl error 60); certificate check not bypassed, page not opened. The courts{} entry sourced to it was cross-checked against the Secretary of State circuit clerk lookup instead."
+   },
+   {
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "status": "ok",
+    "note": "state lookup of circuit clerks, all counties on one page"
+   },
+   {
+    "url": "https://oids.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Office of Indigent Defense Services: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://victims.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Victim Notification System: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "status": "ok",
+    "note": "statewide page; does not list county jails"
+   },
+   {
+    "url": "https://www.jacksoncountysheriffal.org/jail-staff",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.jacksoncountysheriffal.org/faqs",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/?jsf=jet-data-table:ccp-dir-query&pagenum=2",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://paroles.alabama.gov/locations/scottsboro-field-office/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://acvcc.alabama.gov/resources/jackson-county-resources/",
+    "status": "ok",
+    "note": ""
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "programs",
+    "fact": "The state's Community Corrections Program directory lists a program for Jackson County at 305 W. Peachtree Street, Scottsboro, AL 35768, phone (256) 259-3570. The Department of Corrections says a judge may sentence a defendant directly to a community corrections program as a prison diversion, or to one after a period of incarceration.",
+    "sourceLabel": "Alabama Department of Corrections: Community Corrections Program Directory",
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/?jsf=jet-data-table:ccp-dir-query&pagenum=2",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "State probation and parole supervision for Jackson County is handled by the Alabama Bureau of Pardons and Paroles Scottsboro Field Office, 115 West Willow Street, Scottsboro, AL 35768; main phone 256.999.1099; hours M-F: 8:00 A.M. – 4:30 P.M.; closed all state and federal holidays.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Scottsboro Field Office",
+    "url": "https://paroles.alabama.gov/locations/scottsboro-field-office/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Crime Victims Compensation Commission lists the Victim Services Officer for Jackson County (in the District Attorney's office) at 256-574-9240, 102 E. Laurel St. Ste 301. The Commission's own line for victims is 1-800-541-9388.",
+    "sourceLabel": "Alabama Crime Victims Compensation Commission: Jackson County Resources",
+    "url": "https://acvcc.alabama.gov/resources/jackson-county-resources/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Jackson. The page does not say whether the county jail itself sends custody notices.",
+    "sourceLabel": "Alabama Attorney General: Victim Notification",
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
+   "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
+   "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+  ]
+ },
+ "alabama/marshall-county": {
+  "reachability": [
+   {
+    "url": "https://www.marshallso.org/corrections",
+    "status": "timeout",
+    "note": "no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://marshall.alacourt.gov/",
+    "status": "blocked",
+    "note": "TLS certificate chain could not be verified (curl error 60); certificate check not bypassed, page not opened. The courts{} entry sourced to it was cross-checked against the Secretary of State circuit clerk lookup instead."
+   },
+   {
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "status": "ok",
+    "note": "state lookup of circuit clerks, all counties on one page"
+   },
+   {
+    "url": "https://oids.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Office of Indigent Defense Services: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://victims.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Victim Notification System: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "status": "ok",
+    "note": "statewide page; does not list county jails"
+   },
+   {
+    "url": "https://www.marshallco.org/",
+    "status": "not-found",
+    "note": "old county domain returns an 8-character page; marshallal.gov is the working county site"
+   },
+   {
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/?jsf=jet-data-table:ccp-dir-query&pagenum=2",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://paroles.alabama.gov/locations/guntersville-field-office/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://paroles.alabama.gov/locations/sand-mountain-day-reporting-center-lite/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://acvcc.alabama.gov/resources/marshall-county-resources/",
+    "status": "ok",
+    "note": ""
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "programs",
+    "fact": "The state's Community Corrections Program directory lists a program for Marshall County at 119 Sand Mountain Dr. Southwest, Albertville, AL 35950, phone (256) 894-9969. The Department of Corrections says a judge may sentence a defendant directly to a community corrections program as a prison diversion, or to one after a period of incarceration.",
+    "sourceLabel": "Alabama Department of Corrections: Community Corrections Program Directory",
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/?jsf=jet-data-table:ccp-dir-query&pagenum=2",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "State probation and parole supervision for Marshall County is handled by the Alabama Bureau of Pardons and Paroles Guntersville Field Office, Marshall County Courthouse, Room BG01, 424 Blount Avenue, Guntersville, AL 35976; main phone 256.571.7830; hours M-F: 8:00 A.M. – 5:00 P.M. (courthouse closes at 4:30 P.M.); closed all state and federal holidays.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Guntersville Field Office",
+    "url": "https://paroles.alabama.gov/locations/guntersville-field-office/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "State probation and parole supervision for Marshall County is handled by the Alabama Bureau of Pardons and Paroles Sand Mountain Day Reporting Center Lite, 5850 US Highway 431, Albertville, AL 35950; main phone 256.673.2429; hours M-F: 8:00 A.M. – 5:00 P.M. (courthouse closes at 4:30 P.M.); closed all state and federal holidays.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Sand Mountain Day Reporting Center Lite",
+    "url": "https://paroles.alabama.gov/locations/sand-mountain-day-reporting-center-lite/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Crime Victims Compensation Commission lists the Victim Services Officer for Marshall County (in the District Attorney's office) at 256-582-8113 ex. 203, 424 Blount Ave., Ste 208. The Commission's own line for victims is 1-800-541-9388.",
+    "sourceLabel": "Alabama Crime Victims Compensation Commission: Marshall County Resources",
+    "url": "https://acvcc.alabama.gov/resources/marshall-county-resources/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Marshall. The page does not say whether the county jail itself sends custody notices.",
+    "sourceLabel": "Alabama Attorney General: Victim Notification",
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
+   "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
+   "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+  ]
+ },
+ "alabama/marion-county": {
+  "reachability": [
+   {
+    "url": "https://www.marionsoal.com/jail",
+    "status": "timeout",
+    "note": "no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.marionsoal.com/do-i-need-identifications-to-visit-someone",
+    "status": "timeout",
+    "note": "no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.marionsoal.com/writing-and-mailing-materials",
+    "status": "timeout",
+    "note": "no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.marionsoal.com/incoming-mail",
+    "status": "timeout",
+    "note": "no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.marionsoal.com/marion-county-sheriffs-office-contact-information",
+    "status": "timeout",
+    "note": "no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://marion.alacourt.gov/",
+    "status": "blocked",
+    "note": "TLS certificate chain could not be verified (curl error 60); certificate check not bypassed, page not opened. The courts{} entry sourced to it was cross-checked against the Secretary of State circuit clerk lookup instead."
+   },
+   {
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "status": "ok",
+    "note": "state lookup of circuit clerks, all counties on one page"
+   },
+   {
+    "url": "https://oids.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Office of Indigent Defense Services: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://victims.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Victim Notification System: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "status": "ok",
+    "note": "statewide page; does not list county jails"
+   },
+   {
+    "url": "https://www.marioncountyalabama.org/",
+    "status": "not-found",
+    "note": "guessed domain does not resolve; marioncountyal.org is the county site"
+   },
+   {
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://paroles.alabama.gov/locations/hamilton-field-office/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://acvcc.alabama.gov/resources/marion-county-resources/",
+    "status": "ok",
+    "note": ""
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "programs",
+    "fact": "The state's Community Corrections Program directory lists a program for 25th Judicial Circuit (Marion, Winston) at 1007 U.S. Hwy 43, P.O. Box 1555, Winfield, AL 35594, phone (205) 487-0608. The Department of Corrections says a judge may sentence a defendant directly to a community corrections program as a prison diversion, or to one after a period of incarceration.",
+    "sourceLabel": "Alabama Department of Corrections: Community Corrections Program Directory",
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "State probation and parole supervision for Marion County is handled by the Alabama Bureau of Pardons and Paroles Hamilton Field Office, Marion County Courthouse, Room 310, 132 Military Street South, Hamilton, AL 35570; main phone 205.921.2064; hours M-F: 7:00 A.M. – 5:00 P.M.; closed all state and federal holidays.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Hamilton Field Office",
+    "url": "https://paroles.alabama.gov/locations/hamilton-field-office/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Crime Victims Compensation Commission lists the Victim Services Officer for Marion County (in the District Attorney's office) at 205-921-7403, 132 Military Street. The Commission's own line for victims is 1-800-541-9388.",
+    "sourceLabel": "Alabama Crime Victims Compensation Commission: Marion County Resources",
+    "url": "https://acvcc.alabama.gov/resources/marion-county-resources/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Marion. The page does not say whether the county jail itself sends custody notices.",
+    "sourceLabel": "Alabama Attorney General: Victim Notification",
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
+   "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
+   "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+  ]
+ },
+ "alabama/dekalb-county": {
+  "reachability": [
+   {
+    "url": "https://www.dekalbcountysheriff.org/jail",
+    "status": "timeout",
+    "note": "no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.dekalbcountysheriff.org/faq",
+    "status": "timeout",
+    "note": "no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://dekalb.alacourt.gov/",
+    "status": "blocked",
+    "note": "TLS certificate chain could not be verified (curl error 60); certificate check not bypassed, page not opened. The courts{} entry sourced to it was cross-checked against the Secretary of State circuit clerk lookup instead."
+   },
+   {
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "status": "ok",
+    "note": "state lookup of circuit clerks, all counties on one page"
+   },
+   {
+    "url": "https://oids.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Office of Indigent Defense Services: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://victims.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Victim Notification System: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "status": "ok",
+    "note": "statewide page; does not list county jails"
+   },
+   {
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://paroles.alabama.gov/locations/fort-payne-field-office/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://paroles.alabama.gov/locations/fort-payne-day-reporting-center-lite/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://acvcc.alabama.gov/resources/dekalb-county-resources/",
+    "status": "ok",
+    "note": ""
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "programs",
+    "fact": "The state's Community Corrections Program directory lists a program for DeKalb County at 508-B Glenn Blvd SW, Fort Payne, AL 35967, phone (256) 845-8542. The Department of Corrections says a judge may sentence a defendant directly to a community corrections program as a prison diversion, or to one after a period of incarceration.",
+    "sourceLabel": "Alabama Department of Corrections: Community Corrections Program Directory",
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "State probation and parole supervision for DeKalb County is handled by the Alabama Bureau of Pardons and Paroles Fort Payne Field Office, 211 Gault Ave South, Fort Payne, AL 35967; main phone 256.840.7114; hours M-F: 7:30 A.M. – 4:30 P.M.; closed all state and federal holidays.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Fort Payne Field Office",
+    "url": "https://paroles.alabama.gov/locations/fort-payne-field-office/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "State probation and parole supervision for DeKalb County is handled by the Alabama Bureau of Pardons and Paroles Fort Payne Day Reporting Center Lite, 400 Gault Avenue South, Fort Payne, AL 35967; main phone 256.979.8282; hours M-F: 7:30 A.M. – 4:30 P.M.; closed all state and federal holidays.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Fort Payne Day Reporting Center Lite",
+    "url": "https://paroles.alabama.gov/locations/fort-payne-day-reporting-center-lite/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Crime Victims Compensation Commission lists the Victim Services Officer for DeKalb County (in the District Attorney's office) at 256-845-8550, Dekalb County Courthouse, 300 Grand Avenue SW, Ste 505. The Commission's own line for victims is 1-800-541-9388.",
+    "sourceLabel": "Alabama Crime Victims Compensation Commission: DeKalb County Resources",
+    "url": "https://acvcc.alabama.gov/resources/dekalb-county-resources/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes DeKalb. The page does not say whether the county jail itself sends custody notices.",
+    "sourceLabel": "Alabama Attorney General: Victim Notification",
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
+   "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
+   "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+  ]
+ },
+ "alabama/mobile-county": {
+  "reachability": [
+   {
+    "url": "https://www.mobileso.com/metro-jail-2/",
+    "status": "timeout",
+    "note": "no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://mobile.alacourt.gov/",
+    "status": "blocked",
+    "note": "TLS certificate chain could not be verified (curl error 60); certificate check not bypassed, page not opened. The courts{} entry sourced to it was cross-checked against the Secretary of State circuit clerk lookup instead."
+   },
+   {
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "status": "ok",
+    "note": "state lookup of circuit clerks, all counties on one page"
+   },
+   {
+    "url": "https://oids.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Office of Indigent Defense Services: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://victims.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Victim Notification System: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "status": "ok",
+    "note": "statewide page; does not list county jails"
+   },
+   {
+    "url": "https://mobileso.com/wp-content/uploads/2025/04/Inmate-Handbook-March-2025.pdf",
+    "status": "timeout",
+    "note": "Sheriff inmate handbook PDF found by search; same host, no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/?jsf=jet-data-table:ccp-dir-query&pagenum=2",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://paroles.alabama.gov/locations/mobile-field-office",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://paroles.alabama.gov/locations/mobile-drc/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://acvcc.alabama.gov/resources/mobile-county-resources/",
+    "status": "ok",
+    "note": ""
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "programs",
+    "fact": "The state's Community Corrections Program directory lists a program for Mobile County at 111 Canal Street, Mobile, AL 36603, phone (251) 574-6444. The Department of Corrections says a judge may sentence a defendant directly to a community corrections program as a prison diversion, or to one after a period of incarceration.",
+    "sourceLabel": "Alabama Department of Corrections: Community Corrections Program Directory",
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/?jsf=jet-data-table:ccp-dir-query&pagenum=2",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "State probation and parole supervision for Mobile County is handled by the Alabama Bureau of Pardons and Paroles Mobile Field Office, 1514 South Broad Street, Mobile, AL 36605; main phone 251.433.0554; hours M-F: 7:00 A.M. – 5:00 P.M.; closed all state and federal holidays.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Mobile Field Office",
+    "url": "https://paroles.alabama.gov/locations/mobile-field-office",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "State probation and parole supervision for Mobile County is handled by the Alabama Bureau of Pardons and Paroles Mobile Day Reporting Center, 3410 Demetropolis Road, Mobile, AL 36693; main phone 251.957.7699; hours M-F: 8:00 A.M. – 5:00 P.M.; closed all state and federal holidays.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Mobile Day Reporting Center",
+    "url": "https://paroles.alabama.gov/locations/mobile-drc/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Crime Victims Compensation Commission lists the Victim Services Officer for Mobile County (in the District Attorney's office) at 251-574-8411 and 251-574-5515, 205 Government Street. The Commission's own line for victims is 1-800-541-9388.",
+    "sourceLabel": "Alabama Crime Victims Compensation Commission: Mobile County Resources",
+    "url": "https://acvcc.alabama.gov/resources/mobile-county-resources/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Mobile. The page does not say whether the county jail itself sends custody notices.",
+    "sourceLabel": "Alabama Attorney General: Victim Notification",
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
+   "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
+   "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+  ]
+ },
+ "alabama/elmore-county": {
+  "reachability": [
+   {
+    "url": "https://www.elmoreso.com/jail",
+    "status": "timeout",
+    "note": "no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://elmore.alacourt.gov/",
+    "status": "blocked",
+    "note": "TLS certificate chain could not be verified (curl error 60); certificate check not bypassed, page not opened. The courts{} entry sourced to it was cross-checked against the Secretary of State circuit clerk lookup instead."
+   },
+   {
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "status": "ok",
+    "note": "state lookup of circuit clerks, all counties on one page"
+   },
+   {
+    "url": "https://oids.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Office of Indigent Defense Services: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://victims.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Victim Notification System: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "status": "ok",
+    "note": "statewide page; does not list county jails"
+   },
+   {
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://paroles.alabama.gov/locations/wetumpka-field-office/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://acvcc.alabama.gov/resources/elmore-county-resources/",
+    "status": "ok",
+    "note": ""
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "programs",
+    "fact": "The state's Community Corrections Program directory lists a program for Autauga/Elmore Counties at 5771 Airport Road, Coosada, AL 36020, phone (334) 285-9757. The Department of Corrections says a judge may sentence a defendant directly to a community corrections program as a prison diversion, or to one after a period of incarceration.",
+    "sourceLabel": "Alabama Department of Corrections: Community Corrections Program Directory",
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "State probation and parole supervision for Elmore County is handled by the Alabama Bureau of Pardons and Paroles Wetumpka Field Office, Elmore County Judicial Building, Room 173, 8935 US Highway 231, Wetumpka, AL 36092; main phone 334.567.4367; hours M-F: 8:00 A.M. – 4:30 P.M. (closed from 12:00 P.M. – 1:00 P.M. for lunch); closed all state and federal holidays.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Wetumpka Field Office",
+    "url": "https://paroles.alabama.gov/locations/wetumpka-field-office/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Crime Victims Compensation Commission lists the Victim Services Officer for Elmore County (in the District Attorney's office) at 334-567-2237, 100 East Commerce St.. The Commission's own line for victims is 1-800-541-9388.",
+    "sourceLabel": "Alabama Crime Victims Compensation Commission: Elmore County Resources",
+    "url": "https://acvcc.alabama.gov/resources/elmore-county-resources/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Elmore. The page does not say whether the county jail itself sends custody notices.",
+    "sourceLabel": "Alabama Attorney General: Victim Notification",
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
+   "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
+   "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+  ]
+ },
+ "alabama/cherokee-county": {
+  "reachability": [
+   {
+    "url": "https://www.cherokeecountyalsheriff.com/detention-facility",
+    "status": "timeout",
+    "note": "no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://cherokee.alacourt.gov/",
+    "status": "blocked",
+    "note": "TLS certificate chain could not be verified (curl error 60); certificate check not bypassed, page not opened. The courts{} entry sourced to it was cross-checked against the Secretary of State circuit clerk lookup instead."
+   },
+   {
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "status": "ok",
+    "note": "state lookup of circuit clerks, all counties on one page"
+   },
+   {
+    "url": "https://oids.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Office of Indigent Defense Services: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://victims.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Victim Notification System: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "status": "ok",
+    "note": "statewide page; does not list county jails"
+   },
+   {
+    "url": "https://www.cherokeecounty-al.gov/",
+    "status": "blocked",
+    "note": "county commission site: TLS certificate has expired (curl error 60); not bypassed"
+   },
+   {
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://paroles.alabama.gov/locations/centre-field-office/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://acvcc.alabama.gov/resources/dekalb-county-resources/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://acvcc.alabama.gov/resources/cherokee-county-resources/",
+    "status": "not-found",
+    "note": "404"
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "programs",
+    "fact": "The state's Community Corrections Program directory lists a program for Cherokee County at 201 South River St., P.O. Box 681031, Centre, AL 35960, phone (256) 845-8542. The Department of Corrections says a judge may sentence a defendant directly to a community corrections program as a prison diversion, or to one after a period of incarceration.",
+    "sourceLabel": "Alabama Department of Corrections: Community Corrections Program Directory",
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "State probation and parole supervision for Cherokee County is handled by the Alabama Bureau of Pardons and Paroles Centre Field Office, 203 South River Street, Centre, AL 35960; main phone 256.927.5693; hours M-F: 8:00 A.M. – 5:00 P.M.; closed all state and federal holidays.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Centre Field Office",
+    "url": "https://paroles.alabama.gov/locations/centre-field-office/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Crime Victims Compensation Commission's DeKalb County page lists a Victim Services Officer whose area served is 'Dekalb. Cherokee', at 256-845-8550, Dekalb County Courthouse, 300 Grand Avenue SW, Ste 505. The Commission has no separate Cherokee County page (404).",
+    "sourceLabel": "Alabama Crime Victims Compensation Commission: DeKalb County Resources",
+    "url": "https://acvcc.alabama.gov/resources/dekalb-county-resources/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Cherokee. The page does not say whether the county jail itself sends custody notices.",
+    "sourceLabel": "Alabama Attorney General: Victim Notification",
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
+   "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
+   "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+  ]
+ },
+ "alabama/colbert-county": {
+  "reachability": [
+   {
+    "url": "https://www.colbertsheriff.net/jail",
+    "status": "timeout",
+    "note": "no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://colbert.alacourt.gov/",
+    "status": "blocked",
+    "note": "TLS certificate chain could not be verified (curl error 60); certificate check not bypassed, page not opened. The courts{} entry sourced to it was cross-checked against the Secretary of State circuit clerk lookup instead."
+   },
+   {
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "status": "ok",
+    "note": "state lookup of circuit clerks, all counties on one page"
+   },
+   {
+    "url": "https://oids.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Office of Indigent Defense Services: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://victims.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Victim Notification System: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "status": "ok",
+    "note": "statewide page; does not list county jails"
+   },
+   {
+    "url": "http://www.colbertda.com/",
+    "status": "not-found",
+    "note": "District Attorney site linked from the county departments page returned only a 92-character placeholder"
+   },
+   {
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://paroles.alabama.gov/locations/sheffield-field-office/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://acvcc.alabama.gov/resources/colbert-county-resources/",
+    "status": "ok",
+    "note": ""
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "programs",
+    "fact": "The state's Community Corrections Program directory lists a program for Colbert County at 108 North Water St., Tuscumbia, AL 35674, phone (256) 381-3630. The Department of Corrections says a judge may sentence a defendant directly to a community corrections program as a prison diversion, or to one after a period of incarceration.",
+    "sourceLabel": "Alabama Department of Corrections: Community Corrections Program Directory",
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "State probation and parole supervision for Colbert County is handled by the Alabama Bureau of Pardons and Paroles Sheffield Field Office, 707 East 2nd Street, Suite G, Sheffield, AL 35660; main phone 256.389.9249; hours M-F: 8:00 A.M. – 4:30 P.M.; closed all state and federal holidays.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Sheffield Field Office",
+    "url": "https://paroles.alabama.gov/locations/sheffield-field-office/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Crime Victims Compensation Commission lists the Victim Services Officer for Colbert County (in the District Attorney's office) at 256-386-8520, 201 N. Main Street. The Commission's own line for victims is 1-800-541-9388.",
+    "sourceLabel": "Alabama Crime Victims Compensation Commission: Colbert County Resources",
+    "url": "https://acvcc.alabama.gov/resources/colbert-county-resources/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Colbert. The page does not say whether the county jail itself sends custody notices.",
+    "sourceLabel": "Alabama Attorney General: Victim Notification",
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
+   "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
+   "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+  ]
+ },
+ "alabama/pickens-county": {
+  "reachability": [
+   {
+    "url": "https://www.pcsoal.org/jail",
+    "status": "timeout",
+    "note": "no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.pcsoal.org/visitation-information",
+    "status": "timeout",
+    "note": "no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.pcsoal.org/telephone-service",
+    "status": "timeout",
+    "note": "no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://pickens.alacourt.gov/",
+    "status": "blocked",
+    "note": "TLS certificate chain could not be verified (curl error 60); certificate check not bypassed, page not opened. The courts{} entry sourced to it was cross-checked against the Secretary of State circuit clerk lookup instead."
+   },
+   {
+    "url": "https://www.sos.alabama.gov/city-county-lookup/circuit-clerk",
+    "status": "ok",
+    "note": "state lookup of circuit clerks, all counties on one page"
+   },
+   {
+    "url": "https://oids.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Office of Indigent Defense Services: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://victims.alabama.gov/",
+    "status": "timeout",
+    "note": "Alabama Victim Notification System: no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "status": "ok",
+    "note": "statewide page; does not list county jails"
+   },
+   {
+    "url": "https://pickenscountyalsheriff.org/",
+    "status": "timeout",
+    "note": "a second Sheriff domain returned by search; no response within 30 s (connection timed out); not retried by other means"
+   },
+   {
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://paroles.alabama.gov/locations/carrollton-field-office/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://acvcc.alabama.gov/resources/pickens-county-resources/",
+    "status": "ok",
+    "note": ""
+   }
+  ],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [
+   {
+    "topic": "programs",
+    "fact": "The state's Community Corrections Program directory lists a program for 24th Judicial Circuit (Fayette, Lamar, Pickens) at 106 Columbus Street E., Fayette, AL 35555, phone (205) 932-5624. The Department of Corrections says a judge may sentence a defendant directly to a community corrections program as a prison diversion, or to one after a period of incarceration.",
+    "sourceLabel": "Alabama Department of Corrections: Community Corrections Program Directory",
+    "url": "https://www.doc.alabama.gov/rehabilitation-reentry/community-corrections-program/ccp-directory/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "State probation and parole supervision for Pickens County is handled by the Alabama Bureau of Pardons and Paroles Carrollton Field Office, 155 Reform Street, Carrollton, AL 35447 (mail: PO Box 81); main phone 205.710.6659; hours M-F: 7:00 A.M. – 4:30 P.M.; closed all state and federal holidays.",
+    "sourceLabel": "Alabama Bureau of Pardons and Paroles: Carrollton Field Office",
+    "url": "https://paroles.alabama.gov/locations/carrollton-field-office/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Crime Victims Compensation Commission lists the Victim Services Officer for Pickens County (in the District Attorney's office) at 205-932-6349, 50 Court Square, Ste 200 (the officers serve Fayette, Lamar and Pickens counties). The Commission's own line for victims is 1-800-541-9388.",
+    "sourceLabel": "Alabama Crime Victims Compensation Commission: Pickens County Resources",
+    "url": "https://acvcc.alabama.gov/resources/pickens-county-resources/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Alabama Attorney General's victim notification page gives the Victim Assistance Hotline as 1-800-626-7676 (or 334-242-7342) and links to the Alabama Victim Notification System; its written-request form for notice of a sex offender's release from prison has a county selector that includes Pickens. The page does not say whether the county jail itself sends custody notices.",
+    "sourceLabel": "Alabama Attorney General: Victim Notification",
+    "url": "https://www.alabamaag.gov/victim-notification/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "jail rated capacity or a state jail inspection report (no Alabama state jail-inspection page for county jails was found)",
+   "public defender or indigent-defense office for this county (oids.alabama.gov timed out)",
+   "first-appearance or arraignment schedule (the county's alacourt.gov site could not be opened)",
+   "whether the county jail takes part in VINE or the Alabama Victim Notification System (victims.alabama.gov timed out)"
+  ]
+ },
+ "florida/walton-county": {
+  "reachability": [],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [],
+  "notFound": []
+ },
+ "florida/flagler-county": {
+  "reachability": [],
+  "contradictions": [],
+  "confirmedCount": 0,
+  "newFacts": [],
+  "notFound": []
+ }
+}

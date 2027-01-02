@@ -1,52 +1,530 @@
 {
  "kansas/bourbon-county": {
-  "reachability": [],
+  "reachability": [
+   {
+    "url": "https://www.bourboncountysheriffks.org/jail",
+    "status": "timeout",
+    "note": "connection timed out after 30s (curl, no response from host)"
+   },
+   {
+    "url": "https://www.bourboncountysheriffks.org/visitation-chirping-messaging-phone-time",
+    "status": "timeout",
+    "note": "connection timed out after 30s (curl, no response from host)"
+   },
+   {
+    "url": "https://www.bourboncountysheriffks.org/commissary",
+    "status": "timeout",
+    "note": "connection timed out after 30s (curl, no response from host)"
+   },
+   {
+    "url": "https://www.bourboncountysheriffks.org/inmate-mail",
+    "status": "timeout",
+    "note": "connection timed out after 30s (curl, no response from host)"
+   },
+   {
+    "url": "https://www.bourboncountysheriffks.org/bonding-companies",
+    "status": "timeout",
+    "note": "connection timed out after 30s (curl, no response from host)"
+   },
+   {
+    "url": "https://www.bourboncountyks.org/district-court-search/",
+    "status": "ok",
+    "note": "confirms clerk phone 620-223-0780 and 210 S. National Ave."
+   },
+   {
+    "url": "https://www.bourboncountyks.org/elected-officials/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.bourboncountyks.org/open-records/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.ksbids.gov/the-history-of-public-defense-in-kansas",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.ksbids.gov/contact-info",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.kscourts.gov/About-the-Courts/District-Courts",
+    "status": "blocked",
+    "note": "HTTP 403 Cloudflare"
+   }
+  ],
   "contradictions": [],
-  "confirmedCount": 0,
-  "newFacts": [],
-  "notFound": []
+  "confirmedCount": 3,
+  "newFacts": [
+   {
+    "topic": "court",
+    "fact": "Bourbon County is part of the 6th Judicial District of Kansas; the District Court Clerk is Melissa Trim, 620-223-0780, at 210 S. National Ave., Fort Scott. The county posts courthouse hours as Monday–Friday 8:30AM–4:30PM and sends people to kscourts.gov for district court records.",
+    "sourceLabel": "Bourbon County, Kansas: District Court Search",
+    "url": "https://www.bourboncountyks.org/district-court-search/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "County Attorney James Crux: (620) 223-2910, fax (620) 223-3781. Sheriff Bill Martin: (620) 223-1440, fax (620) 223-0055.",
+    "sourceLabel": "Bourbon County, Kansas: Elected Officials",
+    "url": "https://www.bourboncountyks.org/elected-officials/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "BIDS says the Chanute office of the Southeast Kansas Regional Public Defender represents people charged with high-level felonies in Bourbon County. That office is at 10 S Highland Ave, Chanute, KS 66720, 620-431-3796. BIDS says districts or cases without a public defender office are handled by private assigned counsel appointed by the district court judges.",
+    "sourceLabel": "Kansas State Board of Indigents' Defense Services: The History of Public Defense in Kansas / Contact Information",
+    "url": "https://www.ksbids.gov/the-history-of-public-defense-in-kansas",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "records",
+    "fact": "The Bourbon County Clerk is the designated contact for Kansas Open Records Act requests to the county: (620) 223-3800 x 100; requests should be in writing and a county request form is available.",
+    "sourceLabel": "Bourbon County, Kansas: Open Records",
+    "url": "https://www.bourboncountyks.org/open-records/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "everything on the sheriff site (host timed out)",
+   "how/where bond is paid",
+   "first-appearance schedule",
+   "jail capacity or inspection",
+   "clerk hours other than courthouse hours",
+   "VINE participation"
+  ]
  },
  "kansas/coffey-county": {
-  "reachability": [],
+  "reachability": [
+   {
+    "url": "https://www.coffeycountysheriff.org/detention",
+    "status": "timeout",
+    "note": "connection timed out after 30s (curl, no response from host)"
+   },
+   {
+    "url": "https://www.coffeycountysheriff.org/visitation",
+    "status": "timeout",
+    "note": "connection timed out after 30s (curl, no response from host)"
+   },
+   {
+    "url": "https://www.coffeycountysheriff.org/money-for-inmates",
+    "status": "timeout",
+    "note": "connection timed out after 30s (curl, no response from host)"
+   },
+   {
+    "url": "https://www.coffeycountysheriff.org/bonding-agencies",
+    "status": "timeout",
+    "note": "connection timed out after 30s (curl, no response from host)"
+   },
+   {
+    "url": "https://www.franklincoks.org/539",
+    "status": "moved",
+    "note": "redirects to http://www.franklincountyks.gov/539/Fourth-Judicial-Contact-Information; content confirms published clerk address, phone and hours"
+   },
+   {
+    "url": "http://www.franklincountyks.gov/332/Coffey",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.franklincountyks.gov/432/Court-Services",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "http://www.franklincountyks.gov/843/Language-Access-Information",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "http://www.franklincountyks.gov/DocumentCenter/View/300",
+    "status": "ok",
+    "note": "4th District criminal rules PDF is a scanned image; no text could be read"
+   },
+   {
+    "url": "https://www.coffeycountyks.org/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.ksbids.gov/the-history-of-public-defense-in-kansas",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.ksbids.gov/contact-info",
+    "status": "ok",
+    "note": ""
+   }
+  ],
   "contradictions": [],
-  "confirmedCount": 0,
-  "newFacts": [],
-  "notFound": []
+  "confirmedCount": 4,
+  "newFacts": [
+   {
+    "topic": "court",
+    "fact": "At the Coffey County District Court, Chief Judge Taylor Wine ((620) 364-8620) presides Wednesday, Thursday and Friday hearing domestic, criminal and probate cases; Magistrate Judge Kara L. Reynolds is reached through the clerk at (620) 364-8628. Clerk of the District Court: Megan Anderson, (620) 364-8628, fax (620) 364-8535.",
+    "sourceLabel": "Fourth Judicial District (Franklin County, KS official website): Coffey County",
+    "url": "http://www.franklincountyks.gov/332/Coffey",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Court Services (probation) for Coffey County: Coffey County Courthouse, 110 S 6th Street, Suite 102, Burlington, Kansas 66839, (620) 364-5304, fax (620) 364-8535; the page marks the Coffey office '(Tuesday, Thursday)'.",
+    "sourceLabel": "Fourth Judicial District (Franklin County, KS official website): Court Services Office",
+    "url": "https://www.franklincountyks.gov/432/Court-Services",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Court interpreters: the Fourth Judicial District's Language Access Coordinator is Kelly E. Johnson, District Court Building, 301 S. Main, Ottawa, KS 66067, 785-242-6000.",
+    "sourceLabel": "Fourth Judicial District (Franklin County, KS official website): Language Access (Court Interpretation) Information",
+    "url": "http://www.franklincountyks.gov/843/Language-Access-Information",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The Fourth Judicial District site has Court Docket, Court Case Information and Court Payments buttons covering Anderson, Coffey, Franklin and Osage counties.",
+    "sourceLabel": "Fourth Judicial District (Franklin County, KS official website): Fourth Judicial District",
+    "url": "http://www.franklincountyks.gov/1136/Fourth-Judicial-District",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "BIDS says the Chanute office of the Southeast Kansas Regional Public Defender represents people charged with high-level felonies in Coffey County: 10 S Highland Ave, Chanute, KS 66720, 620-431-3796. Other appointed cases go to private assigned counsel appointed by the district court.",
+    "sourceLabel": "Kansas State Board of Indigents' Defense Services: The History of Public Defense in Kansas / Contact Information",
+    "url": "https://www.ksbids.gov/the-history-of-public-defense-in-kansas",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "everything on the sheriff site (host timed out)",
+   "inmate mailing address",
+   "how/where bond is paid",
+   "jail capacity or inspection",
+   "VINE participation"
+  ]
  },
  "kansas/atchison-county": {
-  "reachability": [],
+  "reachability": [
+   {
+    "url": "https://www.atcosheriffks.org/jail-division",
+    "status": "blocked",
+    "note": "HTTP 403 (Cloudflare block page) on atcosheriffks.org"
+   },
+   {
+    "url": "https://www.atcosheriffks.org/inmate-visitation",
+    "status": "blocked",
+    "note": "HTTP 403 (Cloudflare block page) on atcosheriffks.org"
+   },
+   {
+    "url": "https://www.atcosheriffks.org/inmate-commissary",
+    "status": "blocked",
+    "note": "HTTP 403 (Cloudflare block page) on atcosheriffks.org"
+   },
+   {
+    "url": "https://www.atcosheriffks.org/inmate-mail",
+    "status": "blocked",
+    "note": "HTTP 403 (Cloudflare block page) on atcosheriffks.org"
+   },
+   {
+    "url": "https://www.atcosheriffks.org/inmate-bond-information",
+    "status": "blocked",
+    "note": "HTTP 403 (Cloudflare block page) on atcosheriffks.org"
+   },
+   {
+    "url": "https://www.atchisoncountyks.org/7/District-Court",
+    "status": "ok",
+    "note": "confirms clerk address 423 N. 5th Street, P.O. Box 408 and phone (913) 804-6060"
+   },
+   {
+    "url": "https://www.atchisoncountyks.org/6/County-Attorney",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.atchisoncountyks.org/8/Community-Corrections",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.atchisoncountyks.org/1764/Payment-Information",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.kscourts.gov/About-the-Courts/District-Courts",
+    "status": "blocked",
+    "note": "HTTP 403 Cloudflare"
+   }
+  ],
   "contradictions": [],
-  "confirmedCount": 0,
-  "newFacts": [],
-  "notFound": []
+  "confirmedCount": 3,
+  "newFacts": [
+   {
+    "topic": "court",
+    "fact": "Atchison County District Court: 423 N. 5th Street, P.O. Box 408, Atchison, KS 66002, phone (913) 804-6060, fax (913) 367-1171. The county lists courthouse hours as Monday–Friday 8:00 am–5:00 pm.",
+    "sourceLabel": "Atchison County, KS: District Court",
+    "url": "https://www.atchisoncountyks.org/7/District-Court",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "Court costs and fines, restitution, booking/fingerprint fees, BIDS attorney and application fees and correctional supervision fees are paid through the District Court: online at the Kansas Courts Central Payment Center (https://kansascpc.municipalonlinepayments.com/kansascpc), in person at the Atchison County District Court Clerk, 423 N. 5th Street, or by mail to Kansas Courts Central Payment Center, P.O. Box 750200, Topeka, KS 66675-0200.",
+    "sourceLabel": "Atchison County Community Corrections: Payment Information",
+    "url": "https://www.atchisoncountyks.org/1764/Payment-Information",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "programs",
+    "fact": "Atchison County Community Corrections charges a bond supervision fee of $15 per week of applicable bond supervision and a $25 monthly supervision fee, paid to the agency (not the court) by debit/credit card in person or by money order payable to Atchison County Community Corrections; cash and personal checks are not listed as accepted. Main office phone: 913-804-6110.",
+    "sourceLabel": "Atchison County Community Corrections: Payment Information",
+    "url": "https://www.atchisoncountyks.org/1764/Payment-Information",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Atchison County Attorney's office (County Attorney Sherri Becker): 913-804-6020, Atchison County Courthouse, 423 N. 5th Street.",
+    "sourceLabel": "Atchison County, KS: County Attorney",
+    "url": "https://www.atchisoncountyks.org/6/County-Attorney",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "everything on the sheriff site (403)",
+   "public defender office for Atchison County (BIDS pages name none for the 1st Judicial District)",
+   "first-appearance schedule",
+   "clerk office hours",
+   "jail inspection",
+   "VINE participation"
+  ]
  },
  "kansas/leavenworth-county": {
-  "reachability": [],
+  "reachability": [
+   {
+    "url": "https://www.lvsheriff.org/faqs-detention",
+    "status": "blocked",
+    "note": "HTTP 403 (Cloudflare block page) on lvsheriff.org"
+   },
+   {
+    "url": "https://www.leavenworthcounty.gov/",
+    "status": "blocked",
+    "note": "HTTP 403; county site (district court, county attorney pages) not opened"
+   },
+   {
+    "url": "https://www.kscourts.gov/About-the-Courts/District-Courts",
+    "status": "blocked",
+    "note": "HTTP 403 Cloudflare"
+   },
+   {
+    "url": "https://www.ksbids.gov/contact-info",
+    "status": "ok",
+    "note": "BIDS office list names no office for Leavenworth County / 1st Judicial District"
+   }
+  ],
   "contradictions": [],
   "confirmedCount": 0,
   "newFacts": [],
-  "notFound": []
+  "notFound": [
+   "everything: sheriff site, county site and Kansas Judicial Branch site all returned 403",
+   "public defender office (none named by BIDS for this county)",
+   "jail capacity or inspection",
+   "VINE participation"
+  ]
  },
  "kansas/jefferson-county": {
-  "reachability": [],
+  "reachability": [
+   {
+    "url": "https://www.jeffersoncountykssheriff.com/contact",
+    "status": "timeout",
+    "note": "connection timed out after 30s (curl, no response from host)"
+   },
+   {
+    "url": "https://www.jeffersoncountykssheriff.com/jail",
+    "status": "timeout",
+    "note": "connection timed out after 30s (curl, no response from host)"
+   },
+   {
+    "url": "https://www.jfcountyks.com/784/District-Court",
+    "status": "ok",
+    "note": "confirms clerk address, phone 785-863-2461 and hours"
+   },
+   {
+    "url": "https://www.jfcountyks.com/118/County-Attorney",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.ksbids.gov/the-history-of-public-defense-in-kansas",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.ksbids.gov/contact-info",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://2jd.kscourts.org/2nd-Judicial-District",
+    "status": "timeout",
+    "note": "no response"
+   },
+   {
+    "url": "https://www.kscourts.gov/About-the-Courts/District-Courts",
+    "status": "blocked",
+    "note": "HTTP 403 Cloudflare"
+   }
+  ],
   "contradictions": [],
-  "confirmedCount": 0,
-  "newFacts": [],
-  "notFound": []
+  "confirmedCount": 4,
+  "newFacts": [
+   {
+    "topic": "court",
+    "fact": "Jefferson County District Court (Second Judicial District), Clerk Katie Chaney: fax (785) 863-2369; jury line (785) 863-2043.",
+    "sourceLabel": "Jefferson County, KS: District Court",
+    "url": "https://www.jfcountyks.com/784/District-Court",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "The Jefferson County Attorney's Office (Joshua Ney) prosecutes crimes committed in the county: 300 Jefferson St., Suite 200, P.O. Box 351, Oskaloosa, KS 66066, phone (785) 863-2251, fax (785) 863-3041, Monday–Friday 8:00 am–4:00 pm.",
+    "sourceLabel": "Jefferson County, KS: County Attorney's Office",
+    "url": "https://www.jfcountyks.com/118/County-Attorney",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "BIDS says its Northeast Kansas Conflicts Public Defender Office in Topeka represents people charged with high-level felonies in Jefferson County: 700 SW Jackson St, Suite 1001, Topeka, 785-296-4402. Other appointed cases go to private assigned counsel appointed by the district court.",
+    "sourceLabel": "Kansas State Board of Indigents' Defense Services: The History of Public Defense in Kansas / Contact Information",
+    "url": "https://www.ksbids.gov/the-history-of-public-defense-in-kansas",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "everything on the sheriff site (host timed out)",
+   "how/where bond is paid",
+   "first-appearance schedule",
+   "jail capacity or inspection",
+   "VINE participation"
+  ]
  },
  "kansas/woodson-county": {
-  "reachability": [],
+  "reachability": [
+   {
+    "url": "https://www.woodsonsheriff.com/faqs",
+    "status": "timeout",
+    "note": "connection timed out after 30s (curl, no response from host)"
+   },
+   {
+    "url": "https://www.ksbids.gov/the-history-of-public-defense-in-kansas",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.ksbids.gov/contact-info",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.kscourts.gov/About-the-Courts/District-Courts",
+    "status": "blocked",
+    "note": "HTTP 403 Cloudflare"
+   },
+   {
+    "url": "https://www.woodsoncounty.net/",
+    "status": "timeout",
+    "note": "guessed county domain; no official county government site could be opened"
+   }
+  ],
   "contradictions": [],
   "confirmedCount": 0,
-  "newFacts": [],
-  "notFound": []
+  "newFacts": [
+   {
+    "topic": "public-defender",
+    "fact": "BIDS says the Southeast Kansas Regional Public Defender Office represents people charged with felonies in Woodson County (along with Allen, Neosho, Wilson and Greenwood). Chanute office: 10 S Highland Ave, Chanute, KS 66720, 620-431-3796; Independence satellite office: 400 N 14th St, Independence, KS 67301, 620-331-4329.",
+    "sourceLabel": "Kansas State Board of Indigents' Defense Services: The History of Public Defense in Kansas / Contact Information",
+    "url": "https://www.ksbids.gov/the-history-of-public-defense-in-kansas",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "everything on the sheriff site (host timed out)",
+   "money deposits",
+   "phone and mail rules",
+   "how/where bond is paid",
+   "district court clerk contact (Kansas Judicial Branch site blocked, no county site reachable)",
+   "jail capacity or inspection",
+   "VINE participation"
+  ]
  },
  "kansas/cherokee-county": {
-  "reachability": [],
+  "reachability": [
+   {
+    "url": "https://www.cherokeecountykssheriff.com/jail",
+    "status": "timeout",
+    "note": "connection timed out after 30s (curl, no response from host)"
+   },
+   {
+    "url": "https://www.ksbids.gov/the-history-of-public-defense-in-kansas",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.ksbids.gov/contact-info",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.kscourts.gov/About-the-Courts/District-Courts",
+    "status": "blocked",
+    "note": "HTTP 403 Cloudflare"
+   },
+   {
+    "url": "https://cherokeecountyks.gov/",
+    "status": "timeout",
+    "note": "county government site; no response"
+   }
+  ],
   "contradictions": [],
   "confirmedCount": 0,
-  "newFacts": [],
-  "notFound": []
+  "newFacts": [
+   {
+    "topic": "public-defender",
+    "fact": "BIDS lists an Eleventh Judicial District Public Defender Office at 506 N Pine, Suite A, Pittsburg, KS 66762, 620-670-6616; its history page says the 11th Judicial District includes Crawford, Cherokee and Labette Counties and that the Board voted to open a public defender office for that district. (The history page, written earlier, says an opening date was still forthcoming; the contact page now lists the office with an address and phone.)",
+    "sourceLabel": "Kansas State Board of Indigents' Defense Services: Contact Information / The History of Public Defense in Kansas",
+    "url": "https://www.ksbids.gov/contact-info",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "everything on the sheriff site (host timed out)",
+   "district court clerk contact and hours (Kansas Judicial Branch site blocked, county site unreachable)",
+   "first-appearance schedule",
+   "jail capacity or inspection",
+   "VINE participation",
+   "mail rules"
+  ]
  },
  "kansas/jackson-county": {
   "reachability": [
@@ -57,6 +535,46 @@
    },
    {
     "url": "https://www.jasoks.org/divisions/jail-division/information/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.jacksoncountyks.com/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.jacksoncountyks.com/165/County-Attorney",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.jacksoncountyks.com/170/2nd-Judicial-District",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.jasoks.org/divisions/jail-division/prison-rape-elimination-act-prea/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.jasoks.org/about-us/contact-us/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://2jd.kscourts.org/2nd-Judicial-District",
+    "status": "timeout",
+    "note": "linked from county site; no response"
+   },
+   {
+    "url": "https://www.kscourts.gov/About-the-Courts/District-Courts",
+    "status": "blocked",
+    "note": "HTTP 403 Cloudflare"
+   },
+   {
+    "url": "https://www.ksbids.gov/the-history-of-public-defense-in-kansas",
     "status": "ok",
     "note": ""
    }
@@ -103,9 +621,54 @@
     "url": "https://www.jasoks.org/divisions/jail-division/",
     "level": "D",
     "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Jackson County is in the 2nd Judicial District (Jackson, Jefferson, Pottawatomie and Wabaunsee counties; three district judges and three magistrate judges; Chief Judge Jeff Elder). The courthouse is at 400 New York Ave, Holton, KS 66436; the county posts District Court hours as Monday–Friday 8:00 a.m. to 4:00 p.m. (courthouse building 8:00 a.m. to 4:30 p.m.).",
+    "sourceLabel": "Jackson County, KS: 2nd Judicial District / site footer",
+    "url": "https://www.jacksoncountyks.com/170/2nd-Judicial-District",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Jackson County Attorney (Bethany Lee): 400 New York, Suite 400, Holton, KS 66436, phone 785-364-3103, fax 785-364-3273; hours Monday–Friday 8:00 a.m.–12:00 p.m. and 12:30–4:30 p.m. The office posts diversion applications on its page.",
+    "sourceLabel": "Jackson County, KS: County Attorney",
+    "url": "https://www.jacksoncountyks.com/165/County-Attorney",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "BIDS says its Northeast Kansas Conflicts Public Defender Office in Topeka represents people charged with high-level felonies in Jackson County: 700 SW Jackson St, Suite 1001, Topeka, 785-296-4402. Other appointed cases go to private assigned counsel appointed by the district court.",
+    "sourceLabel": "Kansas State Board of Indigents' Defense Services: The History of Public Defense in Kansas / Contact Information",
+    "url": "https://www.ksbids.gov/the-history-of-public-defense-in-kansas",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "other",
+    "fact": "The public can report sexual abuse in the jail (PREA) to the Sheriff's Office at (785) 486-2694. The Sheriff's PREA page says the jail does not house juveniles and reports an average population of 80 inmates per day in 2023.",
+    "sourceLabel": "Jackson County Sheriff's Office: Prison Rape Elimination Act (PREA)",
+    "url": "https://www.jasoks.org/divisions/jail-division/prison-rape-elimination-act-prea/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Sheriff's Office fax: 785-364-4820.",
+    "sourceLabel": "Jackson County Sheriff's Office: Contact Us",
+    "url": "https://www.jasoks.org/about-us/contact-us/",
+    "level": "D",
+    "readOn": "2027-01-02"
    }
   ],
-  "notFound": []
+  "notFound": [
+   "inmate mail rules",
+   "phone rates",
+   "clerk of district court phone (2nd District site unreachable)",
+   "jail inspection"
+  ]
  },
  "kansas/brown-county": {
   "reachability": [
@@ -326,25 +889,372 @@
   ]
  },
  "kansas/labette-county": {
-  "reachability": [],
+  "reachability": [
+   {
+    "url": "https://www.labettecountykssheriff.org/inmate-mail",
+    "status": "timeout",
+    "note": "connection timed out after 30s (curl, no response from host)"
+   },
+   {
+    "url": "https://www.labettecountykssheriff.org/facility-visitation",
+    "status": "timeout",
+    "note": "connection timed out after 30s (curl, no response from host)"
+   },
+   {
+    "url": "https://www.labettecountykssheriff.org/inmate-commissary-and-account-funds",
+    "status": "timeout",
+    "note": "connection timed out after 30s (curl, no response from host)"
+   },
+   {
+    "url": "https://www.labettecountykssheriff.org/inmate-bonding-procedures",
+    "status": "timeout",
+    "note": "connection timed out after 30s (curl, no response from host)"
+   },
+   {
+    "url": "https://www.ksbids.gov/the-history-of-public-defense-in-kansas",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.ksbids.gov/contact-info",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.kscourts.gov/About-the-Courts/District-Courts",
+    "status": "blocked",
+    "note": "HTTP 403 Cloudflare"
+   },
+   {
+    "url": "https://labettecounty.com/",
+    "status": "timeout",
+    "note": "county government site; no response"
+   }
+  ],
   "contradictions": [],
   "confirmedCount": 0,
-  "newFacts": [],
-  "notFound": []
+  "newFacts": [
+   {
+    "topic": "public-defender",
+    "fact": "BIDS lists an Eleventh Judicial District Public Defender Office at 506 N Pine, Suite A, Pittsburg, KS 66762, 620-670-6616; its history page says the 11th Judicial District includes Crawford, Cherokee and Labette Counties and that the Board voted to open a public defender office for that district. (The history page, written earlier, says an opening date was still forthcoming; the contact page now lists the office with an address and phone.)",
+    "sourceLabel": "Kansas State Board of Indigents' Defense Services: Contact Information / The History of Public Defense in Kansas",
+    "url": "https://www.ksbids.gov/contact-info",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "everything on the sheriff site (host timed out)",
+   "district court clerk contact and hours (Kansas Judicial Branch site blocked, county site unreachable)",
+   "first-appearance schedule",
+   "jail capacity or inspection",
+   "VINE participation",
+   "release hours"
+  ]
  },
  "ohio/clermont-county": {
-  "reachability": [],
+  "reachability": [
+   {
+    "url": "https://clermontsheriff.org/corrections-frequently-asked-questions",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://drc.ohio.gov/about/resource/reports/bureau-of-adult-detention",
+    "status": "not-found",
+    "note": "drc.ohio.gov answered HTTP 404 \"Page not found\" for every URL tried, including the home page and jail-inspection report pages listed by search; Bureau of Adult Detention inspection reports could not be opened"
+   },
+   {
+    "url": "https://municipalclerk.clermontcountyohio.gov/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://municipalclerk.clermontcountyohio.gov/criminal-division/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://municipalclerk.clermontcountyohio.gov/locations/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://municipalclerk.clermontcountyohio.gov/phone-directory/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://municipalclerk.clermontcountyohio.gov/payments/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://publicdefender.clermontcountyohio.gov/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://clermontsheriff.org/corrections",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://commonpleasclerk.clermontcountyohio.gov/locations/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://municipal.clermontcountyohio.gov/faqs/",
+    "status": "ok",
+    "note": ""
+   }
+  ],
   "contradictions": [],
-  "confirmedCount": 0,
-  "newFacts": [],
-  "notFound": []
+  "confirmedCount": 13,
+  "newFacts": [
+   {
+    "topic": "bond",
+    "fact": "Bond is posted at the Municipal Clerk of Court, Traffic & Criminal office, 4430 State Route 222, Batavia, Ohio 45103. Bond posting hours: Monday–Friday 8:00am–4:30pm; Saturday & Sunday 7:00am–4:00pm. In-office payment methods: credit card, cash, check and money order (checks and money orders payable to Clermont County Municipal Court).",
+    "sourceLabel": "Clermont County Municipal Clerk of Court: Locations and Hours",
+    "url": "https://municipalclerk.clermontcountyohio.gov/locations/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "bond",
+    "fact": "The Municipal Clerk has a Bond Information Line: 513-732-8006. Traffic/Criminal clerk: 513-732-7290 (fax 513-732-7831). The Clerk's criminal division 'provides bail bond information, processes and witnesses posting of bond'.",
+    "sourceLabel": "Clermont County Municipal Clerk of Court: Phone Directory / Criminal Division",
+    "url": "https://municipalclerk.clermontcountyohio.gov/phone-directory/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Clermont County Municipal Court (4430 State Route 222, Batavia, between the jail and the Sheriff's office) handles traffic and non-traffic misdemeanors and conducts preliminary hearings in felony cases; office hours Monday–Friday 8:00am–4:30pm excluding observed holidays. Felonies go to the Common Pleas Court; its Clerk's General Division (civil & criminal) is at the Common Pleas Courthouse, 270 East Main Street, Batavia, OH 45103, Monday–Friday 7:30am–4:00pm.",
+    "sourceLabel": "Clermont County Municipal Clerk of Court: Homepage / Locations; Common Pleas Clerk of Courts: Locations",
+    "url": "https://municipalclerk.clermontcountyohio.gov/locations/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Other Municipal Court numbers: Court Administration 513-732-7967; Assignment Office 513-732-7293; Probation Department 513-732-8100; Prosecutor 513-732-7810; Community Service 513-732-8125.",
+    "sourceLabel": "Clermont County Municipal Clerk of Court: Phone Directory",
+    "url": "https://municipalclerk.clermontcountyohio.gov/phone-directory/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "public-defender",
+    "fact": "Clermont County Public Defender's Office: 302 E Main St., Batavia, OH 45103, 513-732-7223 (misdemeanor, felony and juvenile cases). Apply at the 302 Main Street office for felony, juvenile and contempt cases or at the Municipal Court office for misdemeanors; eligibility requires a Financial Disclosure Form. The office says not to wait until the court date to apply.",
+    "sourceLabel": "Clermont County Public Defender: home page",
+    "url": "https://publicdefender.clermontcountyohio.gov/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The Public Defender's office says that after an arrest the initial appearance occurs within 48 hours. It explains local bond types: an 'O.R. bond' releases without payment (a cosigner may be required); a '10% Bond' is posted at 10% of the amount; a 'Cash, Professional or Real Estate Bond' requires the full amount, a bondsman, or Clermont County real estate with equity of twice the bond amount.",
+    "sourceLabel": "Clermont County Public Defender: Frequently Asked Questions",
+    "url": "https://publicdefender.clermontcountyohio.gov/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "phone",
+    "fact": "Inmates get two free local phone calls upon booking. Posted rates: local call $0.10 per minute by prepaid card or $2.00 flat rate direct pay or collect; interstate $0.20 per minute prepaid or direct pay, $0.25 per minute collect. Prepaid cards come in $2, $5, $10 and $20; a $5, $10 or $20 phone card can be bought for an inmate at the kiosk in the jail's South Lobby; direct-pay accounts are set up at inmatesales.com.",
+    "sourceLabel": "Clermont County Sheriff's Office: Corrections Frequently Asked Questions",
+    "url": "https://clermontsheriff.org/corrections-frequently-asked-questions",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "phone",
+    "fact": "To block inmate calls to your number or for billing problems, contact the phone provider Combined Public Communications at 859-441-5554 or cpcjail.com. Telephone messages are not passed to inmates unless there is a verifiable family emergency.",
+    "sourceLabel": "Clermont County Sheriff's Office: Corrections Frequently Asked Questions",
+    "url": "https://clermontsheriff.org/corrections-frequently-asked-questions",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "victim-notification",
+    "fact": "The Sheriff's FAQ says you can be notified of an inmate's release through VINE at 800-770-0192 or vinelink.com.",
+    "sourceLabel": "Clermont County Sheriff's Office: Corrections Frequently Asked Questions",
+    "url": "https://clermontsheriff.org/corrections-frequently-asked-questions",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "property",
+    "fact": "The jail accepts only medically necessary devices (for example prosthetics, contact lenses, glasses) brought for an inmate. Inmates going to a state institution generally cannot take personal property and may ask family to pick it up.",
+    "sourceLabel": "Clermont County Sheriff's Office: Corrections Frequently Asked Questions",
+    "url": "https://clermontsheriff.org/corrections-frequently-asked-questions",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "capacity-inspection",
+    "fact": "The Sheriff's Office says the jail's core maximum-security section (opened 1986) houses 128 inmates in single cells and a 192-bed addition opened in 2006 houses minimum and medium security inmates; a separate 192-bed minimum-security section was closed in 2006. It processes about 7,000 inmates a year with an average daily population of about 300, and states it is 'currently in compliance with applicable standards' of the Ohio Department of Rehabilitation and Correction.",
+    "sourceLabel": "Clermont County Sheriff's Office: Corrections",
+    "url": "https://clermontsheriff.org/corrections",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "programs",
+    "fact": "Jail programs listed by the Sheriff: Alcoholics Anonymous, nondenominational religious services, adult basic education and literacy including GED classes, alcohol and drug education/intervention, and the Sheriff's Trustee Program for low-risk offenders (kitchen, janitorial and landscaping work).",
+    "sourceLabel": "Clermont County Sheriff's Office: Corrections",
+    "url": "https://clermontsheriff.org/corrections",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "state jail inspection report (drc.ohio.gov returned 404)",
+   "first-appearance/arraignment clock times",
+   "release hours",
+   "property pickup hours"
+  ]
  },
  "ohio/licking-county": {
-  "reachability": [],
+  "reachability": [
+   {
+    "url": "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://drc.ohio.gov/about/resource/reports/bureau-of-adult-detention",
+    "status": "not-found",
+    "note": "drc.ohio.gov answered HTTP 404 \"Page not found\" for every URL tried, including the home page and jail-inspection report pages listed by search; Bureau of Adult Detention inspection reports could not be opened"
+   },
+   {
+    "url": "https://lickingcounty.gov/depts/sheriff/default.htm",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://lickingcounty.gov/depts/clerk/",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://lickingcounty.gov/depts/clerk/fees_list.htm",
+    "status": "ok",
+    "note": ""
+   },
+   {
+    "url": "https://www.lcmunicipalcourt.com/",
+    "status": "moved",
+    "note": "redirects to https://www.newarkohio.gov/licking-county-municipal-court/ (opened)"
+   },
+   {
+    "url": "https://www.newarkohio.gov/licking-county-municipal-court/",
+    "status": "ok",
+    "note": ""
+   }
+  ],
   "contradictions": [],
-  "confirmedCount": 0,
-  "newFacts": [],
-  "notFound": []
+  "confirmedCount": 16,
+  "newFacts": [
+   {
+    "topic": "visiting",
+    "fact": "Video visit rules: two adults and two children can visit at one time (children of any age count toward the total); minors 16 and over may register and visit by themselves; unlimited offsite visits can be scheduled per inmate per week; a visit is marked missed after 25 minutes late and the clock does not restart on arrival; kiosk login opens 10 minutes early.",
+    "sourceLabel": "Licking County Sheriff's Office: Jail Inmate Information",
+    "url": "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "visiting",
+    "fact": "Attorney visits are allowed 7 days a week, only during 6:00–7:45 AM, 8:15–10:30 AM, 11:30 AM–3:45 PM and 5:30–10:30 PM, with a current Bar ID.",
+    "sourceLabel": "Licking County Sheriff's Office: Jail Inmate Information",
+    "url": "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "phone",
+    "fact": "Friends and family can leave an inmate a 30-second voice mail for $1.00 by calling (740) 870-0707; a prepaid account with funds and the inmate's ID number are needed. Inmates without funds can still call collect; the jail does not take messages for inmates. ICSolutions accepts Visa, MasterCard, debit cards and Western Union online or by phone, and mailed money orders or cashier's checks (ICSolutions Attention: Customer Service, 2200 Danbury St., San Antonio, TX 78217).",
+    "sourceLabel": "Licking County Sheriff's Office: Jail Inmate Information",
+    "url": "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "mail",
+    "fact": "Senders can track mail free with MailGuard Tracker at www.smartjailmail.com (delivery status, rejection notices). Every Saturday the vendor gives each inmate one free outgoing and one free incoming electronic message. After release, a former inmate can download their photos, messages and postal mail free at www.smartinmate.com. Indigent inmates get paper and stamped envelopes for two letters per week. Mail without a return address is returned to the post office.",
+    "sourceLabel": "Licking County Sheriff's Office: Jail Inmate Information",
+    "url": "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "other",
+    "fact": "Medical: inmates get a physical and mental health assessment within 14 days of incarceration; a dentist is in-house every 2 weeks and a psychiatrist every week; no one is denied care for inability to pay. Haircuts and beard trims are available every other week.",
+    "sourceLabel": "Licking County Sheriff's Office: Jail Inmate Information",
+    "url": "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "programs",
+    "fact": "Programs listed for inmates include STEP ONE (3-week drug & alcohol education), Alcoholics and Narcotics Anonymous meetings, GED classes, ServSafe training & certification, Knuckleheads U (work ethics/job skills), tobacco cessation, CPR training, an industrial mechanical workshop, jail ministries and Bible studies.",
+    "sourceLabel": "Licking County Sheriff's Office: Jail Inmate Information",
+    "url": "https://lickingcounty.gov/depts/sheriff/jail_inmate/default.htm",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "contact",
+    "fact": "Sheriff's Office direct lines: Jail Division (740) 670-5501 (fax (740) 670-5584); Civil/Records Division (740) 670-5541; Victim Advocate (740) 670-5545; dispatch/reports (740) 670-5555.",
+    "sourceLabel": "Licking County Sheriff's Department: Contact Us",
+    "url": "https://lickingcounty.gov/depts/sheriff/default.htm",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Licking County Municipal Court serves all of Licking County for traffic offenses and misdemeanor criminal cases. Clerk of Courts Carrie D. Masterson: 40 West Main Street, 3rd Floor, Newark, Ohio 43055, phone (740) 670-7800, fax (740) 345-4250, Mon–Fri 8:00 AM to 4:30 PM, closed daily noon to 1:00 PM; email office@lcmunicipalcourt.com. Probation Department: (740) 670-7825.",
+    "sourceLabel": "City of Newark: Licking County Municipal Court",
+    "url": "https://www.newarkohio.gov/licking-county-municipal-court/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "The Municipal Court page links live YouTube streams and Google calendars for Courtrooms 1, 2 and 3, a Records Search/Online Payments portal, and criminal forms including a 'Court Appointed Attorney Form – Affidavit of Indigency', a 'Lost Bond Receipt Affidavit' and a 'Rights in Court Form'.",
+    "sourceLabel": "City of Newark: Licking County Municipal Court",
+    "url": "https://www.newarkohio.gov/licking-county-municipal-court/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "court",
+    "fact": "Felony cases are handled by the Common Pleas Clerk of Courts General Division 'in the main courthouse on the square': 1 Courthouse Square, Newark, OH 43055, T. (740) 670-5791, F. (740) 670-5886; the Clerk also gives 740-670-5796. The office moved to a new case management system in June 2025 with an online Common Pleas Case Records Search.",
+    "sourceLabel": "Licking County Clerk of Courts",
+    "url": "https://lickingcounty.gov/depts/clerk/",
+    "level": "D",
+    "readOn": "2027-01-02"
+   },
+   {
+    "topic": "fees",
+    "fact": "Court costs billed by the Common Pleas Clerk can be paid in person, by mailed check or money order, or online; card payments carry a 2.95% processing fee ($1.00 minimum) and online payments an additional $3.50 transaction fee.",
+    "sourceLabel": "Licking County Clerk of Courts: Court Fees & Payments",
+    "url": "https://lickingcounty.gov/depts/clerk/fees_list.htm",
+    "level": "D",
+    "readOn": "2027-01-02"
+   }
+  ],
+  "notFound": [
+   "where and how bond is posted",
+   "street address of the Justice Center itself",
+   "public defender office for Licking County",
+   "arraignment schedule",
+   "state jail inspection report (drc.ohio.gov returned 404)",
+   "VINE page"
+  ]
  },
  "ohio/lake-county": {
   "reachability": [],

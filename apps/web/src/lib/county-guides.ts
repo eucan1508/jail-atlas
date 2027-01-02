@@ -583,7 +583,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "325 E. Jackson St., Anoka, MN 55303",
     phone: "763-324-5100",
     operatedBy: "Anoka County Sheriff's Office",
-    reviewedAt: "December 13, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Anoka County Sheriff's Office operates the county jail in Anoka and publishes an official inmate locator. County pages separately document video visitation, phone and message services, and commissary deposits.",
     contactSourceLabel: "Official Anoka County jail information",
@@ -603,7 +603,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and messages",
-        body: "Inmate calls are generally available from 9 a.m. to 10 p.m. through ICSolutions. The county lists 888-506-8407 for provider support and 763-575-8506 for leaving a voice message.",
+        body: "Inmate calls are generally available from 9 a.m. to 10 p.m. through ICSolutions. The county lists 888-506-8407 for provider support and 763-575-8506 for leaving a voice message. The first call at booking is free, and later personal calls are charged. Someone who does not want calls from the jail can block them by following the prompts on the call or by contacting the duty sergeant at 763-324-5106. Family members can set up a pre-paid telephone account by phone at 888-506-8407.",
         sourceLabel: "Official phone and message instructions",
         sourceUrl: "https://www.anokacountymn.gov/2216/Phone-Calls-Messages"
       },
@@ -612,6 +612,31 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Anoka County District Court is at 2100 3rd Ave. in Anoka. The main line is 763-760-6700. The Sheriff's pages do not explain how to post bail, so call the jail at 763-324-5100 first.",
         sourceLabel: "Minnesota Judicial Branch — Anoka County",
         sourceUrl: "https://www.mncourts.gov/Find-Courts/Anoka.aspx"
+      },
+      {
+        title: "Mail",
+        body: "Mail goes to the inmate's full name, Anoka County Jail, 325 E Jackson Street, Anoka, MN 55303, through the U.S. Postal Service. Under guidelines effective 3/1/2026, each mailing may hold no more than 5 pieces, photographs can be no larger than 4x6, and no piece may be larger than 8 ½ x 11. Inmates do not get the original contents of their mail, and the mail is disposed of after 30 days. Cash, personal checks, payroll checks, money orders, and gift cards are prohibited, as are magazines, newspapers, blank paper, envelopes, and stamps. A mailing that breaks the rules is returned to the sender, or destroyed if it has no return address.",
+        sourceLabel: "Anoka County Sheriff: Mail",
+        sourceUrl: "https://www.anokacountymn.gov/451/Mail"
+      },
+      {
+        title: "Visiting rules",
+        body: "Visits can be scheduled up to one week in advance and end exactly 20 minutes after the scheduled start. Two adult visitors per incarcerated person are allowed in the on-site video visitation room at one time, and children may come with them but must stay under their control. Nobody may visit a person they have a Restraining Order or No-Contact order with. Clothing cannot be see-through, sheer, or suggestive. The schedule may be cancelled or altered on county holidays.",
+        sourceLabel:
+          "Anoka County Sheriff: Onsite and Off-site Video Visitation Information & Rules",
+        sourceUrl: "https://www.anokacountymn.gov/445/Visiting-Rules"
+      },
+      {
+        title: "Property pickup",
+        body: "Property is released to family or friends after the inmate completes a property transfer naming the recipient. It can be picked up between 9 a.m. and 5 p.m., Monday through Friday, or during scheduled visiting hours, with a government-issued photo ID. The county says to allow up to 48 hours for processing.",
+        sourceLabel: "Anoka County Sheriff: Release of Inmate Property",
+        sourceUrl: "https://www.anokacountymn.gov/452/Release-of-Inmate-Property"
+      },
+      {
+        title: "Victim and witness services",
+        body: "The Anoka County Attorney's Office lists Victim/Witness Services at 763-324-5540 and its main phone at 763-324-5550. The office is at 2100 3rd Avenue, Suite 720, Anoka, MN 55303, with office hours Monday-Friday 8:00 a.m. - 4:30 p.m.",
+        sourceLabel: "Anoka County Attorney's Office: Contact Us",
+        sourceUrl: "https://www.anokacountymn.gov/933/Contact-Us"
       }
     ],
     faq: [
@@ -624,6 +649,11 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         question: "How can I put money on an Anoka County inmate's account?",
         answer:
           "Set up an Inmate Canteen/TurnKey account online, or use the kiosk in the jail lobby in Anoka, which takes cash only from 7 a.m. to 10 p.m. every day. The funds cover phone calls, vending items, and commissary orders, which are delivered on Tuesdays and Fridays."
+      },
+      {
+        question: "How do I ask about an Anoka County warrant?",
+        answer:
+          "The Sheriff's Warrants Unit gives information on Anoka County warrants at 763-422-7500. The Sheriff's Office also has an Online Warrant Search showing public information on people with an active arrest warrant. Information on a warrant issued anywhere else in Minnesota has to come from the jurisdiction that issued it."
       }
     ]
   },
@@ -632,7 +662,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "3800 Braddock Ave. NE, Buffalo, MN 55313",
     phone: "763-684-2381",
     operatedBy: "Wright County Sheriff's Office",
-    reviewedAt: "October 3, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Wright County Sheriff's Office runs the county jail in Buffalo, which opened in 2009 with a licensed capacity of 288. On weekdays the Sheriff's Office publishes a Jail Census of every adult in custody, and its jail page covers visiting, deposits, phone service, and mail.",
     contactSourceLabel: "Official Wright County Jail page",
@@ -640,7 +670,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Free video visits at the jail run Monday through Saturday from 9 to 11:30 a.m., weekdays from 2:30 to 4 p.m., and Tuesday and Wednesday evenings from 6 to 8 p.m. Visits last 20 minutes with up to two adults, children are allowed, and a current government-issued photo ID is required. There is no visiting on Sundays or listed holidays.",
+        body: "Free video visits at the jail run Monday through Saturday from 9 to 11:30 a.m., weekdays from 2:30 to 4 p.m., and Tuesday and Wednesday evenings from 6 to 8 p.m. Visits last 20 minutes with up to two adults, children are allowed, and a current government-issued photo ID is required. There is no visiting on Sundays or listed holidays. The holidays without visiting are New Year's Eve, New Year's Day, Martin Luther King Day, Presidents Day, Memorial Day, Juneteenth, Independence Day, Labor Day, Veterans Day, Thanksgiving Day and the day after, Christmas Eve, and Christmas Day. Visits from a phone or computer go through Inmatecanteen.com at the visitor's own expense.",
         sourceLabel: "Official jail visiting hours",
         sourceUrl: "https://www.wrightcountymn.gov/237/Jail"
       },
@@ -652,23 +682,41 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Reliance Telephone provides inmate phone service, and the jail lists 763-515-4160 for leaving a brief voicemail. Since July 6, 2026, personal mail goes to a Reliance processing center in Grand Forks, North Dakota, where it is scanned to the person's tablet and the originals are destroyed. Legal and medical mail still goes directly to the jail.",
+        body: "Reliance Telephone provides inmate phone service, and the jail lists 763-515-4160 for leaving a brief voicemail. Since July 6, 2026, personal mail goes to a Reliance processing center in Grand Forks, North Dakota, where it is scanned to the person's tablet and the originals are destroyed. Legal and medical mail still goes directly to the jail. The Grand Forks center does not accept books, magazines, newspapers, or bulk mailings. Each piece needs the inmate's full name and the sender's full name and complete return address.",
         sourceLabel: "Official personal mail notice",
         sourceUrl:
           "https://www.wrightcountymn.gov/DocumentCenter/View/37745/Wright-County-Jail-Personal-Mail-Process-Change-Notice"
       },
       {
         title: "Bail and court records",
-        body: "Wright County is in Minnesota's Tenth Judicial District. Court Administration keeps case records, schedules hearings, and collects fines at 3700 Braddock Ave. NE, Suite 1100, Buffalo, and lists 763-760-6300. A charge on the jail census is not a court outcome.",
+        body: "Wright County is in Minnesota's Tenth Judicial District. Court Administration keeps case records, schedules hearings, and collects fines at 3700 Braddock Ave. NE, Suite 1100, Buffalo, and lists 763-760-6300. A charge on the jail census is not a court outcome. The office is open Monday through Friday, 8 a.m. to 4:30 p.m., and its Criminal/Juvenile Division is at 763-760-6300 Ext. 186201. Court Administration no longer takes credit card payments by phone for criminal fines or restitution. Those payments go through the Court Processing Center at 651-281-3219 or 1-800-657-3611, or are made at the counter with cash, a money order, a cashier's check, or a Visa, Mastercard, Discover, or American Express card.",
         sourceLabel: "Official Court Administration page",
         sourceUrl: "https://www.wrightcountymn.gov/155/Court-Administration"
+      },
+      {
+        title: "Pay-for-Stay, booking fee, and work release",
+        body: "Wright County charges convicted inmates $20 a day for their stay, a practice it began in February 2003. It also bills a $25 booking fee and any medical costs from the time in custody. Unpaid invoices go to a billing company and, if still uncollected, to a collection agency. Under the Huber Law, a sentenced person may work at their regular job during normal working hours and return to the jail afterward; the court decides who gets this, and the inmate pays the county $20 per day.",
+        sourceLabel: "Wright County Sheriff: Corrections FAQ",
+        sourceUrl: "https://www.wrightcountymn.gov/FAQ.aspx"
+      },
+      {
+        title: "Fee waivers and payment plans",
+        body: "The Sheriff's Office sets up payment plans for Pay for Stay fees and medical bills. A waiver request is made on the Ability to Pay form posted on the jail page, which is printed and mailed or saved and emailed to sheriffaccounttechs@wrightcountymn.gov. The number for waiver questions is 763-684-4538.",
+        sourceLabel: "Wright County Sheriff: Jail",
+        sourceUrl: "https://www.wrightcountymn.gov/237/Jail"
+      },
+      {
+        title: "Victim and witness help",
+        body: "The Wright County Attorney's Victim Witness Assistance Program is in the Wright County Justice Center, 3700 Braddock Avenue NE, STE 2100, Buffalo, MN 55313, open Monday through Friday, 8 am to 4:30 pm; the phone is 763-682-7340. Its coordinators give case status, explain court proceedings, go to court with victims, and help with restitution claims and victim impact statements.",
+        sourceLabel: "Wright County Attorney: Victim / Witness Assistance",
+        sourceUrl: "https://www.wrightcountymn.gov/143/Victim-Witness-Assistance"
       }
     ],
     faq: [
       {
         question: "What are the visiting hours at Wright County Jail?",
         answer:
-          "Morning visits run Monday through Saturday from 9 to 11:30 a.m. Afternoon visits run Monday through Friday from 2:30 to 4 p.m., and evening visits run Tuesday and Wednesday from 6 to 8 p.m. Each video visit at the jail is free and lasts 20 minutes, you may visit once per session, and there are no visits on Sundays or holidays."
+          "Morning visits run Monday through Saturday from 9 to 11:30 a.m. Afternoon visits run Monday through Friday from 2:30 to 4 p.m., and evening visits run Tuesday and Wednesday from 6 to 8 p.m. Each video visit at the jail is free and lasts 20 minutes, you may visit once per session, and there are no visits on Sundays or holidays. The Sheriff's FAQ sets a visitor dress code: no tank tops or other low-cut or revealing tops, and shoulders must be covered."
       },
       {
         question: "How do I put money on an inmate's account in Wright County?",
@@ -684,6 +732,11 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         question: "How do I post bail at Wright County Jail?",
         answer:
           "First confirm the bail amount and conditions with the jail at 763-684-2381. You can then bring the exact cash amount to jail reception, or work with a bail bond company; a list of companies is posted in the jail lobby, and they charge at least 10% of the bond as a fee."
+      },
+      {
+        question: "How do I reach a public defender in Wright County?",
+        answer:
+          "The county's FAQ says to apply for a public defender through the Wright County Court Administrator; the application is on MNCourts.gov. A person who already has one can call the Tenth Judicial District Public Defenders' Office at 763-682-4306. That office is at 105 Center Drive, Buffalo, MN 55313."
       }
     ]
   },
@@ -822,9 +875,9 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "509 3rd Avenue West, Alexandria, MN 56308",
     phone: "320-762-2139",
     operatedBy: "Douglas County Sheriff's Office",
-    reviewedAt: "October 4, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
-      "The Douglas County Jail in Alexandria opened in 2010. It has 156 beds, is approved to hold up to 135 people, and holds men and women at minimum, medium, and maximum security. It is a direct-supervision jail, so correctional officers work inside the housing units. TurnKey Corrections runs commissary and video visits.",
+      "The Douglas County Jail in Alexandria opened in 2010. It holds men and women at minimum, medium, and maximum security. It is a direct-supervision jail, so correctional officers work inside the housing units. TurnKey Corrections runs commissary and video visits.",
     contactSourceLabel: "Official jail administration page",
     contactSourceUrl: "https://www.douglascountymn.gov/jail",
     sections: [
@@ -940,7 +993,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "313 Laurel Street, Brainerd, MN 56401",
     phone: "218-822-7050",
     operatedBy: "Crow Wing County Sheriff's Office",
-    reviewedAt: "October 6, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Crow Wing County Jail in Brainerd opened in 2007 and is licensed by the State of Minnesota for up to 276 men and women, in five direct-supervision housing units. Each unit has video visitation stations and phones, and the jail can be reached 24 hours a day.",
     contactSourceLabel: "Official jail page",
@@ -948,19 +1001,19 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Visits are non-contact video visits through an NCIC account; requests are reviewed within 24 hours. Free visits from the lobby kiosks run 8 to 11 a.m., 1 to 4:30 p.m., and 6:30 to 10 p.m., up to two 25-minute visits per visitor per day. Visits from home cost $0.30 a minute and run 7 to 11 a.m., 1 to 4:30 p.m., and 6:30 to 10 p.m., including holidays. Inmates who have not been arraigned or moved to a housing unit cannot have visits.",
+        body: "Visits are non-contact video visits through an NCIC account; requests are reviewed within 24 hours. Free visits from the lobby kiosks run Monday through Friday, 8 to 11 a.m., 1 to 4:30 p.m., and 6:30 to 10 p.m., up to two 25-minute visits per visitor per day. Lobby visits are not available on observed county holidays. Visits from home cost $0.30 a minute and run every day from 7 to 11 a.m., 1 to 4:30 p.m., and 6:30 to 10 p.m., including holidays. Inmates who have not been arraigned or moved to a housing unit cannot have visits. Visitors must be 18 or older, and minors come with a parent or legal guardian. Only one adult visitor is allowed per visit. The NCIC account requires a valid government-issued ID and a warrant check and no-contact order check. Tank tops and cut-offs are not allowed. Phones, food, and drinks stay in the vehicle or in a jail lobby locker, which costs a fee.",
         sourceLabel: "Official visitation page",
         sourceUrl: "https://www.crowwing.gov/401/Visitation"
       },
       {
         title: "Money and commissary",
-        body: "Money can be added to an inmate's trust account at the lobby kiosk (cash or card, 24 hours a day), online through Inmate Canteen, or by mailing a money order or cashier's check made out to the inmate. Personal checks are not accepted. Commissary orders are processed on Tuesdays and Saturdays.",
+        body: "Money can be added to an inmate's trust account at the lobby kiosk (cash or card, 24 hours a day), online through Inmate Canteen, or by mailing a money order or cashier's check made out to the inmate. Personal checks are not accepted. Commissary orders are processed on Tuesdays and Saturdays. Canteen is delivered on Mondays, Wednesdays, and Fridays. The jail lobby also has an ATM.",
         sourceLabel: "Official money page",
         sourceUrl: "https://www.crowwing.gov/400/Money"
       },
       {
         title: "Phone and mail",
-        body: "Letters go by U.S. Mail to Crow Wing County Jail, the inmate's full name, 313 Laurel Street, Brainerd, MN 56401, with a complete return address. Mail with drawings, stickers, glitter, copied games, blank paper, stamps, or Polaroids is held in the inmate's property. Inmates can also be reached by text on their jail-issued tablets through NCIC.",
+        body: "Letters go by U.S. Mail to Crow Wing County Jail, the inmate's full name, 313 Laurel Street, Brainerd, MN 56401, with a complete return address. Mail with drawings, stickers, glitter, copied games, blank paper, stamps, or Polaroids is held in the inmate's property. Inmates can also be reached by text on their jail-issued tablets through NCIC. Books must be softcover and come directly from a publisher, supplier, or bookstore. Magazines and newspapers need a subscription in the inmate's name, mailed from the publisher. Incoming legal mail is opened and inspected in front of the inmate and is not read.",
         sourceLabel: "Official inmate mail page",
         sourceUrl: "https://www.crowwing.gov/399/Inmate-Mail"
       },
@@ -969,13 +1022,37 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Bail up to $1,000 can be posted online through Inmate Canteen. Cash bail can be paid at the jail lobby kiosk or at Court Administration, 213 Laurel St, Suite 11, Brainerd (218-824-1310), which also handles court dates. Card payments through Inmate Canteen carry a transaction fee.",
         sourceLabel: "Official money page",
         sourceUrl: "https://www.crowwing.gov/400/Money"
+      },
+      {
+        title: "Call, text, and voicemail rates",
+        body: "Calls from the jail are billed per minute with no connection fee: $0.16 for all calls in the United States, $0.25 to Mexico and Canada, and $0.35 for other international calls. Text messages cost $0.10 each and picture messages $0.25 each. A voicemail left at 1-800-943-2189 costs $1.50 for up to 3 minutes, and it works only if the inmate has called that person before. Inmates cannot receive incoming calls, and three-way calls are prohibited.",
+        sourceLabel: "Crow Wing County Sheriff: Inmate Phone",
+        sourceUrl: "https://www.crowwing.gov/1692/Inmate-Phone"
+      },
+      {
+        title: "Jail fees and reporting to serve a sentence",
+        body: 'Every inmate is charged a $25 booking fee at booking. Sentenced Crow Wing County inmates are also charged a $25 Pay-for-Stay fee for each day in custody, billed at release. Someone reporting to serve a sentence enters through the north door labeled "Inmate Release and Return" and presses the intercom button inside. Jail and court staff cannot change a report date or time; only the sentencing judge can, on a formal motion from the person\'s attorney.',
+        sourceLabel: "Crow Wing County Sheriff: Reporting to Jail",
+        sourceUrl: "https://www.crowwing.gov/440/Reporting-to-Jail"
+      },
+      {
+        title: "Medical charges and medication drop-off",
+        body: "Inmates pay $20 for each doctor or dentist visit and $10 for each nurse visit, and they are charged for medication and any off-site treatment. Family members and friends can drop off medications in the main lobby of the jail; only valid, non-expired prescriptions are accepted. Because of HIPAA rules the jail does not answer medical questions by phone, and the inmate has to sign a release form before information is given in writing.",
+        sourceLabel: "Crow Wing County Sheriff: Medical Services",
+        sourceUrl: "https://www.crowwing.gov/743/Medical-Services"
+      },
+      {
+        title: "Work release",
+        body: "Work release needs the judge's approval, a sentence longer than five days of jail time, verifiable employment, no outstanding warrants or Crow Wing County Jail fees, and a negative drug test. The Work Release packet is due at the jail at least five business days before the report date. Participants pay a $175 weekly Pay-for-Stay fee and a $4 daily GPS rental fee, with two weeks of the GPS fee paid in advance, and $40 for the drug test before starting and for each later test. Sentenced inmates who will be in jail 14 days or longer pay $10 for a tuberculosis test. The Programs Unit is at 218-822-7050.",
+        sourceLabel: "Crow Wing County Sheriff: Work Release",
+        sourceUrl: "https://www.crowwing.gov/1693/Work-Release"
       }
     ],
     faq: [
       {
         question: "What are the visiting hours at Crow Wing County Jail?",
         answer:
-          "Free video visits from the jail lobby kiosks run 8 to 11 a.m., 1 to 4:30 p.m., and 6:30 to 10 p.m. Visits from home through NCIC run 7 to 11 a.m., 1 to 4:30 p.m., and 6:30 to 10 p.m. and cost $0.30 a minute. Set up and get approval for your NCIC account first, which can take 24 hours."
+          "Free video visits from the jail lobby kiosks run Monday through Friday, except observed county holidays, from 8 to 11 a.m., 1 to 4:30 p.m., and 6:30 to 10 p.m. Visits from home through NCIC run every day from 7 to 11 a.m., 1 to 4:30 p.m., and 6:30 to 10 p.m. and cost $0.30 a minute. Set up and get approval for your NCIC account first, which can take 24 hours."
       },
       {
         question: "How do I put money on an inmate's account in Crow Wing County?",
@@ -991,6 +1068,16 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         question: "How do I post bail at Crow Wing County Jail?",
         answer:
           "Bail of up to $1,000 can be paid online through Inmate Canteen. Cash bail is paid at the jail lobby kiosk or at Court Administration, 213 Laurel St, Suite 11, Brainerd. Call the jail at 218-822-7050 to confirm the amount."
+      },
+      {
+        question: "Can the Crow Wing County Jail booking fee be refunded?",
+        answer:
+          "A person can ask for the $25 booking fee back if all charges were dismissed at court or they were acquitted on all charges, and they owe nothing from earlier booking fees. The person has to bring proof from court administration. The county says to call jail administration at 218-822-7050 and ask for the jail administrator."
+      },
+      {
+        question: "Can fines or jail time be worked off in Crow Wing County?",
+        answer:
+          "Sentence to Service (STS) lets courts sentence selected nonviolent offenders to work, and Crow Wing County inmates in STS work in the kitchen or do laundry. Base fines are worked off at $10 per hour and pay-for-stay at $50 per full STS day, and those must be cleared before jail time can be worked off. A $40 drug test with a negative result is required before starting. The STS contract is available at the jail's front desk."
       }
     ]
   },
@@ -999,7 +1086,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "104 4th Street S., Olivia, MN 56277",
     phone: "320-523-3600",
     operatedBy: "Renville County Sheriff's Office",
-    reviewedAt: "October 6, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Renville County Jail in Olivia opened in 2008 and has 72 beds. Anyone arrested in Renville County is held here, whether the arrest was made by the Sheriff's Office or a city police department. The jail also holds federal inmates, who appear on the official list as Federal Inmate.",
     contactSourceLabel: "Official sheriff contact page",
@@ -1007,7 +1094,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "There are no in-person visits right now; visits are by video unless the jail approves otherwise. Video visits run Saturday through Thursday, 1 to 3 p.m. and 7 to 9 p.m., and last 20 minutes. Bring a photo ID showing your name and current address and be ready to state your relationship to the inmate. Visitors under 18 need an adult with them. Dispatch starts each visit, so expect delays during busy call times.",
+        body: "There are no in-person visits right now; visits are by video unless the jail approves otherwise. Video visits run Saturday through Thursday, 1 to 3 p.m. and 7 to 9 p.m., and last 20 minutes. Bring a photo ID showing your name and current address and be ready to state your relationship to the inmate. Visitors under 18 need an adult with them. Dispatch starts each visit, so expect delays during busy call times. One visitor is allowed per station unless accompanying a minor, and an extension can be requested if no one is waiting. An adult who brings a child and is not the child's guardian needs the guardian's permission on a signed form.",
         sourceLabel: "Official jail page",
         sourceUrl: "https://www.renvillecountymn.gov/sheriff/divisions/jail/"
       },
@@ -1028,6 +1115,24 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "The Sheriff's Office does not post bail instructions online. Call the jail at 320-523-3600 for the amount and how it can be paid. For court dates and case questions, Court Administration at the Renville County Courthouse in Olivia is at 320-523-3680.",
         sourceLabel: "Official county directory",
         sourceUrl: "https://www.renvillecountymn.gov/directory-page/"
+      },
+      {
+        title: "Arranging a jail sentence",
+        body: "A person sentenced to jail who was not taken into custody at sentencing makes an appointment with the jail's program department at 320-523-3808. The jail says to bring photo identification, medical insurance information, all currently prescribed medications, and the fees for the stay (booking, Huber, Pay-To-Stay). If the judge allowed Huber (work release) or education release, the Work Release Application is posted on the jail page; not all applicants qualify, and Huber inmates pay for a required urine sample. The jail page also posts the handbook for Electronic Home Monitoring for people the judge has allowed to use it.",
+        sourceLabel: "Renville County Sheriff: Jail",
+        sourceUrl: "https://www.renvillecountymn.gov/sheriff/divisions/jail/"
+      },
+      {
+        title: "Booking, work release, and monitoring fees",
+        body: "The Sheriff's Office fee schedule lists a $25.00 booking fee that applies each time a person is booked into the jail. Huber or education release costs $27.50 per day, with a minimum of seven days paid ahead, plus a one-time $25.00 set-up fee. A drug test on request is $27.00, paid at the time of the test. For sentenced home confinement, GPS monitoring is $18.00 per day, or $30.00 with alcohol monitoring; with work release the rates are $22.00 and $34.00. Electronic monitoring has a $25.00 set-up fee.",
+        sourceLabel: "Renville County Sheriff: Fee Schedule",
+        sourceUrl: "https://www.renvillecountymn.gov/sheriff/general-info/fee-schedule/"
+      },
+      {
+        title: "Victim services",
+        body: "The Renville County Attorney's Office has coordinators who answer crime victims' questions and direct them to resources. The office is in the Government Services Center, 105 South 5th Street, Suite 320, Olivia, MN 56277, open Monday through Friday, 8:00 a.m. to 4:30 p.m. Phone 320-523-2661, or toll free 800-545-4571.",
+        sourceLabel: "Renville County Attorney",
+        sourceUrl: "https://www.renvillecountymn.gov/attorney/"
       }
     ],
     faq: [
@@ -1058,7 +1163,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "2500 Alexander Street SW, Owatonna, MN 55060",
     phone: "507-446-7000",
     operatedBy: "Steele County Sheriff's Office",
-    reviewedAt: "October 5, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Steele County Detention Center in Owatonna opened in October 2003 and is the county's fourth jail. It has a rated capacity of 154 beds and holds men and women, both before and after sentencing, along with detainees from other counties and from state and federal agencies. It is staffed 24 hours a day.",
     contactSourceLabel: "Official Detention Center page",
@@ -1066,7 +1171,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "All visits are by video; there is no face-to-face contact. Lobby visits are free, Monday through Sunday from 12:30 to 4 p.m. and 7:30 to 10 p.m., with up to two 20-minute visits per detainee per day. Visits from home run 8 a.m. to 10 p.m. outside lockdown times and cost 39 cents a minute by credit card. Accounts are created through TurnKey's Inmate Canteen site and can take up to 24 hours to be approved.",
+        body: "All visits are by video; there is no face-to-face contact. Lobby visits are free, Monday through Sunday from 12:30 to 4 p.m. and 7:30 to 10 p.m., with up to two 20-minute visits per detainee per day. Visits from home run 8 a.m. to 10 p.m. outside lockdown times and cost 39 cents a minute by credit card. Accounts are created through TurnKey's Inmate Canteen site and can take up to 24 hours to be approved. A visitor may see only one detainee per visiting session. On-site visitors who are under the influence of drugs or alcohol are not allowed to visit, and cell phones, food, and beverages are barred from the visiting area.",
         sourceLabel: "Official inmate visiting page",
         sourceUrl:
           "https://steelecountymn.gov/departments/detention_center/communicating_with_an_inmate/inmate_visiting.php"
@@ -1079,17 +1184,36 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Phone and mail",
-        body: "Mail goes to the detainee at 2500 Alexander St SW, Owatonna, MN 55060. It is inspected, handed out Tuesday through Saturday, and refused if it is scented, written in crayon or marker, or marked on the envelope. Calls cost 21 cents a minute from the detainee's account, and messages cost 13 to 25 cents each through Inmate Canteen.",
+        body: "Mail goes to the detainee at 2500 Alexander St SW, Owatonna, MN 55060. It is inspected, handed out Tuesday through Saturday, and refused if it is scented, written in crayon or marker, or marked on the envelope. Calls cost 21 cents a minute from the detainee's account, and messages cost 13 to 25 cents each through Inmate Canteen. Mail is sent out and received Monday through Friday. Magazines and newspapers that arrive by mail are placed in the detainee's personal property, and deliveries of ordered merchandise are not accepted. Mail from an attorney, probation, or a court is opened and inspected in front of the detainee.",
         sourceLabel: "Official inmate mail page",
         sourceUrl:
           "https://steelecountymn.gov/departments/detention_center/communicating_with_an_inmate/inmate_mail.php"
       },
       {
         title: "Bail and court records",
-        body: "The Detention Center does not post bail instructions online, so call 507-446-7000 (staffed 24 hours) for the amount and how to pay. For court dates and case questions, Steele County District Court lists 507-686-7012. Detainees arraigned on new charges are usually released between 2:30 and 4 p.m.; sentenced detainees between 6 and 8 a.m.",
+        body: "The Detention Center's pages cover bonds posted through bail bond companies but give no steps for paying cash bail, so call 507-446-7000 (staffed 24 hours) for the amount and how to pay. For court dates and case questions, Steele County District Court lists 507-686-7012. Detainees arraigned on new charges are usually released between 2:30 and 4 p.m.; sentenced detainees between 6 and 8 a.m.",
         sourceLabel: "Official detainee release times page",
         sourceUrl:
           "https://steelecountymn.gov/departments/detention_center/detainee_release_times.php"
+      },
+      {
+        title: "Bonds through a bail bond company",
+        body: "The Detention Center accepts a bond when the detainee is in Steele County custody with a bond set, whether the file is from Steele County or another county, and when there are several files that all have bonds set. It does not accept a bond for someone held in another jurisdiction on a Steele County file; that bond is posted where the person is held. A person with a warrant who is not in custody has to be processed before a bond can be posted. Bondspersons show a valid driver's license at master control, and paperwork is delayed during shift changes, 0500 to 0700 and 1700 to 1900.",
+        sourceLabel: "Steele County Detention Center: Information for Bail Bond Companies",
+        sourceUrl:
+          "https://steelecountymn.gov/departments/detention_center/information_for_bail_bond_companies.php"
+      },
+      {
+        title: "Court contacts",
+        body: "Steele County District Court is at 111 E. Main St, Owatonna, MN 55060. Court hearings and inquiries go to 507-686-7012 or steelecourts@courts.state.mn.us, and traffic fees and payments to 800-657-3611 or 651-281-3219. Public parking is in the lot on the south side of the courthouse.",
+        sourceLabel: "Steele County: Court Administration",
+        sourceUrl: "https://www.steelecountymn.gov/departments/court_administration.php"
+      },
+      {
+        title: "Victim services",
+        body: "The Steele County Attorney's Office Victim/Witness line is 507-444-7780. Staff there help with the Affidavit of Restitution, which must be notarized and carry the defendant's name and court file numbers. For domestic abuse cases and help getting an Order for Protection, the county points to the Crisis Resource Center at 507-451-1202.",
+        sourceLabel: "Steele County Attorney: Victim Services",
+        sourceUrl: "https://steelecountymn.gov/departments/attorney/victim_services.php"
       }
     ],
     faq: [
@@ -1112,6 +1236,16 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         question: "When are people released from Steele County Jail?",
         answer:
           "Sentenced detainees are usually released between 6 and 8 a.m. People arraigned on new charges are usually released between 2:30 and 4 p.m. Call 507-446-7000 to confirm."
+      },
+      {
+        question: "Can a detainee in Steele County make calls with no money on the account?",
+        answer:
+          "Yes, within limits. Detainees who are indigent get 10 minutes of call time per week at no fee. Hearing-impaired detainees can ask to use Purple VRS, also at no fee. Every call that is not listed as a private attorney call can be recorded and monitored."
+      },
+      {
+        question: "Who do I ask about work release at the Steele County Detention Center?",
+        answer:
+          "Work release has to be granted as part of the sentence. The Detention Center posts its Work Release Policy and contracts on the Programs Department page. Other questions go to the programs department at 507-446-7000."
       }
     ]
   },
@@ -7092,7 +7226,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "13880 Business Center Drive, Elk River, MN 55330",
     phone: "763-765-3800",
     operatedBy: "Sherburne County Sheriff's Office",
-    reviewedAt: "October 11, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Sherburne County Jail in Elk River is a 732-bed regional jail. Besides people held by Sherburne County, it houses detainees for Immigration and Customs Enforcement, the U.S. Marshals, the Bureau of Indian Affairs, and other agencies, and holds more than 500 federal detainees on an average day. Call the jail at 763-765-3800.",
     contactSourceLabel: "Official posting bail page",
@@ -7100,7 +7234,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Visits are by video and must be scheduled ahead through NCIC; walk-ins are not allowed. On-site video visits at Door I of the Sherburne County Government Center are free, one 30-minute visit a day, Monday to Friday at 8:30, 9:30, and 10:30 a.m., 12:30 p.m., and 3:30 p.m. Weekend and holiday times are currently unavailable. Bring a government photo ID, and leave phones, other electronics, and tobacco behind; no storage is provided. Remote visits cost $0.27 a minute, must be booked 24 hours ahead, and run 8:30 a.m. to 8:50 p.m., up to five a day.",
+        body: "Visits are by video and must be scheduled ahead through NCIC; walk-ins are not allowed. On-site video visits at Door I of the Sherburne County Government Center are free, one 30-minute visit a day, Monday to Friday at 8:30, 9:30, and 10:30 a.m., 12:30 p.m., and 3:30 p.m. Bring a government photo ID, and leave phones, other electronics, and tobacco behind; no storage is provided. Remote visits cost $0.27 a minute, must be booked 24 hours ahead, and run 8:30 a.m. to 8:50 p.m., up to five a day.",
         sourceLabel: "Official visitation page",
         sourceUrl: "https://www.co.sherburne.mn.us/419/Visitation"
       },
@@ -7142,7 +7276,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "How do I find someone held by ICE at the Sherburne County Jail?",
         answer:
-          "The jail houses ICE detainees. The Sheriff's Office points families to ICE's online detainee locator, which shows people currently in ICE custody and those released from it in the past 60 days."
+          "The jail houses ICE detainees. The Sheriff's Office points families to ICE's online detainee locator, which shows people currently in ICE custody and those released from it in the past 60 days. ICE's page for the jail says to call (763) 765-3800 between 8 a.m. and 4 p.m. for information about a detainee, with the person's names, date of birth, and country of birth ready. It lists the St. Paul Field Office main phone as (612) 409-7799."
       }
     ]
   },
@@ -7151,7 +7285,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "2201 23rd St. NE, Willmar, MN 56201",
     phone: "320-214-6700",
     operatedBy: "Kandiyohi County Sheriff's Office",
-    reviewedAt: "October 12, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Kandiyohi County Sheriff's Office runs the county jail at 2201 23rd St. NE in Willmar, which also houses ICE detainees for the St. Paul field office. The jail's main line is 320-214-6700; inmate information is extension 3600, and programs staff are at extensions 3616, 3665, and 3633.",
     contactSourceLabel: "Official jail page",
@@ -7201,7 +7335,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       {
         question: "Does the Kandiyohi County Jail hold ICE detainees?",
         answer:
-          "Yes. The jail houses ICE detainees for the St. Paul field office. For an ICE detainee's case, ICE asks callers to use (612) 843-8600 with the person's full name, date of birth, and country of birth ready."
+          "Yes. The jail houses ICE detainees for the St. Paul field office. For information about an ICE detainee held there, ICE says to call the jail at (320) 214-6700 ext. 3600 with the person's full name, any aliases, date of birth, and country of birth ready. ICE lists the St. Paul Field Office main phone as (612) 409-7799."
       }
     ]
   },
@@ -7210,7 +7344,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "15015 62nd St. N., Stillwater, MN 55082",
     phone: "651-430-7900",
     operatedBy: "Washington County Sheriff's Office",
-    reviewedAt: "October 15, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Washington County Jail is a 228-bed direct-supervision jail in the Law Enforcement Center in Stillwater, open since June 1993. It holds men and women, both awaiting trial and sentenced, and runs a separate eight-day holding unit for juveniles. The jail has its own kitchen, laundry, and medical unit with a dentist's office.",
     contactSourceLabel: "Official inmate information page",
@@ -7218,7 +7352,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "You have to be on the inmate's visiting list, and staff cannot tell you who is on it. In-person visits are Friday through Monday from 6 to 10 p.m., and Saturday and Sunday from 8:30 to 10:30 a.m.; families with children get priority on weekend visits. Bring a government photo ID with your date of birth and expect a metal detector. Video visits through InmateCanteen.com cost $0.39 a minute and need approval from Jail Administration. Call 651-430-7900 before you go to make sure visiting has not been canceled.",
+        body: "You have to be on the inmate's visiting list, and staff cannot tell you who is on it. In-person visits are Friday through Monday from 6 to 10 p.m., and Saturday and Sunday from 8:30 to 10:30 a.m.; families with children get priority on weekend visits. Bring a government photo ID with your date of birth and expect a metal detector. Video visits through InmateCanteen.com cost $0.39 a minute and need approval from Jail Administration. Call 651-430-7900 before you go to make sure visiting has not been canceled. Free lockers in the jail lobby hold outer clothing, cell phones, purses, and keys. A visitor who breaks a jail rule is asked to leave and banned from visiting for a minimum of 30 days. A person who was arrested and housed in the jail cannot visit an inmate within 60 days of that arrest, and inmates in segregation are allowed one pre-approved visit per week.",
         sourceLabel: "Official inmate information page",
         sourceUrl: "https://washingtoncountymn.gov/3214/Inmate-Information"
       },
@@ -7236,9 +7370,33 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
       },
       {
         title: "Bail and court records",
-        body: "Bail on Washington County cases is posted at Court Administration in the courthouse on weekdays from 8 a.m. to 4:15 p.m., and at the Jail Administration window in the Law Enforcement Center after hours and on weekends. The lobby kiosk takes bail around the clock, with a $1,000 limit on credit cards. In person, bring cash or a certified cashier's check for the exact amount; approved bonding agents can also post bonds. Receiving the court update, processing, and release can take four to six hours.",
+        body: "Bail on Washington County cases is posted at Court Administration in the courthouse on weekdays from 8 a.m. to 4:15 p.m., and at the Jail Administration window in the Law Enforcement Center after hours and on weekends. The lobby kiosk takes bail around the clock, with a $1,000 limit on credit cards. In person, bring cash or a certified cashier's check for the exact amount; approved bonding agents can also post bonds. Receiving the court update, processing, and release can take four to six hours. The kiosk accepts only bills of $20 or higher and adds an $8.95 fee to credit card transactions; the wall phone in the lobby reaches Master Control for the bail amount. Bail on a warrant from another Minnesota county is taken at the Jail Administration window 24 hours a day, but only while the person is in custody at the Washington County Jail. Bail is not accepted for out-of-state warrants.",
         sourceLabel: "Official inmate information page",
         sourceUrl: "https://washingtoncountymn.gov/3214/Inmate-Information"
+      },
+      {
+        title: "Release and property",
+        body: "Sentenced inmates are generally released after 8:30 a.m. They come out to the jail lobby, which has a phone for free local calls and collect calls. Cab companies pick up at the jail, and BG Transport serves trips of up to 25 miles from the Law Enforcement Center. An inmate who is intoxicated, under the influence of drugs, or vulnerable due to mental health issues is released only to a sober adult who presents a valid driver's license. For property pickup, the inmate makes a written request 24 hours in advance, and the person picking up shows a valid government picture ID with date of birth. Single keys and money can be released separately; all other items go out at the same time, and the inmate keeps one full set of clothing at the jail. Clothing can be dropped off for Sentence to Service or Work Release inmates, up to five sets, and for a jury trial once a trial date is set, up to three sets.",
+        sourceLabel: "Washington County Sheriff: Inmate Information",
+        sourceUrl: "https://washingtoncountymn.gov/3214/Inmate-Information"
+      },
+      {
+        title: "Turning in on a warrant",
+        body: "A person with a warrant can turn themselves in at the Jail Division by checking in at the Jail window in the main lobby by 5:45 a.m. on any weekday except holidays. The Sheriff's Office tries to get the person on that day's court docket, and same-day appearances are not guaranteed. Visitors who need help communicating can call the jail's Deaf and Hard of Hearing Coordinator at 651-430-7927.",
+        sourceLabel: "Washington County Sheriff: Jail",
+        sourceUrl: "https://washingtoncountymn.gov/3197/Jail"
+      },
+      {
+        title: "Work release, home monitoring, and Sentence to Service",
+        body: "Work release and home monitoring both have to be ordered by the sentencing judge. Each requires meeting the program criteria, going through orientation, and paying a daily fee, and home monitoring needs cell phone reception. Sentence to Service is managed by Washington County Community Corrections and must also be court-ordered; people who do not qualify for outside crews may work in the jail laundry or kitchen.",
+        sourceLabel: "Washington County Sheriff: Jail Programs",
+        sourceUrl: "https://washingtoncountymn.gov/3216/Jail-Programs"
+      },
+      {
+        title: "Victim and witness services",
+        body: "The County Attorney's Victim/Witness advocates give victims case status and upcoming court dates and times. The office is in the Law Enforcement Center, 15015 62nd Street North, Stillwater, MN 55082, open Monday-Friday, 8 a.m.-4:30 p.m., at 651-430-6115. A recorded message at 651-430-6156, available after 5 p.m. the night before a court date, confirms whether a case is still on the calendar.",
+        sourceLabel: "Washington County Attorney: Victim/Witness",
+        sourceUrl: "https://www.washingtoncountymn.gov/415/Victim-Witness"
       }
     ],
     faq: [
@@ -7269,7 +7427,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     address: "1580 Highway 55, Hastings, MN 55033",
     phone: "651-438-4800",
     operatedBy: "Dakota County Sheriff's Office",
-    reviewedAt: "October 16, 2026",
+    reviewedAt: "January 2, 2027",
     overview:
       "The Dakota County Jail is a 263-bed direct-supervision jail in the Law Enforcement Center at 1580 Highway 55 in Hastings. Correctional deputies staff each housing unit around the clock. Jail information is at 651-438-4800, and the Sheriff's Office main line is 651-438-4700.",
     contactSourceLabel: "Official jail page",
@@ -7277,7 +7435,7 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
     sections: [
       {
         title: "Visitation",
-        body: "Visits are by video at the kiosks in the Law Enforcement Center in Hastings, daily from 7:30 to 9:45 a.m., 3 to 4:45 p.m., and 7 to 9:45 p.m. A visit lasts up to 20 minutes and can't start after the end time. Visitors must be 18 or older, or come with an adult, and may be asked for photo ID. Video visits from home and email messages are set up through Inmate Canteen. All visits can be monitored or recorded.",
+        body: "Visits are by video at the kiosks in the Law Enforcement Center in Hastings, daily from 7:30 to 9:45 a.m., 3 to 4:45 p.m., and 7 to 9:45 p.m. A visit lasts up to 20 minutes and can't start after the end time. Visitors must be 18 or older, or come with an adult, and may be asked for photo ID. Video visits from home and email messages are set up through Inmate Canteen. All visits can be monitored or recorded. Accepted identification is a valid driver's license, a state identification card with picture and signature, or another ID with a picture, physical description, and signature. Short shorts, bikini tops, and other revealing clothing are not permitted. A visitor under the influence of alcohol or drugs is denied the visit, and food and beverages are not allowed in the visiting area.",
         sourceLabel: "Official jail visitation page",
         sourceUrl: "https://dakotacountymn.gov/residents/public-safety-justice/jail/visitation"
       },
@@ -7298,6 +7456,25 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         body: "Cash bail on Dakota County charges is paid at District Court, 1560 Highway 55 in Hastings, weekdays from 8 a.m. to 4:30 p.m. After 4:30 p.m. and on weekends and holidays, the jail lobby takes bail in cash, in the exact amount. Bail on another county's warrant is taken only while the person is held in the Dakota County Jail. A bonding agent can post a bond instead of cash bail.",
         sourceLabel: "Official posting bail page",
         sourceUrl: "https://dakotacountymn.gov/residents/public-safety-justice/jail/posting-bail"
+      },
+      {
+        title: "Jail fees",
+        body: "The jail's fee list shows a $25 booking fee, $25 per day for pay for stay, and $25 per day for work release. The booking fee is charged to each person booked for confinement and not released when booking is finished. It may be refunded to someone who was not charged, was acquitted, or had the charges dismissed, using the Booking Fee Refund Form. A person who cannot afford the jail fees can ask for a waiver with the Jail Fee Waiver Form; the Sheriff's Office considers inability to pay, undue hardship, or extenuating circumstances.",
+        sourceLabel: "Dakota County Sheriff: Jail Fees",
+        sourceUrl: "https://dakotacountymn.gov/residents/public-safety-justice/jail/fees"
+      },
+      {
+        title: "Property and medical items",
+        body: "The jail accepts only prescription medications, eyeglasses, and other necessary medical equipment for an inmate, each approved by medical unit staff. Medication is dropped off in a clean, appropriately marked prescription container. Property left behind at release must be picked up within 90 days of the release date, by the former inmate or by a person listed on the property release form the inmate completed before release, who brings personal identification. For property confiscated at arrest, contact the police department that made the arrest. Inmates may have no more than 10 photographs, sent through the U.S. Postal Service, and no Polaroids.",
+        sourceLabel: "Dakota County Sheriff: Inmate Property",
+        sourceUrl: "https://dakotacountymn.gov/residents/public-safety-justice/jail/inmate-property"
+      },
+      {
+        title: "Victim and witness support",
+        body: "Victim witness advocates in the Dakota County Attorney's Office explain court procedures and victims' rights, give case updates, and help with requesting restitution and writing victim impact statements. The Victim-Witness Program is at 651-438-4471 or attorney@co.dakota.mn.us.",
+        sourceLabel: "Dakota County Attorney: Crime Victim and Witness Support",
+        sourceUrl:
+          "https://dakotacountymn.gov/residents/public-safety-justice/victim-witness-support"
       }
     ],
     faq: [
@@ -7320,6 +7497,16 @@ const profiles: Readonly<Record<string, CountyGuideProfile>> = {
         question: "Where do I post bail in Dakota County?",
         answer:
           "At District Court, 1560 Highway 55 in Hastings, on weekdays from 8 a.m. to 4:30 p.m. After hours and on weekends, the jail lobby takes exact-amount cash bail. A bonding agent can post a bond instead."
+      },
+      {
+        question: "What time are people released from the Dakota County Jail?",
+        answer:
+          "Most inmates are released at about 5 a.m. unless a court order specifies a time. People serving a Dakota County sentence who are boarded at another facility are released under that facility's procedures. The county suggests staying in contact with the inmate toward the end of the sentence to learn the scheduled release time."
+      },
+      {
+        question: "What help does the Dakota County Jail give deaf or hard-of-hearing inmates?",
+        answer:
+          "Sign language and oral interpreters, videophones, a TTY, and other services are available to deaf and hard-of-hearing inmates free of charge. Inmates or their family members can tell jail staff which aids are needed at any time. The jail's Coordinator of Accessible Communication Services is at 651-438-4834."
       }
     ]
   },
