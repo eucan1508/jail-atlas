@@ -44,16 +44,18 @@ export function sentences(text: string): string[] {
  * Reduces a sentence to its wording with the place names taken out, so "Iowa jails are X" and
  * "Ohio jails are X" compare as the same sentence.
  */
-export function maskedSentence(sentence: string, placeNames: readonly string[]): string {
+export function maskedSentence(
+  sentence: string,
+  placeNames: readonly string[],
+  { keepNumbers = false }: { keepNumbers?: boolean } = {}
+): string {
   let masked = sentence;
   for (const name of [...placeNames].sort((a, b) => b.length - a.length)) {
     masked = masked.split(name).join("#");
   }
-  return masked
-    .toLowerCase()
-    .replace(/\d+/g, "0")
-    .replace(/[^a-z0#]+/g, " ")
-    .trim();
+  masked = masked.toLowerCase();
+  if (!keepNumbers) masked = masked.replace(/\d+/g, "0");
+  return masked.replace(/[^a-z0-9#]+/g, " ").trim();
 }
 
 /**
@@ -62,12 +64,14 @@ export function maskedSentence(sentence: string, placeNames: readonly string[]):
  */
 export function repeatedSentences(
   entries: readonly Readonly<{ key: string; text: string }>[],
-  placeNames: readonly string[]
+  placeNames: readonly string[],
+  /** Keep numbers when they are the content, as in "in 39-13-101, 39 is the title". */
+  options: { keepNumbers?: boolean } = {}
 ): { sentence: string; keys: string[] }[] {
   const seen = new Map<string, Set<string>>();
   for (const { key, text } of entries) {
     for (const sentence of sentences(text)) {
-      const masked = maskedSentence(sentence, placeNames);
+      const masked = maskedSentence(sentence, placeNames, options);
       const keys = seen.get(masked) ?? new Set<string>();
       keys.add(key);
       seen.set(masked, keys);

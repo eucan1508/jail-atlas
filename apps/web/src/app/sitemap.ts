@@ -46,6 +46,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   if (publishedStates.has("indiana")) paths.add("/coverage/indiana/");
   if (publishedStates.has("louisiana")) paths.add("/coverage/louisiana/");
   if (publishedStates.has("wisconsin")) paths.add("/coverage/wisconsin/");
+  if (publishedStates.size > 0) paths.add("/charge-terms/");
   for (const state of publishedStates) paths.add(`/charge-terms/${state}/`);
   return Array.from(paths).map((path) => ({ url: absoluteUrl(path) }));
 }
